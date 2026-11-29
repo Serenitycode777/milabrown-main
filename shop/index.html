@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Mila Brown shop: gift cards, candles, essential oils, sound bowls, aroma rollers and meditation sets.">
+<meta property="og:title" content="Shop · Mila Brown">
+<meta property="og:description" content="Gift cards, candles, essential oils, sound bowls, aroma rollers and meditation sets, chosen by Mila.">
+<meta property="og:image" content="https://milabrown.pro/gift-card.webp">
+<meta property="og:url" content="https://milabrown.pro/shop/">
+<meta name="theme-color" content="#5b4b88">
+<title>Shop · Mila Brown</title>
+<link rel="icon" type="image/png" sizes="64x64" href="https://portal.milabrown.pro/icon-64.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400&family=Jost:wght@300;400;500&display=swap&subset=cyrillic">
+<style>
+:root{--indigo:#5b4b88;--lagoon:#336575;--aqua:#57a7ac;--mauve:#ab9fa7;--mist:#f1eef0;--stone:#d8d7d9;--cream:#faf2dd;--ink:#2e2840;--ink-soft:#5f5870;
+  --display:"Cormorant Garamond","Cormorant",Garamond,"Times New Roman",serif;--body:"Jost","Futura","Avenir Next","Segoe UI",system-ui,sans-serif;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:var(--mist);color:var(--ink);font-family:var(--body);font-weight:300;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1160px;margin-inline:auto;padding-inline:clamp(16px,4vw,40px)}
+.nav{position:sticky;top:0;z-index:20;background:rgba(241,238,240,.9);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--stone)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;height:70px}
+.mark{display:inline-flex;align-items:center;gap:10px;font-family:var(--display);font-size:1.45rem;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;color:var(--indigo);white-space:nowrap}
+.mark .em{position:relative;flex:none;width:36px;height:36px;overflow:hidden}
+.mark .em img{position:absolute;max-width:none;width:78px;height:auto;left:-21px;top:0}
+.links{display:flex;align-items:center;gap:20px;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase}
+.links a{text-decoration:none;color:var(--ink-soft)}.links a:hover{color:var(--indigo)}
+.lang{display:flex;border:1px solid var(--stone);border-radius:999px;overflow:hidden}
+.lang a{padding:6px 11px;font-size:.7rem;letter-spacing:.12em}
+.lang a[aria-current="true"]{background:var(--indigo);color:var(--cream)}
+.hero{padding-top:clamp(40px,7vw,80px);padding-bottom:clamp(20px,3vw,30px)}
+.eyebrow{font-size:.8125rem;letter-spacing:.22em;text-transform:uppercase;font-weight:500;color:var(--mauve);margin:0 0 10px}
+h1{font-family:var(--display);font-weight:400;font-size:clamp(2.4rem,7vw,4.6rem);line-height:1.02;margin:0;color:var(--indigo)}
+.lede{font-size:1.2rem;color:var(--ink-soft);max-width:60ch;margin:14px 0 0}
+main{padding-bottom:80px}
+footer{background:#241d40;color:rgba(250,242,221,.8);padding:34px 0;font-size:.9rem}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer a{color:var(--cream)}
+@media (max-width:640px){.links .hide-s{display:none}.mark{font-size:1.1rem;letter-spacing:.08em}.mark .em{width:30px;height:30px}.mark .em img{width:65px;left:-17.5px}.links{gap:12px}}
+</style>
+</head>
+<body>
+<header class="nav">
+  <div class="wrap">
+    <a class="mark" href="/"><span class="em" aria-hidden="true"><img src="/mila-logo.svg" alt="" width="78" height="53"></span>Mila Brown</a>
+    <nav class="links" aria-label="Site">
+      <a class="hide-s" href="/" data-i="home">Home</a>
+      <a class="hide-s" href="/#book" data-i="book">Book a session</a>
+      <a class="hide-s" href="https://portal.milabrown.pro/" data-i="portal">Serene Portal</a>
+      <span class="lang" role="group" aria-label="Language"><a href="?lang=en" data-l="en">EN</a><a href="?lang=ru" data-l="ru">RU</a></span>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="hero wrap">
+    <p class="eyebrow" data-i="eyebrow">Shop</p>
+    <h1 data-i="title">Tools for a calm, balanced life</h1>
+    <p class="lede" data-i="lede">Gift cards, candles, essential oils, sound bowls, aroma rollers and meditation sets, chosen with care for your home practice.</p>
+  </section>
+  <div class="wrap"><div id="shop"></div></div>
+</main>
+<footer><div class="wrap"><span>© Mila Brown · Raleigh, NC</span><span><a href="/" data-i="back">Back to milabrown.pro</a> · <a href="/#contact" data-i="contact">Contact</a></span></div></footer>
+<script src="https://portal.milabrown.pro/shop-core.js"></script>
+<script>
+(function () {
+  const q = new URLSearchParams(location.search).get("lang");
+  let lang = q === "ru" || q === "en" ? q : "";
+  try { if (lang) localStorage.setItem("mb-lang", lang); else lang = localStorage.getItem("mb-lang") || ((navigator.language || "").toLowerCase().startsWith("ru") ? "ru" : "en"); } catch (e) { lang = lang || "en"; }
+  const RU = { home: "Главная", book: "Записаться", portal: "Serene Portal", eyebrow: "Магазин", title: "Всё для спокойной и гармоничной жизни",
+    lede: "Подарочные сертификаты, свечи, эфирные масла, поющие чаши, аромароллеры и наборы для медитации, выбранные с заботой для вашей практики дома.", back: "На milabrown.pro", contact: "Контакты" };
+  if (lang === "ru") { document.documentElement.lang = "ru"; document.title = "Магазин · Mila Brown"; document.querySelectorAll("[data-i]").forEach((el) => { if (RU[el.dataset.i]) el.textContent = RU[el.dataset.i]; }); }
+  document.querySelectorAll("[data-l]").forEach((a) => { a.setAttribute("aria-current", String(a.dataset.l === lang)); a.href = "?lang=" + a.dataset.l + location.hash; });
+  const el = document.getElementById("shop");
+  if (!window.MBShop) { el.innerHTML = '<p>' + (lang === "ru" ? "Магазин не загрузился. Обновите страницу." : "The shop didn't load. Please refresh the page.") + "</p>"; return; }
+  MBShop.mount(el, { lang, hash: true, demo: !/(^|\.)milabrown\.pro$/.test(location.hostname), contact: "/#contact" });
+})();
+</script>
+</body>
+</html>
