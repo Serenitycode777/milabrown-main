@@ -45,6 +45,16 @@ section{padding:clamp(26px,5vw,48px) 0}
 .chart a{display:block}
 .chart img{display:block;width:100%;height:auto;border-radius:16px}
 .chart figcaption{font-size:.85rem;color:var(--ink-soft);text-align:center;padding:10px 4px 2px}
+.chart{max-width:640px;margin-inline:auto}
+.tables{max-width:640px;margin:18px auto 0}
+.pos{background:#fff;border-radius:18px;padding:16px 18px;border:1px solid rgba(171,159,167,.25)}
+.pos h3{font-size:1.35rem;margin:0 0 8px}
+.pos table{width:100%;border-collapse:collapse;font-size:.88rem;font-variant-numeric:tabular-nums}
+.pos th,.pos td{text-align:left;padding:4px 6px;border-bottom:1px solid #f0ecef}
+.pos thead th{font-weight:500;font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--mauve)}
+.pos tbody th{font-weight:500;color:var(--indigo)}
+.pos i{font-style:normal;color:#c0392b;font-weight:500}
+.pos tr.hl{background:#f6f2fb}
 .legend{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;margin-top:18px;padding:0;list-style:none}
 .legend li{display:flex;gap:12px;align-items:flex-start;background:#fff;border-radius:16px;padding:14px 16px;font-size:.95rem;border:1px solid rgba(171,159,167,.25)}
 .sw{flex:none;width:30px;height:30px;display:grid;place-items:center}
@@ -104,7 +114,21 @@ footer .copy{grid-column:1/-1;font-size:.82rem;color:rgba(250,242,221,.55);borde
     <div class="birth"><span>Дата рождения: <b>7 ноября 1987</b></span><span>Время: <b>14:30</b></span><span>Место: <b>Рубежное, Луганская область, Украина</b></span></div>
   </section>
 
-  <!-- chart: added when Mila sends the picture -->
+  <section aria-labelledby="chart-h" style="padding-top:0">
+    <h2 id="chart-h" class="eyebrow" style="font-family:var(--body);font-size:.8rem">Ваша карта и транзит</h2>
+    <figure class="chart">
+      <a href="chart.webp" target="_blank" rel="noopener" aria-label="Открыть карту в полном размере"><img src="chart.webp" alt="Натальная карта Евгении Моргун с транзитами: фиолетовая линия — транзитные Раху и Кету, зелёная — натальная кармическая ось, оранжевый круг — транзитный Сатурн" width="830" height="877"></a>
+      <figcaption>Внутри — натальная карта, снаружи — транзиты (гочара). Нажмите, чтобы открыть в полном размере.</figcaption>
+    </figure>
+    <div class="tables"><div class="pos"><h3>Натальная карта</h3><table><thead><tr><th></th><th>Градус</th><th>Знак</th><th>Накшатра</th></tr></thead><tbody><tr><th>As</th><td>09:02:48</td><td>Водолей</td><td>Шатабхиша</td></tr><tr><th>Su</th><td>20:49:42</td><td>Весы</td><td>Вишакха</td></tr><tr><th>Mo</th><td>12:21:32</td><td>Телец</td><td>Рохини</td></tr><tr><th>Ma</th><td>25:27:50</td><td>Дева</td><td>Читра</td></tr><tr><th>Me</th><td>03:50:13</td><td>Весы</td><td>Читра</td></tr><tr><th>Ju</th><td>28:26:17 <i>R</i></td><td>Рыбы</td><td>Ревати</td></tr><tr><th>Ve</th><td>10:41:29</td><td>Скорпион</td><td>Анурадха</td></tr><tr><th>Sa</th><td>25:31:22</td><td>Скорпион</td><td>Джйештха</td></tr><tr class="hl"><th>Ra</th><td>07:55:53</td><td>Рыбы</td><td>У. Бхадрапада</td></tr><tr class="hl"><th>Ke</th><td>07:55:53</td><td>Дева</td><td>У. Пхалгуни</td></tr></tbody></table></div></div>
+    <ul class="legend">
+      <li><span class="sw"><i class="ln" style="background:#6b3fa0"></i></span><span><b>Фиолетовая линия — транзитное положение.</b> Где Раху и Кету идут сейчас: Раху в Козероге, Кету в Раке.</span></li>
+      <li><span class="sw"><i class="ln" style="background:#2e9e57"></i></span><span><b>Зелёная линия — кармическая ось.</b> Положение Раху и Кету в момент вашего рождения.</span></li>
+      <li><span class="sw"><i class="ci" style="border-color:#e88a1a"></i></span><span><b>Оранжевый круг — транзитный Сатурн (SaR).</b> R означает ретроградное движение.</span></li>
+      <li><span class="sw"><i class="num">1</i></span><span><b>Белые цифры в фиолетовых кружках — дома</b>, отсчитанные от вашего асцендента в Водолее.</span></li>
+      <li><span class="sw"><i class="blk">11</i></span><span><b>Чёрные цифры в секторах — знаки зодиака.</b> Например, 11 — Водолей, ваш 1-й дом.</span></li>
+    </ul>
+  </section>
 
   <section>
     <div class="band">
