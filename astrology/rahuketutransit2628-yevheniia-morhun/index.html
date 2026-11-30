@@ -96,6 +96,23 @@ footer nav a{color:var(--cream);text-decoration:none;border-bottom:1px solid rgb
 footer nav a:hover{border-color:var(--gold);color:var(--gold)}
 footer .copy{grid-column:1/-1;font-size:.82rem;color:rgba(250,242,221,.55);border-top:1px solid rgba(250,242,221,.12);padding-top:16px}
 @media (max-width:640px){.mark{font-size:1.05rem;letter-spacing:.08em}.mark .em{width:30px;height:30px}.mark .em img{width:65px;left:-17.5px}footer .wrap{grid-template-columns:1fr}footer nav{justify-content:flex-start}}
+.fb{text-align:center;margin-top:30px}
+.fb-t{font-family:var(--display);font-size:clamp(1.5rem,3.6vw,2rem);color:var(--indigo);line-height:1.2;margin:0 0 16px}
+.btn.gold{background:linear-gradient(135deg,#f6dd8c 0%,#e2b443 45%,#c08a1e 100%);border-color:#b98318;color:#3a2a08;font-weight:600;box-shadow:0 10px 24px -10px rgba(176,128,20,.75),inset 0 1px 0 rgba(255,246,210,.8)}.btn.gold:hover{background:linear-gradient(135deg,#f9e49c 0%,#e8bd4c 45%,#c9931f 100%);border-color:#b98318;color:#3a2a08}
+.fbd{border:0;border-radius:26px;padding:0;width:min(520px,calc(100% - 32px));box-shadow:0 40px 80px -30px rgba(46,40,64,.6);color:var(--ink)}
+.fbd::backdrop{background:rgba(36,29,64,.55);backdrop-filter:blur(3px)}
+.fbd form,.fbd .ok{padding:clamp(22px,4vw,32px)}
+.fbd h2{font-size:1.9rem;margin:0 0 6px}
+.fbd label{display:block;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;font-weight:500;color:var(--mauve);margin:14px 0 6px}
+.fbd input[type=text],.fbd input[type=email],.fbd textarea{width:100%;font:300 1rem var(--body);color:var(--ink);border:1px solid var(--stone);border-radius:14px;padding:12px 14px;background:#fff}
+.fbd textarea{min-height:130px;resize:vertical}
+.fbd input:focus,.fbd textarea:focus{outline:2px solid var(--aqua);outline-offset:1px}
+.fbd .tick{display:flex;gap:10px;align-items:flex-start;text-transform:none;letter-spacing:0;font-size:.98rem;font-weight:300;color:var(--ink);margin-top:16px;cursor:pointer}
+.fbd .tick input{width:20px;height:20px;margin:2px 0 0;accent-color:var(--indigo);flex:none}
+.fbd .acts{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap;margin-top:20px}
+.fbd .x{position:absolute;top:12px;right:14px;border:0;background:none;font-size:1.6rem;line-height:1;color:var(--mauve);cursor:pointer}
+.fbd .err{color:#c0392b;font-size:.9rem;margin:10px 0 0}
+.fbd .hp{position:absolute;left:-9999px}
 </style>
 </head>
 <body>
@@ -227,6 +244,7 @@ footer .copy{grid-column:1/-1;font-size:.82rem;color:rgba(250,242,221,.55);borde
       <li>Что даёт мне ощущение дома и безопасности внутри себя, а не только снаружи?</li>
       <li>Какой опыт или знание сейчас по-настоящему зовёт меня, а что — просто беспокойство Раху?</li>
     </ol>
+    <div class="fb"><p class="fb-t">Было полезно? Буду благодарна за отзыв.</p><button class="btn gold" type="button" id="fb-open">Оставить отзыв</button></div>
   </section>
 
   <section class="cta">
@@ -249,5 +267,60 @@ footer .copy{grid-column:1/-1;font-size:.82rem;color:rgba(250,242,221,.55);borde
     <p class="copy">© Mila Brown · Raleigh, NC · Персональная страница для Евгении Моргун</p>
   </div>
 </footer>
+<dialog class="fbd" id="fb" aria-labelledby="fb-h">
+  <button class="x" type="button" id="fb-x" aria-label="Закрыть">×</button>
+  <form id="fb-form" novalidate>
+    <h2 id="fb-h">Ваш отзыв</h2>
+    <p class="small" style="margin:0">Спасибо, что нашли время. Ваш отзыв увидит только Мила.</p>
+    <label for="fb-name">Имя</label>
+    <input type="text" id="fb-name" value="Евгения Моргун" autocomplete="name">
+    <label for="fb-msg">Отзыв</label>
+    <textarea id="fb-msg" placeholder="Что было полезно? Что откликнулось?"></textarea>
+    <label class="tick"><input type="checkbox" id="fb-ws"> Мне интересны воркшопы по астрологии</label>
+    <div id="fb-mail" hidden>
+      <label for="fb-email">Email для приглашений</label>
+      <input type="email" id="fb-email" autocomplete="email" placeholder="you@example.com">
+    </div>
+    <input class="hp" type="text" id="fb-web" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <p class="err" id="fb-err" hidden></p>
+    <div class="acts"><button class="btn gold" type="submit" id="fb-send">Отправить</button></div>
+  </form>
+  <div class="ok" id="fb-ok" hidden>
+    <h2>Спасибо!</h2>
+    <p>Ваш отзыв отправлен. Мне очень важно знать, что разбор был полезен.</p>
+    <div class="acts"><button class="btn ghost" type="button" id="fb-close">Закрыть</button></div>
+  </div>
+</dialog>
+<script>
+(function(){
+  var d=document.getElementById("fb"),f=document.getElementById("fb-form"),ws=document.getElementById("fb-ws"),mail=document.getElementById("fb-mail");
+  var SB="https://sldavkemqnsruvgghnbm.supabase.co",K="sb_publishable_CqLtNh6mFW-VVRP0P23_jA_D-UUrkVr";
+  function open(){if(d.showModal)d.showModal();else d.setAttribute("open","");document.getElementById("fb-msg").focus();}
+  function close(){if(d.close)d.close();else d.removeAttribute("open");}
+  document.getElementById("fb-open").addEventListener("click",open);
+  document.getElementById("fb-x").addEventListener("click",close);
+  document.getElementById("fb-close").addEventListener("click",close);
+  d.addEventListener("click",function(e){if(e.target===d)close();});
+  ws.addEventListener("change",function(){mail.hidden=!ws.checked;});
+  f.addEventListener("submit",async function(e){e.preventDefault();
+    var v=function(id){return document.getElementById(id).value.trim();};
+    var err=document.getElementById("fb-err"),btn=document.getElementById("fb-send");
+    var name=v("fb-name"),msg=v("fb-msg"),email=v("fb-email");
+    if(!msg&&!ws.checked){err.textContent="Напишите, пожалуйста, пару слов.";err.hidden=false;return;}
+    if(ws.checked&&email&&!/^\S+@\S+\.\S+$/.test(email)){err.textContent="Проверьте, пожалуйста, email.";err.hidden=false;return;}
+    err.hidden=true;
+    if(v("fb-web")){f.hidden=true;document.getElementById("fb-ok").hidden=false;return;}
+    btn.disabled=true;btn.textContent="Отправляю…";
+    try{
+      var r=await fetch(SB+"/rest/v1/inquiries",{method:"POST",
+        headers:{"apikey":K,"Authorization":"Bearer "+K,"Content-Type":"application/json","Prefer":"return=minimal"},
+        body:JSON.stringify({name:name||"Евгения Моргун",email:email||"",phone:null,format:"Отзыв: транзит Раху–Кету · "+location.pathname,
+          goal:(msg||"—")+(ws.checked?"\n\n✓ Интересуют воркшопы по астрологии":""),modalities:ws.checked?"Astrology workshops":null})});
+      if(!r.ok)throw new Error(r.status);
+      f.hidden=true;document.getElementById("fb-ok").hidden=false;
+    }catch(x){err.textContent="Не получилось отправить. Попробуйте ещё раз или напишите Миле в WhatsApp.";err.hidden=false;btn.disabled=false;btn.textContent="Отправить";}
+  });
+})();
+</script>
 </body>
 </html>
