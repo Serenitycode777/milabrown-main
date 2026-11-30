@@ -594,6 +594,12 @@ a.space:hover b{color:var(--lagoon)}
 .shop-tile svg{width:38px;height:38px;fill:none;stroke:var(--lagoon);stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round;transition:stroke .3s}
 .shop-tile:hover{transform:translateY(-4px);background:var(--indigo);color:var(--cream)}
 .shop-tile:hover svg{stroke:#d9b56a}
+.shop-sec .shop-tile{background:rgba(250,242,221,.08);border-color:rgba(250,242,221,.22);color:var(--cream);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);box-shadow:none}
+.shop-sec .shop-tile svg{stroke:#d9b56a}
+.shop-sec .shop-tile:hover{background:var(--cream);color:var(--indigo);border-color:var(--cream)}
+.shop-sec .shop-tile:hover svg{stroke:var(--lagoon)}
+.shop-sec .btn{background:var(--cream);color:var(--indigo);border-color:var(--cream)}
+.shop-sec .btn:hover{background:var(--aqua);border-color:var(--aqua);color:var(--cream)}
 @media (max-width:900px){.shop-tiles{grid-template-columns:repeat(3,1fr)}}
 @media (max-width:480px){.shop-tiles{grid-template-columns:repeat(2,1fr);gap:10px}.shop-tile{padding:20px 10px;font-size:1.05rem}}
 </style>
@@ -770,7 +776,8 @@ a.space:hover b{color:var(--lagoon)}
   </div>
 </section>
 
-<section class="shop-sec" id="shop">
+<section class="shop-sec portal-sec cosmic-band" id="shop">
+  <div class="flow" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
   <div class="wrap">
     <div class="shop-head">
       <div class="sec-head">
