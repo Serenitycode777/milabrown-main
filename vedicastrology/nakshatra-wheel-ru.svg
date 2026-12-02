@@ -1,0 +1,1164 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1540" width="1400" height="1540">
+<defs>
+<radialGradient id="bg" cx="50%" cy="48%" r="75%"><stop offset="0" stop-color="#3a1d7a"/><stop offset=".55" stop-color="#22104f"/><stop offset="1" stop-color="#0f0829"/></radialGradient>
+<radialGradient id="moon" cx="35%" cy="35%" r="75%"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#9aa6c4"/></radialGradient>
+<radialGradient id="sun" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#fff3b0"/><stop offset=".6" stop-color="#ffc83d"/><stop offset="1" stop-color="#e8870c"/></radialGradient>
+<radialGradient id="cmoon" cx="35%" cy="35%" r="80%"><stop offset="0" stop-color="#f2f4fa"/><stop offset="1" stop-color="#8c97b6"/></radialGradient>
+<radialGradient id="csun" cx="55%" cy="45%" r="75%"><stop offset="0" stop-color="#ffe780"/><stop offset="1" stop-color="#f0a417"/></radialGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f5dd9a"/><stop offset=".5" stop-color="#c9a24d"/><stop offset="1" stop-color="#f0d27c"/></linearGradient>
+<clipPath id="leftHalf"><rect x="0" y="0" width="700" height="1540"/></clipPath>
+<clipPath id="rightHalf"><rect x="700" y="0" width="700" height="1540"/></clipPath>
+</defs>
+<rect width="1400" height="1540" fill="url(#bg)"/>
+<circle cx="456.9" cy="239.3" r="0.8" fill="#fff" fill-opacity="0.29"/>
+<circle cx="749.5" cy="565.8" r="0.8" fill="#fff" fill-opacity="0.75"/>
+<circle cx="306.3" cy="140.6" r="1.6" fill="#fff" fill-opacity="0.29"/>
+<circle cx="135.2" cy="655.3" r="2.2" fill="#fff" fill-opacity="0.32"/>
+<circle cx="318.1" cy="963.7" r="0.8" fill="#fff" fill-opacity="0.57"/>
+<circle cx="557.4" cy="1493.9" r="0.8" fill="#fff" fill-opacity="0.56"/>
+<circle cx="193.8" cy="647.1" r="2.2" fill="#fff" fill-opacity="0.31"/>
+<circle cx="435.7" cy="1250.5" r="1" fill="#fff" fill-opacity="0.31"/>
+<circle cx="798.3" cy="295.6" r="0.8" fill="#fff" fill-opacity="0.55"/>
+<circle cx="96.6" cy="100.6" r="1" fill="#fff" fill-opacity="0.52"/>
+<circle cx="743.8" cy="1191.4" r="1.6" fill="#fff" fill-opacity="0.57"/>
+<circle cx="635.4" cy="465.6" r="1" fill="#fff" fill-opacity="0.63"/>
+<circle cx="346.9" cy="883.1" r="2.2" fill="#fff" fill-opacity="0.52"/>
+<circle cx="484.0" cy="692.2" r="2.2" fill="#fff" fill-opacity="0.79"/>
+<circle cx="172.9" cy="645.5" r="1.2" fill="#fff" fill-opacity="0.33"/>
+<circle cx="684.8" cy="69.6" r="0.8" fill="#fff" fill-opacity="0.67"/>
+<circle cx="800.8" cy="1340.7" r="1.2" fill="#fff" fill-opacity="0.44"/>
+<circle cx="493.2" cy="764.9" r="1.6" fill="#fff" fill-opacity="0.29"/>
+<circle cx="139.2" cy="420.3" r="0.8" fill="#fff" fill-opacity="0.28"/>
+<circle cx="978.1" cy="993.6" r="1.6" fill="#fff" fill-opacity="0.41"/>
+<circle cx="542.4" cy="1026.4" r="0.8" fill="#fff" fill-opacity="0.77"/>
+<circle cx="500.5" cy="938.6" r="1.6" fill="#fff" fill-opacity="0.28"/>
+<circle cx="1070.2" cy="206.6" r="1" fill="#fff" fill-opacity="0.47"/>
+<circle cx="1275.2" cy="764.7" r="1" fill="#fff" fill-opacity="0.50"/>
+<circle cx="768.2" cy="1352.7" r="1.6" fill="#fff" fill-opacity="0.73"/>
+<circle cx="394.2" cy="641.3" r="1.2" fill="#fff" fill-opacity="0.63"/>
+<circle cx="535.0" cy="360.7" r="0.8" fill="#fff" fill-opacity="0.35"/>
+<circle cx="330.1" cy="364.7" r="1.6" fill="#fff" fill-opacity="0.71"/>
+<circle cx="261.6" cy="438.5" r="1" fill="#fff" fill-opacity="0.48"/>
+<circle cx="519.6" cy="870.8" r="1" fill="#fff" fill-opacity="0.63"/>
+<circle cx="721.4" cy="948.7" r="0.8" fill="#fff" fill-opacity="0.50"/>
+<circle cx="1212.0" cy="1456.9" r="2.2" fill="#fff" fill-opacity="0.47"/>
+<circle cx="560.6" cy="167.4" r="1.6" fill="#fff" fill-opacity="0.28"/>
+<circle cx="102.9" cy="327.3" r="1" fill="#fff" fill-opacity="0.31"/>
+<circle cx="839.0" cy="165.6" r="2.2" fill="#fff" fill-opacity="0.33"/>
+<circle cx="150.0" cy="562.7" r="0.8" fill="#fff" fill-opacity="0.29"/>
+<circle cx="297.0" cy="581.9" r="1.2" fill="#fff" fill-opacity="0.78"/>
+<circle cx="841.1" cy="730.7" r="0.8" fill="#fff" fill-opacity="0.72"/>
+<circle cx="1380.5" cy="718.3" r="1.6" fill="#fff" fill-opacity="0.42"/>
+<circle cx="208.9" cy="1149.5" r="1.2" fill="#fff" fill-opacity="0.51"/>
+<circle cx="965.0" cy="794.8" r="1" fill="#fff" fill-opacity="0.77"/>
+<circle cx="739.0" cy="232.8" r="2.2" fill="#fff" fill-opacity="0.75"/>
+<circle cx="1056.2" cy="463.1" r="0.8" fill="#fff" fill-opacity="0.63"/>
+<circle cx="370.3" cy="567.4" r="1" fill="#fff" fill-opacity="0.45"/>
+<circle cx="317.5" cy="833.2" r="2.2" fill="#fff" fill-opacity="0.43"/>
+<circle cx="317.8" cy="1243.5" r="1" fill="#fff" fill-opacity="0.69"/>
+<circle cx="1139.3" cy="1134.6" r="1" fill="#fff" fill-opacity="0.36"/>
+<circle cx="690.0" cy="1121.1" r="0.8" fill="#fff" fill-opacity="0.68"/>
+<circle cx="661.7" cy="304.3" r="2.2" fill="#fff" fill-opacity="0.78"/>
+<circle cx="627.2" cy="1434.3" r="1.2" fill="#fff" fill-opacity="0.78"/>
+<circle cx="513.2" cy="345.1" r="1" fill="#fff" fill-opacity="0.51"/>
+<circle cx="476.1" cy="743.6" r="2.2" fill="#fff" fill-opacity="0.71"/>
+<circle cx="671.7" cy="1002.5" r="0.8" fill="#fff" fill-opacity="0.71"/>
+<circle cx="175.5" cy="600.6" r="1" fill="#fff" fill-opacity="0.51"/>
+<circle cx="256.4" cy="1209.5" r="1.2" fill="#fff" fill-opacity="0.30"/>
+<circle cx="1315.7" cy="1107.2" r="1.6" fill="#fff" fill-opacity="0.47"/>
+<circle cx="1316.6" cy="1111.7" r="1" fill="#fff" fill-opacity="0.80"/>
+<circle cx="48.0" cy="908.0" r="1.6" fill="#fff" fill-opacity="0.69"/>
+<circle cx="211.7" cy="1266.3" r="1.6" fill="#fff" fill-opacity="0.61"/>
+<circle cx="493.6" cy="844.0" r="1" fill="#fff" fill-opacity="0.26"/>
+<circle cx="1113.1" cy="1114.1" r="0.8" fill="#fff" fill-opacity="0.54"/>
+<circle cx="1298.4" cy="669.4" r="1" fill="#fff" fill-opacity="0.70"/>
+<circle cx="301.2" cy="392.8" r="1.2" fill="#fff" fill-opacity="0.53"/>
+<circle cx="1063.9" cy="505.5" r="2.2" fill="#fff" fill-opacity="0.48"/>
+<circle cx="190.9" cy="1393.2" r="1.2" fill="#fff" fill-opacity="0.74"/>
+<circle cx="924.2" cy="1248.9" r="2.2" fill="#fff" fill-opacity="0.48"/>
+<circle cx="1276.5" cy="772.5" r="2.2" fill="#fff" fill-opacity="0.33"/>
+<circle cx="714.6" cy="1336.7" r="1" fill="#fff" fill-opacity="0.58"/>
+<circle cx="1080.9" cy="237.7" r="1" fill="#fff" fill-opacity="0.51"/>
+<circle cx="1010.8" cy="855.8" r="1.2" fill="#fff" fill-opacity="0.63"/>
+<circle cx="742.4" cy="743.4" r="0.8" fill="#fff" fill-opacity="0.74"/>
+<circle cx="88.4" cy="300.8" r="0.8" fill="#fff" fill-opacity="0.67"/>
+<circle cx="710.6" cy="863.8" r="0.8" fill="#fff" fill-opacity="0.49"/>
+<circle cx="855.3" cy="778.4" r="2.2" fill="#fff" fill-opacity="0.36"/>
+<circle cx="392.5" cy="782.4" r="1.6" fill="#fff" fill-opacity="0.53"/>
+<circle cx="351.8" cy="805.3" r="1.2" fill="#fff" fill-opacity="0.76"/>
+<circle cx="1242.0" cy="317.9" r="1.6" fill="#fff" fill-opacity="0.33"/>
+<circle cx="177.8" cy="682.0" r="0.8" fill="#fff" fill-opacity="0.62"/>
+<circle cx="601.1" cy="333.3" r="1.2" fill="#fff" fill-opacity="0.68"/>
+<circle cx="1247.9" cy="244.8" r="1.2" fill="#fff" fill-opacity="0.33"/>
+<circle cx="1228.3" cy="1480.7" r="1" fill="#fff" fill-opacity="0.66"/>
+<circle cx="139.9" cy="1355.1" r="1" fill="#fff" fill-opacity="0.79"/>
+<circle cx="1158.8" cy="255.4" r="1.6" fill="#fff" fill-opacity="0.80"/>
+<circle cx="567.3" cy="650.3" r="1.2" fill="#fff" fill-opacity="0.43"/>
+<circle cx="1006.6" cy="39.6" r="2.2" fill="#fff" fill-opacity="0.50"/>
+<circle cx="980.3" cy="594.2" r="2.2" fill="#fff" fill-opacity="0.59"/>
+<circle cx="716.9" cy="107.7" r="1" fill="#fff" fill-opacity="0.78"/>
+<circle cx="154.6" cy="413.7" r="0.8" fill="#fff" fill-opacity="0.75"/>
+<circle cx="260.5" cy="1158.8" r="1.6" fill="#fff" fill-opacity="0.72"/>
+<circle cx="942.8" cy="1447.9" r="1.6" fill="#fff" fill-opacity="0.33"/>
+<circle cx="1278.5" cy="877.3" r="1.2" fill="#fff" fill-opacity="0.30"/>
+<circle cx="89.4" cy="1056.1" r="1.6" fill="#fff" fill-opacity="0.74"/>
+<circle cx="381.1" cy="35.6" r="0.8" fill="#fff" fill-opacity="0.69"/>
+<circle cx="125.6" cy="1311.5" r="0.8" fill="#fff" fill-opacity="0.40"/>
+<circle cx="177.9" cy="27.6" r="2.2" fill="#fff" fill-opacity="0.48"/>
+<circle cx="1273.3" cy="955.0" r="0.8" fill="#fff" fill-opacity="0.54"/>
+<circle cx="339.0" cy="176.4" r="1" fill="#fff" fill-opacity="0.39"/>
+<circle cx="260.0" cy="1427.0" r="1.2" fill="#fff" fill-opacity="0.54"/>
+<circle cx="294.1" cy="687.4" r="1" fill="#fff" fill-opacity="0.40"/>
+<circle cx="1119.1" cy="1521.6" r="0.8" fill="#fff" fill-opacity="0.26"/>
+<circle cx="1021.7" cy="847.6" r="1" fill="#fff" fill-opacity="0.53"/>
+<circle cx="349.0" cy="689.5" r="1.6" fill="#fff" fill-opacity="0.61"/>
+<circle cx="763.4" cy="1360.9" r="2.2" fill="#fff" fill-opacity="0.42"/>
+<circle cx="306.9" cy="358.9" r="1" fill="#fff" fill-opacity="0.71"/>
+<circle cx="985.3" cy="976.7" r="1.6" fill="#fff" fill-opacity="0.79"/>
+<circle cx="1365.0" cy="1282.2" r="0.8" fill="#fff" fill-opacity="0.29"/>
+<circle cx="1032.4" cy="398.5" r="1" fill="#fff" fill-opacity="0.28"/>
+<circle cx="928.0" cy="588.9" r="2.2" fill="#fff" fill-opacity="0.62"/>
+<circle cx="399.1" cy="378.2" r="1.2" fill="#fff" fill-opacity="0.27"/>
+<circle cx="265.8" cy="418.9" r="0.8" fill="#fff" fill-opacity="0.39"/>
+<circle cx="1337.3" cy="1488.4" r="2.2" fill="#fff" fill-opacity="0.43"/>
+<circle cx="57.5" cy="1351.2" r="1" fill="#fff" fill-opacity="0.45"/>
+<circle cx="11.5" cy="590.1" r="1.6" fill="#fff" fill-opacity="0.40"/>
+<circle cx="915.3" cy="387.2" r="0.8" fill="#fff" fill-opacity="0.30"/>
+<circle cx="1137.5" cy="228.7" r="2.2" fill="#fff" fill-opacity="0.27"/>
+<circle cx="41.0" cy="472.5" r="1" fill="#fff" fill-opacity="0.30"/>
+<circle cx="1331.5" cy="1306.9" r="1" fill="#fff" fill-opacity="0.61"/>
+<circle cx="998.1" cy="1346.2" r="1.6" fill="#fff" fill-opacity="0.67"/>
+<circle cx="1004.5" cy="761.2" r="1.2" fill="#fff" fill-opacity="0.65"/>
+<circle cx="897.6" cy="76.6" r="2.2" fill="#fff" fill-opacity="0.60"/>
+<circle cx="1022.7" cy="1244.6" r="1" fill="#fff" fill-opacity="0.75"/>
+<circle cx="1049.0" cy="874.1" r="0.8" fill="#fff" fill-opacity="0.70"/>
+<circle cx="816.0" cy="1367.1" r="1" fill="#fff" fill-opacity="0.30"/>
+<circle cx="67.8" cy="978.4" r="0.8" fill="#fff" fill-opacity="0.46"/>
+<circle cx="632.9" cy="87.2" r="0.8" fill="#fff" fill-opacity="0.59"/>
+<circle cx="949.3" cy="753.7" r="0.8" fill="#fff" fill-opacity="0.50"/>
+<circle cx="106.8" cy="1427.4" r="2.2" fill="#fff" fill-opacity="0.30"/>
+<circle cx="735.9" cy="1143.5" r="1.6" fill="#fff" fill-opacity="0.39"/>
+<circle cx="112.7" cy="413.6" r="1" fill="#fff" fill-opacity="0.38"/>
+<circle cx="906.9" cy="709.7" r="1.6" fill="#fff" fill-opacity="0.29"/>
+<circle cx="1266.4" cy="446.7" r="0.8" fill="#fff" fill-opacity="0.59"/>
+<circle cx="897.0" cy="127.8" r="1" fill="#fff" fill-opacity="0.43"/>
+<circle cx="909.1" cy="1063.2" r="2.2" fill="#fff" fill-opacity="0.56"/>
+<circle cx="27.2" cy="102.2" r="1.2" fill="#fff" fill-opacity="0.78"/>
+<circle cx="147.3" cy="340.9" r="1.6" fill="#fff" fill-opacity="0.41"/>
+<circle cx="722.8" cy="716.3" r="1.6" fill="#fff" fill-opacity="0.67"/>
+<circle cx="1380.8" cy="844.6" r="1.2" fill="#fff" fill-opacity="0.79"/>
+<circle cx="1302.0" cy="36.6" r="1.6" fill="#fff" fill-opacity="0.29"/>
+<circle cx="709.1" cy="1521.8" r="1.2" fill="#fff" fill-opacity="0.46"/>
+<circle cx="1274.8" cy="1424.4" r="0.8" fill="#fff" fill-opacity="0.57"/>
+<circle cx="205.6" cy="806.6" r="1.2" fill="#fff" fill-opacity="0.32"/>
+<circle cx="1141.9" cy="783.3" r="0.8" fill="#fff" fill-opacity="0.64"/>
+<circle cx="329.3" cy="1374.5" r="1.6" fill="#fff" fill-opacity="0.47"/>
+<circle cx="229.5" cy="1453.9" r="1.6" fill="#fff" fill-opacity="0.47"/>
+<circle cx="1013.5" cy="642.6" r="1.6" fill="#fff" fill-opacity="0.42"/>
+<circle cx="1169.5" cy="12.6" r="1.2" fill="#fff" fill-opacity="0.71"/>
+<circle cx="175.7" cy="1418.1" r="0.8" fill="#fff" fill-opacity="0.75"/>
+<circle cx="410.0" cy="575.8" r="1.6" fill="#fff" fill-opacity="0.46"/>
+<circle cx="1210.6" cy="126.1" r="1.6" fill="#fff" fill-opacity="0.67"/>
+<circle cx="1188.9" cy="436.6" r="0.8" fill="#fff" fill-opacity="0.71"/>
+<circle cx="404.2" cy="1432.1" r="1" fill="#fff" fill-opacity="0.78"/>
+<circle cx="612.0" cy="489.7" r="1.2" fill="#fff" fill-opacity="0.68"/>
+<circle cx="600.3" cy="54.1" r="1.6" fill="#fff" fill-opacity="0.75"/>
+<circle cx="1308.2" cy="844.8" r="0.8" fill="#fff" fill-opacity="0.28"/>
+<circle cx="1020.6" cy="695.3" r="1" fill="#fff" fill-opacity="0.60"/>
+<circle cx="405.0" cy="84.4" r="2.2" fill="#fff" fill-opacity="0.32"/>
+<circle cx="661.6" cy="532.4" r="1.2" fill="#fff" fill-opacity="0.39"/>
+<circle cx="1029.5" cy="1002.3" r="1.6" fill="#fff" fill-opacity="0.61"/>
+<circle cx="425.2" cy="857.1" r="1.6" fill="#fff" fill-opacity="0.32"/>
+<circle cx="897.6" cy="124.3" r="2.2" fill="#fff" fill-opacity="0.75"/>
+<circle cx="696.0" cy="344.4" r="1.2" fill="#fff" fill-opacity="0.80"/>
+<circle cx="630.9" cy="222.2" r="1" fill="#fff" fill-opacity="0.38"/>
+<circle cx="251.1" cy="854.9" r="1.2" fill="#fff" fill-opacity="0.38"/>
+<circle cx="366.5" cy="875.8" r="0.8" fill="#fff" fill-opacity="0.66"/>
+<circle cx="579.6" cy="639.1" r="2.2" fill="#fff" fill-opacity="0.37"/>
+<circle cx="382.9" cy="1153.2" r="1.6" fill="#fff" fill-opacity="0.40"/>
+<circle cx="1345.4" cy="201.3" r="2.2" fill="#fff" fill-opacity="0.54"/>
+<circle cx="1100.6" cy="1299.9" r="0.8" fill="#fff" fill-opacity="0.40"/>
+<circle cx="352.9" cy="617.6" r="1.6" fill="#fff" fill-opacity="0.49"/>
+<circle cx="440.6" cy="1247.8" r="0.8" fill="#fff" fill-opacity="0.32"/>
+<circle cx="596.8" cy="1170.8" r="1.6" fill="#fff" fill-opacity="0.78"/>
+<circle cx="686.0" cy="121.2" r="2.2" fill="#fff" fill-opacity="0.72"/>
+<circle cx="1351.7" cy="387.7" r="0.8" fill="#fff" fill-opacity="0.37"/>
+<circle cx="219.9" cy="1487.3" r="0.8" fill="#fff" fill-opacity="0.77"/>
+<circle cx="1006.0" cy="994.0" r="1.6" fill="#fff" fill-opacity="0.30"/>
+<circle cx="1082.1" cy="12.1" r="1" fill="#fff" fill-opacity="0.38"/>
+<circle cx="1279.5" cy="991.2" r="1.2" fill="#fff" fill-opacity="0.78"/>
+<circle cx="874.5" cy="812.9" r="1.6" fill="#fff" fill-opacity="0.63"/>
+<circle cx="164.7" cy="116.9" r="2.2" fill="#fff" fill-opacity="0.77"/>
+<circle cx="274.5" cy="406.5" r="2.2" fill="#fff" fill-opacity="0.25"/>
+<circle cx="751.7" cy="1524.5" r="1.2" fill="#fff" fill-opacity="0.78"/>
+<circle cx="899.5" cy="1353.3" r="1.6" fill="#fff" fill-opacity="0.54"/>
+<circle cx="764.9" cy="54.5" r="1.6" fill="#fff" fill-opacity="0.64"/>
+<circle cx="434.2" cy="43.1" r="1.6" fill="#fff" fill-opacity="0.74"/>
+<circle cx="903.1" cy="133.3" r="1" fill="#fff" fill-opacity="0.62"/>
+<circle cx="1286.7" cy="354.7" r="0.8" fill="#fff" fill-opacity="0.63"/>
+<circle cx="1001.3" cy="560.7" r="1.6" fill="#fff" fill-opacity="0.36"/>
+<circle cx="1109.9" cy="1133.5" r="2.2" fill="#fff" fill-opacity="0.29"/>
+<circle cx="694.1" cy="314.6" r="1" fill="#fff" fill-opacity="0.38"/>
+<circle cx="315.6" cy="1165.9" r="1.2" fill="#fff" fill-opacity="0.31"/>
+<circle cx="870.6" cy="937.3" r="1" fill="#fff" fill-opacity="0.52"/>
+<circle cx="1266.3" cy="95.8" r="2.2" fill="#fff" fill-opacity="0.33"/>
+<circle cx="553.0" cy="333.7" r="2.2" fill="#fff" fill-opacity="0.33"/>
+<circle cx="81.5" cy="101.4" r="1.6" fill="#fff" fill-opacity="0.50"/>
+<circle cx="992.6" cy="487.6" r="0.8" fill="#fff" fill-opacity="0.80"/>
+<circle cx="1295.6" cy="510.4" r="1" fill="#fff" fill-opacity="0.61"/>
+<circle cx="734.2" cy="720.8" r="1.2" fill="#fff" fill-opacity="0.62"/>
+<circle cx="532.5" cy="578.3" r="1.2" fill="#fff" fill-opacity="0.49"/>
+<circle cx="160.4" cy="128.9" r="0.8" fill="#fff" fill-opacity="0.44"/>
+<circle cx="1328.6" cy="198.0" r="1" fill="#fff" fill-opacity="0.46"/>
+<circle cx="1070.9" cy="479.2" r="1.6" fill="#fff" fill-opacity="0.30"/>
+<circle cx="983.3" cy="307.5" r="2.2" fill="#fff" fill-opacity="0.76"/>
+<circle cx="276.4" cy="563.7" r="1.6" fill="#fff" fill-opacity="0.27"/>
+<circle cx="576.9" cy="1244.0" r="1.6" fill="#fff" fill-opacity="0.27"/>
+<circle cx="58.1" cy="105.1" r="0.8" fill="#fff" fill-opacity="0.39"/>
+<circle cx="1041.3" cy="1375.8" r="1.2" fill="#fff" fill-opacity="0.45"/>
+<circle cx="472.3" cy="1459.7" r="0.8" fill="#fff" fill-opacity="0.39"/>
+<circle cx="999.0" cy="491.1" r="1.2" fill="#fff" fill-opacity="0.41"/>
+<circle cx="1005.8" cy="915.3" r="0.8" fill="#fff" fill-opacity="0.26"/>
+<circle cx="332.7" cy="732.3" r="1.6" fill="#fff" fill-opacity="0.77"/>
+<circle cx="543.4" cy="391.6" r="1.6" fill="#fff" fill-opacity="0.70"/>
+<circle cx="193.1" cy="764.7" r="0.8" fill="#fff" fill-opacity="0.69"/>
+<circle cx="1029.1" cy="1260.6" r="1" fill="#fff" fill-opacity="0.58"/>
+<circle cx="462.4" cy="495.7" r="1.2" fill="#fff" fill-opacity="0.68"/>
+<circle cx="832.1" cy="788.1" r="1.6" fill="#fff" fill-opacity="0.66"/>
+<circle cx="351.3" cy="108.4" r="0.8" fill="#fff" fill-opacity="0.51"/>
+<circle cx="761.6" cy="254.3" r="1.6" fill="#fff" fill-opacity="0.74"/>
+<circle cx="1373.2" cy="412.6" r="0.8" fill="#fff" fill-opacity="0.36"/>
+<circle cx="591.1" cy="1512.4" r="1.6" fill="#fff" fill-opacity="0.35"/>
+<circle cx="193.4" cy="710.6" r="1" fill="#fff" fill-opacity="0.66"/>
+<circle cx="1178.8" cy="1019.9" r="0.8" fill="#fff" fill-opacity="0.68"/>
+<circle cx="415.6" cy="434.7" r="1.2" fill="#fff" fill-opacity="0.46"/>
+<circle cx="1028.5" cy="312.8" r="1" fill="#fff" fill-opacity="0.35"/>
+<circle cx="335.0" cy="437.7" r="2.2" fill="#fff" fill-opacity="0.35"/>
+<circle cx="99.4" cy="392.5" r="1" fill="#fff" fill-opacity="0.53"/>
+<circle cx="329.3" cy="1238.8" r="1.6" fill="#fff" fill-opacity="0.80"/>
+<circle cx="151.2" cy="731.6" r="1" fill="#fff" fill-opacity="0.71"/>
+<circle cx="1271.8" cy="71.4" r="1.2" fill="#fff" fill-opacity="0.38"/>
+<circle cx="79.5" cy="922.7" r="2.2" fill="#fff" fill-opacity="0.36"/>
+<circle cx="113.7" cy="789.3" r="1" fill="#fff" fill-opacity="0.50"/>
+<circle cx="368.7" cy="1192.2" r="0.8" fill="#fff" fill-opacity="0.31"/>
+<circle cx="832.7" cy="952.3" r="1" fill="#fff" fill-opacity="0.27"/>
+<circle cx="479.2" cy="77.1" r="1.2" fill="#fff" fill-opacity="0.27"/>
+<circle cx="1020.5" cy="1399.2" r="0.8" fill="#fff" fill-opacity="0.70"/>
+<circle cx="574.4" cy="575.2" r="2.2" fill="#fff" fill-opacity="0.42"/>
+<circle cx="290.7" cy="1218.8" r="2.2" fill="#fff" fill-opacity="0.52"/>
+<circle cx="573.3" cy="1219.7" r="2.2" fill="#fff" fill-opacity="0.34"/>
+<circle cx="746.9" cy="1002.6" r="1.6" fill="#fff" fill-opacity="0.63"/>
+<circle cx="575.5" cy="440.6" r="1.2" fill="#fff" fill-opacity="0.48"/>
+<circle cx="80.9" cy="1142.9" r="1.2" fill="#fff" fill-opacity="0.48"/>
+<circle cx="35.1" cy="1175.3" r="1.2" fill="#fff" fill-opacity="0.60"/>
+<circle cx="549.2" cy="625.6" r="0.8" fill="#fff" fill-opacity="0.49"/>
+<circle cx="226.1" cy="182.6" r="0.8" fill="#fff" fill-opacity="0.47"/>
+<circle cx="1228.3" cy="710.6" r="1" fill="#fff" fill-opacity="0.32"/>
+<circle cx="81.3" cy="226.6" r="1.6" fill="#fff" fill-opacity="0.30"/>
+<circle cx="868.6" cy="573.7" r="2.2" fill="#fff" fill-opacity="0.34"/>
+<circle cx="490.2" cy="256.0" r="1" fill="#fff" fill-opacity="0.76"/>
+<circle cx="160.1" cy="755.6" r="1" fill="#fff" fill-opacity="0.42"/>
+<circle cx="1165.5" cy="76.1" r="1.6" fill="#fff" fill-opacity="0.42"/>
+<circle cx="848.5" cy="977.3" r="0.8" fill="#fff" fill-opacity="0.75"/>
+<circle cx="866.1" cy="1263.3" r="1" fill="#fff" fill-opacity="0.60"/>
+<circle cx="1192.1" cy="954.0" r="2.2" fill="#fff" fill-opacity="0.72"/>
+<circle cx="1154.3" cy="288.1" r="1" fill="#fff" fill-opacity="0.27"/>
+<circle cx="1305.2" cy="247.8" r="1.2" fill="#fff" fill-opacity="0.32"/>
+<circle cx="350.9" cy="1111.8" r="1" fill="#fff" fill-opacity="0.27"/>
+<circle cx="786.0" cy="1161.3" r="0.8" fill="#fff" fill-opacity="0.62"/>
+<circle cx="457.4" cy="602.6" r="1.6" fill="#fff" fill-opacity="0.55"/>
+<circle cx="875.3" cy="475.4" r="1.6" fill="#fff" fill-opacity="0.42"/>
+<circle cx="354.0" cy="601.6" r="1.2" fill="#fff" fill-opacity="0.50"/>
+<circle cx="614.9" cy="45.5" r="2.2" fill="#fff" fill-opacity="0.79"/>
+<rect x="16" y="16" width="1368" height="1508" rx="26" fill="none" stroke="url(#gold)" stroke-width="2.5" stroke-opacity=".8"/>
+<rect x="26" y="26" width="1348" height="1488" rx="20" fill="none" stroke="url(#gold)" stroke-width="1" stroke-opacity=".5"/>
+<text x="700" y="82" text-anchor="middle" font-family="DejaVu Serif, Georgia, serif" font-size="40" fill="#f2d98c" font-weight="700">27 Лунных стоянок — Накшатры и пады</text>
+<text x="700" y="124" text-anchor="middle" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" fill="#ecd9a3">накшатра = 13°20′ (27 штук) · пада = 3°20′ (по 4 в накшатре, всего 108)</text>
+<text x="700" y="158" text-anchor="middle" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="20" fill="#ecd9a3">12 раш по 30° · сидерический зодиак, отсчёт от 0° Овна</text>
+<text x="0" y="0" font-size="1" fill="none"></text>
+<circle cx="120" cy="130" r="60" fill="url(#moon)"/>
+<circle cx="100" cy="112" r="11" fill="#8791b2" fill-opacity=".35"/>
+<circle cx="138" cy="140" r="15" fill="#8791b2" fill-opacity=".35"/>
+<circle cx="112" cy="150" r="7" fill="#8791b2" fill-opacity=".35"/>
+<circle cx="140" cy="104" r="6" fill="#8791b2" fill-opacity=".35"/>
+<circle cx="1280" cy="130" r="64" fill="#ffd25a" fill-opacity=".22"/>
+<line x1="1332.0" y1="130.0" x2="1360.0" y2="130.0" stroke="#ffcf5a" stroke-width="3" stroke-linecap="round" stroke-opacity=".8"/>
+<line x1="1328.0" y1="149.9" x2="1353.9" y2="160.6" stroke="#ffcf5a" stroke-width="3" stroke-linecap="round" stroke-opacity=".8"/>
+<line x1="1316.8" y1="166.8" x2="1336.6" y2="186.6" stroke="#ffcf5a" stroke-width="3" stroke-linecap="round" stroke-opacity=".8"/>
+<line x1="1299.9" y1="178.0" x2="1310.6" y2="203.9" stroke="#ffcf5a" stroke-width="3" stroke-linecap="round" stroke-opacity=".8"/>
+<line x1="1280.0" y1="182.0" x2="1280.0" y2="210.0" stroke="#ffcf5a" stroke-width="3" stroke-linecap="round" stroke-opacity=".8"/>
+<line x1="1260.1" y1="178.0" x2="1249.4" y2="203.9" stroke="#ffcf5a" stroke-width="3" stroke-linecap="round" stroke-opacity=".8"/>
+<line x1="1243.2" y1="166.8" x2="1223.4" y2="186.6" stroke="#ffcf5a" stroke-width="3" stroke-linecap="round" stroke-opacity=".8"/>
+<line x1="1232.0" y1="149.9" x2="1206.1" y2="160.6" stroke="#ffcf5a" stroke-width="3" stroke-linecap="round" stroke-opacity=".8"/>
+<line x1="1228.0" y1="130.0" x2="1200.0" y2="130.0" stroke="#ffcf5a" stroke-width="3" stroke-linecap="round" stroke-opacity=".8"/>
+<line x1="1232.0" y1="110.1" x2="1206.1" y2="99.4" stroke="#ffcf5a" stroke-width="3" stroke-linecap="round" stroke-opacity=".8"/>
+<line x1="1243.2" y1="93.2" x2="1223.4" y2="73.4" stroke="#ffcf5a" stroke-width="3" stroke-linecap="round" stroke-opacity=".8"/>
+<line x1="1260.1" y1="82.0" x2="1249.4" y2="56.1" stroke="#ffcf5a" stroke-width="3" stroke-linecap="round" stroke-opacity=".8"/>
+<line x1="1280.0" y1="78.0" x2="1280.0" y2="50.0" stroke="#ffcf5a" stroke-width="3" stroke-linecap="round" stroke-opacity=".8"/>
+<line x1="1299.9" y1="82.0" x2="1310.6" y2="56.1" stroke="#ffcf5a" stroke-width="3" stroke-linecap="round" stroke-opacity=".8"/>
+<line x1="1316.8" y1="93.2" x2="1336.6" y2="73.4" stroke="#ffcf5a" stroke-width="3" stroke-linecap="round" stroke-opacity=".8"/>
+<line x1="1328.0" y1="110.1" x2="1353.9" y2="99.4" stroke="#ffcf5a" stroke-width="3" stroke-linecap="round" stroke-opacity=".8"/>
+<circle cx="1280" cy="130" r="46" fill="url(#sun)"/>
+<circle cx="700" cy="850" r="602" fill="none" stroke="url(#gold)" stroke-width="3" stroke-opacity=".9"/>
+<circle cx="700" cy="850" r="596" fill="#1a0e43" fill-opacity=".55"/>
+<path d="M700.00,322.00 A528,528 0 0 0 578.23,336.23 L621.13,517.22 A342,342 0 0 1 700.00,508.00 Z" fill="#f4effa" stroke="none" stroke-width="0" />
+<path d="M578.23,336.23 A528,528 0 0 0 463.03,378.16 L546.51,544.38 A342,342 0 0 1 621.13,517.22 Z" fill="#ebe4f6" stroke="none" stroke-width="0" />
+<path d="M463.03,378.16 A528,528 0 0 0 360.61,445.53 L480.17,588.01 A342,342 0 0 1 546.51,544.38 Z" fill="#f4effa" stroke="none" stroke-width="0" />
+<path d="M360.61,445.53 A528,528 0 0 0 276.48,534.70 L425.67,645.77 A342,342 0 0 1 480.17,588.01 Z" fill="#ebe4f6" stroke="none" stroke-width="0" />
+<path d="M276.48,534.70 A528,528 0 0 0 215.18,640.87 L385.97,714.54 A342,342 0 0 1 425.67,645.77 Z" fill="#f4effa" stroke="none" stroke-width="0" />
+<path d="M215.18,640.87 A528,528 0 0 0 180.02,758.31 L363.20,790.61 A342,342 0 0 1 385.97,714.54 Z" fill="#ebe4f6" stroke="none" stroke-width="0" />
+<path d="M180.02,758.31 A528,528 0 0 0 172.89,880.70 L358.58,869.89 A342,342 0 0 1 363.20,790.61 Z" fill="#f4effa" stroke="none" stroke-width="0" />
+<path d="M172.89,880.70 A528,528 0 0 0 194.18,1001.43 L372.37,948.09 A342,342 0 0 1 358.58,869.89 Z" fill="#ebe4f6" stroke="none" stroke-width="0" />
+<path d="M194.18,1001.43 A528,528 0 0 0 242.74,1114.00 L403.82,1021.00 A342,342 0 0 1 372.37,948.09 Z" fill="#f4effa" stroke="none" stroke-width="0" />
+<path d="M242.74,1114.00 A528,528 0 0 0 315.95,1212.34 L451.24,1084.69 A342,342 0 0 1 403.82,1021.00 Z" fill="#ebe4f6" stroke="none" stroke-width="0" />
+<path d="M315.95,1212.34 A528,528 0 0 0 409.86,1291.14 L512.07,1135.74 A342,342 0 0 1 451.24,1084.69 Z" fill="#f4effa" stroke="none" stroke-width="0" />
+<path d="M409.86,1291.14 A528,528 0 0 0 519.41,1346.16 L583.03,1171.37 A342,342 0 0 1 512.07,1135.74 Z" fill="#ebe4f6" stroke="none" stroke-width="0" />
+<path d="M519.41,1346.16 A528,528 0 0 0 638.70,1374.43 L660.30,1189.69 A342,342 0 0 1 583.03,1171.37 Z" fill="#f4effa" stroke="none" stroke-width="0" />
+<path d="M638.70,1374.43 A528,528 0 0 0 761.30,1374.43 L739.70,1189.69 A342,342 0 0 1 660.30,1189.69 Z" fill="#ebe4f6" stroke="none" stroke-width="0" />
+<path d="M761.30,1374.43 A528,528 0 0 0 880.59,1346.16 L816.97,1171.37 A342,342 0 0 1 739.70,1189.69 Z" fill="#f4effa" stroke="none" stroke-width="0" />
+<path d="M880.59,1346.16 A528,528 0 0 0 990.14,1291.14 L887.93,1135.74 A342,342 0 0 1 816.97,1171.37 Z" fill="#ebe4f6" stroke="none" stroke-width="0" />
+<path d="M990.14,1291.14 A528,528 0 0 0 1084.05,1212.34 L948.76,1084.69 A342,342 0 0 1 887.93,1135.74 Z" fill="#f4effa" stroke="none" stroke-width="0" />
+<path d="M1084.05,1212.34 A528,528 0 0 0 1157.26,1114.00 L996.18,1021.00 A342,342 0 0 1 948.76,1084.69 Z" fill="#ebe4f6" stroke="none" stroke-width="0" />
+<path d="M1157.26,1114.00 A528,528 0 0 0 1205.82,1001.43 L1027.63,948.09 A342,342 0 0 1 996.18,1021.00 Z" fill="#f4effa" stroke="none" stroke-width="0" />
+<path d="M1205.82,1001.43 A528,528 0 0 0 1227.11,880.70 L1041.42,869.89 A342,342 0 0 1 1027.63,948.09 Z" fill="#ebe4f6" stroke="none" stroke-width="0" />
+<path d="M1227.11,880.70 A528,528 0 0 0 1219.98,758.31 L1036.80,790.61 A342,342 0 0 1 1041.42,869.89 Z" fill="#f4effa" stroke="none" stroke-width="0" />
+<path d="M1219.98,758.31 A528,528 0 0 0 1184.82,640.87 L1014.03,714.54 A342,342 0 0 1 1036.80,790.61 Z" fill="#ebe4f6" stroke="none" stroke-width="0" />
+<path d="M1184.82,640.87 A528,528 0 0 0 1123.52,534.70 L974.33,645.77 A342,342 0 0 1 1014.03,714.54 Z" fill="#f4effa" stroke="none" stroke-width="0" />
+<path d="M1123.52,534.70 A528,528 0 0 0 1039.39,445.53 L919.83,588.01 A342,342 0 0 1 974.33,645.77 Z" fill="#ebe4f6" stroke="none" stroke-width="0" />
+<path d="M1039.39,445.53 A528,528 0 0 0 936.97,378.16 L853.49,544.38 A342,342 0 0 1 919.83,588.01 Z" fill="#f4effa" stroke="none" stroke-width="0" />
+<path d="M936.97,378.16 A528,528 0 0 0 821.77,336.23 L778.87,517.22 A342,342 0 0 1 853.49,544.38 Z" fill="#ebe4f6" stroke="none" stroke-width="0" />
+<path d="M821.77,336.23 A528,528 0 0 0 700.00,322.00 L700.00,508.00 A342,342 0 0 1 778.87,517.22 Z" fill="#f4effa" stroke="none" stroke-width="0" />
+<path d="M700.00,532.00 A318,318 0 0 0 681.51,532.54 L683.02,558.49 A292,292 0 0 1 700.00,558.00 Z" fill="#fbf8ee" stroke="none" stroke-width="0" />
+<path d="M700.00,508.00 A342,342 0 0 0 680.11,508.58 L681.51,532.54 A318,318 0 0 1 700.00,532.00 Z" fill="#f1ebfa" stroke="none" stroke-width="0" />
+<path d="M681.51,532.54 A318,318 0 0 0 663.08,534.15 L666.10,559.97 A292,292 0 0 1 683.02,558.49 Z" fill="#f6f0dc" stroke="none" stroke-width="0" />
+<path d="M680.11,508.58 A342,342 0 0 0 660.30,510.31 L663.08,534.15 A318,318 0 0 1 681.51,532.54 Z" fill="#e7defa" stroke="none" stroke-width="0" />
+<path d="M663.08,534.15 A318,318 0 0 0 644.78,536.83 L649.29,562.44 A292,292 0 0 1 666.10,559.97 Z" fill="#fbf8ee" stroke="none" stroke-width="0" />
+<path d="M660.30,510.31 A342,342 0 0 0 640.61,513.20 L644.78,536.83 A318,318 0 0 1 663.08,534.15 Z" fill="#f1ebfa" stroke="none" stroke-width="0" />
+<path d="M644.78,536.83 A318,318 0 0 0 626.66,540.57 L632.66,565.87 A292,292 0 0 1 649.29,562.44 Z" fill="#f6f0dc" stroke="none" stroke-width="0" />
+<path d="M640.61,513.20 A342,342 0 0 0 621.13,517.22 L626.66,540.57 A318,318 0 0 1 644.78,536.83 Z" fill="#e7defa" stroke="none" stroke-width="0" />
+<path d="M626.66,540.57 A318,318 0 0 0 608.80,545.36 L616.25,570.27 A292,292 0 0 1 632.66,565.87 Z" fill="#fbf8ee" stroke="none" stroke-width="0" />
+<path d="M621.13,517.22 A342,342 0 0 0 601.91,522.37 L608.80,545.36 A318,318 0 0 1 626.66,540.57 Z" fill="#f1ebfa" stroke="none" stroke-width="0" />
+<path d="M608.80,545.36 A318,318 0 0 0 591.24,551.18 L600.13,575.61 A292,292 0 0 1 616.25,570.27 Z" fill="#f6f0dc" stroke="none" stroke-width="0" />
+<path d="M601.91,522.37 A342,342 0 0 0 583.03,528.63 L591.24,551.18 A318,318 0 0 1 608.80,545.36 Z" fill="#e7defa" stroke="none" stroke-width="0" />
+<path d="M591.24,551.18 A318,318 0 0 0 574.05,558.01 L584.34,581.88 A292,292 0 0 1 600.13,575.61 Z" fill="#fbf8ee" stroke="none" stroke-width="0" />
+<path d="M583.03,528.63 A342,342 0 0 0 564.54,535.97 L574.05,558.01 A318,318 0 0 1 591.24,551.18 Z" fill="#f1ebfa" stroke="none" stroke-width="0" />
+<path d="M574.05,558.01 A318,318 0 0 0 557.28,565.82 L568.95,589.06 A292,292 0 0 1 584.34,581.88 Z" fill="#f6f0dc" stroke="none" stroke-width="0" />
+<path d="M564.54,535.97 A342,342 0 0 0 546.51,544.38 L557.28,565.82 A318,318 0 0 1 574.05,558.01 Z" fill="#e7defa" stroke="none" stroke-width="0" />
+<path d="M557.28,565.82 A318,318 0 0 0 541.00,574.60 L554.00,597.12 A292,292 0 0 1 568.95,589.06 Z" fill="#fbf8ee" stroke="none" stroke-width="0" />
+<path d="M546.51,544.38 A342,342 0 0 0 529.00,553.82 L541.00,574.60 A318,318 0 0 1 557.28,565.82 Z" fill="#f1ebfa" stroke="none" stroke-width="0" />
+<path d="M541.00,574.60 A318,318 0 0 0 525.26,584.31 L539.54,606.04 A292,292 0 0 1 554.00,597.12 Z" fill="#f6f0dc" stroke="none" stroke-width="0" />
+<path d="M529.00,553.82 A342,342 0 0 0 512.07,564.26 L525.26,584.31 A318,318 0 0 1 541.00,574.60 Z" fill="#e7defa" stroke="none" stroke-width="0" />
+<path d="M525.26,584.31 A318,318 0 0 0 510.10,594.92 L525.63,615.78 A292,292 0 0 1 539.54,606.04 Z" fill="#fbf8ee" stroke="none" stroke-width="0" />
+<path d="M512.07,564.26 A342,342 0 0 0 495.77,575.67 L510.10,594.92 A318,318 0 0 1 525.26,584.31 Z" fill="#f1ebfa" stroke="none" stroke-width="0" />
+<path d="M510.10,594.92 A318,318 0 0 0 495.59,606.40 L512.31,626.32 A292,292 0 0 1 525.63,615.78 Z" fill="#f6f0dc" stroke="none" stroke-width="0" />
+<path d="M495.77,575.67 A342,342 0 0 0 480.17,588.01 L495.59,606.40 A318,318 0 0 1 510.10,594.92 Z" fill="#e7defa" stroke="none" stroke-width="0" />
+<path d="M495.59,606.40 A318,318 0 0 0 481.78,618.70 L499.62,637.61 A292,292 0 0 1 512.31,626.32 Z" fill="#fbf8ee" stroke="none" stroke-width="0" />
+<path d="M480.17,588.01 A342,342 0 0 0 465.31,601.24 L481.78,618.70 A318,318 0 0 1 495.59,606.40 Z" fill="#f1ebfa" stroke="none" stroke-width="0" />
+<path d="M481.78,618.70 A318,318 0 0 0 468.70,631.78 L487.61,649.62 A292,292 0 0 1 499.62,637.61 Z" fill="#f6f0dc" stroke="none" stroke-width="0" />
+<path d="M465.31,601.24 A342,342 0 0 0 451.24,615.31 L468.70,631.78 A318,318 0 0 1 481.78,618.70 Z" fill="#e7defa" stroke="none" stroke-width="0" />
+<path d="M468.70,631.78 A318,318 0 0 0 456.40,645.59 L476.32,662.31 A292,292 0 0 1 487.61,649.62 Z" fill="#fbf8ee" stroke="none" stroke-width="0" />
+<path d="M451.24,615.31 A342,342 0 0 0 438.01,630.17 L456.40,645.59 A318,318 0 0 1 468.70,631.78 Z" fill="#f1ebfa" stroke="none" stroke-width="0" />
+<path d="M456.40,645.59 A318,318 0 0 0 444.92,660.10 L465.78,675.63 A292,292 0 0 1 476.32,662.31 Z" fill="#f6f0dc" stroke="none" stroke-width="0" />
+<path d="M438.01,630.17 A342,342 0 0 0 425.67,645.77 L444.92,660.10 A318,318 0 0 1 456.40,645.59 Z" fill="#e7defa" stroke="none" stroke-width="0" />
+<path d="M444.92,660.10 A318,318 0 0 0 434.31,675.26 L456.04,689.54 A292,292 0 0 1 465.78,675.63 Z" fill="#fbf8ee" stroke="none" stroke-width="0" />
+<path d="M425.67,645.77 A342,342 0 0 0 414.26,662.07 L434.31,675.26 A318,318 0 0 1 444.92,660.10 Z" fill="#f1ebfa" stroke="none" stroke-width="0" />
+<path d="M434.31,675.26 A318,318 0 0 0 424.60,691.00 L447.12,704.00 A292,292 0 0 1 456.04,689.54 Z" fill="#f6f0dc" stroke="none" stroke-width="0" />
+<path d="M414.26,662.07 A342,342 0 0 0 403.82,679.00 L424.60,691.00 A318,318 0 0 1 434.31,675.26 Z" fill="#e7defa" stroke="none" stroke-width="0" />
+<path d="M424.60,691.00 A318,318 0 0 0 415.82,707.28 L439.06,718.95 A292,292 0 0 1 447.12,704.00 Z" fill="#fbf8ee" stroke="none" stroke-width="0" />
+<path d="M403.82,679.00 A342,342 0 0 0 394.38,696.51 L415.82,707.28 A318,318 0 0 1 424.60,691.00 Z" fill="#f1ebfa" stroke="none" stroke-width="0" />
+<path d="M415.82,707.28 A318,318 0 0 0 408.01,724.05 L431.88,734.34 A292,292 0 0 1 439.06,718.95 Z" fill="#f6f0dc" stroke="none" stroke-width="0" />
+<path d="M394.38,696.51 A342,342 0 0 0 385.97,714.54 L408.01,724.05 A318,318 0 0 1 415.82,707.28 Z" fill="#e7defa" stroke="none" stroke-width="0" />
+<path d="M408.01,724.05 A318,318 0 0 0 401.18,741.24 L425.61,750.13 A292,292 0 0 1 431.88,734.34 Z" fill="#fbf8ee" stroke="none" stroke-width="0" />
+<path d="M385.97,714.54 A342,342 0 0 0 378.63,733.03 L401.18,741.24 A318,318 0 0 1 408.01,724.05 Z" fill="#f1ebfa" stroke="none" stroke-width="0" />
+<path d="M401.18,741.24 A318,318 0 0 0 395.36,758.80 L420.27,766.25 A292,292 0 0 1 425.61,750.13 Z" fill="#f6f0dc" stroke="none" stroke-width="0" />
+<path d="M378.63,733.03 A342,342 0 0 0 372.37,751.91 L395.36,758.80 A318,318 0 0 1 401.18,741.24 Z" fill="#e7defa" stroke="none" stroke-width="0" />
+<path d="M395.36,758.80 A318,318 0 0 0 390.57,776.66 L415.87,782.66 A292,292 0 0 1 420.27,766.25 Z" fill="#fbf8ee" stroke="none" stroke-width="0" />
+<path d="M372.37,751.91 A342,342 0 0 0 367.22,771.13 L390.57,776.66 A318,318 0 0 1 395.36,758.80 Z" fill="#f1ebfa" stroke="none" stroke-width="0" />
+<path d="M390.57,776.66 A318,318 0 0 0 386.83,794.78 L412.44,799.29 A292,292 0 0 1 415.87,782.66 Z" fill="#f6f0dc" stroke="none" stroke-width="0" />
+<path d="M367.22,771.13 A342,342 0 0 0 363.20,790.61 L386.83,794.78 A318,318 0 0 1 390.57,776.66 Z" fill="#e7defa" stroke="none" stroke-width="0" />
+<path d="M386.83,794.78 A318,318 0 0 0 384.15,813.08 L409.97,816.10 A292,292 0 0 1 412.44,799.29 Z" fill="#fbf8ee" stroke="none" stroke-width="0" />
+<path d="M363.20,790.61 A342,342 0 0 0 360.31,810.30 L384.15,813.08 A318,318 0 0 1 386.83,794.78 Z" fill="#f1ebfa" stroke="none" stroke-width="0" />
+<path d="M384.15,813.08 A318,318 0 0 0 382.54,831.51 L408.49,833.02 A292,292 0 0 1 409.97,816.10 Z" fill="#f6f0dc" stroke="none" stroke-width="0" />
+<path d="M360.31,810.30 A342,342 0 0 0 358.58,830.11 L382.54,831.51 A318,318 0 0 1 384.15,813.08 Z" fill="#e7defa" stroke="none" stroke-width="0" />
+<path d="M382.54,831.51 A318,318 0 0 0 382.00,850.00 L408.00,850.00 A292,292 0 0 1 408.49,833.02 Z" fill="#fbf8ee" stroke="none" stroke-width="0" />
+<path d="M358.58,830.11 A342,342 0 0 0 358.00,850.00 L382.00,850.00 A318,318 0 0 1 382.54,831.51 Z" fill="#f1ebfa" stroke="none" stroke-width="0" />
+<path d="M382.00,850.00 A318,318 0 0 0 382.54,868.49 L408.49,866.98 A292,292 0 0 1 408.00,850.00 Z" fill="#f6f0dc" stroke="none" stroke-width="0" />
+<path d="M358.00,850.00 A342,342 0 0 0 358.58,869.89 L382.54,868.49 A318,318 0 0 1 382.00,850.00 Z" fill="#e7defa" stroke="none" stroke-width="0" />
+<path d="M382.54,868.49 A318,318 0 0 0 384.15,886.92 L409.97,883.90 A292,292 0 0 1 408.49,866.98 Z" fill="#fbf8ee" stroke="none" stroke-width="0" />
+<path d="M358.58,869.89 A342,342 0 0 0 360.31,889.70 L384.15,886.92 A318,318 0 0 1 382.54,868.49 Z" fill="#f1ebfa" stroke="none" stroke-width="0" />
+<path d="M384.15,886.92 A318,318 0 0 0 386.83,905.22 L412.44,900.71 A292,292 0 0 1 409.97,883.90 Z" fill="#f6f0dc" stroke="none" stroke-width="0" />
+<path d="M360.31,889.70 A342,342 0 0 0 363.20,909.39 L386.83,905.22 A318,318 0 0 1 384.15,886.92 Z" fill="#e7defa" stroke="none" stroke-width="0" />
+<path d="M386.83,905.22 A318,318 0 0 0 390.57,923.34 L415.87,917.34 A292,292 0 0 1 412.44,900.71 Z" fill="#fbf8ee" stroke="none" stroke-width="0" />
+<path d="M363.20,909.39 A342,342 0 0 0 367.22,928.87 L390.57,923.34 A318,318 0 0 1 386.83,905.22 Z" fill="#f1ebfa" stroke="none" stroke-width="0" />
+<path d="M390.57,923.34 A318,318 0 0 0 395.36,941.20 L420.27,933.75 A292,292 0 0 1 415.87,917.34 Z" fill="#f6f0dc" stroke="none" stroke-width="0" />
+<path d="M367.22,928.87 A342,342 0 0 0 372.37,948.09 L395.36,941.20 A318,318 0 0 1 390.57,923.34 Z" fill="#e7defa" stroke="none" stroke-width="0" />
+<path d="M395.36,941.20 A318,318 0 0 0 401.18,958.76 L425.61,949.87 A292,292 0 0 1 420.27,933.75 Z" fill="#fbf8ee" stroke="none" stroke-width="0" />
+<path d="M372.37,948.09 A342,342 0 0 0 378.63,966.97 L401.18,958.76 A318,318 0 0 1 395.36,941.20 Z" fill="#f1ebfa" stroke="none" stroke-width="0" />
+<path d="M401.18,958.76 A318,318 0 0 0 408.01,975.95 L431.88,965.66 A292,292 0 0 1 425.61,949.87 Z" fill="#f6f0dc" stroke="none" stroke-width="0" />
+<path d="M378.63,966.97 A342,342 0 0 0 385.97,985.46 L408.01,975.95 A318,318 0 0 1 401.18,958.76 Z" fill="#e7defa" stroke="none" stroke-width="0" />
+<path d="M408.01,975.95 A318,318 0 0 0 415.82,992.72 L439.06,981.05 A292,292 0 0 1 431.88,965.66 Z" fill="#fbf8ee" stroke="none" stroke-width="0" />
+<path d="M385.97,985.46 A342,342 0 0 0 394.38,1003.49 L415.82,992.72 A318,318 0 0 1 408.01,975.95 Z" fill="#f1ebfa" stroke="none" stroke-width="0" />
+<path d="M415.82,992.72 A318,318 0 0 0 424.60,1009.00 L447.12,996.00 A292,292 0 0 1 439.06,981.05 Z" fill="#f6f0dc" stroke="none" stroke-width="0" />
+<path d="M394.38,1003.49 A342,342 0 0 0 403.82,1021.00 L424.60,1009.00 A318,318 0 0 1 415.82,992.72 Z" fill="#e7defa" stroke="none" stroke-width="0" />
+<path d="M424.60,1009.00 A318,318 0 0 0 434.31,1024.74 L456.04,1010.46 A292,292 0 0 1 447.12,996.00 Z" fill="#fbf8ee" stroke="none" stroke-width="0" />
+<path d="M403.82,1021.00 A342,342 0 0 0 414.26,1037.93 L434.31,1024.74 A318,318 0 0 1 424.60,1009.00 Z" fill="#f1ebfa" stroke="none" stroke-width="0" />
+<path d="M434.31,1024.74 A318,318 0 0 0 444.92,1039.90 L465.78,1024.37 A292,292 0 0 1 456.04,1010.46 Z" fill="#f6f0dc" stroke="none" stroke-width="0" />
+<path d="M414.26,1037.93 A342,342 0 0 0 425.67,1054.23 L444.92,1039.90 A318,318 0 0 1 434.31,1024.74 Z" fill="#e7defa" stroke="none" stroke-width="0" />
+<path d="M444.92,1039.90 A318,318 0 0 0 456.40,1054.41 L476.32,1037.69 A292,292 0 0 1 465.78,1024.37 Z" fill="#fbf8ee" stroke="none" stroke-width="0" />
+<path d="M425.67,1054.23 A342,342 0 0 0 438.01,1069.83 L456.40,1054.41 A318,318 0 0 1 444.92,1039.90 Z" fill="#f1ebfa" stroke="none" stroke-width="0" />
+<path d="M456.40,1054.41 A318,318 0 0 0 468.70,1068.22 L487.61,1050.38 A292,292 0 0 1 476.32,1037.69 Z" fill="#f6f0dc" stroke="none" stroke-width="0" />
+<path d="M438.01,1069.83 A342,342 0 0 0 451.24,1084.69 L468.70,1068.22 A318,318 0 0 1 456.40,1054.41 Z" fill="#e7defa" stroke="none" stroke-width="0" />
+<path d="M468.70,1068.22 A318,318 0 0 0 481.78,1081.30 L499.62,1062.39 A292,292 0 0 1 487.61,1050.38 Z" fill="#fbf8ee" stroke="none" stroke-width="0" />
+<path d="M451.24,1084.69 A342,342 0 0 0 465.31,1098.76 L481.78,1081.30 A318,318 0 0 1 468.70,1068.22 Z" fill="#f1ebfa" stroke="none" stroke-width="0" />
+<path d="M481.78,1081.30 A318,318 0 0 0 495.59,1093.60 L512.31,1073.68 A292,292 0 0 1 499.62,1062.39 Z" fill="#f6f0dc" stroke="none" stroke-width="0" />
+<path d="M465.31,1098.76 A342,342 0 0 0 480.17,1111.99 L495.59,1093.60 A318,318 0 0 1 481.78,1081.30 Z" fill="#e7defa" stroke="none" stroke-width="0" />
+<path d="M495.59,1093.60 A318,318 0 0 0 510.10,1105.08 L525.63,1084.22 A292,292 0 0 1 512.31,1073.68 Z" fill="#fbf8ee" stroke="none" stroke-width="0" />
+<path d="M480.17,1111.99 A342,342 0 0 0 495.77,1124.33 L510.10,1105.08 A318,318 0 0 1 495.59,1093.60 Z" fill="#f1ebfa" stroke="none" stroke-width="0" />
+<path d="M510.10,1105.08 A318,318 0 0 0 525.26,1115.69 L539.54,1093.96 A292,292 0 0 1 525.63,1084.22 Z" fill="#f6f0dc" stroke="none" stroke-width="0" />
+<path d="M495.77,1124.33 A342,342 0 0 0 512.07,1135.74 L525.26,1115.69 A318,318 0 0 1 510.10,1105.08 Z" fill="#e7defa" stroke="none" stroke-width="0" />
+<path d="M525.26,1115.69 A318,318 0 0 0 541.00,1125.40 L554.00,1102.88 A292,292 0 0 1 539.54,1093.96 Z" fill="#fbf8ee" stroke="none" stroke-width="0" />
+<path d="M512.07,1135.74 A342,342 0 0 0 529.00,1146.18 L541.00,1125.40 A318,318 0 0 1 525.26,1115.69 Z" fill="#f1ebfa" stroke="none" stroke-width="0" />
+<path d="M541.00,1125.40 A318,318 0 0 0 557.28,1134.18 L568.95,1110.94 A292,292 0 0 1 554.00,1102.88 Z" fill="#f6f0dc" stroke="none" stroke-width="0" />
+<path d="M529.00,1146.18 A342,342 0 0 0 546.51,1155.62 L557.28,1134.18 A318,318 0 0 1 541.00,1125.40 Z" fill="#e7defa" stroke="none" stroke-width="0" />
+<path d="M557.28,1134.18 A318,318 0 0 0 574.05,1141.99 L584.34,1118.12 A292,292 0 0 1 568.95,1110.94 Z" fill="#fbf8ee" stroke="none" stroke-width="0" />
+<path d="M546.51,1155.62 A342,342 0 0 0 564.54,1164.03 L574.05,1141.99 A318,318 0 0 1 557.28,1134.18 Z" fill="#f1ebfa" stroke="none" stroke-width="0" />
+<path d="M574.05,1141.99 A318,318 0 0 0 591.24,1148.82 L600.13,1124.39 A292,292 0 0 1 584.34,1118.12 Z" fill="#f6f0dc" stroke="none" stroke-width="0" />
+<path d="M564.54,1164.03 A342,342 0 0 0 583.03,1171.37 L591.24,1148.82 A318,318 0 0 1 574.05,1141.99 Z" fill="#e7defa" stroke="none" stroke-width="0" />
+<path d="M591.24,1148.82 A318,318 0 0 0 608.80,1154.64 L616.25,1129.73 A292,292 0 0 1 600.13,1124.39 Z" fill="#fbf8ee" stroke="none" stroke-width="0" />
+<path d="M583.03,1171.37 A342,342 0 0 0 601.91,1177.63 L608.80,1154.64 A318,318 0 0 1 591.24,1148.82 Z" fill="#f1ebfa" stroke="none" stroke-width="0" />
+<path d="M608.80,1154.64 A318,318 0 0 0 626.66,1159.43 L632.66,1134.13 A292,292 0 0 1 616.25,1129.73 Z" fill="#f6f0dc" stroke="none" stroke-width="0" />
+<path d="M601.91,1177.63 A342,342 0 0 0 621.13,1182.78 L626.66,1159.43 A318,318 0 0 1 608.80,1154.64 Z" fill="#e7defa" stroke="none" stroke-width="0" />
+<path d="M626.66,1159.43 A318,318 0 0 0 644.78,1163.17 L649.29,1137.56 A292,292 0 0 1 632.66,1134.13 Z" fill="#fbf8ee" stroke="none" stroke-width="0" />
+<path d="M621.13,1182.78 A342,342 0 0 0 640.61,1186.80 L644.78,1163.17 A318,318 0 0 1 626.66,1159.43 Z" fill="#f1ebfa" stroke="none" stroke-width="0" />
+<path d="M644.78,1163.17 A318,318 0 0 0 663.08,1165.85 L666.10,1140.03 A292,292 0 0 1 649.29,1137.56 Z" fill="#f6f0dc" stroke="none" stroke-width="0" />
+<path d="M640.61,1186.80 A342,342 0 0 0 660.30,1189.69 L663.08,1165.85 A318,318 0 0 1 644.78,1163.17 Z" fill="#e7defa" stroke="none" stroke-width="0" />
+<path d="M663.08,1165.85 A318,318 0 0 0 681.51,1167.46 L683.02,1141.51 A292,292 0 0 1 666.10,1140.03 Z" fill="#fbf8ee" stroke="none" stroke-width="0" />
+<path d="M660.30,1189.69 A342,342 0 0 0 680.11,1191.42 L681.51,1167.46 A318,318 0 0 1 663.08,1165.85 Z" fill="#f1ebfa" stroke="none" stroke-width="0" />
+<path d="M681.51,1167.46 A318,318 0 0 0 700.00,1168.00 L700.00,1142.00 A292,292 0 0 1 683.02,1141.51 Z" fill="#f6f0dc" stroke="none" stroke-width="0" />
+<path d="M680.11,1191.42 A342,342 0 0 0 700.00,1192.00 L700.00,1168.00 A318,318 0 0 1 681.51,1167.46 Z" fill="#e7defa" stroke="none" stroke-width="0" />
+<path d="M700.00,1168.00 A318,318 0 0 0 718.49,1167.46 L716.98,1141.51 A292,292 0 0 1 700.00,1142.00 Z" fill="#fbf8ee" stroke="none" stroke-width="0" />
+<path d="M700.00,1192.00 A342,342 0 0 0 719.89,1191.42 L718.49,1167.46 A318,318 0 0 1 700.00,1168.00 Z" fill="#f1ebfa" stroke="none" stroke-width="0" />
+<path d="M718.49,1167.46 A318,318 0 0 0 736.92,1165.85 L733.90,1140.03 A292,292 0 0 1 716.98,1141.51 Z" fill="#f6f0dc" stroke="none" stroke-width="0" />
+<path d="M719.89,1191.42 A342,342 0 0 0 739.70,1189.69 L736.92,1165.85 A318,318 0 0 1 718.49,1167.46 Z" fill="#e7defa" stroke="none" stroke-width="0" />
+<path d="M736.92,1165.85 A318,318 0 0 0 755.22,1163.17 L750.71,1137.56 A292,292 0 0 1 733.90,1140.03 Z" fill="#fbf8ee" stroke="none" stroke-width="0" />
+<path d="M739.70,1189.69 A342,342 0 0 0 759.39,1186.80 L755.22,1163.17 A318,318 0 0 1 736.92,1165.85 Z" fill="#f1ebfa" stroke="none" stroke-width="0" />
+<path d="M755.22,1163.17 A318,318 0 0 0 773.34,1159.43 L767.34,1134.13 A292,292 0 0 1 750.71,1137.56 Z" fill="#f6f0dc" stroke="none" stroke-width="0" />
+<path d="M759.39,1186.80 A342,342 0 0 0 778.87,1182.78 L773.34,1159.43 A318,318 0 0 1 755.22,1163.17 Z" fill="#e7defa" stroke="none" stroke-width="0" />
+<path d="M773.34,1159.43 A318,318 0 0 0 791.20,1154.64 L783.75,1129.73 A292,292 0 0 1 767.34,1134.13 Z" fill="#fbf8ee" stroke="none" stroke-width="0" />
+<path d="M778.87,1182.78 A342,342 0 0 0 798.09,1177.63 L791.20,1154.64 A318,318 0 0 1 773.34,1159.43 Z" fill="#f1ebfa" stroke="none" stroke-width="0" />
+<path d="M791.20,1154.64 A318,318 0 0 0 808.76,1148.82 L799.87,1124.39 A292,292 0 0 1 783.75,1129.73 Z" fill="#f6f0dc" stroke="none" stroke-width="0" />
+<path d="M798.09,1177.63 A342,342 0 0 0 816.97,1171.37 L808.76,1148.82 A318,318 0 0 1 791.20,1154.64 Z" fill="#e7defa" stroke="none" stroke-width="0" />
+<path d="M808.76,1148.82 A318,318 0 0 0 825.95,1141.99 L815.66,1118.12 A292,292 0 0 1 799.87,1124.39 Z" fill="#fbf8ee" stroke="none" stroke-width="0" />
+<path d="M816.97,1171.37 A342,342 0 0 0 835.46,1164.03 L825.95,1141.99 A318,318 0 0 1 808.76,1148.82 Z" fill="#f1ebfa" stroke="none" stroke-width="0" />
+<path d="M825.95,1141.99 A318,318 0 0 0 842.72,1134.18 L831.05,1110.94 A292,292 0 0 1 815.66,1118.12 Z" fill="#f6f0dc" stroke="none" stroke-width="0" />
+<path d="M835.46,1164.03 A342,342 0 0 0 853.49,1155.62 L842.72,1134.18 A318,318 0 0 1 825.95,1141.99 Z" fill="#e7defa" stroke="none" stroke-width="0" />
+<path d="M842.72,1134.18 A318,318 0 0 0 859.00,1125.40 L846.00,1102.88 A292,292 0 0 1 831.05,1110.94 Z" fill="#fbf8ee" stroke="none" stroke-width="0" />
+<path d="M853.49,1155.62 A342,342 0 0 0 871.00,1146.18 L859.00,1125.40 A318,318 0 0 1 842.72,1134.18 Z" fill="#f1ebfa" stroke="none" stroke-width="0" />
+<path d="M859.00,1125.40 A318,318 0 0 0 874.74,1115.69 L860.46,1093.96 A292,292 0 0 1 846.00,1102.88 Z" fill="#f6f0dc" stroke="none" stroke-width="0" />
+<path d="M871.00,1146.18 A342,342 0 0 0 887.93,1135.74 L874.74,1115.69 A318,318 0 0 1 859.00,1125.40 Z" fill="#e7defa" stroke="none" stroke-width="0" />
+<path d="M874.74,1115.69 A318,318 0 0 0 889.90,1105.08 L874.37,1084.22 A292,292 0 0 1 860.46,1093.96 Z" fill="#fbf8ee" stroke="none" stroke-width="0" />
+<path d="M887.93,1135.74 A342,342 0 0 0 904.23,1124.33 L889.90,1105.08 A318,318 0 0 1 874.74,1115.69 Z" fill="#f1ebfa" stroke="none" stroke-width="0" />
+<path d="M889.90,1105.08 A318,318 0 0 0 904.41,1093.60 L887.69,1073.68 A292,292 0 0 1 874.37,1084.22 Z" fill="#f6f0dc" stroke="none" stroke-width="0" />
+<path d="M904.23,1124.33 A342,342 0 0 0 919.83,1111.99 L904.41,1093.60 A318,318 0 0 1 889.90,1105.08 Z" fill="#e7defa" stroke="none" stroke-width="0" />
+<path d="M904.41,1093.60 A318,318 0 0 0 918.22,1081.30 L900.38,1062.39 A292,292 0 0 1 887.69,1073.68 Z" fill="#fbf8ee" stroke="none" stroke-width="0" />
+<path d="M919.83,1111.99 A342,342 0 0 0 934.69,1098.76 L918.22,1081.30 A318,318 0 0 1 904.41,1093.60 Z" fill="#f1ebfa" stroke="none" stroke-width="0" />
+<path d="M918.22,1081.30 A318,318 0 0 0 931.30,1068.22 L912.39,1050.38 A292,292 0 0 1 900.38,1062.39 Z" fill="#f6f0dc" stroke="none" stroke-width="0" />
+<path d="M934.69,1098.76 A342,342 0 0 0 948.76,1084.69 L931.30,1068.22 A318,318 0 0 1 918.22,1081.30 Z" fill="#e7defa" stroke="none" stroke-width="0" />
+<path d="M931.30,1068.22 A318,318 0 0 0 943.60,1054.41 L923.68,1037.69 A292,292 0 0 1 912.39,1050.38 Z" fill="#fbf8ee" stroke="none" stroke-width="0" />
+<path d="M948.76,1084.69 A342,342 0 0 0 961.99,1069.83 L943.60,1054.41 A318,318 0 0 1 931.30,1068.22 Z" fill="#f1ebfa" stroke="none" stroke-width="0" />
+<path d="M943.60,1054.41 A318,318 0 0 0 955.08,1039.90 L934.22,1024.37 A292,292 0 0 1 923.68,1037.69 Z" fill="#f6f0dc" stroke="none" stroke-width="0" />
+<path d="M961.99,1069.83 A342,342 0 0 0 974.33,1054.23 L955.08,1039.90 A318,318 0 0 1 943.60,1054.41 Z" fill="#e7defa" stroke="none" stroke-width="0" />
+<path d="M955.08,1039.90 A318,318 0 0 0 965.69,1024.74 L943.96,1010.46 A292,292 0 0 1 934.22,1024.37 Z" fill="#fbf8ee" stroke="none" stroke-width="0" />
+<path d="M974.33,1054.23 A342,342 0 0 0 985.74,1037.93 L965.69,1024.74 A318,318 0 0 1 955.08,1039.90 Z" fill="#f1ebfa" stroke="none" stroke-width="0" />
+<path d="M965.69,1024.74 A318,318 0 0 0 975.40,1009.00 L952.88,996.00 A292,292 0 0 1 943.96,1010.46 Z" fill="#f6f0dc" stroke="none" stroke-width="0" />
+<path d="M985.74,1037.93 A342,342 0 0 0 996.18,1021.00 L975.40,1009.00 A318,318 0 0 1 965.69,1024.74 Z" fill="#e7defa" stroke="none" stroke-width="0" />
+<path d="M975.40,1009.00 A318,318 0 0 0 984.18,992.72 L960.94,981.05 A292,292 0 0 1 952.88,996.00 Z" fill="#fbf8ee" stroke="none" stroke-width="0" />
+<path d="M996.18,1021.00 A342,342 0 0 0 1005.62,1003.49 L984.18,992.72 A318,318 0 0 1 975.40,1009.00 Z" fill="#f1ebfa" stroke="none" stroke-width="0" />
+<path d="M984.18,992.72 A318,318 0 0 0 991.99,975.95 L968.12,965.66 A292,292 0 0 1 960.94,981.05 Z" fill="#f6f0dc" stroke="none" stroke-width="0" />
+<path d="M1005.62,1003.49 A342,342 0 0 0 1014.03,985.46 L991.99,975.95 A318,318 0 0 1 984.18,992.72 Z" fill="#e7defa" stroke="none" stroke-width="0" />
+<path d="M991.99,975.95 A318,318 0 0 0 998.82,958.76 L974.39,949.87 A292,292 0 0 1 968.12,965.66 Z" fill="#fbf8ee" stroke="none" stroke-width="0" />
+<path d="M1014.03,985.46 A342,342 0 0 0 1021.37,966.97 L998.82,958.76 A318,318 0 0 1 991.99,975.95 Z" fill="#f1ebfa" stroke="none" stroke-width="0" />
+<path d="M998.82,958.76 A318,318 0 0 0 1004.64,941.20 L979.73,933.75 A292,292 0 0 1 974.39,949.87 Z" fill="#f6f0dc" stroke="none" stroke-width="0" />
+<path d="M1021.37,966.97 A342,342 0 0 0 1027.63,948.09 L1004.64,941.20 A318,318 0 0 1 998.82,958.76 Z" fill="#e7defa" stroke="none" stroke-width="0" />
+<path d="M1004.64,941.20 A318,318 0 0 0 1009.43,923.34 L984.13,917.34 A292,292 0 0 1 979.73,933.75 Z" fill="#fbf8ee" stroke="none" stroke-width="0" />
+<path d="M1027.63,948.09 A342,342 0 0 0 1032.78,928.87 L1009.43,923.34 A318,318 0 0 1 1004.64,941.20 Z" fill="#f1ebfa" stroke="none" stroke-width="0" />
+<path d="M1009.43,923.34 A318,318 0 0 0 1013.17,905.22 L987.56,900.71 A292,292 0 0 1 984.13,917.34 Z" fill="#f6f0dc" stroke="none" stroke-width="0" />
+<path d="M1032.78,928.87 A342,342 0 0 0 1036.80,909.39 L1013.17,905.22 A318,318 0 0 1 1009.43,923.34 Z" fill="#e7defa" stroke="none" stroke-width="0" />
+<path d="M1013.17,905.22 A318,318 0 0 0 1015.85,886.92 L990.03,883.90 A292,292 0 0 1 987.56,900.71 Z" fill="#fbf8ee" stroke="none" stroke-width="0" />
+<path d="M1036.80,909.39 A342,342 0 0 0 1039.69,889.70 L1015.85,886.92 A318,318 0 0 1 1013.17,905.22 Z" fill="#f1ebfa" stroke="none" stroke-width="0" />
+<path d="M1015.85,886.92 A318,318 0 0 0 1017.46,868.49 L991.51,866.98 A292,292 0 0 1 990.03,883.90 Z" fill="#f6f0dc" stroke="none" stroke-width="0" />
+<path d="M1039.69,889.70 A342,342 0 0 0 1041.42,869.89 L1017.46,868.49 A318,318 0 0 1 1015.85,886.92 Z" fill="#e7defa" stroke="none" stroke-width="0" />
+<path d="M1017.46,868.49 A318,318 0 0 0 1018.00,850.00 L992.00,850.00 A292,292 0 0 1 991.51,866.98 Z" fill="#fbf8ee" stroke="none" stroke-width="0" />
+<path d="M1041.42,869.89 A342,342 0 0 0 1042.00,850.00 L1018.00,850.00 A318,318 0 0 1 1017.46,868.49 Z" fill="#f1ebfa" stroke="none" stroke-width="0" />
+<path d="M1018.00,850.00 A318,318 0 0 0 1017.46,831.51 L991.51,833.02 A292,292 0 0 1 992.00,850.00 Z" fill="#f6f0dc" stroke="none" stroke-width="0" />
+<path d="M1042.00,850.00 A342,342 0 0 0 1041.42,830.11 L1017.46,831.51 A318,318 0 0 1 1018.00,850.00 Z" fill="#e7defa" stroke="none" stroke-width="0" />
+<path d="M1017.46,831.51 A318,318 0 0 0 1015.85,813.08 L990.03,816.10 A292,292 0 0 1 991.51,833.02 Z" fill="#fbf8ee" stroke="none" stroke-width="0" />
+<path d="M1041.42,830.11 A342,342 0 0 0 1039.69,810.30 L1015.85,813.08 A318,318 0 0 1 1017.46,831.51 Z" fill="#f1ebfa" stroke="none" stroke-width="0" />
+<path d="M1015.85,813.08 A318,318 0 0 0 1013.17,794.78 L987.56,799.29 A292,292 0 0 1 990.03,816.10 Z" fill="#f6f0dc" stroke="none" stroke-width="0" />
+<path d="M1039.69,810.30 A342,342 0 0 0 1036.80,790.61 L1013.17,794.78 A318,318 0 0 1 1015.85,813.08 Z" fill="#e7defa" stroke="none" stroke-width="0" />
+<path d="M1013.17,794.78 A318,318 0 0 0 1009.43,776.66 L984.13,782.66 A292,292 0 0 1 987.56,799.29 Z" fill="#fbf8ee" stroke="none" stroke-width="0" />
+<path d="M1036.80,790.61 A342,342 0 0 0 1032.78,771.13 L1009.43,776.66 A318,318 0 0 1 1013.17,794.78 Z" fill="#f1ebfa" stroke="none" stroke-width="0" />
+<path d="M1009.43,776.66 A318,318 0 0 0 1004.64,758.80 L979.73,766.25 A292,292 0 0 1 984.13,782.66 Z" fill="#f6f0dc" stroke="none" stroke-width="0" />
+<path d="M1032.78,771.13 A342,342 0 0 0 1027.63,751.91 L1004.64,758.80 A318,318 0 0 1 1009.43,776.66 Z" fill="#e7defa" stroke="none" stroke-width="0" />
+<path d="M1004.64,758.80 A318,318 0 0 0 998.82,741.24 L974.39,750.13 A292,292 0 0 1 979.73,766.25 Z" fill="#fbf8ee" stroke="none" stroke-width="0" />
+<path d="M1027.63,751.91 A342,342 0 0 0 1021.37,733.03 L998.82,741.24 A318,318 0 0 1 1004.64,758.80 Z" fill="#f1ebfa" stroke="none" stroke-width="0" />
+<path d="M998.82,741.24 A318,318 0 0 0 991.99,724.05 L968.12,734.34 A292,292 0 0 1 974.39,750.13 Z" fill="#f6f0dc" stroke="none" stroke-width="0" />
+<path d="M1021.37,733.03 A342,342 0 0 0 1014.03,714.54 L991.99,724.05 A318,318 0 0 1 998.82,741.24 Z" fill="#e7defa" stroke="none" stroke-width="0" />
+<path d="M991.99,724.05 A318,318 0 0 0 984.18,707.28 L960.94,718.95 A292,292 0 0 1 968.12,734.34 Z" fill="#fbf8ee" stroke="none" stroke-width="0" />
+<path d="M1014.03,714.54 A342,342 0 0 0 1005.62,696.51 L984.18,707.28 A318,318 0 0 1 991.99,724.05 Z" fill="#f1ebfa" stroke="none" stroke-width="0" />
+<path d="M984.18,707.28 A318,318 0 0 0 975.40,691.00 L952.88,704.00 A292,292 0 0 1 960.94,718.95 Z" fill="#f6f0dc" stroke="none" stroke-width="0" />
+<path d="M1005.62,696.51 A342,342 0 0 0 996.18,679.00 L975.40,691.00 A318,318 0 0 1 984.18,707.28 Z" fill="#e7defa" stroke="none" stroke-width="0" />
+<path d="M975.40,691.00 A318,318 0 0 0 965.69,675.26 L943.96,689.54 A292,292 0 0 1 952.88,704.00 Z" fill="#fbf8ee" stroke="none" stroke-width="0" />
+<path d="M996.18,679.00 A342,342 0 0 0 985.74,662.07 L965.69,675.26 A318,318 0 0 1 975.40,691.00 Z" fill="#f1ebfa" stroke="none" stroke-width="0" />
+<path d="M965.69,675.26 A318,318 0 0 0 955.08,660.10 L934.22,675.63 A292,292 0 0 1 943.96,689.54 Z" fill="#f6f0dc" stroke="none" stroke-width="0" />
+<path d="M985.74,662.07 A342,342 0 0 0 974.33,645.77 L955.08,660.10 A318,318 0 0 1 965.69,675.26 Z" fill="#e7defa" stroke="none" stroke-width="0" />
+<path d="M955.08,660.10 A318,318 0 0 0 943.60,645.59 L923.68,662.31 A292,292 0 0 1 934.22,675.63 Z" fill="#fbf8ee" stroke="none" stroke-width="0" />
+<path d="M974.33,645.77 A342,342 0 0 0 961.99,630.17 L943.60,645.59 A318,318 0 0 1 955.08,660.10 Z" fill="#f1ebfa" stroke="none" stroke-width="0" />
+<path d="M943.60,645.59 A318,318 0 0 0 931.30,631.78 L912.39,649.62 A292,292 0 0 1 923.68,662.31 Z" fill="#f6f0dc" stroke="none" stroke-width="0" />
+<path d="M961.99,630.17 A342,342 0 0 0 948.76,615.31 L931.30,631.78 A318,318 0 0 1 943.60,645.59 Z" fill="#e7defa" stroke="none" stroke-width="0" />
+<path d="M931.30,631.78 A318,318 0 0 0 918.22,618.70 L900.38,637.61 A292,292 0 0 1 912.39,649.62 Z" fill="#fbf8ee" stroke="none" stroke-width="0" />
+<path d="M948.76,615.31 A342,342 0 0 0 934.69,601.24 L918.22,618.70 A318,318 0 0 1 931.30,631.78 Z" fill="#f1ebfa" stroke="none" stroke-width="0" />
+<path d="M918.22,618.70 A318,318 0 0 0 904.41,606.40 L887.69,626.32 A292,292 0 0 1 900.38,637.61 Z" fill="#f6f0dc" stroke="none" stroke-width="0" />
+<path d="M934.69,601.24 A342,342 0 0 0 919.83,588.01 L904.41,606.40 A318,318 0 0 1 918.22,618.70 Z" fill="#e7defa" stroke="none" stroke-width="0" />
+<path d="M904.41,606.40 A318,318 0 0 0 889.90,594.92 L874.37,615.78 A292,292 0 0 1 887.69,626.32 Z" fill="#fbf8ee" stroke="none" stroke-width="0" />
+<path d="M919.83,588.01 A342,342 0 0 0 904.23,575.67 L889.90,594.92 A318,318 0 0 1 904.41,606.40 Z" fill="#f1ebfa" stroke="none" stroke-width="0" />
+<path d="M889.90,594.92 A318,318 0 0 0 874.74,584.31 L860.46,606.04 A292,292 0 0 1 874.37,615.78 Z" fill="#f6f0dc" stroke="none" stroke-width="0" />
+<path d="M904.23,575.67 A342,342 0 0 0 887.93,564.26 L874.74,584.31 A318,318 0 0 1 889.90,594.92 Z" fill="#e7defa" stroke="none" stroke-width="0" />
+<path d="M874.74,584.31 A318,318 0 0 0 859.00,574.60 L846.00,597.12 A292,292 0 0 1 860.46,606.04 Z" fill="#fbf8ee" stroke="none" stroke-width="0" />
+<path d="M887.93,564.26 A342,342 0 0 0 871.00,553.82 L859.00,574.60 A318,318 0 0 1 874.74,584.31 Z" fill="#f1ebfa" stroke="none" stroke-width="0" />
+<path d="M859.00,574.60 A318,318 0 0 0 842.72,565.82 L831.05,589.06 A292,292 0 0 1 846.00,597.12 Z" fill="#f6f0dc" stroke="none" stroke-width="0" />
+<path d="M871.00,553.82 A342,342 0 0 0 853.49,544.38 L842.72,565.82 A318,318 0 0 1 859.00,574.60 Z" fill="#e7defa" stroke="none" stroke-width="0" />
+<path d="M842.72,565.82 A318,318 0 0 0 825.95,558.01 L815.66,581.88 A292,292 0 0 1 831.05,589.06 Z" fill="#fbf8ee" stroke="none" stroke-width="0" />
+<path d="M853.49,544.38 A342,342 0 0 0 835.46,535.97 L825.95,558.01 A318,318 0 0 1 842.72,565.82 Z" fill="#f1ebfa" stroke="none" stroke-width="0" />
+<path d="M825.95,558.01 A318,318 0 0 0 808.76,551.18 L799.87,575.61 A292,292 0 0 1 815.66,581.88 Z" fill="#f6f0dc" stroke="none" stroke-width="0" />
+<path d="M835.46,535.97 A342,342 0 0 0 816.97,528.63 L808.76,551.18 A318,318 0 0 1 825.95,558.01 Z" fill="#e7defa" stroke="none" stroke-width="0" />
+<path d="M808.76,551.18 A318,318 0 0 0 791.20,545.36 L783.75,570.27 A292,292 0 0 1 799.87,575.61 Z" fill="#fbf8ee" stroke="none" stroke-width="0" />
+<path d="M816.97,528.63 A342,342 0 0 0 798.09,522.37 L791.20,545.36 A318,318 0 0 1 808.76,551.18 Z" fill="#f1ebfa" stroke="none" stroke-width="0" />
+<path d="M791.20,545.36 A318,318 0 0 0 773.34,540.57 L767.34,565.87 A292,292 0 0 1 783.75,570.27 Z" fill="#f6f0dc" stroke="none" stroke-width="0" />
+<path d="M798.09,522.37 A342,342 0 0 0 778.87,517.22 L773.34,540.57 A318,318 0 0 1 791.20,545.36 Z" fill="#e7defa" stroke="none" stroke-width="0" />
+<path d="M773.34,540.57 A318,318 0 0 0 755.22,536.83 L750.71,562.44 A292,292 0 0 1 767.34,565.87 Z" fill="#fbf8ee" stroke="none" stroke-width="0" />
+<path d="M778.87,517.22 A342,342 0 0 0 759.39,513.20 L755.22,536.83 A318,318 0 0 1 773.34,540.57 Z" fill="#f1ebfa" stroke="none" stroke-width="0" />
+<path d="M755.22,536.83 A318,318 0 0 0 736.92,534.15 L733.90,559.97 A292,292 0 0 1 750.71,562.44 Z" fill="#f6f0dc" stroke="none" stroke-width="0" />
+<path d="M759.39,513.20 A342,342 0 0 0 739.70,510.31 L736.92,534.15 A318,318 0 0 1 755.22,536.83 Z" fill="#e7defa" stroke="none" stroke-width="0" />
+<path d="M736.92,534.15 A318,318 0 0 0 718.49,532.54 L716.98,558.49 A292,292 0 0 1 733.90,559.97 Z" fill="#fbf8ee" stroke="none" stroke-width="0" />
+<path d="M739.70,510.31 A342,342 0 0 0 719.89,508.58 L718.49,532.54 A318,318 0 0 1 736.92,534.15 Z" fill="#f1ebfa" stroke="none" stroke-width="0" />
+<path d="M718.49,532.54 A318,318 0 0 0 700.00,532.00 L700.00,558.00 A292,292 0 0 1 716.98,558.49 Z" fill="#f6f0dc" stroke="none" stroke-width="0" />
+<path d="M719.89,508.58 A342,342 0 0 0 700.00,508.00 L700.00,532.00 A318,318 0 0 1 718.49,532.54 Z" fill="#e7defa" stroke="none" stroke-width="0" />
+<path d="M700.00,560.00 A290,290 0 0 0 555.00,598.85 L648.00,759.93 A104,104 0 0 1 700.00,746.00 Z" fill="#f6d3b8" stroke="none" stroke-width="0" />
+<path d="M555.00,598.85 A290,290 0 0 0 448.85,705.00 L609.93,798.00 A104,104 0 0 1 648.00,759.93 Z" fill="#cde6d0" stroke="none" stroke-width="0" />
+<path d="M448.85,705.00 A290,290 0 0 0 410.00,850.00 L596.00,850.00 A104,104 0 0 1 609.93,798.00 Z" fill="#e3daf4" stroke="none" stroke-width="0" />
+<path d="M410.00,850.00 A290,290 0 0 0 448.85,995.00 L609.93,902.00 A104,104 0 0 1 596.00,850.00 Z" fill="#cfe0f5" stroke="none" stroke-width="0" />
+<path d="M448.85,995.00 A290,290 0 0 0 555.00,1101.15 L648.00,940.07 A104,104 0 0 1 609.93,902.00 Z" fill="#f6d3b8" stroke="none" stroke-width="0" />
+<path d="M555.00,1101.15 A290,290 0 0 0 700.00,1140.00 L700.00,954.00 A104,104 0 0 1 648.00,940.07 Z" fill="#cde6d0" stroke="none" stroke-width="0" />
+<path d="M700.00,1140.00 A290,290 0 0 0 845.00,1101.15 L752.00,940.07 A104,104 0 0 1 700.00,954.00 Z" fill="#e3daf4" stroke="none" stroke-width="0" />
+<path d="M845.00,1101.15 A290,290 0 0 0 951.15,995.00 L790.07,902.00 A104,104 0 0 1 752.00,940.07 Z" fill="#cfe0f5" stroke="none" stroke-width="0" />
+<path d="M951.15,995.00 A290,290 0 0 0 990.00,850.00 L804.00,850.00 A104,104 0 0 1 790.07,902.00 Z" fill="#f6d3b8" stroke="none" stroke-width="0" />
+<path d="M990.00,850.00 A290,290 0 0 0 951.15,705.00 L790.07,798.00 A104,104 0 0 1 804.00,850.00 Z" fill="#cde6d0" stroke="none" stroke-width="0" />
+<path d="M951.15,705.00 A290,290 0 0 0 845.00,598.85 L752.00,759.93 A104,104 0 0 1 790.07,798.00 Z" fill="#e3daf4" stroke="none" stroke-width="0" />
+<path d="M845.00,598.85 A290,290 0 0 0 700.00,560.00 L700.00,746.00 A104,104 0 0 1 752.00,759.93 Z" fill="#cfe0f5" stroke="none" stroke-width="0" />
+<line x1="700.00" y1="558.00" x2="700.00" y2="508.00" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="683.02" y1="558.49" x2="680.11" y2="508.58" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="666.10" y1="559.97" x2="660.30" y2="510.31" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="649.29" y1="562.44" x2="640.61" y2="513.20" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="632.66" y1="565.87" x2="621.13" y2="517.22" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="616.25" y1="570.27" x2="601.91" y2="522.37" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="600.13" y1="575.61" x2="583.03" y2="528.63" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="584.34" y1="581.88" x2="564.54" y2="535.97" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="568.95" y1="589.06" x2="546.51" y2="544.38" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="554.00" y1="597.12" x2="529.00" y2="553.82" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="539.54" y1="606.04" x2="512.07" y2="564.26" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="525.63" y1="615.78" x2="495.77" y2="575.67" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="512.31" y1="626.32" x2="480.17" y2="588.01" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="499.62" y1="637.61" x2="465.31" y2="601.24" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="487.61" y1="649.62" x2="451.24" y2="615.31" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="476.32" y1="662.31" x2="438.01" y2="630.17" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="465.78" y1="675.63" x2="425.67" y2="645.77" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="456.04" y1="689.54" x2="414.26" y2="662.07" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="447.12" y1="704.00" x2="403.82" y2="679.00" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="439.06" y1="718.95" x2="394.38" y2="696.51" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="431.88" y1="734.34" x2="385.97" y2="714.54" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="425.61" y1="750.13" x2="378.63" y2="733.03" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="420.27" y1="766.25" x2="372.37" y2="751.91" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="415.87" y1="782.66" x2="367.22" y2="771.13" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="412.44" y1="799.29" x2="363.20" y2="790.61" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="409.97" y1="816.10" x2="360.31" y2="810.30" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="408.49" y1="833.02" x2="358.58" y2="830.11" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="408.00" y1="850.00" x2="358.00" y2="850.00" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="408.49" y1="866.98" x2="358.58" y2="869.89" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="409.97" y1="883.90" x2="360.31" y2="889.70" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="412.44" y1="900.71" x2="363.20" y2="909.39" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="415.87" y1="917.34" x2="367.22" y2="928.87" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="420.27" y1="933.75" x2="372.37" y2="948.09" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="425.61" y1="949.87" x2="378.63" y2="966.97" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="431.88" y1="965.66" x2="385.97" y2="985.46" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="439.06" y1="981.05" x2="394.38" y2="1003.49" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="447.12" y1="996.00" x2="403.82" y2="1021.00" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="456.04" y1="1010.46" x2="414.26" y2="1037.93" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="465.78" y1="1024.37" x2="425.67" y2="1054.23" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="476.32" y1="1037.69" x2="438.01" y2="1069.83" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="487.61" y1="1050.38" x2="451.24" y2="1084.69" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="499.62" y1="1062.39" x2="465.31" y2="1098.76" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="512.31" y1="1073.68" x2="480.17" y2="1111.99" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="525.63" y1="1084.22" x2="495.77" y2="1124.33" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="539.54" y1="1093.96" x2="512.07" y2="1135.74" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="554.00" y1="1102.88" x2="529.00" y2="1146.18" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="568.95" y1="1110.94" x2="546.51" y2="1155.62" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="584.34" y1="1118.12" x2="564.54" y2="1164.03" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="600.13" y1="1124.39" x2="583.03" y2="1171.37" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="616.25" y1="1129.73" x2="601.91" y2="1177.63" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="632.66" y1="1134.13" x2="621.13" y2="1182.78" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="649.29" y1="1137.56" x2="640.61" y2="1186.80" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="666.10" y1="1140.03" x2="660.30" y2="1189.69" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="683.02" y1="1141.51" x2="680.11" y2="1191.42" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="700.00" y1="1142.00" x2="700.00" y2="1192.00" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="716.98" y1="1141.51" x2="719.89" y2="1191.42" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="733.90" y1="1140.03" x2="739.70" y2="1189.69" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="750.71" y1="1137.56" x2="759.39" y2="1186.80" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="767.34" y1="1134.13" x2="778.87" y2="1182.78" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="783.75" y1="1129.73" x2="798.09" y2="1177.63" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="799.87" y1="1124.39" x2="816.97" y2="1171.37" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="815.66" y1="1118.12" x2="835.46" y2="1164.03" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="831.05" y1="1110.94" x2="853.49" y2="1155.62" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="846.00" y1="1102.88" x2="871.00" y2="1146.18" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="860.46" y1="1093.96" x2="887.93" y2="1135.74" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="874.37" y1="1084.22" x2="904.23" y2="1124.33" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="887.69" y1="1073.68" x2="919.83" y2="1111.99" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="900.38" y1="1062.39" x2="934.69" y2="1098.76" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="912.39" y1="1050.38" x2="948.76" y2="1084.69" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="923.68" y1="1037.69" x2="961.99" y2="1069.83" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="934.22" y1="1024.37" x2="974.33" y2="1054.23" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="943.96" y1="1010.46" x2="985.74" y2="1037.93" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="952.88" y1="996.00" x2="996.18" y2="1021.00" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="960.94" y1="981.05" x2="1005.62" y2="1003.49" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="968.12" y1="965.66" x2="1014.03" y2="985.46" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="974.39" y1="949.87" x2="1021.37" y2="966.97" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="979.73" y1="933.75" x2="1027.63" y2="948.09" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="984.13" y1="917.34" x2="1032.78" y2="928.87" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="987.56" y1="900.71" x2="1036.80" y2="909.39" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="990.03" y1="883.90" x2="1039.69" y2="889.70" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="991.51" y1="866.98" x2="1041.42" y2="869.89" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="992.00" y1="850.00" x2="1042.00" y2="850.00" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="991.51" y1="833.02" x2="1041.42" y2="830.11" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="990.03" y1="816.10" x2="1039.69" y2="810.30" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="987.56" y1="799.29" x2="1036.80" y2="790.61" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="984.13" y1="782.66" x2="1032.78" y2="771.13" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="979.73" y1="766.25" x2="1027.63" y2="751.91" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="974.39" y1="750.13" x2="1021.37" y2="733.03" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="968.12" y1="734.34" x2="1014.03" y2="714.54" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="960.94" y1="718.95" x2="1005.62" y2="696.51" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="952.88" y1="704.00" x2="996.18" y2="679.00" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="943.96" y1="689.54" x2="985.74" y2="662.07" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="934.22" y1="675.63" x2="974.33" y2="645.77" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="923.68" y1="662.31" x2="961.99" y2="630.17" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="912.39" y1="649.62" x2="948.76" y2="615.31" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="900.38" y1="637.61" x2="934.69" y2="601.24" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="887.69" y1="626.32" x2="919.83" y2="588.01" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="874.37" y1="615.78" x2="904.23" y2="575.67" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="860.46" y1="606.04" x2="887.93" y2="564.26" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="846.00" y1="597.12" x2="871.00" y2="553.82" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="831.05" y1="589.06" x2="853.49" y2="544.38" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="815.66" y1="581.88" x2="835.46" y2="535.97" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="799.87" y1="575.61" x2="816.97" y2="528.63" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="783.75" y1="570.27" x2="798.09" y2="522.37" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="767.34" y1="565.87" x2="778.87" y2="517.22" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="750.71" y1="562.44" x2="759.39" y2="513.20" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="733.90" y1="559.97" x2="739.70" y2="510.31" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="716.98" y1="558.49" x2="719.89" y2="508.58" stroke="#8e7bb8" stroke-width="0.6" stroke-opacity="0.8"/>
+<line x1="700.00" y1="558.00" x2="700.00" y2="322.00" stroke="#6a4fa3" stroke-width="1.4" stroke-opacity="0.95"/>
+<line x1="632.66" y1="565.87" x2="578.23" y2="336.23" stroke="#6a4fa3" stroke-width="1.4" stroke-opacity="0.95"/>
+<line x1="568.95" y1="589.06" x2="463.03" y2="378.16" stroke="#6a4fa3" stroke-width="1.4" stroke-opacity="0.95"/>
+<line x1="512.31" y1="626.32" x2="360.61" y2="445.53" stroke="#6a4fa3" stroke-width="1.4" stroke-opacity="0.95"/>
+<line x1="465.78" y1="675.63" x2="276.48" y2="534.70" stroke="#6a4fa3" stroke-width="1.4" stroke-opacity="0.95"/>
+<line x1="431.88" y1="734.34" x2="215.18" y2="640.87" stroke="#6a4fa3" stroke-width="1.4" stroke-opacity="0.95"/>
+<line x1="412.44" y1="799.29" x2="180.02" y2="758.31" stroke="#6a4fa3" stroke-width="1.4" stroke-opacity="0.95"/>
+<line x1="408.49" y1="866.98" x2="172.89" y2="880.70" stroke="#6a4fa3" stroke-width="1.4" stroke-opacity="0.95"/>
+<line x1="420.27" y1="933.75" x2="194.18" y2="1001.43" stroke="#6a4fa3" stroke-width="1.4" stroke-opacity="0.95"/>
+<line x1="447.12" y1="996.00" x2="242.74" y2="1114.00" stroke="#6a4fa3" stroke-width="1.4" stroke-opacity="0.95"/>
+<line x1="487.61" y1="1050.38" x2="315.95" y2="1212.34" stroke="#6a4fa3" stroke-width="1.4" stroke-opacity="0.95"/>
+<line x1="539.54" y1="1093.96" x2="409.86" y2="1291.14" stroke="#6a4fa3" stroke-width="1.4" stroke-opacity="0.95"/>
+<line x1="600.13" y1="1124.39" x2="519.41" y2="1346.16" stroke="#6a4fa3" stroke-width="1.4" stroke-opacity="0.95"/>
+<line x1="666.10" y1="1140.03" x2="638.70" y2="1374.43" stroke="#6a4fa3" stroke-width="1.4" stroke-opacity="0.95"/>
+<line x1="733.90" y1="1140.03" x2="761.30" y2="1374.43" stroke="#6a4fa3" stroke-width="1.4" stroke-opacity="0.95"/>
+<line x1="799.87" y1="1124.39" x2="880.59" y2="1346.16" stroke="#6a4fa3" stroke-width="1.4" stroke-opacity="0.95"/>
+<line x1="860.46" y1="1093.96" x2="990.14" y2="1291.14" stroke="#6a4fa3" stroke-width="1.4" stroke-opacity="0.95"/>
+<line x1="912.39" y1="1050.38" x2="1084.05" y2="1212.34" stroke="#6a4fa3" stroke-width="1.4" stroke-opacity="0.95"/>
+<line x1="952.88" y1="996.00" x2="1157.26" y2="1114.00" stroke="#6a4fa3" stroke-width="1.4" stroke-opacity="0.95"/>
+<line x1="979.73" y1="933.75" x2="1205.82" y2="1001.43" stroke="#6a4fa3" stroke-width="1.4" stroke-opacity="0.95"/>
+<line x1="991.51" y1="866.98" x2="1227.11" y2="880.70" stroke="#6a4fa3" stroke-width="1.4" stroke-opacity="0.95"/>
+<line x1="987.56" y1="799.29" x2="1219.98" y2="758.31" stroke="#6a4fa3" stroke-width="1.4" stroke-opacity="0.95"/>
+<line x1="968.12" y1="734.34" x2="1184.82" y2="640.87" stroke="#6a4fa3" stroke-width="1.4" stroke-opacity="0.95"/>
+<line x1="934.22" y1="675.63" x2="1123.52" y2="534.70" stroke="#6a4fa3" stroke-width="1.4" stroke-opacity="0.95"/>
+<line x1="887.69" y1="626.32" x2="1039.39" y2="445.53" stroke="#6a4fa3" stroke-width="1.4" stroke-opacity="0.95"/>
+<line x1="831.05" y1="589.06" x2="936.97" y2="378.16" stroke="#6a4fa3" stroke-width="1.4" stroke-opacity="0.95"/>
+<line x1="767.34" y1="565.87" x2="821.77" y2="336.23" stroke="#6a4fa3" stroke-width="1.4" stroke-opacity="0.95"/>
+<line x1="700.00" y1="746.00" x2="700.00" y2="508.00" stroke="#b8902e" stroke-width="2.6" stroke-opacity="0.95"/>
+<line x1="700.00" y1="508.00" x2="700.00" y2="492.00" stroke="#b8902e" stroke-width="2.6" stroke-opacity="0.95"/>
+<line x1="700.00" y1="338.00" x2="700.00" y2="322.00" stroke="#b8902e" stroke-width="2.6" stroke-opacity="0.95"/>
+<line x1="648.00" y1="759.93" x2="529.00" y2="553.82" stroke="#b8902e" stroke-width="2.6" stroke-opacity="0.95"/>
+<line x1="529.00" y1="553.82" x2="521.00" y2="539.96" stroke="#b8902e" stroke-width="2.6" stroke-opacity="0.95"/>
+<line x1="444.00" y1="406.59" x2="436.00" y2="392.74" stroke="#b8902e" stroke-width="2.6" stroke-opacity="0.95"/>
+<line x1="609.93" y1="798.00" x2="403.82" y2="679.00" stroke="#b8902e" stroke-width="2.6" stroke-opacity="0.95"/>
+<line x1="403.82" y1="679.00" x2="389.96" y2="671.00" stroke="#b8902e" stroke-width="2.6" stroke-opacity="0.95"/>
+<line x1="256.59" y1="594.00" x2="242.74" y2="586.00" stroke="#b8902e" stroke-width="2.6" stroke-opacity="0.95"/>
+<line x1="596.00" y1="850.00" x2="358.00" y2="850.00" stroke="#b8902e" stroke-width="2.6" stroke-opacity="0.95"/>
+<line x1="358.00" y1="850.00" x2="342.00" y2="850.00" stroke="#b8902e" stroke-width="2.6" stroke-opacity="0.95"/>
+<line x1="188.00" y1="850.00" x2="172.00" y2="850.00" stroke="#b8902e" stroke-width="2.6" stroke-opacity="0.95"/>
+<line x1="609.93" y1="902.00" x2="403.82" y2="1021.00" stroke="#b8902e" stroke-width="2.6" stroke-opacity="0.95"/>
+<line x1="403.82" y1="1021.00" x2="389.96" y2="1029.00" stroke="#b8902e" stroke-width="2.6" stroke-opacity="0.95"/>
+<line x1="256.59" y1="1106.00" x2="242.74" y2="1114.00" stroke="#b8902e" stroke-width="2.6" stroke-opacity="0.95"/>
+<line x1="648.00" y1="940.07" x2="529.00" y2="1146.18" stroke="#b8902e" stroke-width="2.6" stroke-opacity="0.95"/>
+<line x1="529.00" y1="1146.18" x2="521.00" y2="1160.04" stroke="#b8902e" stroke-width="2.6" stroke-opacity="0.95"/>
+<line x1="444.00" y1="1293.41" x2="436.00" y2="1307.26" stroke="#b8902e" stroke-width="2.6" stroke-opacity="0.95"/>
+<line x1="700.00" y1="954.00" x2="700.00" y2="1192.00" stroke="#b8902e" stroke-width="2.6" stroke-opacity="0.95"/>
+<line x1="700.00" y1="1192.00" x2="700.00" y2="1208.00" stroke="#b8902e" stroke-width="2.6" stroke-opacity="0.95"/>
+<line x1="700.00" y1="1362.00" x2="700.00" y2="1378.00" stroke="#b8902e" stroke-width="2.6" stroke-opacity="0.95"/>
+<line x1="752.00" y1="940.07" x2="871.00" y2="1146.18" stroke="#b8902e" stroke-width="2.6" stroke-opacity="0.95"/>
+<line x1="871.00" y1="1146.18" x2="879.00" y2="1160.04" stroke="#b8902e" stroke-width="2.6" stroke-opacity="0.95"/>
+<line x1="956.00" y1="1293.41" x2="964.00" y2="1307.26" stroke="#b8902e" stroke-width="2.6" stroke-opacity="0.95"/>
+<line x1="790.07" y1="902.00" x2="996.18" y2="1021.00" stroke="#b8902e" stroke-width="2.6" stroke-opacity="0.95"/>
+<line x1="996.18" y1="1021.00" x2="1010.04" y2="1029.00" stroke="#b8902e" stroke-width="2.6" stroke-opacity="0.95"/>
+<line x1="1143.41" y1="1106.00" x2="1157.26" y2="1114.00" stroke="#b8902e" stroke-width="2.6" stroke-opacity="0.95"/>
+<line x1="804.00" y1="850.00" x2="1042.00" y2="850.00" stroke="#b8902e" stroke-width="2.6" stroke-opacity="0.95"/>
+<line x1="1042.00" y1="850.00" x2="1058.00" y2="850.00" stroke="#b8902e" stroke-width="2.6" stroke-opacity="0.95"/>
+<line x1="1212.00" y1="850.00" x2="1228.00" y2="850.00" stroke="#b8902e" stroke-width="2.6" stroke-opacity="0.95"/>
+<line x1="790.07" y1="798.00" x2="996.18" y2="679.00" stroke="#b8902e" stroke-width="2.6" stroke-opacity="0.95"/>
+<line x1="996.18" y1="679.00" x2="1010.04" y2="671.00" stroke="#b8902e" stroke-width="2.6" stroke-opacity="0.95"/>
+<line x1="1143.41" y1="594.00" x2="1157.26" y2="586.00" stroke="#b8902e" stroke-width="2.6" stroke-opacity="0.95"/>
+<line x1="752.00" y1="759.93" x2="871.00" y2="553.82" stroke="#b8902e" stroke-width="2.6" stroke-opacity="0.95"/>
+<line x1="871.00" y1="553.82" x2="879.00" y2="539.96" stroke="#b8902e" stroke-width="2.6" stroke-opacity="0.95"/>
+<line x1="956.00" y1="406.59" x2="964.00" y2="392.74" stroke="#b8902e" stroke-width="2.6" stroke-opacity="0.95"/>
+<circle cx="700" cy="850" r="104" fill="none" stroke="#b8902e" stroke-width="1.8"/>
+<circle cx="700" cy="850" r="290" fill="none" stroke="#b8902e" stroke-width="1.8"/>
+<circle cx="700" cy="850" r="292" fill="none" stroke="#b8902e" stroke-width="1.8"/>
+<circle cx="700" cy="850" r="318" fill="none" stroke="#b8902e" stroke-width="1.8"/>
+<circle cx="700" cy="850" r="342.0" fill="none" stroke="#b8902e" stroke-width="1.8"/>
+<circle cx="700" cy="850" r="342" fill="none" stroke="#b8902e" stroke-width="1.8"/>
+<circle cx="700" cy="850" r="528" fill="none" stroke="#b8902e" stroke-width="1.8"/>
+<text x="645.6" y="615.2" text-anchor="middle" font-family="DejaVu Serif, Georgia, serif" font-style="italic" font-weight="700" font-size="17.5" fill="#1f1646">Овен</text>
+<circle cx="619.6" cy="643.2" r="13" fill="none" stroke="#1f1646" stroke-width="1.6"/>
+<text x="619.6" y="643.2" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f1646">1</text>
+<text x="663.6" y="643.2" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="34" fill="#d4561f">♈︎</text>
+<text x="645.6" y="679.2" text-anchor="middle" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" fill="#2a2150">Марс</text>
+<text x="551.5" y="669.5" text-anchor="middle" font-family="DejaVu Serif, Georgia, serif" font-style="italic" font-weight="700" font-size="17.5" fill="#1f1646">Телец</text>
+<circle cx="525.5" cy="697.5" r="13" fill="none" stroke="#1f1646" stroke-width="1.6"/>
+<text x="525.5" y="697.5" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f1646">2</text>
+<text x="569.5" y="697.5" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="34" fill="#2f8a4f">♉︎</text>
+<text x="551.5" y="733.5" text-anchor="middle" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" fill="#2a2150">Венера</text>
+<text x="497.2" y="763.6" text-anchor="middle" font-family="DejaVu Serif, Georgia, serif" font-style="italic" font-weight="700" font-size="17.5" fill="#1f1646">Близнецы</text>
+<circle cx="471.2" cy="791.6" r="13" fill="none" stroke="#1f1646" stroke-width="1.6"/>
+<text x="471.2" y="791.6" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f1646">3</text>
+<text x="515.2" y="791.6" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="34" fill="#7d57c4">♊︎</text>
+<text x="497.2" y="827.6" text-anchor="middle" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" fill="#2a2150">Меркурий</text>
+<text x="497.2" y="872.4" text-anchor="middle" font-family="DejaVu Serif, Georgia, serif" font-style="italic" font-weight="700" font-size="17.5" fill="#1f1646">Рак</text>
+<circle cx="471.2" cy="900.4" r="13" fill="none" stroke="#1f1646" stroke-width="1.6"/>
+<text x="471.2" y="900.4" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f1646">4</text>
+<text x="515.2" y="900.4" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="34" fill="#2c68b8">♋︎</text>
+<text x="497.2" y="936.4" text-anchor="middle" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" fill="#2a2150">Луна</text>
+<text x="551.5" y="966.5" text-anchor="middle" font-family="DejaVu Serif, Georgia, serif" font-style="italic" font-weight="700" font-size="17.5" fill="#1f1646">Лев</text>
+<circle cx="525.5" cy="994.5" r="13" fill="none" stroke="#1f1646" stroke-width="1.6"/>
+<text x="525.5" y="994.5" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f1646">5</text>
+<text x="569.5" y="994.5" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="34" fill="#d4561f">♌︎</text>
+<text x="551.5" y="1030.5" text-anchor="middle" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" fill="#2a2150">Солнце</text>
+<text x="645.6" y="1020.8" text-anchor="middle" font-family="DejaVu Serif, Georgia, serif" font-style="italic" font-weight="700" font-size="17.5" fill="#1f1646">Дева</text>
+<circle cx="619.6" cy="1048.8" r="13" fill="none" stroke="#1f1646" stroke-width="1.6"/>
+<text x="619.6" y="1048.8" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f1646">6</text>
+<text x="663.6" y="1048.8" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="34" fill="#2f8a4f">♍︎</text>
+<text x="645.6" y="1084.8" text-anchor="middle" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" fill="#2a2150">Меркурий</text>
+<text x="754.4" y="1020.8" text-anchor="middle" font-family="DejaVu Serif, Georgia, serif" font-style="italic" font-weight="700" font-size="17.5" fill="#1f1646">Весы</text>
+<circle cx="728.4" cy="1048.8" r="13" fill="none" stroke="#1f1646" stroke-width="1.6"/>
+<text x="728.4" y="1048.8" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f1646">7</text>
+<text x="772.4" y="1048.8" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="34" fill="#7d57c4">♎︎</text>
+<text x="754.4" y="1084.8" text-anchor="middle" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" fill="#2a2150">Венера</text>
+<text x="848.5" y="966.5" text-anchor="middle" font-family="DejaVu Serif, Georgia, serif" font-style="italic" font-weight="700" font-size="17.5" fill="#1f1646">Скорпион</text>
+<circle cx="822.5" cy="994.5" r="13" fill="none" stroke="#1f1646" stroke-width="1.6"/>
+<text x="822.5" y="994.5" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f1646">8</text>
+<text x="866.5" y="994.5" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="34" fill="#2c68b8">♏︎</text>
+<text x="848.5" y="1030.5" text-anchor="middle" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" fill="#2a2150">Марс</text>
+<text x="902.8" y="872.4" text-anchor="middle" font-family="DejaVu Serif, Georgia, serif" font-style="italic" font-weight="700" font-size="17.5" fill="#1f1646">Стрелец</text>
+<circle cx="876.8" cy="900.4" r="13" fill="none" stroke="#1f1646" stroke-width="1.6"/>
+<text x="876.8" y="900.4" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f1646">9</text>
+<text x="920.8" y="900.4" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="34" fill="#d4561f">♐︎</text>
+<text x="902.8" y="936.4" text-anchor="middle" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" fill="#2a2150">Юпитер</text>
+<text x="902.8" y="763.6" text-anchor="middle" font-family="DejaVu Serif, Georgia, serif" font-style="italic" font-weight="700" font-size="17.5" fill="#1f1646">Козерог</text>
+<circle cx="876.8" cy="791.6" r="13" fill="none" stroke="#1f1646" stroke-width="1.6"/>
+<text x="876.8" y="791.6" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f1646">10</text>
+<text x="920.8" y="791.6" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="34" fill="#2f8a4f">♑︎</text>
+<text x="902.8" y="827.6" text-anchor="middle" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" fill="#2a2150">Сатурн</text>
+<text x="848.5" y="669.5" text-anchor="middle" font-family="DejaVu Serif, Georgia, serif" font-style="italic" font-weight="700" font-size="17.5" fill="#1f1646">Водолей</text>
+<circle cx="822.5" cy="697.5" r="13" fill="none" stroke="#1f1646" stroke-width="1.6"/>
+<text x="822.5" y="697.5" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f1646">11</text>
+<text x="866.5" y="697.5" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="34" fill="#7d57c4">♒︎</text>
+<text x="848.5" y="733.5" text-anchor="middle" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" fill="#2a2150">Сатурн</text>
+<text x="754.4" y="615.2" text-anchor="middle" font-family="DejaVu Serif, Georgia, serif" font-style="italic" font-weight="700" font-size="17.5" fill="#1f1646">Рыбы</text>
+<circle cx="728.4" cy="643.2" r="13" fill="none" stroke="#1f1646" stroke-width="1.6"/>
+<text x="728.4" y="643.2" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f1646">12</text>
+<text x="772.4" y="643.2" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="34" fill="#2c68b8">♓︎</text>
+<text x="754.4" y="679.2" text-anchor="middle" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14" fill="#2a2150">Юпитер</text>
+<text x="691.13" y="545.13" transform="rotate(-1.67 691.13 545.13)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#d4561f">♈︎</text>
+<text x="690.40" y="520.14" transform="rotate(-1.67 690.40 520.14)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#3a2a75">1</text>
+<text x="673.42" y="546.16" transform="rotate(-5.00 673.42 546.16)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#2f8a4f">♉︎</text>
+<text x="671.24" y="521.26" transform="rotate(-5.00 671.24 521.26)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#3a2a75">2</text>
+<text x="655.80" y="548.22" transform="rotate(-8.33 655.80 548.22)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#7d57c4">♊︎</text>
+<text x="652.17" y="523.48" transform="rotate(-8.33 652.17 523.48)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#3a2a75">3</text>
+<text x="638.32" y="551.30" transform="rotate(-11.67 638.32 551.30)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#2c68b8">♋︎</text>
+<text x="633.27" y="526.82" transform="rotate(-11.67 633.27 526.82)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#3a2a75">4</text>
+<text x="621.06" y="555.39" transform="rotate(-15.00 621.06 555.39)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#d4561f">♌︎</text>
+<text x="614.59" y="531.24" transform="rotate(-15.00 614.59 531.24)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#3a2a75">1</text>
+<text x="604.06" y="560.48" transform="rotate(-18.33 604.06 560.48)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#2f8a4f">♍︎</text>
+<text x="596.20" y="536.75" transform="rotate(-18.33 596.20 536.75)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#3a2a75">2</text>
+<text x="587.39" y="566.55" transform="rotate(-21.67 587.39 566.55)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#7d57c4">♎︎</text>
+<text x="578.16" y="543.32" transform="rotate(-21.67 578.16 543.32)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#3a2a75">3</text>
+<text x="571.10" y="573.58" transform="rotate(-25.00 571.10 573.58)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#2c68b8">♏︎</text>
+<text x="560.54" y="550.92" transform="rotate(-25.00 560.54 550.92)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#3a2a75">4</text>
+<text x="555.25" y="581.54" transform="rotate(-28.33 555.25 581.54)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#d4561f">♐︎</text>
+<text x="543.38" y="559.53" transform="rotate(-28.33 543.38 559.53)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#3a2a75">1</text>
+<text x="539.88" y="590.41" transform="rotate(-31.67 539.88 590.41)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#2f8a4f">♑︎</text>
+<text x="526.76" y="569.13" transform="rotate(-31.67 526.76 569.13)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#3a2a75">2</text>
+<text x="525.06" y="600.16" transform="rotate(-35.00 525.06 600.16)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#7d57c4">♒︎</text>
+<text x="510.72" y="579.68" transform="rotate(-35.00 510.72 579.68)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#3a2a75">3</text>
+<text x="510.83" y="610.75" transform="rotate(-38.33 510.83 610.75)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#2c68b8">♓︎</text>
+<text x="495.32" y="591.14" transform="rotate(-38.33 495.32 591.14)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#3a2a75">4</text>
+<text x="497.24" y="622.16" transform="rotate(-41.67 497.24 622.16)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#d4561f">♈︎</text>
+<text x="480.62" y="603.48" transform="rotate(-41.67 480.62 603.48)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#3a2a75">1</text>
+<text x="484.33" y="634.33" transform="rotate(-45.00 484.33 634.33)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#2f8a4f">♉︎</text>
+<text x="466.65" y="616.65" transform="rotate(-45.00 466.65 616.65)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#3a2a75">2</text>
+<text x="472.16" y="647.24" transform="rotate(-48.33 472.16 647.24)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#7d57c4">♊︎</text>
+<text x="453.48" y="630.62" transform="rotate(-48.33 453.48 630.62)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#3a2a75">3</text>
+<text x="460.75" y="660.83" transform="rotate(-51.67 460.75 660.83)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#2c68b8">♋︎</text>
+<text x="441.14" y="645.32" transform="rotate(-51.67 441.14 645.32)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#3a2a75">4</text>
+<text x="450.16" y="675.06" transform="rotate(-55.00 450.16 675.06)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#d4561f">♌︎</text>
+<text x="429.68" y="660.72" transform="rotate(-55.00 429.68 660.72)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#3a2a75">1</text>
+<text x="440.41" y="689.88" transform="rotate(-58.33 440.41 689.88)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#2f8a4f">♍︎</text>
+<text x="419.13" y="676.76" transform="rotate(-58.33 419.13 676.76)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#3a2a75">2</text>
+<text x="431.54" y="705.25" transform="rotate(-61.67 431.54 705.25)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#7d57c4">♎︎</text>
+<text x="409.53" y="693.38" transform="rotate(-61.67 409.53 693.38)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#3a2a75">3</text>
+<text x="423.58" y="721.10" transform="rotate(-65.00 423.58 721.10)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#2c68b8">♏︎</text>
+<text x="400.92" y="710.54" transform="rotate(-65.00 400.92 710.54)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#3a2a75">4</text>
+<text x="416.55" y="737.39" transform="rotate(-68.33 416.55 737.39)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#d4561f">♐︎</text>
+<text x="393.32" y="728.16" transform="rotate(-68.33 393.32 728.16)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#3a2a75">1</text>
+<text x="410.48" y="754.06" transform="rotate(-71.67 410.48 754.06)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#2f8a4f">♑︎</text>
+<text x="386.75" y="746.20" transform="rotate(-71.67 386.75 746.20)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#3a2a75">2</text>
+<text x="405.39" y="771.06" transform="rotate(-75.00 405.39 771.06)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#7d57c4">♒︎</text>
+<text x="381.24" y="764.59" transform="rotate(-75.00 381.24 764.59)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#3a2a75">3</text>
+<text x="401.30" y="788.32" transform="rotate(-78.33 401.30 788.32)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#2c68b8">♓︎</text>
+<text x="376.82" y="783.27" transform="rotate(-78.33 376.82 783.27)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#3a2a75">4</text>
+<text x="398.22" y="805.80" transform="rotate(-81.67 398.22 805.80)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#d4561f">♈︎</text>
+<text x="373.48" y="802.17" transform="rotate(-81.67 373.48 802.17)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#3a2a75">1</text>
+<text x="396.16" y="823.42" transform="rotate(-85.00 396.16 823.42)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#2f8a4f">♉︎</text>
+<text x="371.26" y="821.24" transform="rotate(-85.00 371.26 821.24)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#3a2a75">2</text>
+<text x="395.13" y="841.13" transform="rotate(-88.33 395.13 841.13)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#7d57c4">♊︎</text>
+<text x="370.14" y="840.40" transform="rotate(-88.33 370.14 840.40)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#3a2a75">3</text>
+<text x="395.13" y="858.87" transform="rotate(88.33 395.13 858.87)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#2c68b8">♋︎</text>
+<text x="370.14" y="859.60" transform="rotate(88.33 370.14 859.60)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#3a2a75">4</text>
+<text x="396.16" y="876.58" transform="rotate(85.00 396.16 876.58)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#d4561f">♌︎</text>
+<text x="371.26" y="878.76" transform="rotate(85.00 371.26 878.76)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#3a2a75">1</text>
+<text x="398.22" y="894.20" transform="rotate(81.67 398.22 894.20)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#2f8a4f">♍︎</text>
+<text x="373.48" y="897.83" transform="rotate(81.67 373.48 897.83)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#3a2a75">2</text>
+<text x="401.30" y="911.68" transform="rotate(78.33 401.30 911.68)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#7d57c4">♎︎</text>
+<text x="376.82" y="916.73" transform="rotate(78.33 376.82 916.73)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#3a2a75">3</text>
+<text x="405.39" y="928.94" transform="rotate(75.00 405.39 928.94)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#2c68b8">♏︎</text>
+<text x="381.24" y="935.41" transform="rotate(75.00 381.24 935.41)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#3a2a75">4</text>
+<text x="410.48" y="945.94" transform="rotate(71.67 410.48 945.94)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#d4561f">♐︎</text>
+<text x="386.75" y="953.80" transform="rotate(71.67 386.75 953.80)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#3a2a75">1</text>
+<text x="416.55" y="962.61" transform="rotate(68.33 416.55 962.61)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#2f8a4f">♑︎</text>
+<text x="393.32" y="971.84" transform="rotate(68.33 393.32 971.84)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#3a2a75">2</text>
+<text x="423.58" y="978.90" transform="rotate(65.00 423.58 978.90)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#7d57c4">♒︎</text>
+<text x="400.92" y="989.46" transform="rotate(65.00 400.92 989.46)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#3a2a75">3</text>
+<text x="431.54" y="994.75" transform="rotate(61.67 431.54 994.75)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#2c68b8">♓︎</text>
+<text x="409.53" y="1006.62" transform="rotate(61.67 409.53 1006.62)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#3a2a75">4</text>
+<text x="440.41" y="1010.12" transform="rotate(58.33 440.41 1010.12)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#d4561f">♈︎</text>
+<text x="419.13" y="1023.24" transform="rotate(58.33 419.13 1023.24)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#3a2a75">1</text>
+<text x="450.16" y="1024.94" transform="rotate(55.00 450.16 1024.94)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#2f8a4f">♉︎</text>
+<text x="429.68" y="1039.28" transform="rotate(55.00 429.68 1039.28)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#3a2a75">2</text>
+<text x="460.75" y="1039.17" transform="rotate(51.67 460.75 1039.17)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#7d57c4">♊︎</text>
+<text x="441.14" y="1054.68" transform="rotate(51.67 441.14 1054.68)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#3a2a75">3</text>
+<text x="472.16" y="1052.76" transform="rotate(48.33 472.16 1052.76)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#2c68b8">♋︎</text>
+<text x="453.48" y="1069.38" transform="rotate(48.33 453.48 1069.38)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#3a2a75">4</text>
+<text x="484.33" y="1065.67" transform="rotate(45.00 484.33 1065.67)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#d4561f">♌︎</text>
+<text x="466.65" y="1083.35" transform="rotate(45.00 466.65 1083.35)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#3a2a75">1</text>
+<text x="497.24" y="1077.84" transform="rotate(41.67 497.24 1077.84)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#2f8a4f">♍︎</text>
+<text x="480.62" y="1096.52" transform="rotate(41.67 480.62 1096.52)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#3a2a75">2</text>
+<text x="510.83" y="1089.25" transform="rotate(38.33 510.83 1089.25)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#7d57c4">♎︎</text>
+<text x="495.32" y="1108.86" transform="rotate(38.33 495.32 1108.86)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#3a2a75">3</text>
+<text x="525.06" y="1099.84" transform="rotate(35.00 525.06 1099.84)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#2c68b8">♏︎</text>
+<text x="510.72" y="1120.32" transform="rotate(35.00 510.72 1120.32)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#3a2a75">4</text>
+<text x="539.88" y="1109.59" transform="rotate(31.67 539.88 1109.59)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#d4561f">♐︎</text>
+<text x="526.76" y="1130.87" transform="rotate(31.67 526.76 1130.87)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#3a2a75">1</text>
+<text x="555.25" y="1118.46" transform="rotate(28.33 555.25 1118.46)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#2f8a4f">♑︎</text>
+<text x="543.38" y="1140.47" transform="rotate(28.33 543.38 1140.47)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#3a2a75">2</text>
+<text x="571.10" y="1126.42" transform="rotate(25.00 571.10 1126.42)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#7d57c4">♒︎</text>
+<text x="560.54" y="1149.08" transform="rotate(25.00 560.54 1149.08)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#3a2a75">3</text>
+<text x="587.39" y="1133.45" transform="rotate(21.67 587.39 1133.45)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#2c68b8">♓︎</text>
+<text x="578.16" y="1156.68" transform="rotate(21.67 578.16 1156.68)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#3a2a75">4</text>
+<text x="604.06" y="1139.52" transform="rotate(18.33 604.06 1139.52)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#d4561f">♈︎</text>
+<text x="596.20" y="1163.25" transform="rotate(18.33 596.20 1163.25)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#3a2a75">1</text>
+<text x="621.06" y="1144.61" transform="rotate(15.00 621.06 1144.61)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#2f8a4f">♉︎</text>
+<text x="614.59" y="1168.76" transform="rotate(15.00 614.59 1168.76)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#3a2a75">2</text>
+<text x="638.32" y="1148.70" transform="rotate(11.67 638.32 1148.70)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#7d57c4">♊︎</text>
+<text x="633.27" y="1173.18" transform="rotate(11.67 633.27 1173.18)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#3a2a75">3</text>
+<text x="655.80" y="1151.78" transform="rotate(8.33 655.80 1151.78)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#2c68b8">♋︎</text>
+<text x="652.17" y="1176.52" transform="rotate(8.33 652.17 1176.52)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#3a2a75">4</text>
+<text x="673.42" y="1153.84" transform="rotate(5.00 673.42 1153.84)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#d4561f">♌︎</text>
+<text x="671.24" y="1178.74" transform="rotate(5.00 671.24 1178.74)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#3a2a75">1</text>
+<text x="691.13" y="1154.87" transform="rotate(1.67 691.13 1154.87)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#2f8a4f">♍︎</text>
+<text x="690.40" y="1179.86" transform="rotate(1.67 690.40 1179.86)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#3a2a75">2</text>
+<text x="708.87" y="1154.87" transform="rotate(-1.67 708.87 1154.87)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#7d57c4">♎︎</text>
+<text x="709.60" y="1179.86" transform="rotate(-1.67 709.60 1179.86)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#3a2a75">3</text>
+<text x="726.58" y="1153.84" transform="rotate(-5.00 726.58 1153.84)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#2c68b8">♏︎</text>
+<text x="728.76" y="1178.74" transform="rotate(-5.00 728.76 1178.74)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#3a2a75">4</text>
+<text x="744.20" y="1151.78" transform="rotate(-8.33 744.20 1151.78)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#d4561f">♐︎</text>
+<text x="747.83" y="1176.52" transform="rotate(-8.33 747.83 1176.52)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#3a2a75">1</text>
+<text x="761.68" y="1148.70" transform="rotate(-11.67 761.68 1148.70)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#2f8a4f">♑︎</text>
+<text x="766.73" y="1173.18" transform="rotate(-11.67 766.73 1173.18)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#3a2a75">2</text>
+<text x="778.94" y="1144.61" transform="rotate(-15.00 778.94 1144.61)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#7d57c4">♒︎</text>
+<text x="785.41" y="1168.76" transform="rotate(-15.00 785.41 1168.76)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#3a2a75">3</text>
+<text x="795.94" y="1139.52" transform="rotate(-18.33 795.94 1139.52)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#2c68b8">♓︎</text>
+<text x="803.80" y="1163.25" transform="rotate(-18.33 803.80 1163.25)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#3a2a75">4</text>
+<text x="812.61" y="1133.45" transform="rotate(-21.67 812.61 1133.45)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#d4561f">♈︎</text>
+<text x="821.84" y="1156.68" transform="rotate(-21.67 821.84 1156.68)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#3a2a75">1</text>
+<text x="828.90" y="1126.42" transform="rotate(-25.00 828.90 1126.42)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#2f8a4f">♉︎</text>
+<text x="839.46" y="1149.08" transform="rotate(-25.00 839.46 1149.08)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#3a2a75">2</text>
+<text x="844.75" y="1118.46" transform="rotate(-28.33 844.75 1118.46)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#7d57c4">♊︎</text>
+<text x="856.62" y="1140.47" transform="rotate(-28.33 856.62 1140.47)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#3a2a75">3</text>
+<text x="860.12" y="1109.59" transform="rotate(-31.67 860.12 1109.59)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#2c68b8">♋︎</text>
+<text x="873.24" y="1130.87" transform="rotate(-31.67 873.24 1130.87)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#3a2a75">4</text>
+<text x="874.94" y="1099.84" transform="rotate(-35.00 874.94 1099.84)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#d4561f">♌︎</text>
+<text x="889.28" y="1120.32" transform="rotate(-35.00 889.28 1120.32)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#3a2a75">1</text>
+<text x="889.17" y="1089.25" transform="rotate(-38.33 889.17 1089.25)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#2f8a4f">♍︎</text>
+<text x="904.68" y="1108.86" transform="rotate(-38.33 904.68 1108.86)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#3a2a75">2</text>
+<text x="902.76" y="1077.84" transform="rotate(-41.67 902.76 1077.84)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#7d57c4">♎︎</text>
+<text x="919.38" y="1096.52" transform="rotate(-41.67 919.38 1096.52)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#3a2a75">3</text>
+<text x="915.67" y="1065.67" transform="rotate(-45.00 915.67 1065.67)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#2c68b8">♏︎</text>
+<text x="933.35" y="1083.35" transform="rotate(-45.00 933.35 1083.35)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#3a2a75">4</text>
+<text x="927.84" y="1052.76" transform="rotate(-48.33 927.84 1052.76)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#d4561f">♐︎</text>
+<text x="946.52" y="1069.38" transform="rotate(-48.33 946.52 1069.38)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#3a2a75">1</text>
+<text x="939.25" y="1039.17" transform="rotate(-51.67 939.25 1039.17)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#2f8a4f">♑︎</text>
+<text x="958.86" y="1054.68" transform="rotate(-51.67 958.86 1054.68)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#3a2a75">2</text>
+<text x="949.84" y="1024.94" transform="rotate(-55.00 949.84 1024.94)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#7d57c4">♒︎</text>
+<text x="970.32" y="1039.28" transform="rotate(-55.00 970.32 1039.28)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#3a2a75">3</text>
+<text x="959.59" y="1010.12" transform="rotate(-58.33 959.59 1010.12)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#2c68b8">♓︎</text>
+<text x="980.87" y="1023.24" transform="rotate(-58.33 980.87 1023.24)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#3a2a75">4</text>
+<text x="968.46" y="994.75" transform="rotate(-61.67 968.46 994.75)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#d4561f">♈︎</text>
+<text x="990.47" y="1006.62" transform="rotate(-61.67 990.47 1006.62)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#3a2a75">1</text>
+<text x="976.42" y="978.90" transform="rotate(-65.00 976.42 978.90)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#2f8a4f">♉︎</text>
+<text x="999.08" y="989.46" transform="rotate(-65.00 999.08 989.46)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#3a2a75">2</text>
+<text x="983.45" y="962.61" transform="rotate(-68.33 983.45 962.61)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#7d57c4">♊︎</text>
+<text x="1006.68" y="971.84" transform="rotate(-68.33 1006.68 971.84)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#3a2a75">3</text>
+<text x="989.52" y="945.94" transform="rotate(-71.67 989.52 945.94)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#2c68b8">♋︎</text>
+<text x="1013.25" y="953.80" transform="rotate(-71.67 1013.25 953.80)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#3a2a75">4</text>
+<text x="994.61" y="928.94" transform="rotate(-75.00 994.61 928.94)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#d4561f">♌︎</text>
+<text x="1018.76" y="935.41" transform="rotate(-75.00 1018.76 935.41)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#3a2a75">1</text>
+<text x="998.70" y="911.68" transform="rotate(-78.33 998.70 911.68)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#2f8a4f">♍︎</text>
+<text x="1023.18" y="916.73" transform="rotate(-78.33 1023.18 916.73)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#3a2a75">2</text>
+<text x="1001.78" y="894.20" transform="rotate(-81.67 1001.78 894.20)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#7d57c4">♎︎</text>
+<text x="1026.52" y="897.83" transform="rotate(-81.67 1026.52 897.83)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#3a2a75">3</text>
+<text x="1003.84" y="876.58" transform="rotate(-85.00 1003.84 876.58)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#2c68b8">♏︎</text>
+<text x="1028.74" y="878.76" transform="rotate(-85.00 1028.74 878.76)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#3a2a75">4</text>
+<text x="1004.87" y="858.87" transform="rotate(-88.33 1004.87 858.87)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#d4561f">♐︎</text>
+<text x="1029.86" y="859.60" transform="rotate(-88.33 1029.86 859.60)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#3a2a75">1</text>
+<text x="1004.87" y="841.13" transform="rotate(-271.67 1004.87 841.13)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#2f8a4f">♑︎</text>
+<text x="1029.86" y="840.40" transform="rotate(-271.67 1029.86 840.40)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#3a2a75">2</text>
+<text x="1003.84" y="823.42" transform="rotate(-275.00 1003.84 823.42)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#7d57c4">♒︎</text>
+<text x="1028.74" y="821.24" transform="rotate(-275.00 1028.74 821.24)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#3a2a75">3</text>
+<text x="1001.78" y="805.80" transform="rotate(-278.33 1001.78 805.80)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#2c68b8">♓︎</text>
+<text x="1026.52" y="802.17" transform="rotate(-278.33 1026.52 802.17)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#3a2a75">4</text>
+<text x="998.70" y="788.32" transform="rotate(-281.67 998.70 788.32)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#d4561f">♈︎</text>
+<text x="1023.18" y="783.27" transform="rotate(-281.67 1023.18 783.27)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#3a2a75">1</text>
+<text x="994.61" y="771.06" transform="rotate(-285.00 994.61 771.06)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#2f8a4f">♉︎</text>
+<text x="1018.76" y="764.59" transform="rotate(-285.00 1018.76 764.59)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#3a2a75">2</text>
+<text x="989.52" y="754.06" transform="rotate(-288.33 989.52 754.06)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#7d57c4">♊︎</text>
+<text x="1013.25" y="746.20" transform="rotate(-288.33 1013.25 746.20)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#3a2a75">3</text>
+<text x="983.45" y="737.39" transform="rotate(-291.67 983.45 737.39)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#2c68b8">♋︎</text>
+<text x="1006.68" y="728.16" transform="rotate(-291.67 1006.68 728.16)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#3a2a75">4</text>
+<text x="976.42" y="721.10" transform="rotate(-295.00 976.42 721.10)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#d4561f">♌︎</text>
+<text x="999.08" y="710.54" transform="rotate(-295.00 999.08 710.54)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#3a2a75">1</text>
+<text x="968.46" y="705.25" transform="rotate(-298.33 968.46 705.25)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#2f8a4f">♍︎</text>
+<text x="990.47" y="693.38" transform="rotate(-298.33 990.47 693.38)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#3a2a75">2</text>
+<text x="959.59" y="689.88" transform="rotate(-301.67 959.59 689.88)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#7d57c4">♎︎</text>
+<text x="980.87" y="676.76" transform="rotate(-301.67 980.87 676.76)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#3a2a75">3</text>
+<text x="949.84" y="675.06" transform="rotate(-305.00 949.84 675.06)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#2c68b8">♏︎</text>
+<text x="970.32" y="660.72" transform="rotate(-305.00 970.32 660.72)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#3a2a75">4</text>
+<text x="939.25" y="660.83" transform="rotate(-308.33 939.25 660.83)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#d4561f">♐︎</text>
+<text x="958.86" y="645.32" transform="rotate(-308.33 958.86 645.32)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#3a2a75">1</text>
+<text x="927.84" y="647.24" transform="rotate(-311.67 927.84 647.24)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#2f8a4f">♑︎</text>
+<text x="946.52" y="630.62" transform="rotate(-311.67 946.52 630.62)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#3a2a75">2</text>
+<text x="915.67" y="634.33" transform="rotate(-315.00 915.67 634.33)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#7d57c4">♒︎</text>
+<text x="933.35" y="616.65" transform="rotate(-315.00 933.35 616.65)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#3a2a75">3</text>
+<text x="902.76" y="622.16" transform="rotate(-318.33 902.76 622.16)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#2c68b8">♓︎</text>
+<text x="919.38" y="603.48" transform="rotate(-318.33 919.38 603.48)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#3a2a75">4</text>
+<text x="889.17" y="610.75" transform="rotate(-321.67 889.17 610.75)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#d4561f">♈︎</text>
+<text x="904.68" y="591.14" transform="rotate(-321.67 904.68 591.14)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#3a2a75">1</text>
+<text x="874.94" y="600.16" transform="rotate(-325.00 874.94 600.16)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#2f8a4f">♉︎</text>
+<text x="889.28" y="579.68" transform="rotate(-325.00 889.28 579.68)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#3a2a75">2</text>
+<text x="860.12" y="590.41" transform="rotate(-328.33 860.12 590.41)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#7d57c4">♊︎</text>
+<text x="873.24" y="569.13" transform="rotate(-328.33 873.24 569.13)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#3a2a75">3</text>
+<text x="844.75" y="581.54" transform="rotate(-331.67 844.75 581.54)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#2c68b8">♋︎</text>
+<text x="856.62" y="559.53" transform="rotate(-331.67 856.62 559.53)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#3a2a75">4</text>
+<text x="828.90" y="573.58" transform="rotate(-335.00 828.90 573.58)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#d4561f">♌︎</text>
+<text x="839.46" y="550.92" transform="rotate(-335.00 839.46 550.92)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#3a2a75">1</text>
+<text x="812.61" y="566.55" transform="rotate(-338.33 812.61 566.55)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#2f8a4f">♍︎</text>
+<text x="821.84" y="543.32" transform="rotate(-338.33 821.84 543.32)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#3a2a75">2</text>
+<text x="795.94" y="560.48" transform="rotate(-341.67 795.94 560.48)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#7d57c4">♎︎</text>
+<text x="803.80" y="536.75" transform="rotate(-341.67 803.80 536.75)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#3a2a75">3</text>
+<text x="778.94" y="555.39" transform="rotate(-345.00 778.94 555.39)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#2c68b8">♏︎</text>
+<text x="785.41" y="531.24" transform="rotate(-345.00 785.41 531.24)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#3a2a75">4</text>
+<text x="761.68" y="551.30" transform="rotate(-348.33 761.68 551.30)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#d4561f">♐︎</text>
+<text x="766.73" y="526.82" transform="rotate(-348.33 766.73 526.82)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#3a2a75">1</text>
+<text x="744.20" y="548.22" transform="rotate(-351.67 744.20 548.22)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#2f8a4f">♑︎</text>
+<text x="747.83" y="523.48" transform="rotate(-351.67 747.83 523.48)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#3a2a75">2</text>
+<text x="726.58" y="546.16" transform="rotate(-355.00 726.58 546.16)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#7d57c4">♒︎</text>
+<text x="728.76" y="521.26" transform="rotate(-355.00 728.76 521.26)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#3a2a75">3</text>
+<text x="708.87" y="545.13" transform="rotate(-358.33 708.87 545.13)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="15" font-weight="400" fill="#2c68b8">♓︎</text>
+<text x="709.60" y="520.14" transform="rotate(-358.33 709.60 520.14)" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#3a2a75">4</text>
+<text x="646.4" y="376.6" text-anchor="middle" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#241a52">Ашвини</text>
+<text x="646.4" y="401.6" text-anchor="middle" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13.5" fill="#7b49a0"><tspan font-size="18">☋︎</tspan><tspan fill="#2a2150"> Кету</tspan></text>
+<text x="640.6" y="341.5" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" fill="#8a6d1e" font-weight="700">1</text>
+<text x="542.0" y="401.4" text-anchor="middle" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#241a52">Бхарани</text>
+<text x="542.0" y="426.4" text-anchor="middle" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13.5" fill="#c0467a"><tspan font-size="18">♀︎</tspan><tspan fill="#2a2150"> Венера</tspan></text>
+<text x="524.9" y="368.9" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" fill="#8a6d1e" font-weight="700">2</text>
+<text x="446.1" y="449.5" text-anchor="middle" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#241a52">Криттика</text>
+<text x="446.1" y="474.5" text-anchor="middle" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13.5" fill="#c97f00"><tspan font-size="18">☉︎</tspan><tspan fill="#2a2150"> Солнце</tspan></text>
+<text x="418.7" y="422.2" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" fill="#8a6d1e" font-weight="700">3</text>
+<text x="364.0" y="518.5" text-anchor="middle" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#241a52">Рохини</text>
+<text x="364.0" y="543.5" text-anchor="middle" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13.5" fill="#5f7085"><tspan font-size="18">☽︎</tspan><tspan fill="#2a2150"> Луна</tspan></text>
+<text x="327.6" y="498.6" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" fill="#8a6d1e" font-weight="700">4</text>
+<text x="299.9" y="604.5" text-anchor="middle" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#241a52">Мригашира</text>
+<text x="299.9" y="629.5" text-anchor="middle" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13.5" fill="#c0392b"><tspan font-size="18">♂︎</tspan><tspan fill="#2a2150"> Марс</tspan></text>
+<text x="256.6" y="594.0" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" fill="#8a6d1e" font-weight="700">5</text>
+<text x="257.4" y="703.0" text-anchor="middle" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#241a52">Ардра</text>
+<text x="257.4" y="728.0" text-anchor="middle" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13.5" fill="#3a3a55"><tspan font-size="18">☊︎</tspan><tspan fill="#2a2150"> Раху</tspan></text>
+<text x="209.5" y="703.2" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" fill="#8a6d1e" font-weight="700">6</text>
+<text x="238.8" y="808.6" text-anchor="middle" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#241a52">Пунарвасу</text>
+<text x="238.8" y="833.6" text-anchor="middle" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13.5" fill="#a8741a"><tspan font-size="18">♃︎</tspan><tspan fill="#2a2150"> Юпитер</tspan></text>
+<text x="188.9" y="820.2" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" fill="#8a6d1e" font-weight="700">7</text>
+<text x="245.0" y="915.7" text-anchor="middle" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#241a52">Пушья</text>
+<text x="245.0" y="940.7" text-anchor="middle" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13.5" fill="#454585"><tspan font-size="18">♄︎</tspan><tspan fill="#2a2150"> Сатурн</tspan></text>
+<text x="195.8" y="938.9" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" fill="#8a6d1e" font-weight="700">8</text>
+<text x="275.8" y="1018.5" text-anchor="middle" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#241a52">Ашлеша</text>
+<text x="275.8" y="1043.5" text-anchor="middle" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13.5" fill="#23865a"><tspan font-size="18">☿︎</tspan><tspan fill="#2a2150"> Меркурий</tspan></text>
+<text x="229.9" y="1052.8" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" fill="#8a6d1e" font-weight="700">9</text>
+<text x="329.4" y="1111.4" text-anchor="middle" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#241a52">Магха</text>
+<text x="329.4" y="1136.4" text-anchor="middle" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13.5" fill="#7b49a0"><tspan font-size="18">☋︎</tspan><tspan fill="#2a2150"> Кету</tspan></text>
+<text x="289.3" y="1155.7" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" fill="#8a6d1e" font-weight="700">10</text>
+<text x="403.0" y="1180.9" text-anchor="middle" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#241a52">Пурва-</text>
+<text x="403.0" y="1197.9" text-anchor="middle" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#241a52">Пхалгуни</text>
+<text x="403.0" y="1222.9" text-anchor="middle" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13.5" fill="#c0467a"><tspan font-size="18">♀︎</tspan><tspan fill="#2a2150"> Венера</tspan></text>
+<text x="370.9" y="1242.2" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" fill="#8a6d1e" font-weight="700">11</text>
+<text x="492.7" y="1239.9" text-anchor="middle" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#241a52">Уттара-</text>
+<text x="492.7" y="1256.9" text-anchor="middle" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#241a52">Пхалгуни</text>
+<text x="492.7" y="1281.9" text-anchor="middle" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13.5" fill="#c97f00"><tspan font-size="18">☉︎</tspan><tspan fill="#2a2150"> Солнце</tspan></text>
+<text x="470.2" y="1307.5" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" fill="#8a6d1e" font-weight="700">12</text>
+<text x="593.5" y="1285.0" text-anchor="middle" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#241a52">Хаста</text>
+<text x="593.5" y="1310.0" text-anchor="middle" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13.5" fill="#5f7085"><tspan font-size="18">☽︎</tspan><tspan fill="#2a2150"> Луна</tspan></text>
+<text x="581.9" y="1348.2" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" fill="#8a6d1e" font-weight="700">13</text>
+<text x="700.0" y="1297.5" text-anchor="middle" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#241a52">Читра</text>
+<text x="700.0" y="1322.5" text-anchor="middle" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13.5" fill="#c0392b"><tspan font-size="18">♂︎</tspan><tspan fill="#2a2150"> Марс</tspan></text>
+<text x="700.0" y="1362.0" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" fill="#8a6d1e" font-weight="700">14</text>
+<text x="806.5" y="1285.0" text-anchor="middle" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#241a52">Свати</text>
+<text x="806.5" y="1310.0" text-anchor="middle" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13.5" fill="#3a3a55"><tspan font-size="18">☊︎</tspan><tspan fill="#2a2150"> Раху</tspan></text>
+<text x="818.1" y="1348.2" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" fill="#8a6d1e" font-weight="700">15</text>
+<text x="907.3" y="1248.4" text-anchor="middle" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#241a52">Вишакха</text>
+<text x="907.3" y="1273.4" text-anchor="middle" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13.5" fill="#a8741a"><tspan font-size="18">♃︎</tspan><tspan fill="#2a2150"> Юпитер</tspan></text>
+<text x="929.8" y="1307.5" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" fill="#8a6d1e" font-weight="700">16</text>
+<text x="997.0" y="1189.4" text-anchor="middle" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#241a52">Анурадха</text>
+<text x="997.0" y="1214.4" text-anchor="middle" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13.5" fill="#454585"><tspan font-size="18">♄︎</tspan><tspan fill="#2a2150"> Сатурн</tspan></text>
+<text x="1029.1" y="1242.2" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" fill="#8a6d1e" font-weight="700">17</text>
+<text x="1070.6" y="1111.4" text-anchor="middle" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#241a52">Джйештха</text>
+<text x="1070.6" y="1136.4" text-anchor="middle" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13.5" fill="#23865a"><tspan font-size="18">☿︎</tspan><tspan fill="#2a2150"> Меркурий</tspan></text>
+<text x="1110.7" y="1155.7" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" fill="#8a6d1e" font-weight="700">18</text>
+<text x="1124.2" y="1018.5" text-anchor="middle" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#241a52">Мула</text>
+<text x="1124.2" y="1043.5" text-anchor="middle" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13.5" fill="#7b49a0"><tspan font-size="18">☋︎</tspan><tspan fill="#2a2150"> Кету</tspan></text>
+<text x="1170.1" y="1052.8" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" fill="#8a6d1e" font-weight="700">19</text>
+<text x="1155.0" y="907.2" text-anchor="middle" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#241a52">Пурва-</text>
+<text x="1155.0" y="924.2" text-anchor="middle" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#241a52">Ашадха</text>
+<text x="1155.0" y="949.2" text-anchor="middle" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13.5" fill="#c0467a"><tspan font-size="18">♀︎</tspan><tspan fill="#2a2150"> Венера</tspan></text>
+<text x="1204.2" y="938.9" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" fill="#8a6d1e" font-weight="700">20</text>
+<text x="1161.2" y="800.1" text-anchor="middle" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#241a52">Уттара-</text>
+<text x="1161.2" y="817.1" text-anchor="middle" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#241a52">Ашадха</text>
+<text x="1161.2" y="842.1" text-anchor="middle" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13.5" fill="#c97f00"><tspan font-size="18">☉︎</tspan><tspan fill="#2a2150"> Солнце</tspan></text>
+<text x="1211.1" y="820.2" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" fill="#8a6d1e" font-weight="700">21</text>
+<text x="1142.6" y="703.0" text-anchor="middle" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#241a52">Шравана</text>
+<text x="1142.6" y="728.0" text-anchor="middle" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13.5" fill="#5f7085"><tspan font-size="18">☽︎</tspan><tspan fill="#2a2150"> Луна</tspan></text>
+<text x="1190.5" y="703.2" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" fill="#8a6d1e" font-weight="700">22</text>
+<text x="1100.1" y="604.5" text-anchor="middle" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#241a52">Дхаништха</text>
+<text x="1100.1" y="629.5" text-anchor="middle" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13.5" fill="#c0392b"><tspan font-size="18">♂︎</tspan><tspan fill="#2a2150"> Марс</tspan></text>
+<text x="1143.4" y="594.0" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" fill="#8a6d1e" font-weight="700">23</text>
+<text x="1036.0" y="518.5" text-anchor="middle" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#241a52">Шатабхиша</text>
+<text x="1036.0" y="543.5" text-anchor="middle" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13.5" fill="#3a3a55"><tspan font-size="18">☊︎</tspan><tspan fill="#2a2150"> Раху</tspan></text>
+<text x="1072.4" y="498.6" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" fill="#8a6d1e" font-weight="700">24</text>
+<text x="953.9" y="441.0" text-anchor="middle" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#241a52">Пурва-</text>
+<text x="953.9" y="458.0" text-anchor="middle" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#241a52">Бхадрапада</text>
+<text x="953.9" y="483.0" text-anchor="middle" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13.5" fill="#a8741a"><tspan font-size="18">♃︎</tspan><tspan fill="#2a2150"> Юпитер</tspan></text>
+<text x="981.3" y="422.2" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" fill="#8a6d1e" font-weight="700">25</text>
+<text x="858.0" y="392.9" text-anchor="middle" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#241a52">Уттара-</text>
+<text x="858.0" y="409.9" text-anchor="middle" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#241a52">Бхадрапада</text>
+<text x="858.0" y="434.9" text-anchor="middle" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13.5" fill="#454585"><tspan font-size="18">♄︎</tspan><tspan fill="#2a2150"> Сатурн</tspan></text>
+<text x="875.1" y="368.9" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" fill="#8a6d1e" font-weight="700">26</text>
+<text x="753.6" y="376.6" text-anchor="middle" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#241a52">Ревати</text>
+<text x="753.6" y="401.6" text-anchor="middle" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="13.5" fill="#23865a"><tspan font-size="18">☿︎</tspan><tspan fill="#2a2150"> Меркурий</tspan></text>
+<text x="759.4" y="341.5" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" fill="#8a6d1e" font-weight="700">27</text>
+<text x="700.0" y="294.0" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" fill="#f1dfa4">0°00′<tspan fill="#ffcf7a">♈︎</tspan></text>
+<line x1="700.0" y1="322.0" x2="700.0" y2="311.0" stroke="#f1dfa4" stroke-width="1.6"/>
+<text x="571.8" y="309.0" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" fill="#f1dfa4">13°20′<tspan fill="#ffcf7a">♈︎</tspan></text>
+<line x1="578.2" y1="336.2" x2="575.7" y2="325.5" stroke="#f1dfa4" stroke-width="1.6"/>
+<text x="450.5" y="353.1" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" fill="#f1dfa4">26°40′<tspan fill="#ffcf7a">♈︎</tspan></text>
+<line x1="463.0" y1="378.2" x2="458.1" y2="368.3" stroke="#f1dfa4" stroke-width="1.6"/>
+<text x="342.6" y="424.1" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" fill="#f1dfa4">10°00′<tspan fill="#ffcf7a">♉︎</tspan></text>
+<line x1="360.6" y1="445.5" x2="353.5" y2="437.1" stroke="#f1dfa4" stroke-width="1.6"/>
+<text x="254.0" y="518.0" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" fill="#f1dfa4">23°20′<tspan fill="#ffcf7a">♉︎</tspan></text>
+<line x1="276.5" y1="534.7" x2="267.7" y2="528.1" stroke="#f1dfa4" stroke-width="1.6"/>
+<text x="189.5" y="629.8" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" fill="#f1dfa4">6°40′<tspan fill="#ffcf7a">♊︎</tspan></text>
+<line x1="215.2" y1="640.9" x2="205.1" y2="636.5" stroke="#f1dfa4" stroke-width="1.6"/>
+<text x="152.4" y="753.5" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" fill="#f1dfa4">20°00′<tspan fill="#ffcf7a">♊︎</tspan></text>
+<line x1="180.0" y1="758.3" x2="169.2" y2="756.4" stroke="#f1dfa4" stroke-width="1.6"/>
+<text x="144.9" y="882.3" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" fill="#f1dfa4">3°20′<tspan fill="#ffcf7a">♋︎</tspan></text>
+<line x1="172.9" y1="880.7" x2="161.9" y2="881.3" stroke="#f1dfa4" stroke-width="1.6"/>
+<text x="167.4" y="1009.5" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" fill="#f1dfa4">16°40′<tspan fill="#ffcf7a">♋︎</tspan></text>
+<line x1="194.2" y1="1001.4" x2="183.6" y2="1004.6" stroke="#f1dfa4" stroke-width="1.6"/>
+<text x="218.5" y="1128.0" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" fill="#f1dfa4">0°00′<tspan fill="#ffcf7a">♌︎</tspan></text>
+<line x1="242.7" y1="1114.0" x2="233.2" y2="1119.5" stroke="#f1dfa4" stroke-width="1.6"/>
+<text x="295.6" y="1231.6" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" fill="#f1dfa4">13°20′<tspan fill="#ffcf7a">♌︎</tspan></text>
+<line x1="315.9" y1="1212.3" x2="307.9" y2="1219.9" stroke="#f1dfa4" stroke-width="1.6"/>
+<text x="394.5" y="1314.5" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" fill="#f1dfa4">26°40′<tspan fill="#ffcf7a">♌︎</tspan></text>
+<line x1="409.9" y1="1291.1" x2="403.8" y2="1300.3" stroke="#f1dfa4" stroke-width="1.6"/>
+<text x="509.8" y="1372.5" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" fill="#f1dfa4">10°00′<tspan fill="#ffcf7a">♍︎</tspan></text>
+<line x1="519.4" y1="1346.2" x2="515.7" y2="1356.5" stroke="#f1dfa4" stroke-width="1.6"/>
+<text x="635.5" y="1402.2" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" fill="#f1dfa4">23°20′<tspan fill="#ffcf7a">♍︎</tspan></text>
+<line x1="638.7" y1="1374.4" x2="637.4" y2="1385.4" stroke="#f1dfa4" stroke-width="1.6"/>
+<text x="764.5" y="1402.2" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" fill="#f1dfa4">6°40′<tspan fill="#ffcf7a">♎︎</tspan></text>
+<line x1="761.3" y1="1374.4" x2="762.6" y2="1385.4" stroke="#f1dfa4" stroke-width="1.6"/>
+<text x="890.2" y="1372.5" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" fill="#f1dfa4">20°00′<tspan fill="#ffcf7a">♎︎</tspan></text>
+<line x1="880.6" y1="1346.2" x2="884.3" y2="1356.5" stroke="#f1dfa4" stroke-width="1.6"/>
+<text x="1005.5" y="1314.5" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" fill="#f1dfa4">3°20′<tspan fill="#ffcf7a">♏︎</tspan></text>
+<line x1="990.1" y1="1291.1" x2="996.2" y2="1300.3" stroke="#f1dfa4" stroke-width="1.6"/>
+<text x="1104.4" y="1231.6" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" fill="#f1dfa4">16°40′<tspan fill="#ffcf7a">♏︎</tspan></text>
+<line x1="1084.1" y1="1212.3" x2="1092.1" y2="1219.9" stroke="#f1dfa4" stroke-width="1.6"/>
+<text x="1181.5" y="1128.0" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" fill="#f1dfa4">0°00′<tspan fill="#ffcf7a">♐︎</tspan></text>
+<line x1="1157.3" y1="1114.0" x2="1166.8" y2="1119.5" stroke="#f1dfa4" stroke-width="1.6"/>
+<text x="1232.6" y="1009.5" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" fill="#f1dfa4">13°20′<tspan fill="#ffcf7a">♐︎</tspan></text>
+<line x1="1205.8" y1="1001.4" x2="1216.4" y2="1004.6" stroke="#f1dfa4" stroke-width="1.6"/>
+<text x="1255.1" y="882.3" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" fill="#f1dfa4">26°40′<tspan fill="#ffcf7a">♐︎</tspan></text>
+<line x1="1227.1" y1="880.7" x2="1238.1" y2="881.3" stroke="#f1dfa4" stroke-width="1.6"/>
+<text x="1247.6" y="753.5" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" fill="#f1dfa4">10°00′<tspan fill="#ffcf7a">♑︎</tspan></text>
+<line x1="1220.0" y1="758.3" x2="1230.8" y2="756.4" stroke="#f1dfa4" stroke-width="1.6"/>
+<text x="1210.5" y="629.8" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" fill="#f1dfa4">23°20′<tspan fill="#ffcf7a">♑︎</tspan></text>
+<line x1="1184.8" y1="640.9" x2="1194.9" y2="636.5" stroke="#f1dfa4" stroke-width="1.6"/>
+<text x="1146.0" y="518.0" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" fill="#f1dfa4">6°40′<tspan fill="#ffcf7a">♒︎</tspan></text>
+<line x1="1123.5" y1="534.7" x2="1132.3" y2="528.1" stroke="#f1dfa4" stroke-width="1.6"/>
+<text x="1057.4" y="424.1" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" fill="#f1dfa4">20°00′<tspan fill="#ffcf7a">♒︎</tspan></text>
+<line x1="1039.4" y1="445.5" x2="1046.5" y2="437.1" stroke="#f1dfa4" stroke-width="1.6"/>
+<text x="949.5" y="353.1" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" fill="#f1dfa4">3°20′<tspan fill="#ffcf7a">♓︎</tspan></text>
+<line x1="937.0" y1="378.2" x2="941.9" y2="368.3" stroke="#f1dfa4" stroke-width="1.6"/>
+<text x="828.2" y="309.0" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="12.5" fill="#f1dfa4">16°40′<tspan fill="#ffcf7a">♓︎</tspan></text>
+<line x1="821.8" y1="336.2" x2="824.3" y2="325.5" stroke="#f1dfa4" stroke-width="1.6"/>
+<circle cx="700" cy="850" r="98" fill="#241263" stroke="url(#gold)" stroke-width="3"/>
+<circle cx="700" cy="850" r="86" fill="url(#cmoon)" clip-path="url(#leftHalf)"/>
+<circle cx="700" cy="850" r="86" fill="url(#csun)" clip-path="url(#rightHalf)"/>
+<circle cx="670" cy="830" r="14" fill="#7d88aa" fill-opacity=".35"/>
+<circle cx="655" cy="868" r="9" fill="#7d88aa" fill-opacity=".35"/>
+<circle cx="686" cy="884" r="11" fill="#7d88aa" fill-opacity=".35"/>
+<circle cx="680" cy="800" r="7" fill="#7d88aa" fill-opacity=".35"/>
+<line x1="700" y1="764" x2="700" y2="936" stroke="#fff" stroke-opacity=".5" stroke-width="1.4"/>
+<text x="700" y="1484" text-anchor="middle" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="17" fill="#ecd9a3">В кольцах: знак навамши и номер пады 1–4. Одна накшатра = 4 пады, одна пада = одна навамша (3°20′).</text>
+<text x="700" y="1510" text-anchor="middle" font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-size="16" fill="#c9b878">Управители накшатр (Вимшоттари): Кету, Венера, Солнце, Луна, Марс, Раху, Юпитер, Сатурн, Меркурий — по кругу три раза.</text>
+</svg>
