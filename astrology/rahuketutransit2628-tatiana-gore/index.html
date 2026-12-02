@@ -288,11 +288,11 @@ footer .copy{grid-column:1/-1;font-size:.82rem;color:rgba(250,242,221,.55);borde
     <input type="text" id="fb-name" value="Татьяна Гор" autocomplete="name">
     <label for="fb-msg">Отзыв</label>
     <textarea id="fb-msg" placeholder="Что было полезно? Что откликнулось?"></textarea>
-    <label class="tick"><input type="checkbox" id="fb-ws"> Мне интересны воркшопы по астрологии</label>
-    <div id="fb-mail" hidden>
-      <label for="fb-email">Email для приглашений</label>
-      <input type="email" id="fb-email" autocomplete="email" placeholder="you@example.com">
+    <div id="fb-mail">
+      <label for="fb-email">Email</label>
+      <input type="email" id="fb-email" autocomplete="email" placeholder="you@example.com" required>
     </div>
+    <label class="tick"><input type="checkbox" id="fb-ws"> Мне интересны воркшопы по астрологии</label>
     <input class="hp" type="text" id="fb-web" tabindex="-1" autocomplete="off" aria-hidden="true">
     <p class="err" id="fb-err" hidden></p>
     <div class="acts"><button class="btn gold" type="submit" id="fb-send">Отправить</button></div>
@@ -313,13 +313,12 @@ footer .copy{grid-column:1/-1;font-size:.82rem;color:rgba(250,242,221,.55);borde
   document.getElementById("fb-x").addEventListener("click",close);
   document.getElementById("fb-close").addEventListener("click",close);
   d.addEventListener("click",function(e){if(e.target===d)close();});
-  ws.addEventListener("change",function(){mail.hidden=!ws.checked;});
   f.addEventListener("submit",async function(e){e.preventDefault();
     var v=function(id){return document.getElementById(id).value.trim();};
     var err=document.getElementById("fb-err"),btn=document.getElementById("fb-send");
     var name=v("fb-name"),msg=v("fb-msg"),email=v("fb-email");
     if(!msg&&!ws.checked){err.textContent="Напиши, пожалуйста, пару слов.";err.hidden=false;return;}
-    if(ws.checked&&email&&!/^\S+@\S+\.\S+$/.test(email)){err.textContent="Проверь, пожалуйста, email.";err.hidden=false;return;}
+    if(!/^\S+@\S+\.\S+$/.test(email)){err.textContent="Укажи, пожалуйста, свой email, чтобы отзыв дошёл до Милы.";err.hidden=false;document.getElementById("fb-email").focus();return;}
     err.hidden=true;
     if(v("fb-web")){f.hidden=true;document.getElementById("fb-ok").hidden=false;return;}
     btn.disabled=true;btn.textContent="Отправляю…";
