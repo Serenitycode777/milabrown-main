@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /astrology/rahuketutransit
+Disallow: /vedicastrology/rahuketutransit
+Disallow: /vedicastrology/MilaBrown-
