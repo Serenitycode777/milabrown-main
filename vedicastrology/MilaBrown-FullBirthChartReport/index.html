@@ -1,0 +1,666 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Mila Brown — полный разбор натальной карты: Лагна, девять грах, кармическая ось, йоги, стихии, D1 и D9.">
+<meta property="og:title" content="Mila Brown — Full Birth Chart Report">
+<meta name="theme-color" content="#2a1a4e">
+<title>Mila Brown — Full Birth Chart Report</title>
+<link rel="icon" type="image/png" sizes="64x64" href="https://portal.milabrown.pro/icon-64.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400&family=Jost:wght@300;400;500&display=swap&subset=cyrillic">
+<style>
+:root{--plum:#2a1a4e;--plum2:#3b2466;--indigo:#5b4b88;--peacock:#0e7c86;--peacock2:#0b5c66;--aqua:#57a7ac;--mauve:#9a8fa8;--mist:#f4f1f7;--stone:#ddd8e3;--cream:#faf4e4;--gold:#c9a24a;--gold2:#e9cf8a;--ink:#2a2440;--ink-soft:#5f5870;
+  --display:"Cormorant Garamond","Cormorant",Garamond,"Times New Roman",serif;--body:"Jost","Futura","Avenir Next","Segoe UI",system-ui,sans-serif;color-scheme:light}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--mist);color:var(--ink);font-family:var(--body);font-weight:300;font-size:1.05rem;line-height:1.72;-webkit-font-smoothing:antialiased}
+a{color:var(--peacock)}
+.nav{position:sticky;top:0;z-index:30;background:rgba(244,241,247,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--stone)}
+.nav .in{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px);display:flex;align-items:center;justify-content:space-between;gap:14px;height:64px}
+.mark{display:inline-flex;align-items:center;gap:10px;font-family:var(--display);font-size:1.35rem;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;color:var(--plum2);white-space:nowrap}
+.mark .em{position:relative;flex:none;width:34px;height:34px;overflow:hidden}
+.mark .em img{position:absolute;max-width:none;width:74px;height:auto;left:-20px;top:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:500 .74rem var(--body);letter-spacing:.16em;text-transform:uppercase;text-decoration:none;padding:11px 18px;border-radius:999px;border:1px solid var(--plum2);background:var(--plum2);color:var(--cream)}
+.btn:hover{background:var(--peacock);border-color:var(--peacock)}
+.btn.ghost{background:transparent;color:var(--plum2)}
+/* hero */
+.hero{position:relative;overflow:hidden;background:radial-gradient(1200px 500px at 85% -10%,rgba(14,124,134,.55),transparent 60%),linear-gradient(150deg,#1e1240 0%,#2f1d5c 45%,#0b4d57 100%);color:var(--cream)}
+.hero .in{position:relative;max-width:1240px;margin:0 auto;padding:clamp(48px,8vw,96px) clamp(16px,4vw,40px) clamp(40px,6vw,64px);display:grid;grid-template-columns:1.25fr .9fr;gap:36px;align-items:center}
+.hero .eyebrow{color:var(--gold2)}
+.hero h1{font-family:var(--display);font-weight:400;font-size:clamp(2.6rem,6.4vw,4.6rem);line-height:1.02;margin:0;color:#fff}
+.hero h1 em{font-style:italic;color:var(--gold2)}
+.hero .sub{font-size:1.08rem;color:rgba(250,244,228,.85);margin:16px 0 20px;max-width:560px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.chips li{border:1px solid rgba(233,207,138,.45);background:rgba(255,255,255,.06);border-radius:999px;padding:6px 14px;font-size:.88rem}
+.chips b{font-weight:500;color:var(--gold2)}
+.mandala{width:100%;max-width:380px;justify-self:center;opacity:.95}
+.stars{position:absolute;inset:0;pointer-events:none;opacity:.6}
+.eyebrow{font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;font-weight:500;color:var(--mauve);margin:0 0 10px}
+/* layout */
+.page{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px);display:grid;grid-template-columns:250px minmax(0,1fr);gap:44px}
+.toc{position:sticky;top:84px;align-self:start;max-height:calc(100vh - 100px);overflow:auto;padding:28px 0 20px}
+.toc p{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--mauve);font-weight:500;margin:0 0 10px}
+.toc ol{list-style:none;margin:0;padding:0;counter-reset:t}
+.toc li a{display:flex;gap:10px;align-items:baseline;padding:6px 10px;border-radius:10px;text-decoration:none;color:var(--ink-soft);font-size:.9rem;line-height:1.35;border-left:2px solid transparent}
+.toc li a span{font-family:var(--display);color:var(--gold);font-size:1.05rem;min-width:20px}
+.toc li a:hover{background:#fff;color:var(--plum2)}
+.toc li a.on{background:#fff;color:var(--plum2);border-left-color:var(--peacock);font-weight:400}
+.tocm{display:none}
+main{min-width:0;padding-bottom:40px}
+h2,h3{font-family:var(--display);font-weight:400;line-height:1.1;margin:0;color:var(--plum2);text-wrap:balance}
+.sec{padding:clamp(30px,5vw,54px) 0 6px;border-bottom:1px solid var(--stone)}
+.sec:last-of-type{border-bottom:0}
+.sh{display:flex;align-items:baseline;gap:14px;margin-bottom:18px}
+.sh .n{font-family:var(--display);font-size:clamp(2.4rem,5vw,3.4rem);line-height:1;color:var(--gold);min-width:1.4em}
+.sh h2{font-size:clamp(1.85rem,4vw,2.6rem)}
+h3{font-size:1.55rem;margin:0 0 8px}
+p{margin:0 0 14px}
+.lead{font-size:1.1rem}
+.card{background:#fff;border-radius:24px;padding:clamp(20px,3.4vw,30px);box-shadow:0 22px 44px -34px rgba(42,26,78,.5);border:1px solid rgba(154,143,168,.25);margin-bottom:18px}
+.tag{display:inline-block;font:500 .68rem var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--peacock);margin-bottom:6px}
+.meta{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 14px;padding:0;list-style:none}
+.meta li{font-size:.78rem;padding:4px 11px;border-radius:999px;background:#f1ecf8;color:var(--plum2)}
+.meta li.g{background:#fbf1d9;color:#7a5a12}
+.meta li.t{background:#e4f3f3;color:var(--peacock2)}
+.task{background:linear-gradient(90deg,#f6f1fb,#fbf7ee);border-left:3px solid var(--gold);border-radius:12px;padding:12px 16px;margin:14px 0 0}
+.task b{color:var(--plum2);font-weight:500}
+.tw{background:#fff;border-radius:18px;border:1px solid rgba(154,143,168,.25);padding:6px 14px;margin:14px 0 18px;overflow-x:auto}
+.tb{width:100%;border-collapse:collapse;font-size:.92rem;font-variant-numeric:tabular-nums}
+.tb th,.tb td{text-align:left;padding:8px 8px;border-bottom:1px solid #f0ecf3;vertical-align:top}
+.tb tr:last-child td,.tb tr:last-child th{border-bottom:0}
+.tb thead th{font-weight:500;font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--mauve);white-space:nowrap}
+.tb tbody th{font-weight:500;color:var(--plum2);white-space:nowrap}
+.tb td.n{white-space:nowrap}
+.tb tr.hl{background:#f7f3fb}
+.tb tr.k{background:#eef7f7}
+/* planets */
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:12px;margin:18px 0 6px}
+.gallery a{display:block;text-decoration:none;text-align:center;color:var(--ink);background:#fff;border-radius:18px;padding:10px 8px 10px;border:1px solid rgba(154,143,168,.25);transition:transform .2s,box-shadow .2s}
+.gallery a:hover{transform:translateY(-3px);box-shadow:0 16px 30px -20px rgba(42,26,78,.6)}
+.gallery svg{width:78px;height:78px;display:block;margin:0 auto 6px}
+.gallery b{display:block;font-family:var(--display);font-size:1.15rem;font-weight:500;color:var(--plum2);line-height:1.1}
+.gallery small{font-size:.72rem;color:var(--ink-soft)}
+.pcard{display:grid;grid-template-columns:132px minmax(0,1fr);gap:22px;align-items:start}
+.pcard .pic svg{width:132px;height:132px;display:block;border-radius:26px;box-shadow:0 18px 34px -18px rgba(14,10,34,.8)}
+.pcard h3{font-size:1.8rem}
+/* chart */
+.chartbox{background:#fff;border-radius:26px;border:1px solid rgba(154,143,168,.25);box-shadow:0 30px 60px -40px rgba(42,26,78,.6);padding:clamp(14px,2.4vw,22px);display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:22px;align-items:start;margin:10px 0 18px}
+.tabs{display:inline-flex;background:#f1ecf8;border-radius:999px;padding:4px;margin-bottom:12px}
+.tabs button{border:0;background:transparent;font:500 .78rem var(--body);letter-spacing:.12em;text-transform:uppercase;color:var(--plum2);padding:8px 16px;border-radius:999px;cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--plum2);color:var(--cream)}
+.ni svg{width:100%;height:auto;display:block}
+.ni .h{cursor:pointer;transition:fill .2s}
+.ni .h:hover{fill:#f6f1fb}
+.ni .h.sel{fill:#efe6fb}
+.ni .h.as{fill:#fbf5e6}
+.ni .pl{cursor:pointer}
+.ni .pl:hover{text-decoration:underline}
+.info{background:linear-gradient(160deg,#f7f3fb,#eef7f7);border-radius:20px;padding:18px 18px 8px;min-height:100%}
+.info h4{font-family:var(--display);font-weight:400;font-size:1.6rem;color:var(--plum2);margin:0 0 4px}
+.info .k{font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--peacock);font-weight:500;margin:0 0 6px}
+.info ul{list-style:none;margin:10px 0 12px;padding:0}
+.info li{display:flex;gap:10px;align-items:center;background:#fff;border-radius:12px;padding:8px 10px;margin-bottom:8px;font-size:.9rem}
+.info li .dot{flex:none;width:10px;height:10px;border-radius:50%}
+.info li b{font-weight:500}
+.hint{font-size:.82rem;color:var(--ink-soft);margin:8px 0 0}
+/* diagrams */
+.fig{margin:14px 0 18px;background:#fff;border-radius:22px;border:1px solid rgba(154,143,168,.25);padding:16px}
+.fig svg{display:block;width:100%;height:auto;margin:0 auto}
+.fig.w6 svg{max-width:620px}.fig.w5 svg{max-width:520px}.fig.w4 svg{max-width:400px}.fig.w3 svg{max-width:320px}
+.fig figcaption{font-size:.85rem;color:var(--ink-soft);text-align:center;margin-top:8px}
+.flow{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px;margin:14px 0 18px;padding:16px;background:#fff;border-radius:22px;border:1px solid rgba(154,143,168,.25)}
+.flow .node{display:flex;flex-direction:column;align-items:center;background:linear-gradient(160deg,#3b2466,#0e6e78);color:var(--cream);border-radius:16px;padding:10px 16px;min-width:96px;text-align:center}
+.flow .node b{font-weight:500;font-size:.98rem}
+.flow .node small{font-size:.74rem;color:var(--gold2)}
+.flow .arr{color:var(--gold);font-size:1.4rem}
+.yogas{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}
+.yogas .card{margin:0}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px;margin:6px 0 16px}
+.grid2 .card{margin:0}
+.bars{display:grid;gap:10px;margin:0}
+.bar{display:grid;grid-template-columns:96px 1fr 104px;gap:10px;align-items:center;font-size:.92rem}
+.bar i{display:block;height:14px;border-radius:999px;background:#eee8f4;overflow:hidden}
+.bar i span{display:block;height:100%;border-radius:999px}
+.bar em{font-style:normal;color:var(--ink-soft);font-variant-numeric:tabular-nums}
+.elem{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:20px;align-items:center;background:#fff;border-radius:22px;border:1px solid rgba(154,143,168,.25);padding:18px;margin:14px 0 18px}
+.lords{display:flex;flex-wrap:wrap;gap:10px;margin:6px 0 16px}
+.lords div{flex:1 1 110px;background:#fff;border-radius:16px;border:1px solid rgba(154,143,168,.25);padding:12px 14px;text-align:center}
+.lords b{display:block;font-family:var(--display);font-size:2rem;line-height:1;color:var(--plum2);font-weight:500}
+.lords span{display:block;font-size:.78rem;color:var(--ink-soft)}
+.lords div.top{background:linear-gradient(160deg,#3b2466,#0e6e78);color:var(--cream);border:0}
+.lords div.top b{color:var(--gold2)}.lords div.top span{color:rgba(250,244,228,.85)}
+.lessons{counter-reset:l;list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.lessons li{counter-increment:l;background:#fff;border-radius:16px;padding:14px 16px 14px 58px;position:relative;border:1px solid rgba(154,143,168,.25)}
+.lessons li::before{content:counter(l);position:absolute;left:16px;top:13px;width:30px;height:30px;border-radius:50%;background:linear-gradient(160deg,#3b2466,#0e6e78);color:var(--gold2);font:500 .9rem var(--body);display:grid;place-items:center}
+.band{position:relative;overflow:hidden;border-radius:30px;background:linear-gradient(150deg,#0e6e78,#2c2358 55%,#3b2466);color:var(--cream);padding:clamp(26px,5vw,50px)}
+.band h2,.band h3{color:#fff}
+.band .eyebrow{color:var(--gold2)}
+.band p,.band li{color:rgba(250,244,228,.9)}
+.formula{list-style:none;padding:0;margin:8px 0 0;display:grid;gap:10px}
+.formula li{font-family:var(--display);font-size:clamp(1.25rem,3vw,1.55rem);line-height:1.3;padding-left:28px;position:relative;margin:0;color:#fff!important}
+.formula li::before{content:"✦";position:absolute;left:0;top:3px;color:var(--gold2);font-size:1rem}
+.nodesimg{margin:12px 0 16px;background:#fff;border-radius:20px;padding:10px;border:1px solid rgba(154,143,168,.25)}
+.nodesimg img{display:block;width:100%;height:auto;border-radius:12px}
+.nodesimg figcaption{font-size:.85rem;color:var(--ink-soft);text-align:center;padding:8px 4px 2px}
+.small{font-size:.86rem;color:var(--ink-soft)}
+footer{background:#1d1338;color:rgba(250,244,228,.8);padding:40px 0 34px;font-size:.92rem;margin-top:30px}
+footer .in{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px);display:grid;grid-template-columns:auto 1fr;gap:26px 40px;align-items:center}
+footer .logo img{width:140px;height:auto;display:block}
+footer nav{display:flex;flex-wrap:wrap;gap:10px 26px;justify-content:flex-end}
+footer nav a{color:var(--cream);text-decoration:none;border-bottom:1px solid rgba(250,244,228,.3)}
+footer nav a:hover{border-color:var(--gold2);color:var(--gold2)}
+footer .copy{grid-column:1/-1;font-size:.82rem;color:rgba(250,244,228,.55);border-top:1px solid rgba(250,244,228,.12);padding-top:16px;margin:0}
+.totop{position:fixed;right:16px;bottom:16px;width:44px;height:44px;border-radius:50%;border:0;background:var(--plum2);color:var(--gold2);font-size:1.2rem;box-shadow:0 10px 24px -10px rgba(0,0,0,.5);cursor:pointer;opacity:0;pointer-events:none;transition:opacity .3s;z-index:40}
+.totop.on{opacity:1;pointer-events:auto}
+@media (max-width:1020px){
+  .page{grid-template-columns:1fr;gap:0}
+  .toc{display:none}
+  .tocm{display:block;position:sticky;top:64px;z-index:20;margin:0 calc(-1*clamp(16px,4vw,40px));background:rgba(244,241,247,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--stone)}
+  .tocm summary{list-style:none;cursor:pointer;padding:12px clamp(16px,4vw,40px);font:500 .78rem var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--plum2);display:flex;justify-content:space-between}
+  .tocm summary::-webkit-details-marker{display:none}
+  .tocm summary::after{content:"▾";color:var(--gold)}
+  .tocm[open] summary::after{content:"▴"}
+  .tocm ol{list-style:none;margin:0;padding:0 clamp(16px,4vw,40px) 14px;columns:2;column-gap:16px;max-height:60vh;overflow:auto}
+  .tocm a{display:block;padding:6px 0;font-size:.9rem;color:var(--ink);text-decoration:none;break-inside:avoid}
+  .tocm a span{color:var(--gold);font-family:var(--display);margin-right:6px}
+  .hero .in{grid-template-columns:1fr}
+  .mandala{max-width:260px}
+  .chartbox{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+  .mark{font-size:1.02rem;letter-spacing:.08em}.mark .em{width:28px;height:28px}.mark .em img{width:61px;left:-16.5px}
+  .nav .btn{padding:9px 12px;font-size:.66rem}
+  .pcard{grid-template-columns:1fr}
+  .pcard .pic svg{width:96px;height:96px}
+  .elem{grid-template-columns:1fr}
+  .tocm ol{columns:1}
+  footer .in{grid-template-columns:1fr}footer nav{justify-content:flex-start}
+  .bar{grid-template-columns:84px 1fr 92px;font-size:.86rem}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.gallery a{transition:none}}
+</style>
+</head>
+<body>
+<header class="nav"><div class="in">
+  <a class="mark" href="https://milabrown.pro/"><span class="em" aria-hidden="true"><img src="/mila-logo.svg" alt="" width="74" height="50"></span>Mila Brown</a>
+  <a class="btn" href="https://milabrown.pro/vedicastrology/?lang=ru">Джйотиш</a>
+</div></header>
+
+<section class="hero">
+  <svg class="stars" viewBox="0 0 1200 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><circle cx="286" cy="283" r="1.2" fill="#fff" opacity="0.80"/><circle cx="569" cy="302" r="0.6" fill="#fff" opacity="0.80"/><circle cx="563" cy="286" r="0.9" fill="#fff" opacity="0.85"/><circle cx="564" cy="435" r="1.6" fill="#fff" opacity="0.49"/><circle cx="1033" cy="121" r="0.9" fill="#fff" opacity="0.77"/><circle cx="628" cy="385" r="0.6" fill="#fff" opacity="0.35"/><circle cx="1149" cy="22" r="0.6" fill="#fff" opacity="0.74"/><circle cx="323" cy="309" r="1.6" fill="#fff" opacity="0.68"/><circle cx="1105" cy="205" r="1.6" fill="#fff" opacity="0.83"/><circle cx="161" cy="190" r="0.6" fill="#fff" opacity="0.33"/><circle cx="260" cy="502" r="1.6" fill="#fff" opacity="0.72"/><circle cx="1026" cy="219" r="1.6" fill="#fff" opacity="0.59"/><circle cx="641" cy="212" r="0.9" fill="#fff" opacity="0.79"/><circle cx="818" cy="483" r="1.2" fill="#fff" opacity="0.84"/><circle cx="806" cy="85" r="1.2" fill="#fff" opacity="0.83"/><circle cx="1086" cy="296" r="0.9" fill="#fff" opacity="0.63"/><circle cx="1186" cy="139" r="0.6" fill="#fff" opacity="0.29"/><circle cx="1025" cy="515" r="0.6" fill="#fff" opacity="0.46"/><circle cx="80" cy="466" r="0.6" fill="#fff" opacity="0.43"/><circle cx="923" cy="454" r="0.6" fill="#fff" opacity="0.61"/><circle cx="914" cy="196" r="1.2" fill="#fff" opacity="0.58"/><circle cx="1106" cy="145" r="0.9" fill="#fff" opacity="0.85"/><circle cx="372" cy="40" r="0.6" fill="#fff" opacity="0.82"/><circle cx="1166" cy="152" r="1.2" fill="#fff" opacity="0.34"/><circle cx="51" cy="451" r="1.2" fill="#fff" opacity="0.47"/><circle cx="166" cy="448" r="1.6" fill="#fff" opacity="0.53"/><circle cx="624" cy="335" r="0.6" fill="#fff" opacity="0.62"/><circle cx="1129" cy="264" r="1.6" fill="#fff" opacity="0.63"/><circle cx="859" cy="487" r="1.6" fill="#fff" opacity="0.84"/><circle cx="625" cy="285" r="0.6" fill="#fff" opacity="0.72"/><circle cx="1185" cy="164" r="1.6" fill="#fff" opacity="0.62"/><circle cx="759" cy="31" r="1.2" fill="#fff" opacity="0.53"/><circle cx="815" cy="183" r="1.2" fill="#fff" opacity="0.69"/><circle cx="27" cy="31" r="0.6" fill="#fff" opacity="0.83"/><circle cx="301" cy="237" r="1.2" fill="#fff" opacity="0.36"/><circle cx="222" cy="394" r="1.2" fill="#fff" opacity="0.43"/><circle cx="453" cy="402" r="0.6" fill="#fff" opacity="0.83"/><circle cx="820" cy="68" r="0.9" fill="#fff" opacity="0.64"/><circle cx="323" cy="170" r="1.6" fill="#fff" opacity="0.64"/><circle cx="116" cy="312" r="1.2" fill="#fff" opacity="0.65"/><circle cx="269" cy="421" r="0.9" fill="#fff" opacity="0.30"/><circle cx="890" cy="113" r="1.6" fill="#fff" opacity="0.41"/><circle cx="944" cy="18" r="0.9" fill="#fff" opacity="0.44"/><circle cx="1003" cy="299" r="1.2" fill="#fff" opacity="0.45"/><circle cx="994" cy="44" r="1.2" fill="#fff" opacity="0.60"/><circle cx="506" cy="270" r="1.2" fill="#fff" opacity="0.53"/><circle cx="761" cy="151" r="1.6" fill="#fff" opacity="0.27"/><circle cx="496" cy="104" r="1.6" fill="#fff" opacity="0.82"/><circle cx="1056" cy="513" r="1.6" fill="#fff" opacity="0.59"/><circle cx="1183" cy="373" r="0.6" fill="#fff" opacity="0.70"/><circle cx="1004" cy="345" r="1.2" fill="#fff" opacity="0.58"/><circle cx="1068" cy="448" r="1.2" fill="#fff" opacity="0.32"/><circle cx="293" cy="18" r="0.9" fill="#fff" opacity="0.79"/><circle cx="1080" cy="300" r="0.6" fill="#fff" opacity="0.54"/><circle cx="145" cy="262" r="0.9" fill="#fff" opacity="0.65"/><circle cx="630" cy="215" r="0.6" fill="#fff" opacity="0.45"/><circle cx="303" cy="448" r="1.6" fill="#fff" opacity="0.74"/><circle cx="74" cy="115" r="0.6" fill="#fff" opacity="0.57"/><circle cx="980" cy="89" r="1.2" fill="#fff" opacity="0.80"/><circle cx="967" cy="428" r="0.6" fill="#fff" opacity="0.54"/><circle cx="685" cy="208" r="1.2" fill="#fff" opacity="0.40"/><circle cx="742" cy="270" r="0.6" fill="#fff" opacity="0.53"/><circle cx="932" cy="1" r="0.6" fill="#fff" opacity="0.72"/><circle cx="55" cy="26" r="1.6" fill="#fff" opacity="0.83"/><circle cx="1025" cy="45" r="1.6" fill="#fff" opacity="0.44"/><circle cx="377" cy="183" r="1.6" fill="#fff" opacity="0.60"/><circle cx="433" cy="99" r="1.2" fill="#fff" opacity="0.51"/><circle cx="153" cy="2" r="1.6" fill="#fff" opacity="0.73"/><circle cx="680" cy="22" r="1.6" fill="#fff" opacity="0.61"/><circle cx="939" cy="198" r="0.6" fill="#fff" opacity="0.62"/><circle cx="518" cy="194" r="1.6" fill="#fff" opacity="0.71"/><circle cx="378" cy="494" r="1.6" fill="#fff" opacity="0.53"/><circle cx="294" cy="279" r="0.6" fill="#fff" opacity="0.73"/><circle cx="269" cy="68" r="0.6" fill="#fff" opacity="0.81"/><circle cx="449" cy="467" r="1.2" fill="#fff" opacity="0.32"/><circle cx="829" cy="488" r="1.6" fill="#fff" opacity="0.65"/><circle cx="880" cy="293" r="0.6" fill="#fff" opacity="0.74"/><circle cx="860" cy="246" r="0.9" fill="#fff" opacity="0.71"/><circle cx="53" cy="48" r="0.6" fill="#fff" opacity="0.65"/><circle cx="451" cy="426" r="1.2" fill="#fff" opacity="0.75"/><circle cx="146" cy="439" r="1.6" fill="#fff" opacity="0.75"/><circle cx="1143" cy="301" r="0.6" fill="#fff" opacity="0.27"/><circle cx="921" cy="266" r="0.9" fill="#fff" opacity="0.31"/><circle cx="899" cy="486" r="0.6" fill="#fff" opacity="0.58"/><circle cx="1043" cy="94" r="0.6" fill="#fff" opacity="0.40"/><circle cx="216" cy="130" r="1.6" fill="#fff" opacity="0.40"/><circle cx="719" cy="488" r="1.6" fill="#fff" opacity="0.83"/><circle cx="450" cy="122" r="1.6" fill="#fff" opacity="0.76"/><circle cx="1161" cy="216" r="1.6" fill="#fff" opacity="0.34"/><circle cx="481" cy="462" r="0.9" fill="#fff" opacity="0.31"/></svg>
+  <div class="in">
+    <div>
+      <p class="eyebrow">Джйотиш · Натальная карта · Раши D1 и Навамша D9</p>
+      <h1>Mila Brown — <em>Full Birth Chart Report</em></h1>
+      <p class="sub">Полный разбор натальной карты: Лагна, девять грах, кармическая ось, йоги, стихии и Навамша.</p>
+      <ul class="chips">
+        <li>2 января 1977 · <b>22:30</b></li><li>Кохтла-Ярве, Эстония</li><li>Лагна: <b>Лев, Purva Phalguni 2</b></li><li>Луна: <b>Телец, Rohini 3</b></li><li>AK: <b>Юпитер</b> · AmK: <b>Меркурий</b></li>
+      </ul>
+    </div>
+    <svg class="mandala" viewBox="0 0 300 300" aria-hidden="true" font-family="DejaVu Sans,serif"><defs><radialGradient id="mgl" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="rgba(233,207,138,.35)"/><stop offset="1" stop-color="rgba(233,207,138,0)"/></radialGradient></defs><circle cx="150" cy="150" r="148" fill="url(#mgl)"/><circle cx="150" cy="150" r="140" fill="none" stroke="#e9cf8a" stroke-opacity=".7" stroke-width="1.4"/><circle cx="150" cy="150" r="112" fill="none" stroke="#e9cf8a" stroke-opacity=".7" stroke-width="1"/><circle cx="150" cy="150" r="64" fill="none" stroke="#e9cf8a" stroke-opacity=".7" stroke-width="1.4"/><line x1="104.7" y1="195.3" x2="51.0" y2="249.0" stroke="#e9cf8a" stroke-opacity=".45"/><text x="40.9" y="219.0" text-anchor="middle" font-size="14" fill="#e9cf8a" opacity="0.8">♈︎</text><line x1="88.2" y1="166.6" x2="14.8" y2="186.2" stroke="#e9cf8a" stroke-opacity=".45"/><text x="24.0" y="156.0" text-anchor="middle" font-size="14" fill="#e9cf8a" opacity="0.8">♉︎</text><line x1="88.2" y1="133.4" x2="14.8" y2="113.8" stroke="#e9cf8a" stroke-opacity=".45"/><text x="40.9" y="93.0" text-anchor="middle" font-size="14" fill="#e9cf8a" opacity="0.8">♊︎</text><line x1="104.7" y1="104.7" x2="51.0" y2="51.0" stroke="#e9cf8a" stroke-opacity=".45"/><text x="87.0" y="46.9" text-anchor="middle" font-size="14" fill="#e9cf8a" opacity="0.8">♋︎</text><line x1="133.4" y1="88.2" x2="113.8" y2="14.8" stroke="#e9cf8a" stroke-opacity=".45"/><text x="150.0" y="30.0" text-anchor="middle" font-size="17" fill="#fff" opacity="1">♌︎</text><line x1="166.6" y1="88.2" x2="186.2" y2="14.8" stroke="#e9cf8a" stroke-opacity=".45"/><text x="213.0" y="46.9" text-anchor="middle" font-size="14" fill="#e9cf8a" opacity="0.8">♍︎</text><line x1="195.3" y1="104.7" x2="249.0" y2="51.0" stroke="#e9cf8a" stroke-opacity=".45"/><text x="259.1" y="93.0" text-anchor="middle" font-size="14" fill="#e9cf8a" opacity="0.8">♎︎</text><line x1="211.8" y1="133.4" x2="285.2" y2="113.8" stroke="#e9cf8a" stroke-opacity=".45"/><text x="276.0" y="156.0" text-anchor="middle" font-size="14" fill="#e9cf8a" opacity="0.8">♏︎</text><line x1="211.8" y1="166.6" x2="285.2" y2="186.2" stroke="#e9cf8a" stroke-opacity=".45"/><text x="259.1" y="219.0" text-anchor="middle" font-size="14" fill="#e9cf8a" opacity="0.8">♐︎</text><line x1="195.3" y1="195.3" x2="249.0" y2="249.0" stroke="#e9cf8a" stroke-opacity=".45"/><text x="213.0" y="265.1" text-anchor="middle" font-size="14" fill="#e9cf8a" opacity="0.8">♑︎</text><line x1="166.6" y1="211.8" x2="186.2" y2="285.2" stroke="#e9cf8a" stroke-opacity=".45"/><text x="150.0" y="282.0" text-anchor="middle" font-size="14" fill="#e9cf8a" opacity="0.8">♒︎</text><line x1="133.4" y1="211.8" x2="113.8" y2="285.2" stroke="#e9cf8a" stroke-opacity=".45"/><text x="87.0" y="265.1" text-anchor="middle" font-size="14" fill="#e9cf8a" opacity="0.8">♓︎</text><line x1="76.5" y1="223.5" x2="70.8" y2="229.2" stroke="#7fe3d6" stroke-opacity=".7"/><line x1="61.5" y1="204.6" x2="54.7" y2="208.8" stroke="#7fe3d6" stroke-opacity=".7"/><line x1="51.3" y1="182.7" x2="43.7" y2="185.2" stroke="#7fe3d6" stroke-opacity=".7"/><line x1="46.4" y1="159.1" x2="38.4" y2="159.8" stroke="#7fe3d6" stroke-opacity=".7"/><line x1="47.1" y1="134.9" x2="39.2" y2="133.8" stroke="#7fe3d6" stroke-opacity=".7"/><line x1="53.3" y1="111.6" x2="45.9" y2="108.6" stroke="#7fe3d6" stroke-opacity=".7"/><line x1="64.8" y1="90.3" x2="58.3" y2="85.8" stroke="#7fe3d6" stroke-opacity=".7"/><line x1="80.9" y1="72.3" x2="75.5" y2="66.3" stroke="#7fe3d6" stroke-opacity=".7"/><line x1="100.6" y1="58.5" x2="96.8" y2="51.4" stroke="#7fe3d6" stroke-opacity=".7"/><line x1="123.1" y1="49.5" x2="121.0" y2="41.8" stroke="#7fe3d6" stroke-opacity=".7"/><line x1="147.0" y1="46.0" x2="146.7" y2="38.0" stroke="#7fe3d6" stroke-opacity=".7"/><line x1="171.0" y1="48.1" x2="172.6" y2="40.3" stroke="#7fe3d6" stroke-opacity=".7"/><line x1="194.0" y1="55.7" x2="197.3" y2="48.5" stroke="#7fe3d6" stroke-opacity=".7"/><line x1="214.5" y1="68.4" x2="219.5" y2="62.1" stroke="#7fe3d6" stroke-opacity=".7"/><line x1="231.6" y1="85.5" x2="237.9" y2="80.5" stroke="#7fe3d6" stroke-opacity=".7"/><line x1="244.3" y1="106.0" x2="251.5" y2="102.7" stroke="#7fe3d6" stroke-opacity=".7"/><line x1="251.9" y1="129.0" x2="259.7" y2="127.4" stroke="#7fe3d6" stroke-opacity=".7"/><line x1="254.0" y1="153.0" x2="262.0" y2="153.3" stroke="#7fe3d6" stroke-opacity=".7"/><line x1="250.5" y1="176.9" x2="258.2" y2="179.0" stroke="#7fe3d6" stroke-opacity=".7"/><line x1="241.5" y1="199.4" x2="248.6" y2="203.2" stroke="#7fe3d6" stroke-opacity=".7"/><line x1="227.7" y1="219.1" x2="233.7" y2="224.5" stroke="#7fe3d6" stroke-opacity=".7"/><line x1="209.7" y1="235.2" x2="214.2" y2="241.7" stroke="#7fe3d6" stroke-opacity=".7"/><line x1="188.4" y1="246.7" x2="191.4" y2="254.1" stroke="#7fe3d6" stroke-opacity=".7"/><line x1="165.1" y1="252.9" x2="166.2" y2="260.8" stroke="#7fe3d6" stroke-opacity=".7"/><line x1="140.9" y1="253.6" x2="140.2" y2="261.6" stroke="#7fe3d6" stroke-opacity=".7"/><line x1="117.3" y1="248.7" x2="114.8" y2="256.3" stroke="#7fe3d6" stroke-opacity=".7"/><line x1="95.4" y1="238.5" x2="91.2" y2="245.3" stroke="#7fe3d6" stroke-opacity=".7"/><polygon points="150.0,92.0 200.2,179.0 99.8,179.0" fill="none" stroke="#e9cf8a" stroke-opacity=".8"/><polygon points="150.0,208.0 99.8,121.0 200.2,121.0" fill="none" stroke="#7fe3d6" stroke-opacity=".7"/><circle cx="150" cy="150" r="22" fill="#fbe3a0" opacity=".9"/><circle cx="150" cy="150" r="30" fill="none" stroke="#e9cf8a" stroke-dasharray="2 4"/></svg>
+  </div>
+</section>
+
+<div class="page">
+  <nav class="toc" aria-label="Содержание">
+    <p>Содержание</p>
+    <ol><li><a href="#s1"><span>1</span>Основные данные</a></li><li><a href="#s2"><span>2</span>Личность — Лагна во Льве</a></li><li><a href="#s3"><span>3</span>Анализ каждой планеты</a></li><li><a href="#s4"><span>4</span>Кармическая ось 3–9</a></li><li><a href="#s5"><span>5</span>Управители домов</a></li><li><a href="#s6"><span>6</span>Йоги и комбинации</a></li><li><a href="#s7"><span>7</span>Граха-дришти</a></li><li><a href="#s8"><span>8</span>Отношения, брак и семья</a></li><li><a href="#s9"><span>9</span>Профессиональная реализация</a></li><li><a href="#s10"><span>10</span>Финансовый потенциал</a></li><li><a href="#s11"><span>11</span>Психологический портрет</a></li><li><a href="#s12"><span>12</span>Духовный потенциал</a></li><li><a href="#s13"><span>13</span>Стихии</a></li><li><a href="#s14"><span>14</span>Сильные стороны и задачи</a></li><li><a href="#s15"><span>15</span>Кармические уроки</a></li><li><a href="#s16"><span>16</span>Чара-караки</a></li><li><a href="#s17"><span>17</span>Накшатры и Навамша</a></li><li><a href="#s18"><span>18</span>Заключение</a></li></ol>
+  </nav>
+  <main>
+    <details class="tocm"><summary>Содержание</summary><ol><li><a href="#s1"><span>1</span>Основные данные</a></li><li><a href="#s2"><span>2</span>Личность — Лагна во Льве</a></li><li><a href="#s3"><span>3</span>Анализ каждой планеты</a></li><li><a href="#s4"><span>4</span>Кармическая ось 3–9</a></li><li><a href="#s5"><span>5</span>Управители домов</a></li><li><a href="#s6"><span>6</span>Йоги и комбинации</a></li><li><a href="#s7"><span>7</span>Граха-дришти</a></li><li><a href="#s8"><span>8</span>Отношения, брак и семья</a></li><li><a href="#s9"><span>9</span>Профессиональная реализация</a></li><li><a href="#s10"><span>10</span>Финансовый потенциал</a></li><li><a href="#s11"><span>11</span>Психологический портрет</a></li><li><a href="#s12"><span>12</span>Духовный потенциал</a></li><li><a href="#s13"><span>13</span>Стихии</a></li><li><a href="#s14"><span>14</span>Сильные стороны и задачи</a></li><li><a href="#s15"><span>15</span>Кармические уроки</a></li><li><a href="#s16"><span>16</span>Чара-караки</a></li><li><a href="#s17"><span>17</span>Накшатры и Навамша</a></li><li><a href="#s18"><span>18</span>Заключение</a></li></ol></details>
+
+    <section class="sec" id="s1">
+      <div class="sh"><span class="n">1</span><h2>Основные данные</h2></div>
+      <p class="lead">2 января 1977, 22:30, Кохтла-Ярве, Эстония. Лагна Лев, Purva Phalguni 2. Луна в Тельце, Rohini 3. Атмакарака Юпитер, Аматьякарака Меркурий (семипланетная система). Ретроградны Меркурий, Юпитер и Сатурн; сожжены Марс и Меркурий. Луна в знаке экзальтации, планет в падении нет. Используются целознаковые дома и аспекты Парашары.</p>
+
+      <div class="chartbox" data-chart="D1">
+        <div>
+          <div class="tabs" role="group" aria-label="Карта"><button type="button" data-mode="D1" aria-pressed="true">Раши D1</button><button type="button" data-mode="D9" aria-pressed="false">Навамша D9</button></div>
+          <div class="ni"></div>
+          <p class="hint">Нажмите на дом или граху, чтобы увидеть подробности. Цифры в секторах — номера знаков.</p>
+        </div>
+        <div class="info" aria-live="polite"></div>
+      </div>
+
+      <div class="tw"><table class="tb"><thead><tr><th>Граха</th><th>Дом</th><th>Знак</th><th>Градус</th><th>Nakshatra</th><th>Пада</th><th>D9</th></tr></thead><tbody>
+        <tr class="hl"><th>As</th><td>1</td><td>Лев</td><td class="n">18°56′28″</td><td>Purva Phalguni</td><td>2</td><td>Дева</td></tr>
+        <tr><th>Солнце — Surya</th><td>5</td><td>Стрелец</td><td class="n">18°46′19″</td><td>Purva Ashadha</td><td>2</td><td>Дева</td></tr>
+        <tr><th>Луна — Chandra</th><td>10</td><td>Телец</td><td class="n">18°19′31″</td><td>Rohini</td><td>3</td><td>Близнецы</td></tr>
+        <tr><th>Марс — Mangala</th><td>5</td><td>Стрелец</td><td class="n">07°47′43″</td><td>Mula</td><td>3</td><td>Близнецы</td></tr>
+        <tr><th>Меркурий — Budha</th><td>5</td><td>Стрелец</td><td class="n">26°44′20″</td><td>Uttara Ashadha</td><td>1</td><td>Стрелец</td></tr>
+        <tr><th>Юпитер — Guru</th><td>9</td><td>Овен</td><td class="n">27°54′37″</td><td>Krittika</td><td>1</td><td>Стрелец</td></tr>
+        <tr><th>Венера — Shukra</th><td>7</td><td>Водолей</td><td class="n">04°31′24″</td><td>Dhanishta</td><td>4</td><td>Скорпион</td></tr>
+        <tr><th>Сатурн — Shani</th><td>12</td><td>Рак</td><td class="n">22°10′59″</td><td>Ashlesha</td><td>2</td><td>Козерог</td></tr>
+        <tr class="k"><th>Раху</th><td>3</td><td>Весы</td><td class="n">07°27′35″</td><td>Swati</td><td>1</td><td>Стрелец</td></tr>
+        <tr class="k"><th>Кету</th><td>9</td><td>Овен</td><td class="n">07°27′35″</td><td>Ashwini</td><td>3</td><td>Близнецы</td></tr>
+      </tbody></table></div>
+
+      <h3>Девять грах карты</h3>
+      <div class="gallery">
+        <a href="#p-su"><svg viewBox="0 0 120 120" class="planet-svg" role="img" aria-hidden="true"><defs><radialGradient id="bgSug" cx="50%" cy="45%" r="70%"><stop offset="0" stop-color="#2d2158"/><stop offset="1" stop-color="#0e0a22"/></radialGradient><radialGradient id="gSug" cx="45%" cy="42%" r="70%"><stop offset="0" stop-color="#fffbe0"/><stop offset="0.35" stop-color="#ffe07a"/><stop offset="0.75" stop-color="#f5a623"/><stop offset="1" stop-color="#c4560e"/></radialGradient><radialGradient id="glSug" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="rgba(255,214,110,.75)"/><stop offset="1" stop-color="rgba(255,214,110,0)"/></radialGradient></defs><rect width="120" height="120" rx="26" fill="url(#bgSug)"/><circle cx="40.3" cy="20.9" r="0.6" fill="#fff" opacity="0.39"/><circle cx="64.0" cy="45.0" r="0.6" fill="#fff" opacity="0.85"/><circle cx="28.0" cy="13.6" r="1.2" fill="#fff" opacity="0.39"/><circle cx="14.2" cy="51.5" r="0.6" fill="#fff" opacity="0.87"/><circle cx="74.6" cy="69.3" r="0.6" fill="#fff" opacity="0.67"/><circle cx="48.4" cy="113.3" r="0.6" fill="#fff" opacity="0.66"/><circle cx="18.9" cy="50.9" r="0.6" fill="#fff" opacity="0.66"/><circle cx="66.7" cy="80.4" r="0.6" fill="#fff" opacity="0.67"/><circle cx="75.6" cy="45.7" r="0.6" fill="#fff" opacity="0.66"/><circle cx="73.3" cy="59.6" r="1.2" fill="#fff" opacity="0.78"/><circle cx="56.1" cy="107.4" r="1" fill="#fff" opacity="0.51"/><circle cx="93.0" cy="82.3" r="0.8" fill="#fff" opacity="0.40"/><circle cx="37.6" cy="59.5" r="1" fill="#fff" opacity="0.75"/><circle cx="36.2" cy="113.8" r="0.6" fill="#fff" opacity="0.63"/><circle cx="60" cy="60" r="56" fill="url(#glSug)"/><path d="M60 60 L111.9 56.4 L111.9 63.6Z" fill="#ffd36b" opacity=".35"/><path d="M60 60 L109.5 76.1 L106.7 82.8Z" fill="#ffd36b" opacity=".35"/><path d="M60 60 L99.8 93.4 L94.8 98.6Z" fill="#ffd36b" opacity=".35"/><path d="M60 60 L84.4 105.9 L77.8 108.9Z" fill="#ffd36b" opacity=".35"/><path d="M60 60 L65.4 111.7 L58.2 112.0Z" fill="#ffd36b" opacity=".35"/><path d="M60 60 L45.7 110.0 L38.8 107.5Z" fill="#ffd36b" opacity=".35"/><path d="M60 60 L28.0 101.0 L22.6 96.1Z" fill="#ffd36b" opacity=".35"/><path d="M60 60 L15.0 86.0 L11.8 79.5Z" fill="#ffd36b" opacity=".35"/><path d="M60 60 L8.5 67.2 L8.0 60.0Z" fill="#ffd36b" opacity=".35"/><path d="M60 60 L9.5 47.4 L11.8 40.5Z" fill="#ffd36b" opacity=".35"/><path d="M60 60 L17.9 29.4 L22.6 23.9Z" fill="#ffd36b" opacity=".35"/><path d="M60 60 L32.4 15.9 L38.8 12.5Z" fill="#ffd36b" opacity=".35"/><path d="M60 60 L51.0 8.8 L58.2 8.0Z" fill="#ffd36b" opacity=".35"/><path d="M60 60 L70.8 9.1 L77.8 11.1Z" fill="#ffd36b" opacity=".35"/><path d="M60 60 L89.1 16.9 L94.8 21.4Z" fill="#ffd36b" opacity=".35"/><path d="M60 60 L103.1 30.9 L106.7 37.2Z" fill="#ffd36b" opacity=".35"/><path d="M60 60 L110.9 49.2 L111.9 56.4Z" fill="#ffd36b" opacity=".35"/><circle cx="60" cy="60" r="30" fill="url(#gSug)"/></svg><b>Солнце</b><small>5 · Стрелец</small></a>
+        <a href="#p-mo"><svg viewBox="0 0 120 120" class="planet-svg" role="img" aria-hidden="true"><defs><radialGradient id="bgMog" cx="50%" cy="45%" r="70%"><stop offset="0" stop-color="#2d2158"/><stop offset="1" stop-color="#0e0a22"/></radialGradient><radialGradient id="gMog" cx="38%" cy="35%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.55" stop-color="#e7e4f2"/><stop offset="1" stop-color="#9d98b6"/></radialGradient><radialGradient id="shMog" cx="38%" cy="35%" r="72%"><stop offset="0" stop-color="rgba(0,0,0,0)"/><stop offset="0.62" stop-color="rgba(0,0,0,0)"/><stop offset="1" stop-color="rgba(5,2,15,.55)"/></radialGradient></defs><rect width="120" height="120" rx="26" fill="url(#bgMog)"/><circle cx="22.5" cy="42.3" r="1.2" fill="#fff" opacity="0.58"/><circle cx="111.7" cy="12.7" r="1" fill="#fff" opacity="0.54"/><circle cx="43.2" cy="59.6" r="1.2" fill="#fff" opacity="0.39"/><circle cx="14.5" cy="34.2" r="0.6" fill="#fff" opacity="0.38"/><circle cx="82.6" cy="76.5" r="1.2" fill="#fff" opacity="0.51"/><circle cx="47.2" cy="78.9" r="0.6" fill="#fff" opacity="0.87"/><circle cx="43.8" cy="72.4" r="1.2" fill="#fff" opacity="0.38"/><circle cx="90.0" cy="18.5" r="0.8" fill="#fff" opacity="0.57"/><circle cx="106.7" cy="59.6" r="0.8" fill="#fff" opacity="0.60"/><circle cx="65.5" cy="102.9" r="1.2" fill="#fff" opacity="0.83"/><circle cx="35.2" cy="50.5" r="1" fill="#fff" opacity="0.73"/><circle cx="46.6" cy="29.8" r="0.6" fill="#fff" opacity="0.45"/><circle cx="30.0" cy="30.1" r="1.2" fill="#fff" opacity="0.81"/><circle cx="24.4" cy="35.6" r="0.8" fill="#fff" opacity="0.58"/><circle cx="60" cy="60" r="34" fill="url(#gMog)"/><circle cx="50" cy="48" r="6" fill="#a7a2c0" opacity=".45"/><circle cx="70" cy="62" r="4" fill="#a7a2c0" opacity=".45"/><circle cx="56" cy="72" r="5" fill="#a7a2c0" opacity=".45"/><circle cx="74" cy="46" r="3" fill="#a7a2c0" opacity=".45"/><circle cx="46" cy="64" r="2.5" fill="#a7a2c0" opacity=".45"/><circle cx="60" cy="60" r="34" fill="url(#shMog)"/></svg><b>Луна</b><small>10 · Телец</small></a>
+        <a href="#p-ma"><svg viewBox="0 0 120 120" class="planet-svg" role="img" aria-hidden="true"><defs><radialGradient id="bgMag" cx="50%" cy="45%" r="70%"><stop offset="0" stop-color="#2d2158"/><stop offset="1" stop-color="#0e0a22"/></radialGradient><radialGradient id="gMag" cx="38%" cy="35%" r="70%"><stop offset="0" stop-color="#ffc19a"/><stop offset="0.5" stop-color="#e0643c"/><stop offset="1" stop-color="#8e2a18"/></radialGradient><radialGradient id="shMag" cx="38%" cy="35%" r="72%"><stop offset="0" stop-color="rgba(0,0,0,0)"/><stop offset="0.62" stop-color="rgba(0,0,0,0)"/><stop offset="1" stop-color="rgba(5,2,15,.55)"/></radialGradient></defs><rect width="120" height="120" rx="26" fill="url(#bgMag)"/><circle cx="45.4" cy="67.4" r="0.8" fill="#fff" opacity="0.73"/><circle cx="61.7" cy="73.2" r="0.6" fill="#fff" opacity="0.60"/><circle cx="101.5" cy="110.6" r="1.2" fill="#fff" opacity="0.57"/><circle cx="48.1" cy="57.9" r="1.2" fill="#fff" opacity="0.38"/><circle cx="11.5" cy="27.4" r="0.8" fill="#fff" opacity="0.41"/><circle cx="71.3" cy="15.5" r="0.8" fill="#fff" opacity="0.65"/><circle cx="110.3" cy="72.7" r="0.6" fill="#fff" opacity="0.83"/><circle cx="72.8" cy="20.6" r="1" fill="#fff" opacity="0.88"/><circle cx="71.5" cy="57.1" r="0.6" fill="#fff" opacity="0.82"/><circle cx="115.2" cy="56.2" r="1.2" fill="#fff" opacity="0.52"/><circle cx="20.1" cy="88.0" r="1" fill="#fff" opacity="0.61"/><circle cx="81.5" cy="61.8" r="0.8" fill="#fff" opacity="0.87"/><circle cx="63.2" cy="20.4" r="0.6" fill="#fff" opacity="0.77"/><circle cx="37.4" cy="76.0" r="0.6" fill="#fff" opacity="0.73"/><circle cx="60" cy="60" r="31" fill="url(#gMag)"/><ellipse cx="52" cy="56" rx="10" ry="5" fill="#a63a22" opacity=".55"/><ellipse cx="70" cy="70" rx="8" ry="4" fill="#a63a22" opacity=".5"/><ellipse cx="62" cy="30" rx="9" ry="3" fill="#fff" opacity=".55"/><circle cx="60" cy="60" r="31" fill="url(#shMag)"/></svg><b>Марс</b><small>5 · Стрелец</small></a>
+        <a href="#p-me"><svg viewBox="0 0 120 120" class="planet-svg" role="img" aria-hidden="true"><defs><radialGradient id="bgMeg" cx="50%" cy="45%" r="70%"><stop offset="0" stop-color="#2d2158"/><stop offset="1" stop-color="#0e0a22"/></radialGradient><radialGradient id="gMeg" cx="38%" cy="35%" r="70%"><stop offset="0" stop-color="#f1ece6"/><stop offset="0.55" stop-color="#aea59d"/><stop offset="1" stop-color="#5f5852"/></radialGradient><radialGradient id="shMeg" cx="38%" cy="35%" r="72%"><stop offset="0" stop-color="rgba(0,0,0,0)"/><stop offset="0.62" stop-color="rgba(0,0,0,0)"/><stop offset="1" stop-color="rgba(5,2,15,.55)"/></radialGradient></defs><rect width="120" height="120" rx="26" fill="url(#bgMeg)"/><circle cx="33.2" cy="45.1" r="0.8" fill="#fff" opacity="0.55"/><circle cx="29.0" cy="64.7" r="1" fill="#fff" opacity="0.70"/><circle cx="72.7" cy="92.3" r="0.8" fill="#fff" opacity="0.79"/><circle cx="95.7" cy="86.9" r="0.8" fill="#fff" opacity="0.46"/><circle cx="59.2" cy="85.9" r="0.6" fill="#fff" opacity="0.78"/><circle cx="56.9" cy="25.7" r="1" fill="#fff" opacity="0.60"/><circle cx="108.9" cy="114.7" r="1" fill="#fff" opacity="0.39"/><circle cx="15.4" cy="56.6" r="1" fill="#fff" opacity="0.46"/><circle cx="73.9" cy="104.8" r="0.6" fill="#fff" opacity="0.61"/><circle cx="77.1" cy="93.6" r="0.6" fill="#fff" opacity="0.81"/><circle cx="17.4" cy="47.5" r="0.8" fill="#fff" opacity="0.61"/><circle cx="24.0" cy="92.4" r="1" fill="#fff" opacity="0.40"/><circle cx="110.0" cy="84.8" r="1.2" fill="#fff" opacity="0.57"/><circle cx="110.0" cy="85.2" r="0.8" fill="#fff" opacity="0.90"/><circle cx="60" cy="60" r="27" fill="url(#gMeg)"/><circle cx="50" cy="50" r="4" fill="#7d756e" opacity=".45"/><circle cx="66" cy="58" r="3" fill="#7d756e" opacity=".45"/><circle cx="58" cy="70" r="5" fill="#7d756e" opacity=".45"/><circle cx="72" cy="44" r="2" fill="#7d756e" opacity=".45"/><circle cx="46" cy="66" r="2.5" fill="#7d756e" opacity=".45"/><circle cx="64" cy="76" r="2" fill="#7d756e" opacity=".45"/><circle cx="60" cy="60" r="27" fill="url(#shMeg)"/></svg><b>Меркурий</b><small>5 · Стрелец</small></a>
+        <a href="#p-ju"><svg viewBox="0 0 120 120" class="planet-svg" role="img" aria-hidden="true"><defs><radialGradient id="bgJug" cx="50%" cy="45%" r="70%"><stop offset="0" stop-color="#2d2158"/><stop offset="1" stop-color="#0e0a22"/></radialGradient><radialGradient id="gJug" cx="38%" cy="35%" r="70%"><stop offset="0" stop-color="#fbe9cc"/><stop offset="0.6" stop-color="#d9a066"/><stop offset="1" stop-color="#8a5530"/></radialGradient><radialGradient id="shJug" cx="38%" cy="35%" r="72%"><stop offset="0" stop-color="rgba(0,0,0,0)"/><stop offset="0.62" stop-color="rgba(0,0,0,0)"/><stop offset="1" stop-color="rgba(5,2,15,.55)"/></radialGradient><clipPath id="cJug"><circle cx="60" cy="60" r="36"/></clipPath></defs><rect width="120" height="120" rx="26" fill="url(#bgJug)"/><circle cx="7.1" cy="70.2" r="1.2" fill="#fff" opacity="0.79"/><circle cx="20.4" cy="96.6" r="1.2" fill="#fff" opacity="0.71"/><circle cx="43.2" cy="65.4" r="0.8" fill="#fff" opacity="0.36"/><circle cx="93.5" cy="85.4" r="0.6" fill="#fff" opacity="0.64"/><circle cx="108.6" cy="52.6" r="0.8" fill="#fff" opacity="0.80"/><circle cx="27.6" cy="32.2" r="1" fill="#fff" opacity="0.63"/><circle cx="89.5" cy="40.5" r="1.2" fill="#fff" opacity="0.81"/><circle cx="10.8" cy="86.9" r="1.2" fill="#fff" opacity="0.71"/><circle cx="95.3" cy="61.9" r="0.8" fill="#fff" opacity="0.64"/><circle cx="62.6" cy="6.1" r="1.2" fill="#fff" opacity="0.78"/><circle cx="72.2" cy="90.9" r="0.8" fill="#fff" opacity="0.44"/><circle cx="57.0" cy="85.2" r="0.6" fill="#fff" opacity="0.53"/><circle cx="62.1" cy="66.2" r="0.6" fill="#fff" opacity="0.84"/><circle cx="10.4" cy="25.4" r="0.6" fill="#fff" opacity="0.77"/><circle cx="60" cy="60" r="36" fill="url(#gJug)"/><g clip-path="url(#cJug)"><rect x="20" y="36" width="80" height="5" fill="#b9784a" opacity=".55"/><rect x="20" y="46" width="80" height="7" fill="#f6dcb4" opacity=".55"/><rect x="20" y="55" width="80" height="6" fill="#a8653d" opacity=".55"/><rect x="20" y="66" width="80" height="5" fill="#f3d3a4" opacity=".55"/><rect x="20" y="74" width="80" height="6" fill="#b47548" opacity=".55"/><rect x="20" y="83" width="80" height="4" fill="#e8c08e" opacity=".55"/><ellipse cx="72" cy="69" rx="7" ry="4" fill="#b8492e" opacity=".85"/></g><circle cx="60" cy="60" r="36" fill="url(#shJug)"/></svg><b>Юпитер</b><small>9 · Овен</small></a>
+        <a href="#p-ve"><svg viewBox="0 0 120 120" class="planet-svg" role="img" aria-hidden="true"><defs><radialGradient id="bgVeg" cx="50%" cy="45%" r="70%"><stop offset="0" stop-color="#2d2158"/><stop offset="1" stop-color="#0e0a22"/></radialGradient><radialGradient id="gVeg" cx="38%" cy="35%" r="70%"><stop offset="0" stop-color="#fffbea"/><stop offset="0.55" stop-color="#f3dba6"/><stop offset="1" stop-color="#b98a4a"/></radialGradient><radialGradient id="shVeg" cx="38%" cy="35%" r="72%"><stop offset="0" stop-color="rgba(0,0,0,0)"/><stop offset="0.62" stop-color="rgba(0,0,0,0)"/><stop offset="1" stop-color="rgba(5,2,15,.55)"/></radialGradient><clipPath id="cVeg"><circle cx="60" cy="60" r="32"/></clipPath></defs><rect width="120" height="120" rx="26" fill="url(#bgVeg)"/><circle cx="60.9" cy="66.9" r="0.6" fill="#fff" opacity="0.59"/><circle cx="72.6" cy="60.6" r="0.8" fill="#fff" opacity="0.73"/><circle cx="54.7" cy="63.7" r="1.2" fill="#fff" opacity="0.63"/><circle cx="31.7" cy="62.6" r="1" fill="#fff" opacity="0.86"/><circle cx="104.0" cy="26.7" r="1.2" fill="#fff" opacity="0.43"/><circle cx="17.6" cy="53.5" r="0.6" fill="#fff" opacity="0.72"/><circle cx="52.0" cy="27.8" r="1" fill="#fff" opacity="0.78"/><circle cx="104.5" cy="21.3" r="1" fill="#fff" opacity="0.43"/><circle cx="102.9" cy="112.4" r="0.8" fill="#fff" opacity="0.76"/><circle cx="14.5" cy="103.1" r="0.8" fill="#fff" opacity="0.89"/><circle cx="97.2" cy="22.1" r="1.2" fill="#fff" opacity="0.90"/><circle cx="49.2" cy="51.2" r="1" fill="#fff" opacity="0.53"/><circle cx="84.9" cy="6.2" r="1.2" fill="#fff" opacity="0.59"/><circle cx="6.0" cy="41.1" r="1" fill="#fff" opacity="0.63"/><circle cx="60" cy="60" r="32" fill="url(#gVeg)"/><g clip-path="url(#cVeg)" fill="none" stroke="#fff" stroke-width="3" opacity=".35"><path d="M28 50 Q60 38 92 54"/><path d="M28 64 Q58 56 92 70"/><path d="M30 78 Q62 70 90 84"/></g><circle cx="60" cy="60" r="32" fill="url(#shVeg)"/></svg><b>Венера</b><small>7 · Водолей</small></a>
+        <a href="#p-sa"><svg viewBox="0 0 120 120" class="planet-svg" role="img" aria-hidden="true"><defs><radialGradient id="bgSag" cx="50%" cy="45%" r="70%"><stop offset="0" stop-color="#2d2158"/><stop offset="1" stop-color="#0e0a22"/></radialGradient><radialGradient id="gSag" cx="38%" cy="35%" r="70%"><stop offset="0" stop-color="#fbf0cf"/><stop offset="0.6" stop-color="#d8b878"/><stop offset="1" stop-color="#8d6b38"/></radialGradient><radialGradient id="shSag" cx="38%" cy="35%" r="72%"><stop offset="0" stop-color="rgba(0,0,0,0)"/><stop offset="0.62" stop-color="rgba(0,0,0,0)"/><stop offset="1" stop-color="rgba(5,2,15,.55)"/></radialGradient><linearGradient id="rSag" x1="0" x2="1"><stop offset="0" stop-color="#c9a66a" stop-opacity=".2"/><stop offset=".5" stop-color="#f3e2b5"/><stop offset="1" stop-color="#c9a66a" stop-opacity=".2"/></linearGradient></defs><rect width="120" height="120" rx="26" fill="url(#bgSag)"/><circle cx="11.2" cy="114.3" r="0.8" fill="#fff" opacity="0.88"/><circle cx="15.7" cy="33.7" r="0.6" fill="#fff" opacity="0.85"/><circle cx="24.3" cy="88.6" r="1.2" fill="#fff" opacity="0.82"/><circle cx="79.7" cy="110.0" r="1.2" fill="#fff" opacity="0.43"/><circle cx="106.9" cy="67.9" r="1" fill="#fff" opacity="0.40"/><circle cx="10.4" cy="81.1" r="1.2" fill="#fff" opacity="0.84"/><circle cx="34.1" cy="5.9" r="0.6" fill="#fff" opacity="0.79"/><circle cx="13.4" cy="99.9" r="0.6" fill="#fff" opacity="0.50"/><circle cx="17.6" cy="5.3" r="1.2" fill="#fff" opacity="0.86"/><circle cx="34.0" cy="18.5" r="0.8" fill="#fff" opacity="0.87"/><circle cx="112.6" cy="33.3" r="0.8" fill="#fff" opacity="0.46"/><circle cx="38.9" cy="38.2" r="0.8" fill="#fff" opacity="0.51"/><circle cx="60.0" cy="23.9" r="1" fill="#fff" opacity="0.79"/><circle cx="115.4" cy="8.1" r="0.6" fill="#fff" opacity="0.75"/><ellipse cx="60" cy="62" rx="50" ry="13" fill="none" stroke="url(#rSag)" stroke-width="6" transform="rotate(-14 60 62)"/><circle cx="60" cy="60" r="25" fill="url(#gSag)"/><circle cx="60" cy="60" r="25" fill="url(#shSag)"/><path d="M11.5 73.6 A50 13 -14 0 0 108.5 49" fill="none" stroke="url(#rSag)" stroke-width="6" transform="rotate(0)"/></svg><b>Сатурн</b><small>12 · Рак</small></a>
+        <a href="#p-ra"><svg viewBox="0 0 120 120" class="planet-svg" role="img" aria-hidden="true"><defs><radialGradient id="bgRag" cx="50%" cy="45%" r="70%"><stop offset="0" stop-color="#2d2158"/><stop offset="1" stop-color="#0e0a22"/></radialGradient><radialGradient id="gRag" cx="55%" cy="55%" r="70%"><stop offset="0" stop-color="#5b4a9a"/><stop offset="0.6" stop-color="#241845"/><stop offset="1" stop-color="#0c0720"/></radialGradient><radialGradient id="cRag" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="rgba(255,215,130,0)"/><stop offset="0.78" stop-color="rgba(255,215,130,0)"/><stop offset="0.86" stop-color="rgba(255,215,130,.9)"/><stop offset="1" stop-color="rgba(255,215,130,0)"/></radialGradient></defs><rect width="120" height="120" rx="26" fill="url(#bgRag)"/><circle cx="65.7" cy="25.2" r="1.2" fill="#fff" opacity="0.49"/><circle cx="54.1" cy="77.7" r="1.2" fill="#fff" opacity="0.71"/><circle cx="65.1" cy="103.5" r="1" fill="#fff" opacity="0.73"/><circle cx="114.0" cy="42.4" r="0.8" fill="#fff" opacity="0.57"/><circle cx="42.9" cy="10.1" r="0.8" fill="#fff" opacity="0.36"/><circle cx="74.1" cy="102.5" r="1.2" fill="#fff" opacity="0.44"/><circle cx="13.5" cy="98.2" r="1" fill="#fff" opacity="0.68"/><circle cx="81.6" cy="9.1" r="0.8" fill="#fff" opacity="0.44"/><circle cx="53.9" cy="33.5" r="1" fill="#fff" opacity="0.88"/><circle cx="65.3" cy="31.4" r="1" fill="#fff" opacity="0.47"/><circle cx="24.5" cy="41.6" r="0.6" fill="#fff" opacity="0.61"/><circle cx="60.3" cy="26.5" r="0.6" fill="#fff" opacity="0.40"/><circle cx="95.5" cy="20.1" r="0.6" fill="#fff" opacity="0.57"/><circle cx="37.6" cy="74.5" r="0.6" fill="#fff" opacity="0.67"/><circle cx="60" cy="60" r="44" fill="url(#cRag)"/><circle cx="60" cy="60" r="32" fill="url(#gRag)"/><text x="60" y="70" text-anchor="middle" font-size="30" fill="#e9cf8a" font-family="DejaVu Sans,serif">☊</text></svg><b>Раху</b><small>3 · Весы</small></a>
+        <a href="#p-ke"><svg viewBox="0 0 120 120" class="planet-svg" role="img" aria-hidden="true"><defs><radialGradient id="bgKeg" cx="50%" cy="45%" r="70%"><stop offset="0" stop-color="#2d2158"/><stop offset="1" stop-color="#0e0a22"/></radialGradient><radialGradient id="gKeg" cx="62%" cy="38%" r="70%"><stop offset="0" stop-color="#7fe3d6"/><stop offset="0.55" stop-color="#137a82"/><stop offset="1" stop-color="#05343a"/></radialGradient><linearGradient id="tKeg" x1="1" x2="0"><stop offset="0" stop-color="#7fe3d6" stop-opacity=".75"/><stop offset="1" stop-color="#7fe3d6" stop-opacity="0"/></linearGradient></defs><rect width="120" height="120" rx="26" fill="url(#bgKeg)"/><circle cx="63.3" cy="88.1" r="1.2" fill="#fff" opacity="0.77"/><circle cx="84.7" cy="59.3" r="1" fill="#fff" opacity="0.75"/><circle cx="76.0" cy="8.9" r="1.2" fill="#fff" opacity="0.75"/><circle cx="95.0" cy="19.6" r="0.6" fill="#fff" opacity="0.80"/><circle cx="69.4" cy="104.0" r="0.8" fill="#fff" opacity="0.40"/><circle cx="8.7" cy="75.4" r="0.6" fill="#fff" opacity="0.56"/><circle cx="54.6" cy="9.7" r="0.6" fill="#fff" opacity="0.69"/><circle cx="80.2" cy="58.8" r="0.6" fill="#fff" opacity="0.60"/><circle cx="11.9" cy="108.4" r="0.6" fill="#fff" opacity="0.71"/><circle cx="11.4" cy="86.5" r="1" fill="#fff" opacity="0.80"/><circle cx="98.8" cy="30.3" r="0.8" fill="#fff" opacity="0.48"/><circle cx="76.8" cy="55.6" r="1.2" fill="#fff" opacity="0.39"/><circle cx="106.0" cy="36.2" r="0.6" fill="#fff" opacity="0.69"/><circle cx="76.0" cy="12.7" r="0.8" fill="#fff" opacity="0.53"/><path d="M68 48 L8 22 L10 34 L4 46 L66 72 Z" fill="url(#tKeg)"/><circle cx="74" cy="60" r="24" fill="url(#gKeg)"/><text x="74" y="69" text-anchor="middle" font-size="24" fill="#fff4d6" font-family="DejaVu Sans,serif">☋</text></svg><b>Кету</b><small>9 · Овен</small></a>
+      </div>
+    </section>
+
+    <section class="sec" id="s2">
+      <div class="sh"><span class="n">2</span><h2>Личность — Лагна во Льве</h2></div>
+      <div class="card">
+        <span class="tag">Лагна · Лев · Purva Phalguni, пада 2</span>
+        <ul class="meta"><li>Управитель — Венера</li><li>Божество — Бхага</li><li>Символ — ложе или гамак</li><li>Prajanana Shakti</li><li>D9 — Дева</li></ul>
+        <p>Лев — фиксированный огненный знак Солнца. Самостоятельность, достоинство, лидерство, творческое самовыражение, желание создавать собственные системы. Управитель Лагны в пятом доме соединён с Марсом и Меркурием: личность раскрывается через интеллект, обучение, предпринимательство и творчество.</p>
+        <p>Purva Phalguni (Венера, Бхага, символ ложа или гамака, Prajanana Shakti) связана с красотой, удовольствием и созиданием. Вторая пада, Дева в D9, добавляет внимание к качеству и деталям. Венера аспектирует Лагну из седьмого дома.</p>
+        <p class="task"><b>Задача</b> — не только создавать красоту, но и наслаждаться ею, не превращая совершенствование в бесконечную работу.</p>
+      </div>
+    </section>
+
+    <section class="sec" id="s3">
+      <div class="sh"><span class="n">3</span><h2>Подробный анализ каждой планеты</h2></div>
+
+      <article class="card pcard" id="p-su"><div class="pic"><svg viewBox="0 0 120 120" class="planet-svg" role="img" aria-hidden="true"><defs><radialGradient id="bgSup" cx="50%" cy="45%" r="70%"><stop offset="0" stop-color="#2d2158"/><stop offset="1" stop-color="#0e0a22"/></radialGradient><radialGradient id="gSup" cx="45%" cy="42%" r="70%"><stop offset="0" stop-color="#fffbe0"/><stop offset="0.35" stop-color="#ffe07a"/><stop offset="0.75" stop-color="#f5a623"/><stop offset="1" stop-color="#c4560e"/></radialGradient><radialGradient id="glSup" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="rgba(255,214,110,.75)"/><stop offset="1" stop-color="rgba(255,214,110,0)"/></radialGradient></defs><rect width="120" height="120" rx="26" fill="url(#bgSup)"/><circle cx="40.3" cy="20.9" r="0.6" fill="#fff" opacity="0.39"/><circle cx="64.0" cy="45.0" r="0.6" fill="#fff" opacity="0.85"/><circle cx="28.0" cy="13.6" r="1.2" fill="#fff" opacity="0.39"/><circle cx="14.2" cy="51.5" r="0.6" fill="#fff" opacity="0.87"/><circle cx="74.6" cy="69.3" r="0.6" fill="#fff" opacity="0.67"/><circle cx="48.4" cy="113.3" r="0.6" fill="#fff" opacity="0.66"/><circle cx="18.9" cy="50.9" r="0.6" fill="#fff" opacity="0.66"/><circle cx="66.7" cy="80.4" r="0.6" fill="#fff" opacity="0.67"/><circle cx="75.6" cy="45.7" r="0.6" fill="#fff" opacity="0.66"/><circle cx="73.3" cy="59.6" r="1.2" fill="#fff" opacity="0.78"/><circle cx="56.1" cy="107.4" r="1" fill="#fff" opacity="0.51"/><circle cx="93.0" cy="82.3" r="0.8" fill="#fff" opacity="0.40"/><circle cx="37.6" cy="59.5" r="1" fill="#fff" opacity="0.75"/><circle cx="36.2" cy="113.8" r="0.6" fill="#fff" opacity="0.63"/><circle cx="60" cy="60" r="56" fill="url(#glSup)"/><path d="M60 60 L111.9 56.4 L111.9 63.6Z" fill="#ffd36b" opacity=".35"/><path d="M60 60 L109.5 76.1 L106.7 82.8Z" fill="#ffd36b" opacity=".35"/><path d="M60 60 L99.8 93.4 L94.8 98.6Z" fill="#ffd36b" opacity=".35"/><path d="M60 60 L84.4 105.9 L77.8 108.9Z" fill="#ffd36b" opacity=".35"/><path d="M60 60 L65.4 111.7 L58.2 112.0Z" fill="#ffd36b" opacity=".35"/><path d="M60 60 L45.7 110.0 L38.8 107.5Z" fill="#ffd36b" opacity=".35"/><path d="M60 60 L28.0 101.0 L22.6 96.1Z" fill="#ffd36b" opacity=".35"/><path d="M60 60 L15.0 86.0 L11.8 79.5Z" fill="#ffd36b" opacity=".35"/><path d="M60 60 L8.5 67.2 L8.0 60.0Z" fill="#ffd36b" opacity=".35"/><path d="M60 60 L9.5 47.4 L11.8 40.5Z" fill="#ffd36b" opacity=".35"/><path d="M60 60 L17.9 29.4 L22.6 23.9Z" fill="#ffd36b" opacity=".35"/><path d="M60 60 L32.4 15.9 L38.8 12.5Z" fill="#ffd36b" opacity=".35"/><path d="M60 60 L51.0 8.8 L58.2 8.0Z" fill="#ffd36b" opacity=".35"/><path d="M60 60 L70.8 9.1 L77.8 11.1Z" fill="#ffd36b" opacity=".35"/><path d="M60 60 L89.1 16.9 L94.8 21.4Z" fill="#ffd36b" opacity=".35"/><path d="M60 60 L103.1 30.9 L106.7 37.2Z" fill="#ffd36b" opacity=".35"/><path d="M60 60 L110.9 49.2 L111.9 56.4Z" fill="#ffd36b" opacity=".35"/><circle cx="60" cy="60" r="30" fill="url(#gSup)"/></svg></div><div>
+        <span class="tag">Солнце — Surya</span><h3>Солнце в Стрельце</h3>
+        <ul class="meta"><li>5 дом</li><li>Стрелец</li><li>18°46′19″</li><li class="t">Purva Ashadha · пада 2</li><li>Управитель 1-го дома</li></ul>
+        <p>Управитель 1-го дома в 5-м, в дружественном знаке Юпитера. Индивидуальность раскрывается через философию, путешествия, преподавание, поиск смысла, детей, учеников, мантры и авторские проекты. Пятый дом — Пурва-пунья-бхава.</p>
+        <p>Накшатра Венеры, божество Апас, символ веера, Varchograhan Shakti: очищение, убеждённость и вдохновение. Вторая пада добавляет практическую организацию знаний. Лагна и Солнце находятся в накшатрах Венеры, обе во второй паде.</p>
+        <p>Соединение с Марсом и Меркурием связывает личность, образование, дхарму и финансы. Девятый аспект Юпитера поддерживает пятый дом.</p>
+        <p class="task"><b>Задача</b> — созидать без постоянной необходимости доказывать свою значимость.</p>
+      </div></article>
+
+      <article class="card pcard" id="p-mo"><div class="pic"><svg viewBox="0 0 120 120" class="planet-svg" role="img" aria-hidden="true"><defs><radialGradient id="bgMop" cx="50%" cy="45%" r="70%"><stop offset="0" stop-color="#2d2158"/><stop offset="1" stop-color="#0e0a22"/></radialGradient><radialGradient id="gMop" cx="38%" cy="35%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.55" stop-color="#e7e4f2"/><stop offset="1" stop-color="#9d98b6"/></radialGradient><radialGradient id="shMop" cx="38%" cy="35%" r="72%"><stop offset="0" stop-color="rgba(0,0,0,0)"/><stop offset="0.62" stop-color="rgba(0,0,0,0)"/><stop offset="1" stop-color="rgba(5,2,15,.55)"/></radialGradient></defs><rect width="120" height="120" rx="26" fill="url(#bgMop)"/><circle cx="22.5" cy="42.3" r="1.2" fill="#fff" opacity="0.58"/><circle cx="111.7" cy="12.7" r="1" fill="#fff" opacity="0.54"/><circle cx="43.2" cy="59.6" r="1.2" fill="#fff" opacity="0.39"/><circle cx="14.5" cy="34.2" r="0.6" fill="#fff" opacity="0.38"/><circle cx="82.6" cy="76.5" r="1.2" fill="#fff" opacity="0.51"/><circle cx="47.2" cy="78.9" r="0.6" fill="#fff" opacity="0.87"/><circle cx="43.8" cy="72.4" r="1.2" fill="#fff" opacity="0.38"/><circle cx="90.0" cy="18.5" r="0.8" fill="#fff" opacity="0.57"/><circle cx="106.7" cy="59.6" r="0.8" fill="#fff" opacity="0.60"/><circle cx="65.5" cy="102.9" r="1.2" fill="#fff" opacity="0.83"/><circle cx="35.2" cy="50.5" r="1" fill="#fff" opacity="0.73"/><circle cx="46.6" cy="29.8" r="0.6" fill="#fff" opacity="0.45"/><circle cx="30.0" cy="30.1" r="1.2" fill="#fff" opacity="0.81"/><circle cx="24.4" cy="35.6" r="0.8" fill="#fff" opacity="0.58"/><circle cx="60" cy="60" r="34" fill="url(#gMop)"/><circle cx="50" cy="48" r="6" fill="#a7a2c0" opacity=".45"/><circle cx="70" cy="62" r="4" fill="#a7a2c0" opacity=".45"/><circle cx="56" cy="72" r="5" fill="#a7a2c0" opacity=".45"/><circle cx="74" cy="46" r="3" fill="#a7a2c0" opacity=".45"/><circle cx="46" cy="64" r="2.5" fill="#a7a2c0" opacity=".45"/><circle cx="60" cy="60" r="34" fill="url(#shMop)"/></svg></div><div>
+        <span class="tag">Луна — Chandra</span><h3>Луна в Тельце</h3>
+        <ul class="meta"><li>10 дом</li><li>Телец</li><li>18°19′31″</li><li class="t">Rohini · пада 3</li><li>Управитель 12-го дома</li><li class="g">Экзальтация</li></ul>
+        <p>Управитель 12-го дома в 10-м. Экзальтация по знаку (точка максимума 3° Тельца), собственная накшатра, растущая Луна. Манас, эмоциональная восприимчивость, память, забота, красота, музыка, природа и комфорт.</p>
+        <p>В Карма-бхаве — чувствительность к потребностям аудитории, женские сообщества, поддерживающие пространства, цикличность профессиональных интересов. Связь 12-го и 10-го домов объединяет ретриты, зарубежные страны, медитацию, уединение и профессиональную деятельность.</p>
+        <p>Rohini: Луна, Праджапати, колесница, Rohana Shakti — рост и материализация. Третья пада связывает творчество с коммуникацией.</p>
+        <p class="task"><b>Задача</b> — заботиться о собственном восстановлении, не связывать эмоциональное равновесие исключительно с результатами проектов.</p>
+      </div></article>
+
+      <article class="card pcard" id="p-ma"><div class="pic"><svg viewBox="0 0 120 120" class="planet-svg" role="img" aria-hidden="true"><defs><radialGradient id="bgMap" cx="50%" cy="45%" r="70%"><stop offset="0" stop-color="#2d2158"/><stop offset="1" stop-color="#0e0a22"/></radialGradient><radialGradient id="gMap" cx="38%" cy="35%" r="70%"><stop offset="0" stop-color="#ffc19a"/><stop offset="0.5" stop-color="#e0643c"/><stop offset="1" stop-color="#8e2a18"/></radialGradient><radialGradient id="shMap" cx="38%" cy="35%" r="72%"><stop offset="0" stop-color="rgba(0,0,0,0)"/><stop offset="0.62" stop-color="rgba(0,0,0,0)"/><stop offset="1" stop-color="rgba(5,2,15,.55)"/></radialGradient></defs><rect width="120" height="120" rx="26" fill="url(#bgMap)"/><circle cx="45.4" cy="67.4" r="0.8" fill="#fff" opacity="0.73"/><circle cx="61.7" cy="73.2" r="0.6" fill="#fff" opacity="0.60"/><circle cx="101.5" cy="110.6" r="1.2" fill="#fff" opacity="0.57"/><circle cx="48.1" cy="57.9" r="1.2" fill="#fff" opacity="0.38"/><circle cx="11.5" cy="27.4" r="0.8" fill="#fff" opacity="0.41"/><circle cx="71.3" cy="15.5" r="0.8" fill="#fff" opacity="0.65"/><circle cx="110.3" cy="72.7" r="0.6" fill="#fff" opacity="0.83"/><circle cx="72.8" cy="20.6" r="1" fill="#fff" opacity="0.88"/><circle cx="71.5" cy="57.1" r="0.6" fill="#fff" opacity="0.82"/><circle cx="115.2" cy="56.2" r="1.2" fill="#fff" opacity="0.52"/><circle cx="20.1" cy="88.0" r="1" fill="#fff" opacity="0.61"/><circle cx="81.5" cy="61.8" r="0.8" fill="#fff" opacity="0.87"/><circle cx="63.2" cy="20.4" r="0.6" fill="#fff" opacity="0.77"/><circle cx="37.4" cy="76.0" r="0.6" fill="#fff" opacity="0.73"/><circle cx="60" cy="60" r="31" fill="url(#gMap)"/><ellipse cx="52" cy="56" rx="10" ry="5" fill="#a63a22" opacity=".55"/><ellipse cx="70" cy="70" rx="8" ry="4" fill="#a63a22" opacity=".5"/><ellipse cx="62" cy="30" rx="9" ry="3" fill="#fff" opacity=".55"/><circle cx="60" cy="60" r="31" fill="url(#shMap)"/></svg></div><div>
+        <span class="tag">Марс — Mangala</span><h3>Марс в Стрельце</h3>
+        <ul class="meta"><li>5 дом</li><li>Стрелец</li><li>07°47′43″</li><li class="t">Mula · пада 3</li><li>Управитель 4-го и 9-го домов</li><li class="g">Йогакарака</li><li>Сожжение</li></ul>
+        <p>Йогакарака, управитель 4-го и 9-го домов, в дружественном знаке. Энергия исследования, инициативы, практического применения знаний, экспериментов и авторских методик. Управитель 9-го в 5-м связывает ученика и наставника; управитель 4-го в 5-м — внутреннее удовлетворение, образование, детей и творчество.</p>
+        <p>Mula: Кету, Ниррити, связанные корни, Barhana Shakti — поиск первопричин и освобождение от устаревших представлений. Диспозитор накшатры Кету в 9-м.</p>
+        <p>Сожжение: 10°58′36″ от Солнца. Возможны концентрация воли, интенсивность, нетерпение и трудность распределения энергии. Поддерживающие факторы: Йогакарака, Паривартана с Юпитером, аспект Юпитера. Аспекты Марса: 4-й на 8-й дом, 7-й на 11-й, 8-й на 12-й (Сатурн).</p>
+        <p class="task"><b>Задача</b> — осмысленное действие и устойчивый темп.</p>
+      </div></article>
+
+      <article class="card pcard" id="p-me"><div class="pic"><svg viewBox="0 0 120 120" class="planet-svg" role="img" aria-hidden="true"><defs><radialGradient id="bgMep" cx="50%" cy="45%" r="70%"><stop offset="0" stop-color="#2d2158"/><stop offset="1" stop-color="#0e0a22"/></radialGradient><radialGradient id="gMep" cx="38%" cy="35%" r="70%"><stop offset="0" stop-color="#f1ece6"/><stop offset="0.55" stop-color="#aea59d"/><stop offset="1" stop-color="#5f5852"/></radialGradient><radialGradient id="shMep" cx="38%" cy="35%" r="72%"><stop offset="0" stop-color="rgba(0,0,0,0)"/><stop offset="0.62" stop-color="rgba(0,0,0,0)"/><stop offset="1" stop-color="rgba(5,2,15,.55)"/></radialGradient></defs><rect width="120" height="120" rx="26" fill="url(#bgMep)"/><circle cx="33.2" cy="45.1" r="0.8" fill="#fff" opacity="0.55"/><circle cx="29.0" cy="64.7" r="1" fill="#fff" opacity="0.70"/><circle cx="72.7" cy="92.3" r="0.8" fill="#fff" opacity="0.79"/><circle cx="95.7" cy="86.9" r="0.8" fill="#fff" opacity="0.46"/><circle cx="59.2" cy="85.9" r="0.6" fill="#fff" opacity="0.78"/><circle cx="56.9" cy="25.7" r="1" fill="#fff" opacity="0.60"/><circle cx="108.9" cy="114.7" r="1" fill="#fff" opacity="0.39"/><circle cx="15.4" cy="56.6" r="1" fill="#fff" opacity="0.46"/><circle cx="73.9" cy="104.8" r="0.6" fill="#fff" opacity="0.61"/><circle cx="77.1" cy="93.6" r="0.6" fill="#fff" opacity="0.81"/><circle cx="17.4" cy="47.5" r="0.8" fill="#fff" opacity="0.61"/><circle cx="24.0" cy="92.4" r="1" fill="#fff" opacity="0.40"/><circle cx="110.0" cy="84.8" r="1.2" fill="#fff" opacity="0.57"/><circle cx="110.0" cy="85.2" r="0.8" fill="#fff" opacity="0.90"/><circle cx="60" cy="60" r="27" fill="url(#gMep)"/><circle cx="50" cy="50" r="4" fill="#7d756e" opacity=".45"/><circle cx="66" cy="58" r="3" fill="#7d756e" opacity=".45"/><circle cx="58" cy="70" r="5" fill="#7d756e" opacity=".45"/><circle cx="72" cy="44" r="2" fill="#7d756e" opacity=".45"/><circle cx="46" cy="66" r="2.5" fill="#7d756e" opacity=".45"/><circle cx="64" cy="76" r="2" fill="#7d756e" opacity=".45"/><circle cx="60" cy="60" r="27" fill="url(#shMep)"/></svg></div><div>
+        <span class="tag">Меркурий — Budha</span><h3>Меркурий в Стрельце</h3>
+        <ul class="meta"><li>5 дом</li><li>Стрелец</li><li>26°44′20″</li><li class="t">Uttara Ashadha · пада 1</li><li>Управитель 2-го и 11-го домов</li><li class="g">Аматьякарака</li><li class="g">Варготтама</li><li>Ретроградный</li><li>Сожжение</li></ul>
+        <p>Аматьякарака, управитель 2-го и 11-го домов. Интеллект, бизнес, технологии, письмо, систематизация, обучение. В Стрельце — целостные концепции, перевод философии в практическую форму. В пятом доме — курсы, методики, цифровые платформы, автоматизация, интеллектуальные продукты. Связь финансовых домов с творчеством формирует потенциал Дхана-йог.</p>
+        <p>Uttara Ashadha: Солнце, Вишведевы, бивень слона, Apradhrishya Shakti — устойчивые достижения и принципы. Варготтама. Ретроградность символизирует пересмотр, нелинейное мышление и совершенствование систем.</p>
+        <p>Сожжение 7°58′01″ от Солнца: высокая интеллектуальная вовлечённость, возможная трудность переключения. Будха-Адитья-йога, аспект Юпитера и Варготтама учитываются наряду с сожжением.</p>
+        <p class="task"><b>Задача</b> — превращать знания в полезные системы, сохраняя внутреннее пространство.</p>
+      </div></article>
+
+      <article class="card pcard" id="p-ju"><div class="pic"><svg viewBox="0 0 120 120" class="planet-svg" role="img" aria-hidden="true"><defs><radialGradient id="bgJup" cx="50%" cy="45%" r="70%"><stop offset="0" stop-color="#2d2158"/><stop offset="1" stop-color="#0e0a22"/></radialGradient><radialGradient id="gJup" cx="38%" cy="35%" r="70%"><stop offset="0" stop-color="#fbe9cc"/><stop offset="0.6" stop-color="#d9a066"/><stop offset="1" stop-color="#8a5530"/></radialGradient><radialGradient id="shJup" cx="38%" cy="35%" r="72%"><stop offset="0" stop-color="rgba(0,0,0,0)"/><stop offset="0.62" stop-color="rgba(0,0,0,0)"/><stop offset="1" stop-color="rgba(5,2,15,.55)"/></radialGradient><clipPath id="cJup"><circle cx="60" cy="60" r="36"/></clipPath></defs><rect width="120" height="120" rx="26" fill="url(#bgJup)"/><circle cx="7.1" cy="70.2" r="1.2" fill="#fff" opacity="0.79"/><circle cx="20.4" cy="96.6" r="1.2" fill="#fff" opacity="0.71"/><circle cx="43.2" cy="65.4" r="0.8" fill="#fff" opacity="0.36"/><circle cx="93.5" cy="85.4" r="0.6" fill="#fff" opacity="0.64"/><circle cx="108.6" cy="52.6" r="0.8" fill="#fff" opacity="0.80"/><circle cx="27.6" cy="32.2" r="1" fill="#fff" opacity="0.63"/><circle cx="89.5" cy="40.5" r="1.2" fill="#fff" opacity="0.81"/><circle cx="10.8" cy="86.9" r="1.2" fill="#fff" opacity="0.71"/><circle cx="95.3" cy="61.9" r="0.8" fill="#fff" opacity="0.64"/><circle cx="62.6" cy="6.1" r="1.2" fill="#fff" opacity="0.78"/><circle cx="72.2" cy="90.9" r="0.8" fill="#fff" opacity="0.44"/><circle cx="57.0" cy="85.2" r="0.6" fill="#fff" opacity="0.53"/><circle cx="62.1" cy="66.2" r="0.6" fill="#fff" opacity="0.84"/><circle cx="10.4" cy="25.4" r="0.6" fill="#fff" opacity="0.77"/><circle cx="60" cy="60" r="36" fill="url(#gJup)"/><g clip-path="url(#cJup)"><rect x="20" y="36" width="80" height="5" fill="#b9784a" opacity=".55"/><rect x="20" y="46" width="80" height="7" fill="#f6dcb4" opacity=".55"/><rect x="20" y="55" width="80" height="6" fill="#a8653d" opacity=".55"/><rect x="20" y="66" width="80" height="5" fill="#f3d3a4" opacity=".55"/><rect x="20" y="74" width="80" height="6" fill="#b47548" opacity=".55"/><rect x="20" y="83" width="80" height="4" fill="#e8c08e" opacity=".55"/><ellipse cx="72" cy="69" rx="7" ry="4" fill="#b8492e" opacity=".85"/></g><circle cx="60" cy="60" r="36" fill="url(#shJup)"/></svg></div><div>
+        <span class="tag">Юпитер — Guru</span><h3>Юпитер в Овне</h3>
+        <ul class="meta"><li>9 дом</li><li>Овен</li><li>27°54′37″</li><li class="t">Krittika · пада 1</li><li>Управитель 5-го и 8-го домов</li><li class="g">Атмакарака</li><li>Ретроградный</li><li class="g">D9 — Стрелец</li></ul>
+        <p>Атмакарака, управитель 5-го и 8-го домов, ретроградный, в дружественном знаке Марса. Высшие знания через личный опыт, инициативу и самостоятельное исследование. В Дхарма-бхаве — учителя, философия, духовные традиции, путешествия.</p>
+        <p>Управитель 5-го в 9-м и обмен с Марсом связывают творчество и высшие знания; управитель 8-го в 9-м — трансформацию, эзотерические исследования и мировоззрение. Атмакарака подчёркивает различение информации и мудрости, этику и ответственную передачу опыта. Ретроградность не означает автоматическую слабость.</p>
+        <p>Krittika: Солнце, Агни, лезвие, Dahana Shakti — очищение и различение. В D9 собственный Стрелец. Широкое соединение с Кету (20°27′02″), не тесное. Аспекты: 5-й на 1-й дом, 7-й на 3-й (Раху), 9-й на 5-й (Su, Ma, Me).</p>
+        <p class="task"><b>Задача</b> — воплощать мудрость в образе жизни.</p>
+      </div></article>
+
+      <article class="card pcard" id="p-ve"><div class="pic"><svg viewBox="0 0 120 120" class="planet-svg" role="img" aria-hidden="true"><defs><radialGradient id="bgVep" cx="50%" cy="45%" r="70%"><stop offset="0" stop-color="#2d2158"/><stop offset="1" stop-color="#0e0a22"/></radialGradient><radialGradient id="gVep" cx="38%" cy="35%" r="70%"><stop offset="0" stop-color="#fffbea"/><stop offset="0.55" stop-color="#f3dba6"/><stop offset="1" stop-color="#b98a4a"/></radialGradient><radialGradient id="shVep" cx="38%" cy="35%" r="72%"><stop offset="0" stop-color="rgba(0,0,0,0)"/><stop offset="0.62" stop-color="rgba(0,0,0,0)"/><stop offset="1" stop-color="rgba(5,2,15,.55)"/></radialGradient><clipPath id="cVep"><circle cx="60" cy="60" r="32"/></clipPath></defs><rect width="120" height="120" rx="26" fill="url(#bgVep)"/><circle cx="60.9" cy="66.9" r="0.6" fill="#fff" opacity="0.59"/><circle cx="72.6" cy="60.6" r="0.8" fill="#fff" opacity="0.73"/><circle cx="54.7" cy="63.7" r="1.2" fill="#fff" opacity="0.63"/><circle cx="31.7" cy="62.6" r="1" fill="#fff" opacity="0.86"/><circle cx="104.0" cy="26.7" r="1.2" fill="#fff" opacity="0.43"/><circle cx="17.6" cy="53.5" r="0.6" fill="#fff" opacity="0.72"/><circle cx="52.0" cy="27.8" r="1" fill="#fff" opacity="0.78"/><circle cx="104.5" cy="21.3" r="1" fill="#fff" opacity="0.43"/><circle cx="102.9" cy="112.4" r="0.8" fill="#fff" opacity="0.76"/><circle cx="14.5" cy="103.1" r="0.8" fill="#fff" opacity="0.89"/><circle cx="97.2" cy="22.1" r="1.2" fill="#fff" opacity="0.90"/><circle cx="49.2" cy="51.2" r="1" fill="#fff" opacity="0.53"/><circle cx="84.9" cy="6.2" r="1.2" fill="#fff" opacity="0.59"/><circle cx="6.0" cy="41.1" r="1" fill="#fff" opacity="0.63"/><circle cx="60" cy="60" r="32" fill="url(#gVep)"/><g clip-path="url(#cVep)" fill="none" stroke="#fff" stroke-width="3" opacity=".35"><path d="M28 50 Q60 38 92 54"/><path d="M28 64 Q58 56 92 70"/><path d="M30 78 Q62 70 90 84"/></g><circle cx="60" cy="60" r="32" fill="url(#shVep)"/></svg></div><div>
+        <span class="tag">Венера — Shukra</span><h3>Венера в Водолее</h3>
+        <ul class="meta"><li>7 дом</li><li>Водолей</li><li>04°31′24″</li><li class="t">Dhanishta · пада 4</li><li>Управитель 3-го и 10-го домов</li><li class="g">Даракарака</li></ul>
+        <p>Управитель 3-го и 10-го домов, Даракарака. В дружественном знаке Сатурна — сообщества, инновации, дружба, свобода, эстетика и сотрудничество. В 7-м доме — клиенты, консультации, брак, дипломатия; аспект на Лагну.</p>
+        <p>Управитель 10-го в 7-м связывает карьеру с клиентами и партнёрами; управитель 3-го в 7-м — маркетинг и коммуникацию с внешним миром.</p>
+        <p>Dhanishta: Марс, восемь Васу, барабан и флейта, Khyapayitri Shakti — известность и процветание. Музыкальная символика созвучна музыкальному образованию и звукотерапии. Четвёртая пада добавляет глубину и трансформацию. Управитель накшатры Марс в 5-м.</p>
+        <p class="task"><b>Задача</b> — гармоничные отношения и сообщества без потери индивидуальности.</p>
+      </div></article>
+
+      <article class="card pcard" id="p-sa"><div class="pic"><svg viewBox="0 0 120 120" class="planet-svg" role="img" aria-hidden="true"><defs><radialGradient id="bgSap" cx="50%" cy="45%" r="70%"><stop offset="0" stop-color="#2d2158"/><stop offset="1" stop-color="#0e0a22"/></radialGradient><radialGradient id="gSap" cx="38%" cy="35%" r="70%"><stop offset="0" stop-color="#fbf0cf"/><stop offset="0.6" stop-color="#d8b878"/><stop offset="1" stop-color="#8d6b38"/></radialGradient><radialGradient id="shSap" cx="38%" cy="35%" r="72%"><stop offset="0" stop-color="rgba(0,0,0,0)"/><stop offset="0.62" stop-color="rgba(0,0,0,0)"/><stop offset="1" stop-color="rgba(5,2,15,.55)"/></radialGradient><linearGradient id="rSap" x1="0" x2="1"><stop offset="0" stop-color="#c9a66a" stop-opacity=".2"/><stop offset=".5" stop-color="#f3e2b5"/><stop offset="1" stop-color="#c9a66a" stop-opacity=".2"/></linearGradient></defs><rect width="120" height="120" rx="26" fill="url(#bgSap)"/><circle cx="11.2" cy="114.3" r="0.8" fill="#fff" opacity="0.88"/><circle cx="15.7" cy="33.7" r="0.6" fill="#fff" opacity="0.85"/><circle cx="24.3" cy="88.6" r="1.2" fill="#fff" opacity="0.82"/><circle cx="79.7" cy="110.0" r="1.2" fill="#fff" opacity="0.43"/><circle cx="106.9" cy="67.9" r="1" fill="#fff" opacity="0.40"/><circle cx="10.4" cy="81.1" r="1.2" fill="#fff" opacity="0.84"/><circle cx="34.1" cy="5.9" r="0.6" fill="#fff" opacity="0.79"/><circle cx="13.4" cy="99.9" r="0.6" fill="#fff" opacity="0.50"/><circle cx="17.6" cy="5.3" r="1.2" fill="#fff" opacity="0.86"/><circle cx="34.0" cy="18.5" r="0.8" fill="#fff" opacity="0.87"/><circle cx="112.6" cy="33.3" r="0.8" fill="#fff" opacity="0.46"/><circle cx="38.9" cy="38.2" r="0.8" fill="#fff" opacity="0.51"/><circle cx="60.0" cy="23.9" r="1" fill="#fff" opacity="0.79"/><circle cx="115.4" cy="8.1" r="0.6" fill="#fff" opacity="0.75"/><ellipse cx="60" cy="62" rx="50" ry="13" fill="none" stroke="url(#rSap)" stroke-width="6" transform="rotate(-14 60 62)"/><circle cx="60" cy="60" r="25" fill="url(#gSap)"/><circle cx="60" cy="60" r="25" fill="url(#shSap)"/><path d="M11.5 73.6 A50 13 -14 0 0 108.5 49" fill="none" stroke="url(#rSap)" stroke-width="6" transform="rotate(0)"/></svg></div><div>
+        <span class="tag">Сатурн — Shani</span><h3>Сатурн в Раке</h3>
+        <ul class="meta"><li>12 дом</li><li>Рак</li><li>22°10′59″</li><li class="t">Ashlesha · пада 2</li><li>Управитель 6-го и 7-го домов</li><li>Ретроградный</li><li class="g">D9 — Козерог</li></ul>
+        <p>Ретроградный управитель 6-го и 7-го домов в знаке естественного врага Луны. Время, ответственность, дисциплина, эмоциональная устойчивость. В 12-м доме — зарубежные страны, уединение, сон, ретриты, садхана, расходы и освобождение.</p>
+        <p>Управитель 6-го в 12-м соответствует одному из условий Харша-йоги, но двойное управление и аспект Марса делают результаты смешанными. Управитель 7-го в 12-м связывает партнёрство с переездами, расходами и личным пространством, не предопределяя неблагоприятный брак.</p>
+        <p>Ashlesha: Меркурий, Наги, свернувшаяся змея, Visashleshana Shakti — работа с привязанностями и внутренними установками. В D9 собственный Козерог. Аспекты: 3-й на 2-й, 7-й на 6-й, 10-й на 9-й (Юпитер и Кету).</p>
+        <p class="task"><b>Задача</b> — дисциплина, поддерживающая жизнь, а не бесконечные обязательства.</p>
+      </div></article>
+
+      <article class="card pcard" id="p-ra"><div class="pic"><svg viewBox="0 0 120 120" class="planet-svg" role="img" aria-hidden="true"><defs><radialGradient id="bgRap" cx="50%" cy="45%" r="70%"><stop offset="0" stop-color="#2d2158"/><stop offset="1" stop-color="#0e0a22"/></radialGradient><radialGradient id="gRap" cx="55%" cy="55%" r="70%"><stop offset="0" stop-color="#5b4a9a"/><stop offset="0.6" stop-color="#241845"/><stop offset="1" stop-color="#0c0720"/></radialGradient><radialGradient id="cRap" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="rgba(255,215,130,0)"/><stop offset="0.78" stop-color="rgba(255,215,130,0)"/><stop offset="0.86" stop-color="rgba(255,215,130,.9)"/><stop offset="1" stop-color="rgba(255,215,130,0)"/></radialGradient></defs><rect width="120" height="120" rx="26" fill="url(#bgRap)"/><circle cx="65.7" cy="25.2" r="1.2" fill="#fff" opacity="0.49"/><circle cx="54.1" cy="77.7" r="1.2" fill="#fff" opacity="0.71"/><circle cx="65.1" cy="103.5" r="1" fill="#fff" opacity="0.73"/><circle cx="114.0" cy="42.4" r="0.8" fill="#fff" opacity="0.57"/><circle cx="42.9" cy="10.1" r="0.8" fill="#fff" opacity="0.36"/><circle cx="74.1" cy="102.5" r="1.2" fill="#fff" opacity="0.44"/><circle cx="13.5" cy="98.2" r="1" fill="#fff" opacity="0.68"/><circle cx="81.6" cy="9.1" r="0.8" fill="#fff" opacity="0.44"/><circle cx="53.9" cy="33.5" r="1" fill="#fff" opacity="0.88"/><circle cx="65.3" cy="31.4" r="1" fill="#fff" opacity="0.47"/><circle cx="24.5" cy="41.6" r="0.6" fill="#fff" opacity="0.61"/><circle cx="60.3" cy="26.5" r="0.6" fill="#fff" opacity="0.40"/><circle cx="95.5" cy="20.1" r="0.6" fill="#fff" opacity="0.57"/><circle cx="37.6" cy="74.5" r="0.6" fill="#fff" opacity="0.67"/><circle cx="60" cy="60" r="44" fill="url(#cRap)"/><circle cx="60" cy="60" r="32" fill="url(#gRap)"/><text x="60" y="70" text-anchor="middle" font-size="30" fill="#e9cf8a" font-family="DejaVu Sans,serif">☊</text></svg></div><div>
+        <span class="tag">Раху — Северный лунный узел</span><h3>Раху в Весах</h3>
+        <ul class="meta"><li>3 дом</li><li>Весы</li><li>07°27′35″</li><li class="t">Swati · пада 1</li><li class="g">Собственная накшатра</li><li>D9 — Стрелец</li></ul>
+        <p>Раху — усиление, необычность, желание нового опыта, амбиции, выход за привычные границы. Он показывает направление развития: там, где стоит Раху, особенно сильно желание исследовать и расти, могут появляться необычные возможности, наставники и знания — важно сохранять различение.</p>
+        <p>Северный лунный узел. В Весах — сотрудничество, дизайн, дипломатия, социальные связи. В третьем доме Упачая — самостоятельные усилия, смелость, коммуникация, маркетинг, технологии и эксперименты.</p>
+        <p>Swati: собственная накшатра Раху, Ваю, росток на ветру, Pradhvamsa Shakti — независимость, гибкость, движение. Первая пада связывает это с философией и обучением. Диспозитор Венера в 7-м, управитель 10-го. Аспект Юпитера из 9-го.</p>
+        <p class="task"><b>Задача</b> — собственный голос и осознанный выбор возможностей.</p>
+      </div></article>
+
+      <article class="card pcard" id="p-ke"><div class="pic"><svg viewBox="0 0 120 120" class="planet-svg" role="img" aria-hidden="true"><defs><radialGradient id="bgKep" cx="50%" cy="45%" r="70%"><stop offset="0" stop-color="#2d2158"/><stop offset="1" stop-color="#0e0a22"/></radialGradient><radialGradient id="gKep" cx="62%" cy="38%" r="70%"><stop offset="0" stop-color="#7fe3d6"/><stop offset="0.55" stop-color="#137a82"/><stop offset="1" stop-color="#05343a"/></radialGradient><linearGradient id="tKep" x1="1" x2="0"><stop offset="0" stop-color="#7fe3d6" stop-opacity=".75"/><stop offset="1" stop-color="#7fe3d6" stop-opacity="0"/></linearGradient></defs><rect width="120" height="120" rx="26" fill="url(#bgKep)"/><circle cx="63.3" cy="88.1" r="1.2" fill="#fff" opacity="0.77"/><circle cx="84.7" cy="59.3" r="1" fill="#fff" opacity="0.75"/><circle cx="76.0" cy="8.9" r="1.2" fill="#fff" opacity="0.75"/><circle cx="95.0" cy="19.6" r="0.6" fill="#fff" opacity="0.80"/><circle cx="69.4" cy="104.0" r="0.8" fill="#fff" opacity="0.40"/><circle cx="8.7" cy="75.4" r="0.6" fill="#fff" opacity="0.56"/><circle cx="54.6" cy="9.7" r="0.6" fill="#fff" opacity="0.69"/><circle cx="80.2" cy="58.8" r="0.6" fill="#fff" opacity="0.60"/><circle cx="11.9" cy="108.4" r="0.6" fill="#fff" opacity="0.71"/><circle cx="11.4" cy="86.5" r="1" fill="#fff" opacity="0.80"/><circle cx="98.8" cy="30.3" r="0.8" fill="#fff" opacity="0.48"/><circle cx="76.8" cy="55.6" r="1.2" fill="#fff" opacity="0.39"/><circle cx="106.0" cy="36.2" r="0.6" fill="#fff" opacity="0.69"/><circle cx="76.0" cy="12.7" r="0.8" fill="#fff" opacity="0.53"/><path d="M68 48 L8 22 L10 34 L4 46 L66 72 Z" fill="url(#tKep)"/><circle cx="74" cy="60" r="24" fill="url(#gKep)"/><text x="74" y="69" text-anchor="middle" font-size="24" fill="#fff4d6" font-family="DejaVu Sans,serif">☋</text></svg></div><div>
+        <span class="tag">Кету — Южный лунный узел</span><h3>Кету в Овне</h3>
+        <ul class="meta"><li>9 дом</li><li>Овен</li><li>07°27′35″</li><li class="t">Ashwini · пада 3</li><li class="g">Собственная накшатра</li><li>D9 — Близнецы</li></ul>
+        <p>Кету — отрешённость, накопленный опыт прошлого, интуиция, отпускание и духовный поиск. Там, где стоит Кету, многое знакомо и даётся естественно, а привычное перестаёт удовлетворять — появляется желание смотреть глубже и освобождаться от лишнего.</p>
+        <p>Южный лунный узел. В Овне — символика накопленного опыта самостоятельного действия. В девятом доме — непосредственный духовный опыт, переосмысление убеждений, учителя и поиск истины.</p>
+        <p>Ashwini: собственная накшатра Кету, Ашвини Кумары, голова лошади, Shidhra Vyapani Shakti — начало, движение и восстановление. Третья пада связывает опыт с коммуникацией. Диспозитор Марс в 5-м вместе с Солнцем и Меркурием.</p>
+        <p class="task"><b>Задача</b> — превращать внутренний опыт в доступные знания и практики.</p>
+      </div></article>
+    </section>
+
+    <section class="sec" id="s4">
+      <div class="sh"><span class="n">4</span><h2>Кармическая ось 3–9</h2></div>
+      <figure class="fig w6"><svg viewBox="0 0 600 380" role="img" aria-label="Ось 3–9: Кету в 9-м доме в Овне и Раху в 3-м доме в Весах" font-family="Jost,sans-serif">
+<circle cx="300" cy="185" r="140" fill="#f6f2fb" stroke="#d9cfe8" stroke-width="2"/><line x1="300" y1="45" x2="300" y2="325" stroke="#cbbbe2" stroke-width="2" stroke-dasharray="8 7"/>
+<line x1="130" y1="185" x2="470" y2="185" stroke="#0e7c86" stroke-width="6"/>
+<circle cx="130" cy="185" r="64" fill="#e6f4f3" stroke="#0e7c86" stroke-width="4"/><circle cx="470" cy="185" r="64" fill="#efe9f7" stroke="#6b3fa0" stroke-width="4"/><circle cx="300" cy="185" r="48" fill="#fbf5e6" stroke="#c9a24a" stroke-width="2.5"/>
+<text x="130" y="179" text-anchor="middle" font-size="27" font-weight="500" fill="#2e2840">Кету</text><text x="130" y="206" text-anchor="middle" font-size="16" fill="#2e2840">9-й дом</text>
+<text x="470" y="179" text-anchor="middle" font-size="27" font-weight="500" fill="#2e2840">Раху</text><text x="470" y="206" text-anchor="middle" font-size="16" fill="#2e2840">3-й дом</text>
+<text x="300" y="181" text-anchor="middle" font-size="14" fill="#8a6a1e">Передача</text><text x="300" y="199" text-anchor="middle" font-size="14" fill="#8a6a1e">знаний</text>
+<text x="130" y="98" text-anchor="middle" font-size="21" font-weight="500" fill="#3b2466">Овен · Ashwini</text><text x="470" y="98" text-anchor="middle" font-size="21" font-weight="500" fill="#3b2466">Весы · Swati</text>
+<text x="130" y="280" text-anchor="middle" font-size="16" fill="#2e2840">Высшие знания</text><text x="130" y="302" text-anchor="middle" font-size="16" fill="#2e2840">Учителя · Опыт</text>
+<text x="470" y="280" text-anchor="middle" font-size="16" fill="#2e2840">Собственный голос</text><text x="470" y="302" text-anchor="middle" font-size="16" fill="#2e2840">Навыки · Сотрудничество</text>
+<text x="300" y="362" text-anchor="middle" font-size="20" fill="#0e7c86">От накопления опыта к его передаче</text></svg></figure>
+      <p>Кету в Овне, 9-й дом: высшие знания, традиции, учителя, индивидуальный поиск. Раху в Весах, 3-й дом: собственный голос, практические навыки, сотрудничество, распространение информации. Оба узла в собственных накшатрах. Диспозитор Кету Марс в 5-м; диспозитор Раху Венера в 7-м. Путь от накопления опыта к его передаче, без отказа от дальнейшего обучения.</p>
+      <div class="flow" role="img" aria-label="Кету 9 → Марс 5 → передача знаний → Венера 7 → Раху 3"><span class="node"><b>Кету</b><small>9-й дом</small></span><span class="arr" aria-hidden="true">→</span><span class="node"><b>Марс</b><small>5-й дом</small></span><span class="arr" aria-hidden="true">→</span><span class="node"><b>Передача знаний</b></span><span class="arr" aria-hidden="true">→</span><span class="node"><b>Венера</b><small>7-й дом</small></span><span class="arr" aria-hidden="true">→</span><span class="node"><b>Раху</b><small>3-й дом</small></span></div>
+      <div class="card">
+        <span class="tag">Что такое Раху и Кету</span>
+        <figure class="nodesimg">
+          <img src="/astrology/rahu-ketu-nodes.webp" alt="Схема: Земля обращается вокруг Солнца, Луна — вокруг Земли; две точки, где орбита Луны пересекает плоскость орбиты Земли, — Раху и Кету" width="1200" height="675" loading="lazy">
+          <figcaption>Орбита Луны наклонена к плоскости орбиты Земли (эклиптике). Две точки, где они пересекаются, — Раху и Кету.</figcaption>
+        </figure>
+        <p>Раху и Кету — это лунные узлы: точки, в которых орбита Луны пересекает видимый путь Солнца. Это не настоящие планеты, а математические точки, поэтому в ведической астрологии их называют теневыми планетами (чхая-граха). Узлы всегда стоят точно друг напротив друга и движутся по зодиаку в обратном направлении.</p>
+        <p style="margin:0">При этом они очень важны: именно рядом с узлами происходят солнечные и лунные затмения. В натальной карте Раху показывает, куда нас тянет, чего хочется больше и где мы растём. Кету — что уже пройдено, что знакомо по прошлому опыту и что пора отпустить.</p>
+      </div>
+    </section>
+
+    <section class="sec" id="s5">
+      <div class="sh"><span class="n">5</span><h2>Управители двенадцати домов</h2></div>
+      <p>Пять управлений сосредоточены в 5-м доме (1, 2, 4, 9, 11); два в 7-м (3, 10); два в 9-м (5, 8); два в 12-м (6, 7); одно в 10-м (12). Пятый дом — центральный узел личности, ресурсов, образования, дхармы и доходов.</p>
+      <div class="lords" role="img" aria-label="Распределение управлений по домам">
+        <div class="top"><b>5</b><span>5-й дом · дома 1, 2, 4, 9, 11</span></div>
+        <div><b>2</b><span>7-й дом · дома 3, 10</span></div>
+        <div><b>2</b><span>9-й дом · дома 5, 8</span></div>
+        <div><b>2</b><span>12-й дом · дома 6, 7</span></div>
+        <div><b>1</b><span>10-й дом · дом 12</span></div>
+      </div>
+      <div class="tw"><table class="tb"><thead><tr><th>Дом</th><th>Знак</th><th>Управитель</th><th>Дом управителя</th></tr></thead><tbody>
+        <tr><th>1</th><td>Лев</td><td>Солнце</td><td>5</td></tr><tr><th>2</th><td>Дева</td><td>Меркурий</td><td>5</td></tr><tr><th>3</th><td>Весы</td><td>Венера</td><td>7</td></tr><tr><th>4</th><td>Скорпион</td><td>Марс</td><td>5</td></tr><tr><th>5</th><td>Стрелец</td><td>Юпитер</td><td>9</td></tr><tr><th>6</th><td>Козерог</td><td>Сатурн</td><td>12</td></tr><tr><th>7</th><td>Водолей</td><td>Сатурн</td><td>12</td></tr><tr><th>8</th><td>Рыбы</td><td>Юпитер</td><td>9</td></tr><tr><th>9</th><td>Овен</td><td>Марс</td><td>5</td></tr><tr><th>10</th><td>Телец</td><td>Венера</td><td>7</td></tr><tr><th>11</th><td>Близнецы</td><td>Меркурий</td><td>5</td></tr><tr><th>12</th><td>Рак</td><td>Луна</td><td>10</td></tr>
+      </tbody></table></div>
+    </section>
+
+    <section class="sec" id="s6">
+      <div class="sh"><span class="n">6</span><h2>Йоги и комбинации</h2></div>
+      <figure class="fig w5"><svg viewBox="0 0 520 220" role="img" aria-label="Паривартана: Марс в Стрельце (5) и Юпитер в Овне (9) обмениваются знаками" font-family="Jost,sans-serif">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c9a24a"/></marker></defs>
+<circle cx="120" cy="110" r="78" fill="#fdf1ec" stroke="#d9714a" stroke-width="3"/><circle cx="400" cy="110" r="78" fill="#fbf3e4" stroke="#c9a24a" stroke-width="3"/>
+<text x="120" y="88" text-anchor="middle" font-size="15" fill="#7a5a52">Стрелец · 5-й дом</text><text x="120" y="118" text-anchor="middle" font-size="26" font-weight="500" fill="#a63a22">Марс</text><text x="120" y="142" text-anchor="middle" font-size="13" fill="#7a5a52">знак Юпитера</text>
+<text x="400" y="88" text-anchor="middle" font-size="15" fill="#7a6a42">Овен · 9-й дом</text><text x="400" y="118" text-anchor="middle" font-size="26" font-weight="500" fill="#8a5530">Юпитер</text><text x="400" y="142" text-anchor="middle" font-size="13" fill="#7a6a42">знак Марса</text>
+<path d="M190 70 Q260 18 330 70" fill="none" stroke="#c9a24a" stroke-width="3" marker-end="url(#ah)"/><path d="M330 150 Q260 202 190 150" fill="none" stroke="#c9a24a" stroke-width="3" marker-end="url(#ah)"/>
+<text x="260" y="36" text-anchor="middle" font-size="13" fill="#8a6a1e">Йогакарака</text><text x="260" y="196" text-anchor="middle" font-size="13" fill="#8a6a1e">Атмакарака</text></svg><figcaption>Паривартана Марса и Юпитера — обмен знаками управителей 5-го и 9-го домов</figcaption></figure>
+      <div class="yogas">
+        <div class="card"><span class="tag">Паривартана</span><h3>Марс ↔ Юпитер</h3><p style="margin:0">Паривартана Марса и Юпитера: Марс в Стрельце, Юпитер в Овне. Обмен управителей 5-го и 9-го домов, с участием 4-го и 8-го. Йогакарака и Атмакарака связывают трансформацию, образование, творчество и духовный опыт.</p></div>
+        <div class="card"><span class="tag">Раджа-йога</span><h3>Солнце и Марс</h3><p style="margin:0">Раджа-йога Солнца и Марса: соединение Лагнеша с Йогакаракой в 5-м.</p></div>
+        <div class="card"><span class="tag">Будха-Адитья</span><h3>Солнце и Меркурий</h3><p style="margin:0">Будха-Адитья: Солнце и Меркурий, интеллект и организация; сожжение и ретроградность влияют на качество.</p></div>
+        <div class="card"><span class="tag">Дхана-йоги</span><h3>Ресурсы через 5-й дом</h3><p style="margin:0">Дхана-йоги: управитель 2 и 11 в 5-м, соединение с управителями 1 и 9, аспект управителя 5.</p></div>
+        <div class="card"><span class="tag">Амала-йога</span><h3>Луна в 10-м</h3><p style="margin:0">Амала-йога: растущая экзальтированная Луна в 10-м, с учётом управления 12-м.</p></div>
+        <div class="card"><span class="tag">Харша-йога</span><h3>Сатурн в 12-м</h3><p style="margin:0">Харша-йога: управитель 6-го в 12-м, смешанные условия.</p></div>
+        <div class="card"><span class="tag">Варготтама</span><h3>Меркурий</h3><p style="margin:0">Варготтама Меркурия.</p></div>
+        <div class="card"><span class="tag">Сожжение</span><h3>Марс и Меркурий</h3><p style="margin:0">Сожжение Марса и Меркурия: соответственно 10°58′36″ и 7°58′01″. Сила йог количественно не рассчитана.</p></div>
+      </div>
+      <figure class="fig w5" style="margin-top:16px"><svg viewBox="0 0 530 170" role="img" aria-label="Соединение в Стрельце: Марс 7°47′, Солнце 18°46′, Меркурий 26°44′" font-family="Jost,sans-serif">
+<line x1="40" y1="75" x2="490" y2="75" stroke="#d9cfe8" stroke-width="4" stroke-linecap="round"/><line x1="40" y1="70" x2="40" y2="80" stroke="#b9adc9"/><text x="40" y="96" text-anchor="middle" font-size="11" fill="#8a8198">0°</text><line x1="115" y1="70" x2="115" y2="80" stroke="#b9adc9"/><text x="115" y="96" text-anchor="middle" font-size="11" fill="#8a8198">5°</text><line x1="190" y1="70" x2="190" y2="80" stroke="#b9adc9"/><text x="190" y="96" text-anchor="middle" font-size="11" fill="#8a8198">10°</text><line x1="265" y1="70" x2="265" y2="80" stroke="#b9adc9"/><text x="265" y="96" text-anchor="middle" font-size="11" fill="#8a8198">15°</text><line x1="340" y1="70" x2="340" y2="80" stroke="#b9adc9"/><text x="340" y="96" text-anchor="middle" font-size="11" fill="#8a8198">20°</text><line x1="415" y1="70" x2="415" y2="80" stroke="#b9adc9"/><text x="415" y="96" text-anchor="middle" font-size="11" fill="#8a8198">25°</text><line x1="490" y1="70" x2="490" y2="80" stroke="#b9adc9"/><text x="490" y="96" text-anchor="middle" font-size="11" fill="#8a8198">30°</text><circle cx="156.8" cy="75" r="11" fill="#c0432a"/><text x="156.8" y="52" text-anchor="middle" font-size="14" font-weight="500" fill="#2e2840">Марс</text><text x="156.8" y="36" text-anchor="middle" font-size="12" fill="#5f5870">7°47′</text><circle cx="321.5" cy="75" r="11" fill="#e09a1c"/><text x="321.5" y="52" text-anchor="middle" font-size="14" font-weight="500" fill="#2e2840">Солнце</text><text x="321.5" y="36" text-anchor="middle" font-size="12" fill="#5f5870">18°46′</text><circle cx="441.0" cy="75" r="11" fill="#5d7a8a"/><text x="441.0" y="52" text-anchor="middle" font-size="14" font-weight="500" fill="#2e2840">Меркурий</text><text x="441.0" y="36" text-anchor="middle" font-size="12" fill="#5f5870">26°44′</text><path d="M156.8 112 L321.5 112" stroke="#c0432a" stroke-width="3" stroke-dasharray="5 4"/><text x="239.1" y="128" text-anchor="middle" font-size="12" fill="#a63a22">сожжение 10°58′36″</text><path d="M321.5 140 L441.0 140" stroke="#5d7a8a" stroke-width="3" stroke-dasharray="5 4"/><text x="381.2" y="156" text-anchor="middle" font-size="12" fill="#3f5a68">сожжение 7°58′01″</text></svg><figcaption>Соединение в Стрельце, 5-й дом: Марс 7°47′ → Солнце 18°46′ → Меркурий 26°44′</figcaption></figure>
+    </section>
+
+    <section class="sec" id="s7">
+      <div class="sh"><span class="n">7</span><h2>Граха-дришти</h2></div>
+      <div class="grid2">
+        <div class="tw" style="margin:0"><table class="tb"><thead><tr><th>Граха</th><th>Аспектирует дома</th></tr></thead><tbody>
+          <tr><th>Солнце</th><td>11</td></tr><tr><th>Луна</th><td>4</td></tr><tr><th>Марс</th><td>8, 11, 12</td></tr><tr><th>Меркурий</th><td>11</td></tr><tr class="hl"><th>Юпитер</th><td>1, 3, 5</td></tr><tr><th>Венера</th><td>1</td></tr><tr><th>Сатурн</th><td>2, 6, 9</td></tr>
+        </tbody></table></div>
+        <figure class="fig w3" style="margin:0"><svg viewBox="-4 -4 308 308" role="img" aria-label="Аспекты Юпитера из 9-го дома на 1-й, 3-й и 5-й дома" font-family="Jost,sans-serif"><defs><marker id="ah3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c9a24a"/></marker></defs><rect x="0" y="0" width="300" height="300" fill="none" stroke="#6b3fa0" stroke-width="2"/><path d="M150 0 L225 75 L150 150 L75 75Z" fill="#f3d98f" stroke="#c9bedd" stroke-width="1.5"/><path d="M0 0 L150 0 L75 75Z" fill="#fff" stroke="#c9bedd" stroke-width="1.5"/><path d="M0 0 L75 75 L0 150Z" fill="#f3d98f" stroke="#c9bedd" stroke-width="1.5"/><path d="M0 150 L75 75 L150 150 L75 225Z" fill="#fff" stroke="#c9bedd" stroke-width="1.5"/><path d="M0 150 L75 225 L0 300Z" fill="#f3d98f" stroke="#c9bedd" stroke-width="1.5"/><path d="M0 300 L75 225 L150 300Z" fill="#fff" stroke="#c9bedd" stroke-width="1.5"/><path d="M150 300 L75 225 L150 150 L225 225Z" fill="#fff" stroke="#c9bedd" stroke-width="1.5"/><path d="M150 300 L225 225 L300 300Z" fill="#fff" stroke="#c9bedd" stroke-width="1.5"/><path d="M300 300 L225 225 L300 150Z" fill="#3b2466" stroke="#c9bedd" stroke-width="1.5"/><path d="M300 150 L225 225 L150 150 L225 75Z" fill="#fff" stroke="#c9bedd" stroke-width="1.5"/><path d="M300 150 L225 75 L300 0Z" fill="#fff" stroke="#c9bedd" stroke-width="1.5"/><path d="M300 0 L225 75 L150 0Z" fill="#fff" stroke="#c9bedd" stroke-width="1.5"/><line x1="275" y1="225" x2="160" y2="87" stroke="#c9a24a" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#ah3)" opacity=".9"/><line x1="275" y1="225" x2="39" y2="83" stroke="#c9a24a" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#ah3)" opacity=".9"/><line x1="275" y1="225" x2="41" y2="225" stroke="#c9a24a" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#ah3)" opacity=".9"/><text x="275" y="230" text-anchor="middle" font-size="15" font-weight="500" fill="#f3d98f">Ju 9</text><text x="150" y="80" text-anchor="middle" font-size="14" font-weight="500" fill="#3b2466">1</text><text x="25" y="80" text-anchor="middle" font-size="14" font-weight="500" fill="#3b2466">3</text><text x="25" y="230" text-anchor="middle" font-size="14" font-weight="500" fill="#3b2466">5</text></svg><figcaption>Юпитер · 9 → аспекты: 1, 3, 5</figcaption></figure>
+      </div>
+      <p>Солнце → 11; Луна → 4; Марс → 8, 11, 12; Меркурий → 11; Юпитер → 1, 3, 5; Венера → 1; Сатурн → 2, 6, 9. Одиннадцатый дом получает три аспекта из пятого. Юпитер и Венера аспектируют Лагну; Сатурн — Юпитер и Кету; Марс — Сатурн. Последняя связь подчёркивает баланс действия и восстановления. Аспекты узлов не включены из-за различий школ.</p>
+    </section>
+
+    <section class="sec" id="s8">
+      <div class="sh"><span class="n">8</span><h2>Отношения, брак и семья</h2></div>
+      <div class="grid2">
+        <figure class="fig w4" style="margin:0"><svg viewBox="0 0 400 310" role="img" aria-label="Цепочка диспозиторов: Венера → Сатурн → Луна → Венера" font-family="Jost,sans-serif"><defs><marker id="ah2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c9a24a"/></marker></defs><line x1="226.4" y1="77.7" x2="311.3" y2="199.0" stroke="#c9a24a" stroke-width="3" marker-end="url(#ah2)"/><line x1="294.0" y1="240.0" x2="110.0" y2="240.0" stroke="#c9a24a" stroke-width="3" marker-end="url(#ah2)"/><line x1="86.4" y1="202.3" x2="171.3" y2="81.0" stroke="#c9a24a" stroke-width="3" marker-end="url(#ah2)"/><circle cx="200" cy="40" r="40" fill="#fff" stroke="#b0517f" stroke-width="3"/><text x="200" y="45" text-anchor="middle" font-size="14" font-weight="500" fill="#b0517f">Венера · 7</text><text x="200" y="-10" text-anchor="middle" font-size="12" fill="#5f5870">Водолей → знак Сатурна</text><circle cx="340" cy="240" r="40" fill="#fff" stroke="#3b4a9a" stroke-width="3"/><text x="340" y="245" text-anchor="middle" font-size="14" font-weight="500" fill="#3b4a9a">Сатурн · 12</text><text x="340" y="298" text-anchor="middle" font-size="12" fill="#5f5870">Рак → знак Луны</text><circle cx="60" cy="240" r="40" fill="#fff" stroke="#7c7899" stroke-width="3"/><text x="60" y="245" text-anchor="middle" font-size="14" font-weight="500" fill="#7c7899">Луна · 10</text><text x="60" y="298" text-anchor="middle" font-size="12" fill="#5f5870">Телец → знак Венеры</text></svg><figcaption>Замкнутая цепочка диспозиторов</figcaption></figure>
+        <div>
+          <p>Венера в 7-м в Водолее: дружба, свобода, гармония и уважение индивидуальности. Управитель 7-го Сатурн в 12-м: международная среда, переезды, личное пространство. Замкнутая цепочка диспозиторов Венера → Сатурн → Луна → Венера связывает отношения, уединение и профессию; это не классическая двухпланетная Паривартана.</p>
+        </div>
+      </div>
+      <p>Активный 5-й дом и аспект Юпитера на собственный знак подчёркивают детей, учеников и образование. Важно давать детям пространство для собственного опыта. Марс в 5-м от Лагны, в 8-м от Луны: некоторые школы учитывают Мангала-дошу от Луны, но нельзя делать однозначные выводы о браке.</p>
+    </section>
+
+    <section class="sec" id="s9">
+      <div class="sh"><span class="n">9</span><h2>Профессиональная реализация</h2></div>
+      <div class="tw"><table class="tb"><thead><tr><th>Направление</th><th>Показатели в карте</th></tr></thead><tbody>
+        <tr><th>Предпринимательство</th><td>Меркурий, Раху, Солнце и Марс</td></tr>
+        <tr><th>Наставничество</th><td>Юпитер AK и обмен 5–9</td></tr>
+        <tr><th>Холистические практики</th><td>Юпитер, Кету, Сатурн и связь 12–10</td></tr>
+        <tr><th>Музыка и звукотерапия</th><td>Венера в Dhanishta, Луна в Rohini</td></tr>
+        <tr><th>Искусство и дизайн</th><td>Purva Phalguni, Венера, 5-й дом</td></tr>
+        <tr><th>Сообщества</th><td>Венера в Водолее, Луна в 10-м, аспекты на 11-й</td></tr>
+        <tr><th>Технологии</th><td>Раху в 3-м, Меркурий в 5-м</td></tr>
+        <tr><th>Международные проекты и ретриты</th><td>9-й и 12-й дома</td></tr>
+      </tbody></table></div>
+      <p>Предпринимательский опыт может служить инструментом структурирования духовных знаний. Эти сопоставления с реальной деятельностью символические.</p>
+    </section>
+
+    <section class="sec" id="s10">
+      <div class="sh"><span class="n">10</span><h2>Финансовый потенциал</h2></div>
+      <p>Управитель 2-го и 11-го Меркурий в 5-м: знания, речь, интеллектуальные продукты и творчество. Сатурн аспектирует 2-й дом, добавляя долгосрочную дисциплину. Солнце, Марс и Меркурий аспектируют 11-й.</p>
+      <div class="flow" role="img" aria-label="Знания 9 → Продукт 5 → Клиенты 7 → Доходы 11"><span class="node"><b>Знания</b><small>9-й дом</small></span><span class="arr" aria-hidden="true">→</span><span class="node"><b>Продукт</b><small>5-й дом</small></span><span class="arr" aria-hidden="true">→</span><span class="node"><b>Клиенты</b><small>7-й дом</small></span><span class="arr" aria-hidden="true">→</span><span class="node"><b>Доходы</b><small>11-й дом</small></span></div>
+      <p>Модель: знания (9) → авторский продукт (5) → клиенты (7) → доходы и сообщество (11). Практическая задача — приоритеты и системы, не требующие постоянного личного участия.</p>
+    </section>
+
+    <section class="sec" id="s11">
+      <div class="sh"><span class="n">11</span><h2>Психологический портрет</h2></div>
+      <div class="grid2">
+        <div class="card"><span class="tag">Внешнее проявление</span><p style="margin:0">Самостоятельность, инициатива, лидерство, организация.</p></div>
+        <div class="card"><span class="tag">Внутренний мир</span><p style="margin:0">Эмоциональная восприимчивость, поиск смысла, эстетика, интуиция.</p></div>
+      </div>
+      <p>Активный интеллект может воспринимать работу как удовольствие; важна способность переключаться. Венерианская составляющая подчёркивает визуальную форму, цвет, музыку и атмосферу. Противоречие 5-го и 12-го домов: создавать и действовать, но также отдыхать и отпускать. Не превращать отдых в очередной проект.</p>
+    </section>
+
+    <section class="sec" id="s12">
+      <div class="sh"><span class="n">12</span><h2>Духовный потенциал</h2></div>
+      <div class="grid2">
+        <figure class="fig w4" style="margin:0"><svg viewBox="0 -44 400 394" role="img" aria-label="Трикон дхармы 1–5–9" font-family="Jost,sans-serif"><text x="200" y="195" text-anchor="middle" font-size="15" fill="#8a6a1e">Трикон дхармы</text><path d="M200 50 L330 260 L70 260 Z" fill="#fbf5e6" stroke="#c9a24a" stroke-width="3"/><circle cx="200" cy="50" r="34" fill="#3b2466"/><text x="200" y="59" text-anchor="middle" font-size="26" fill="#f3d98f" font-family="Cormorant Garamond,serif">1</text><text x="200" y="6" text-anchor="middle" font-size="15" font-weight="500" fill="#3b2466">Личность</text><text x="200" y="22" text-anchor="middle" font-size="12" fill="#5f5870">Лев · Лагна</text><circle cx="330" cy="260" r="34" fill="#3b2466"/><text x="330" y="269" text-anchor="middle" font-size="26" fill="#f3d98f" font-family="Cormorant Garamond,serif">5</text><text x="330" y="316" text-anchor="middle" font-size="15" font-weight="500" fill="#3b2466">Творчество</text><text x="330" y="334" text-anchor="middle" font-size="12" fill="#5f5870">Su · Ma · Me</text><circle cx="70" cy="260" r="34" fill="#3b2466"/><text x="70" y="269" text-anchor="middle" font-size="26" fill="#f3d98f" font-family="Cormorant Garamond,serif">9</text><text x="70" y="316" text-anchor="middle" font-size="15" font-weight="500" fill="#3b2466">Мудрость</text><text x="70" y="334" text-anchor="middle" font-size="12" fill="#5f5870">Ju · Ke</text></svg><figcaption>Личность · 1 → Творчество · 5 → Мудрость · 9</figcaption></figure>
+        <div>
+          <p>Трикон дхармы 1–5–9: Лагнеш в 5-м, Юпитер AK и Кету в 9-м, Паривартана 5–9. Mula — поиск корней, Ashwini — восстановление, Сатурн в 12-м — садхана. Управитель 8-го в 9-м — трансформация через знания; управитель 12-го в 10-м — духовные темы в профессии.</p>
+          <p>Гуру и личный опыт дополняют друг друга. Аспект Сатурна на 9-й связывает философию с регулярной практикой. Длительные садханы созвучны этой символике; зрелость включает мягкость и отдых. Роли ученика и наставника могут сосуществовать.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" id="s13">
+      <div class="sh"><span class="n">13</span><h2>Стихии</h2></div>
+      <div class="elem">
+        <svg viewBox="0 0 300 220" role="img" aria-label="Огонь 5 из 9, воздух 2, земля 1, вода 1" font-family="Jost,sans-serif"><path d="M150.0 18.0 A92 92 0 1 1 118.5 196.5 L130.2 164.5 A58 58 0 1 0 150.0 52.0Z" fill="#d9643a" stroke="#fff" stroke-width="2"><title>Огонь: 5/9</title></path><path d="M118.5 196.5 A92 92 0 0 1 59.4 94.0 L92.9 99.9 A58 58 0 0 0 130.2 164.5Z" fill="#7fa8c9" stroke="#fff" stroke-width="2"><title>Воздух: 2/9</title></path><path d="M59.4 94.0 A92 92 0 0 1 90.9 39.5 L112.7 65.6 A58 58 0 0 0 92.9 99.9Z" fill="#8f9a4a" stroke="#fff" stroke-width="2"><title>Земля: 1/9</title></path><path d="M90.9 39.5 A92 92 0 0 1 150.0 18.0 L150.0 52.0 A58 58 0 0 0 112.7 65.6Z" fill="#1b8a9a" stroke="#fff" stroke-width="2"><title>Вода: 1/9</title></path><text x="150" y="106" text-anchor="middle" font-size="30" fill="#3b2466" font-family="Cormorant Garamond,serif">9</text><text x="150" y="126" text-anchor="middle" font-size="12" fill="#5f5870">грах</text></svg>
+        <div class="bars">
+          <div class="bar"><span>🔥 Огонь</span><i><span style="width:55.6%;background:#d9643a"></span></i><em>5/9 · 55.6%</em></div>
+          <div class="bar"><span>🌬️ Воздух</span><i><span style="width:22.2%;background:#7fa8c9"></span></i><em>2/9 · 22.2%</em></div>
+          <div class="bar"><span>🌿 Земля</span><i><span style="width:11.1%;background:#8f9a4a"></span></i><em>1/9 · 11.1%</em></div>
+          <div class="bar"><span>💧 Вода</span><i><span style="width:11.1%;background:#1b8a9a"></span></i><em>1/9 · 11.1%</em></div>
+        </div>
+      </div>
+      <div class="tw"><table class="tb"><thead><tr><th>Стихия</th><th>Грахи</th></tr></thead><tbody>
+        <tr><th>Огонь — 5 из 9</th><td>Солнце, Марс, Меркурий, Юпитер, Кету, плюс огненная Лагна</td></tr>
+        <tr><th>Воздух — 2 из 9</th><td>Венера и Раху</td></tr>
+        <tr><th>Земля — 1 из 9</th><td>Экзальтированная Луна</td></tr>
+        <tr><th>Вода — 1 из 9</th><td>Сатурн</td></tr>
+      </tbody></table></div>
+      <p>Огонь: 5 из 9 (Солнце, Марс, Меркурий, Юпитер, Кету), плюс огненная Лагна. Воздух: Венера и Раху. Земля: экзальтированная Луна. Вода: Сатурн. Огонь — инициатива и трансформация; воздух — коммуникация; земля — материализация и качество; вода — эмоциональная сфера и восстановление. Количество грах не равно их силе. Это не диагностика аюрведической конституции.</p>
+    </section>
+
+    <section class="sec" id="s14">
+      <div class="sh"><span class="n">14</span><h2>Сильные стороны и задачи</h2></div>
+      <div class="tw"><table class="tb"><thead><tr><th>Сильная сторона</th><th>Задача</th></tr></thead><tbody>
+        <tr><td>Творчество</td><td>Выбор приоритетов</td></tr><tr><td>Предпринимательство</td><td>Устойчивый темп</td></tr><tr><td>Интеллект</td><td>Переключение внимания</td></tr><tr><td>Самостоятельность</td><td>Делегирование</td></tr><tr><td>Лидерство</td><td>Сотрудничество</td></tr><tr><td>Дисциплина</td><td>Мягкость</td></tr><tr><td>Любознательность</td><td>Углубление знаний</td></tr><tr><td>Эстетика</td><td>Принятие несовершенства</td></tr><tr><td>Наставничество</td><td>Уважение пути ученика</td></tr><tr><td>Вовлечённость</td><td>Личное пространство</td></tr><tr><td>Создание систем</td><td>Пользование созданным</td></tr><tr><td>Развитие</td><td>Наслаждение настоящим</td></tr>
+      </tbody></table></div>
+    </section>
+
+    <section class="sec" id="s15">
+      <div class="sh"><span class="n">15</span><h2>Кармические уроки</h2></div>
+      <ol class="lessons">
+        <li>От накопления знаний к передаче.</li><li>От внешних ответов к внутренней мудрости.</li><li>От индивидуального действия к сотрудничеству.</li><li>От интенсивности к устойчивости.</li><li>От множества идей к целостной системе.</li><li>От дисциплины к осознанному присутствию.</li><li>От профессионального успеха к осмысленному вкладу.</li><li>От создания красоты к наслаждению красотой.</li>
+      </ol>
+    </section>
+
+    <section class="sec" id="s16">
+      <div class="sh"><span class="n">16</span><h2>Чара-караки</h2></div>
+      <div class="tw"><table class="tb"><thead><tr><th>Карака</th><th>Граха</th><th>Градус</th><th>Значение</th></tr></thead><tbody>
+        <tr class="hl"><th>AK</th><td>Юпитер</td><td class="n">27°54′</td><td>Внутреннее развитие</td></tr>
+        <tr class="hl"><th>AmK</th><td>Меркурий</td><td class="n">26°44′</td><td>Профессиональный инструмент</td></tr>
+        <tr><th>BK</th><td>Сатурн</td><td class="n">22°10′</td><td>Братья, сёстры, наставники</td></tr>
+        <tr><th>MK</th><td>Солнце</td><td class="n">18°46′</td><td>Мать и поддержка</td></tr>
+        <tr><th>PK</th><td>Луна</td><td class="n">18°19′</td><td>Дети и ученики</td></tr>
+        <tr><th>GK</th><td>Марс</td><td class="n">7°47′</td><td>Препятствия</td></tr>
+        <tr><th>DK</th><td>Венера</td><td class="n">4°31′</td><td>Партнёрство</td></tr>
+      </tbody></table></div>
+      <p>Юпитер аспектирует Меркурий по Парашаре, Меркурий в знаке Юпитера. Юпитер отвечает «зачем», Меркурий — «как». Венера DK в 7-м, Луна PK в 10-м. Важно: Овен не аспектирует Стрелец по классическим раши-дришти Джаймини; прежнее утверждение об этом исправлено.</p>
+    </section>
+
+    <section class="sec" id="s17">
+      <div class="sh"><span class="n">17</span><h2>Накшатры и Навамша</h2></div>
+      <div class="tw"><table class="tb"><thead><tr><th>Граха</th><th>Nakshatra</th><th>Управитель накшатры</th></tr></thead><tbody>
+        <tr><th>Лагна</th><td>Purva Phalguni</td><td>Венера</td></tr><tr><th>Солнце</th><td>Purva Ashadha</td><td>Венера</td></tr><tr><th>Луна</th><td>Rohini</td><td>Луна (собственная)</td></tr><tr><th>Марс</th><td>Mula</td><td>Кету</td></tr><tr><th>Меркурий</th><td>Uttara Ashadha</td><td>Солнце</td></tr><tr><th>Юпитер</th><td>Krittika</td><td>Солнце</td></tr><tr><th>Венера</th><td>Dhanishta</td><td>Марс</td></tr><tr><th>Сатурн</th><td>Ashlesha</td><td>Меркурий</td></tr><tr><th>Раху</th><td>Swati</td><td>Раху (собственная)</td></tr><tr><th>Кету</th><td>Ashwini</td><td>Кету (собственная)</td></tr>
+      </tbody></table></div>
+      <p>Венера управляет накшатрами Лагны и Солнца; Солнце — накшатрами AK и AmK; Кету — Марса и Кету; Луна, Раху и Кету в собственных накшатрах. Венера связывает личность с профессией и отношениями; Солнце связывает AK и AmK с 5-м домом.</p>
+      <div class="chartbox" data-chart="D9">
+        <div>
+          <div class="tabs" role="group" aria-label="Карта"><button type="button" data-mode="D1" aria-pressed="false">Раши D1</button><button type="button" data-mode="D9" aria-pressed="true">Навамша D9</button></div>
+          <div class="ni"></div>
+          <p class="hint">Навамша D9: Лагна Дева. Нажмите на дом, чтобы увидеть грахи.</p>
+        </div>
+        <div class="info" aria-live="polite"></div>
+      </div>
+      <p>D9: Лагна Дева; Солнце в 1-м; Венера в 3-м; Меркурий, Юпитер, Раху в 4-м; Сатурн в 5-м; Луна, Марс, Кету в 10-м. Меркурий Варготтама, Юпитер и Сатурн в собственных знаках. Это предварительное дополнение, не полный анализ D9.</p>
+    </section>
+
+    <section class="sec" id="s18">
+      <div class="sh"><span class="n">18</span><h2>Заключение</h2></div>
+      <div class="band">
+        <p class="eyebrow">Познавать · Создавать · Передавать</p>
+        <h3 style="font-size:clamp(1.8rem,4vw,2.5rem);margin-bottom:14px">Познавать (9-й дом), создавать (5-й), передавать (3-й, 7-й, 10-й)</h3>
+        <p>Юпитер — мудрость, Меркурий — структура, Марс — действие, Солнце — лидерство, Венера — гармония, Луна — восприимчивость. Сатурн напоминает о тишине, природе и восстановлении.</p>
+        <ul class="formula">
+          <li>Познавать без бесконечного накопления;</li>
+          <li>создавать без превращения творчества в непрерывную работу;</li>
+          <li>передавать знания с уважением к индивидуальному пути;</li>
+          <li>объединять людей, сохраняя свободу;</li>
+          <li>развивать духовность, не отказываясь от радости жизни.</li>
+        </ul>
+      </div>
+      <p class="small" style="margin-top:16px">Шадбала, Аштакаварга, даши и транзиты не рассчитаны. Интерпретация традиционная, не научно подтверждённая.</p>
+    </section>
+  </main>
+</div>
+
+<footer><div class="in">
+  <a class="logo" href="https://milabrown.pro/" aria-label="Mila Brown"><img src="/mila-logo.svg" alt="Mila Brown" width="140" height="95"></a>
+  <nav aria-label="Ссылки"><a href="https://milabrown.pro/">milabrown.pro</a><a href="https://milabrown.pro/vedicastrology/?lang=ru">Джйотиш</a><a href="https://serenitymoonevents.com/">Serenity Moon Events</a><a href="https://portal.milabrown.pro/">Serene Portal</a></nav>
+  <p class="copy">© Mila Brown · Raleigh, NC · Full Birth Chart Report</p>
+</div></footer>
+<button class="totop" type="button" aria-label="Наверх">↑</button>
+<script>
+(function(){
+  var SIGNS=["","Овен","Телец","Близнецы","Рак","Лев","Дева","Весы","Скорпион","Стрелец","Козерог","Водолей","Рыбы"];
+  var LORD=["","Марс","Венера","Меркурий","Луна","Солнце","Меркурий","Венера","Марс","Юпитер","Сатурн","Сатурн","Юпитер"];
+  var HOUSE=["","Личность, тело, жизненный путь","Ресурсы, семья, речь","Усилия, смелость, коммуникация","Дом, мать, внутренний покой","Творчество, дети, обучение, Пурва-пунья","Служение, режим, препятствия","Партнёрство, клиенты, брак","Трансформация, исследования","Дхарма, учителя, высшие знания","Карьера, Карма-бхава","Доходы, сообщества, желания","Уединение, заграница, освобождение"];
+  var P=[
+    {k:"As",n:"Лагна",c:"#8a5530",d:"18°56′28″",nk:"Purva Phalguni",pd:2,h:1,h9:1,s9:"Дева"},
+    {k:"Su",n:"Солнце",c:"#e09a1c",d:"18°46′19″",nk:"Purva Ashadha",pd:2,h:5,h9:1,s9:"Дева",id:"p-su"},
+    {k:"Mo",n:"Луна",c:"#8f8aab",d:"18°19′31″",nk:"Rohini",pd:3,h:10,h9:10,s9:"Близнецы",id:"p-mo"},
+    {k:"Ma",n:"Марс",c:"#c0432a",d:"07°47′43″",nk:"Mula",pd:3,h:5,h9:10,s9:"Близнецы",id:"p-ma",x:"c"},
+    {k:"Me",n:"Меркурий",c:"#2f8a5a",d:"26°44′20″",nk:"Uttara Ashadha",pd:1,h:5,h9:4,s9:"Стрелец",id:"p-me",x:"R c"},
+    {k:"Ju",n:"Юпитер",c:"#d9822b",d:"27°54′37″",nk:"Krittika",pd:1,h:9,h9:4,s9:"Стрелец",id:"p-ju",x:"R"},
+    {k:"Ve",n:"Венера",c:"#c2449a",d:"04°31′24″",nk:"Dhanishta",pd:4,h:7,h9:3,s9:"Скорпион",id:"p-ve"},
+    {k:"Sa",n:"Сатурн",c:"#3b4a9a",d:"22°10′59″",nk:"Ashlesha",pd:2,h:12,h9:5,s9:"Козерог",id:"p-sa",x:"R"},
+    {k:"Ra",n:"Раху",c:"#5b4b88",d:"07°27′35″",nk:"Swati",pd:1,h:3,h9:4,s9:"Стрелец",id:"p-ra"},
+    {k:"Ke",n:"Кету",c:"#0e7c86",d:"07°27′35″",nk:"Ashwini",pd:3,h:9,h9:10,s9:"Близнецы",id:"p-ke"}
+  ];
+  var LAG={D1:5,D9:6};
+  var S=400,h=S/2,q=S/4;
+  var T=[h,0],R=[S,h],B=[h,S],L=[0,h],TL=[0,0],TR=[S,0],BR=[S,S],BL=[0,S],C=[h,h],P1=[q,q],P2=[3*q,q],P3=[3*q,3*q],P4=[q,3*q];
+  var POLY={1:[T,P2,C,P1],2:[TL,T,P1],3:[TL,P1,L],4:[L,P1,C,P4],5:[L,P4,BL],6:[BL,P4,B],7:[B,P4,C,P3],8:[B,P3,BR],9:[BR,P3,R],10:[R,P3,C,P2],11:[R,P2,TR],12:[TR,P2,T]};
+  var INNER={1:C,2:P1,3:P1,4:C,5:P4,6:P4,7:C,8:P3,9:P3,10:C,11:P2,12:P2};
+  function cen(n){var p=POLY[n],x=0,y=0;p.forEach(function(a){x+=a[0];y+=a[1];});return [x/p.length,y/p.length];}
+  function sign(mode,hn){return ((LAG[mode]+hn-2)%12)+1;}
+  function hOf(p,mode){return mode==="D1"?p.h:p.h9;}
+  var NS="http://www.w3.org/2000/svg";
+  function el(t,a,txt){var e=document.createElementNS(NS,t);for(var k in a)e.setAttribute(k,a[k]);if(txt!=null)e.textContent=txt;return e;}
+
+  function draw(box,mode,sel){
+    var wrap=box.querySelector(".ni");wrap.innerHTML="";
+    var svg=el("svg",{viewBox:"-3 -3 406 406",role:"img","aria-label":(mode==="D1"?"Карта Раши D1":"Навамша D9")+", северо-индийский стиль","font-family":"Jost,sans-serif"});
+    for(var n=1;n<=12;n++){
+      var d="M"+POLY[n].map(function(a){return a[0]+" "+a[1];}).join(" L")+"Z";
+      var path=el("path",{d:d,fill:n===1?"#fbf5e6":"#fff",stroke:"#b9a8d6","stroke-width":1.6,"class":"h"+(n===1?" as":"")+(n===sel?" sel":""),"data-h":n,tabindex:0,role:"button","aria-label":"Дом "+n+", "+SIGNS[sign(mode,n)]});
+      svg.appendChild(path);
+    }
+    svg.appendChild(el("rect",{x:0,y:0,width:S,height:S,fill:"none",stroke:"#3b2466","stroke-width":2.5}));
+    for(n=1;n<=12;n++){
+      var c=cen(n),iv=INNER[n],f=(n%3===1)?0.62:0.55;
+      var sx=c[0]+(iv[0]-c[0])*f,sy=c[1]+(iv[1]-c[1])*f;
+      svg.appendChild(el("text",{x:sx,y:sy+5,"text-anchor":"middle","font-size":13,fill:"#9a8fa8","pointer-events":"none"},String(sign(mode,n))));
+      var list=P.filter(function(p){return hOf(p,mode)===n;});
+      var lh=17,y0=c[1]-(list.length-1)*lh/2+(n%3===1?-6:0);
+      list.forEach(function(p,i){
+        var t=el("text",{x:c[0],y:y0+i*lh+5,"text-anchor":"middle","font-size":p.k==="As"?14:15,"font-weight":500,fill:p.c,"class":"pl","data-p":p.k});
+        t.textContent=p.k+(p.x&&p.x.indexOf("R")>=0?"ᴿ":"");
+        var tt=el("title",{},p.n+" · "+(mode==="D1"?p.d+" · "+p.nk:"D9: "+p.s9));t&&t.appendChild(tt);
+        svg.appendChild(t);
+      });
+    }
+    wrap.appendChild(svg);
+    svg.addEventListener("click",function(e){
+      var pl=e.target.closest(".pl");
+      if(pl){showPlanet(box,mode,pl.getAttribute("data-p"));return;}
+      var hp=e.target.closest(".h");if(hp)show(box,mode,+hp.getAttribute("data-h"));
+    });
+    svg.addEventListener("keydown",function(e){if((e.key==="Enter"||e.key===" ")&&e.target.classList.contains("h")){e.preventDefault();show(box,mode,+e.target.getAttribute("data-h"));}});
+  }
+  function li(p,mode){
+    var extra=mode==="D1"?(p.d+" · "+p.nk+", пада "+p.pd+(p.x?" · "+p.x.split(" ").map(function(f){return f==="R"?"ретроградный":"сожжение";}).join(", "):"")):("D9 · "+p.s9+(mode==="D9"&&p.k!=="As"?" · D1: дом "+p.h:""));
+    return '<li><span class="dot" style="background:'+p.c+'"></span><span><b>'+p.n+'</b> · '+extra+(p.id?' · <a href="#'+p.id+'">подробнее</a>':'')+'</span></li>';
+  }
+  function show(box,mode,n){
+    draw(box,mode,n);
+    var s=sign(mode,n),list=P.filter(function(p){return hOf(p,mode)===n;});
+    var lordH=null;if(mode==="D1"){var ln=LORD[s];var lp=P.filter(function(p){return p.n===ln;})[0];lordH=lp?lp.h:null;}
+    box.querySelector(".info").innerHTML='<p class="k">'+(mode==="D1"?"Раши D1":"Навамша D9")+' · дом '+n+'</p><h4>'+SIGNS[s]+'</h4>'+
+      '<p style="margin:0 0 6px">'+HOUSE[n]+'.</p>'+
+      (mode==="D1"?'<p class="small" style="margin:0">Управитель: <b>'+LORD[s]+'</b>'+(lordH?' — в '+lordH+'-м доме':'')+'</p>':'')+
+      (list.length?'<ul>'+list.map(function(p){return li(p,mode);}).join("")+'</ul>':'<p class="small" style="margin:10px 0 12px">В этом доме нет грах.</p>');
+  }
+  function showPlanet(box,mode,k){
+    var p=P.filter(function(x){return x.k===k;})[0];var n=hOf(p,mode);draw(box,mode,n);
+    box.querySelector(".info").innerHTML='<p class="k">'+(mode==="D1"?"Раши D1":"Навамша D9")+' · '+p.n+'</p><h4>'+p.n+'</h4>'+
+      '<ul>'+li(p,"D1").replace("<li>","<li>")+'</ul>'+
+      '<p class="small" style="margin:0 0 6px">D1: дом '+p.h+', '+SIGNS[sign("D1",p.h)]+' · D9: дом '+p.h9+', '+p.s9+'</p>';
+  }
+  function init(box){
+    var mode=box.getAttribute("data-chart");
+    function set(m){mode=m;box.querySelectorAll(".tabs button").forEach(function(b){b.setAttribute("aria-pressed",b.getAttribute("data-mode")===m?"true":"false");});show(box,m,1);}
+    box.querySelectorAll(".tabs button").forEach(function(b){b.addEventListener("click",function(){set(b.getAttribute("data-mode"));});});
+    set(mode);
+  }
+  document.querySelectorAll(".chartbox").forEach(init);
+
+  // scrollspy
+  var links=[].slice.call(document.querySelectorAll(".toc a"));
+  var secs=links.map(function(a){return document.querySelector(a.getAttribute("href"));});
+  function spy(){var y=window.scrollY+120,cur=0;secs.forEach(function(s,i){if(s&&s.offsetTop<=y)cur=i;});links.forEach(function(a,i){a.classList.toggle("on",i===cur);});
+    document.querySelector(".totop").classList.toggle("on",window.scrollY>700);}
+  window.addEventListener("scroll",spy,{passive:true});spy();
+  document.querySelector(".totop").addEventListener("click",function(){window.scrollTo({top:0,behavior:"smooth"});});
+  var m=document.querySelector(".tocm");if(m)m.addEventListener("click",function(e){if(e.target.closest("a"))m.removeAttribute("open");});
+})();
+</script>
+</body>
+</html>
