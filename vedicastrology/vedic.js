@@ -137,7 +137,10 @@
       h1: "Vedic astrology · Jyotish",
       lead: "Jyotish, the “science of light”, is the astrology of India. It uses the sidereal zodiac, which is tied to the stars, and reads a life through the planets, the signs, the 27 lunar mansions and the great planetary periods called dashas.",
       heroBtn: "Today's transits", wheelCap: "The sky right now, in the sidereal zodiac",
-      nTransits: "Transits", nDasha: "Dasha calculator", nPlanets: "Planets", nSigns: "Signs", nNak: "Nakshatras", nPeriods: "Periods", nHouses: "Houses", nSade: "Sade Sati", nVW: "Vedic and Western",
+      nTransits: "Transits", nDasha: "Dasha calculator", nPlanets: "Planets", nSigns: "Signs", nNak: "Nakshatras", nPeriods: "Periods", nHouses: "Houses", nSade: "Sade Sati", nVW: "Vedic and Western", nCompat: "Compatibility",
+      cpTitle: "Calculate your compatibility", cpIntro: "In Jyotish, a relationship is read by comparing two birth charts: the Moon signs and nakshatras, the Ashtakoota score out of 36, Mangal dosha and the dashas both people are living through. Enter both birth dates, times and places, and the free calculator builds a full report in your browser.",
+      cpPoints: [["Ashtakoota · 36 points", "The eight kutas of Guna Milan: varna, vashya, tara, yoni, graha maitri, gana, bhakoot and nadi."], ["Doshas", "Mangal dosha for both charts, Nadi and Bhakoot doshas, Rajju and Vedha checks."], ["Moon and charts", "Moon signs and nakshatras side by side, both D1 charts, and how the planets fall into each other's houses."], ["Timing", "The current dasha periods of both people and how they meet over the coming years."]],
+      cpBtn: "Open the compatibility calculator", cpNote: "Free · RU / EN · PDF download",
       liveLabel: "Live · calculated in your browser",
       trIntro: "Where the planets are on any date, in the sidereal zodiac (Lahiri). Choose your lagna (ascendant) to see which house of your chart each planet is passing through.",
       date: "Date", time: "Time", tz: "Time zone", yourLagna: "Your lagna", table: "Table", chart: "Chart",
@@ -182,7 +185,10 @@
       h1: "Ведическая астрология · Джйотиш",
       lead: "Джйотиш, «наука света», — астрология Индии. Она использует сидерический зодиак, привязанный к звёздам, и читает жизнь через планеты, знаки, 27 лунных стоянок (накшатр) и большие планетарные периоды — даши.",
       heroBtn: "Транзиты сегодня", wheelCap: "Небо сейчас, в сидерическом зодиаке",
-      nTransits: "Транзиты", nDasha: "Калькулятор даш", nPlanets: "Планеты", nSigns: "Знаки", nNak: "Накшатры", nPeriods: "Периоды", nHouses: "Дома", nSade: "Саде Сати", nVW: "Ведическая и западная",
+      nTransits: "Транзиты", nDasha: "Калькулятор даш", nPlanets: "Планеты", nSigns: "Знаки", nNak: "Накшатры", nPeriods: "Периоды", nHouses: "Дома", nSade: "Саде Сати", nVW: "Ведическая и западная", nCompat: "Совместимость",
+      cpTitle: "Рассчитать совместимость", cpIntro: "В Джйотише отношения читают, сравнивая две натальные карты: знаки и накшатры Луны, баллы Аштакуты из 36, Мангал-дошу и даши, которые сейчас проживают оба человека. Введите даты, время и место рождения двоих — бесплатный калькулятор составит полный отчёт прямо в браузере.",
+      cpPoints: [["Аштакута · 36 баллов", "Восемь кут Гуна Милан: варна, вашья, тара, йони, граха-майтри, гана, бхакут и нади."], ["Доши", "Мангал-доша в обеих картах, Нади- и Бхакут-доши, проверки Раджу и Ведха."], ["Луна и карты", "Знаки и накшатры Луны рядом, обе карты D1 и то, в какие дома партнёра попадают планеты."], ["Периоды", "Текущие даши обоих людей и то, как они пересекаются в ближайшие годы."]],
+      cpBtn: "Открыть калькулятор совместимости", cpNote: "Бесплатно · RU / EN · скачивание PDF",
       liveLabel: "Онлайн · расчёт в вашем браузере",
       trIntro: "Где находятся планеты в любую дату, в сидерическом зодиаке (Лахири). Выберите свою лагну (асцендент), чтобы увидеть, по какому дому вашей карты идёт каждая планета.",
       date: "Дата", time: "Время", tz: "Часовой пояс", yourLagna: "Ваша лагна", table: "Таблица", chart: "Карта",
@@ -579,6 +585,8 @@
     lagSel.innerHTML = SIGNS.map(function (s, i) { return '<option value="' + i + '">' + esc(s[lang]) + "</option>"; }).join(""); lagSel.value = lv;
     var ms = $("ssMoon"), mv = ms.value;
     ms.innerHTML = '<option value="">' + esc(t("choose")) + "</option>" + SIGNS.map(function (s, i) { return '<option value="' + i + '">' + esc(s[lang]) + "</option>"; }).join(""); ms.value = mv;
+    $("cpGrid").innerHTML = t("cpPoints").map(function (p) { return '<div class="card"><h3>' + esc(p[0]) + "</h3><p>" + esc(p[1]) + "</p></div>"; }).join("");
+    $("cpBtn").setAttribute("href", "/vedicastrology/compatibilitytool/?lang=" + lang);
     renderAll();
   }
   function renderAll() { renderWheel(); renderTransits(); renderRef(); renderDasha(); renderSade(); }

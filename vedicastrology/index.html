@@ -187,6 +187,13 @@ a{color:inherit}
 .compare b{display:block; font:500 .72rem var(--sans); letter-spacing:.14em; text-transform:uppercase; color:var(--line)}
 .compare span{font-family:var(--serif); font-size:1.4rem}
 
+.cpgrid{display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:1rem; margin:0 0 2.2rem}
+.cpgrid .card h3{font-size:1.3rem; margin-bottom:.4rem}
+.cpgrid .card p{margin:0}
+.cpact{display:flex; flex-wrap:wrap; gap:.8rem; align-items:center}
+.cpact .note{margin:0; color:var(--muted); font-size:.92rem}
+@media (max-width:900px){ .cpgrid{grid-template-columns:repeat(2,minmax(0,1fr))} }
+@media (max-width:560px){ .cpgrid{grid-template-columns:1fr} }
 .close{padding:clamp(3.5rem,9vw,7rem) 0; text-align:center}
 .close h2{font-family:var(--serif); font-weight:500; font-size:clamp(2rem,5vw,3.4rem); margin:0 0 1rem; text-wrap:balance}
 .close p{color:var(--muted); max-width:52ch; margin:0 auto 2rem}
@@ -229,6 +236,7 @@ footer{padding:1.5rem 0 2.5rem; text-align:center; color:var(--muted); font-size
         <li><a href="#houses" data-t="nHouses"></a></li>
         <li><a href="#sadesati" data-t="nSade"></a></li>
         <li><a href="#zodiacs" data-t="nVW"></a></li>
+        <li><a href="#compat" data-t="nCompat"></a></li>
       </ul>
     </div>
     <figure style="margin:0; position:relative">
@@ -350,6 +358,17 @@ footer{padding:1.5rem 0 2.5rem; text-align:center; color:var(--muted); font-size
         <div class="compare" id="vwCompare"></div>
       </div>
       <div id="vwPoints"></div>
+    </div>
+  </section>
+  <section class="sec white" id="compat">
+    <div class="wrap">
+      <h2 data-t="cpTitle"></h2>
+      <p class="intro" data-t="cpIntro"></p>
+      <div class="cpgrid" id="cpGrid"></div>
+      <div class="cpact">
+        <a class="btn" id="cpBtn" href="/vedicastrology/compatibilitytool/" data-t="cpBtn"></a>
+        <p class="note" data-t="cpNote"></p>
+      </div>
     </div>
   </section>
 </main>
