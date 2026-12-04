@@ -1,0 +1,1014 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Jyotish compatibility of two birth charts: ashtakoota, Manglik dosha, Moon and Lagna, planets in houses and dashas. Mila Brown.">
+<meta property="og:title" content="Jyotish compatibility · Mila Brown">
+<meta name="theme-color" content="#2a1a4e">
+<title>Совместимость двух карт · Джйотиш · Mila Brown</title>
+<link rel="icon" type="image/png" sizes="64x64" href="https://portal.milabrown.pro/icon-64.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400&family=Jost:wght@300;400;500&display=swap&subset=cyrillic">
+<style>
+:root{--plum:#2a1a4e;--plum2:#3b2466;--indigo:#5b4b88;--peacock:#0e7c86;--peacock2:#0b5c66;--aqua:#57a7ac;--mauve:#9a8fa8;--mist:#f4f1f7;--stone:#ddd8e3;--cream:#faf4e4;--gold:#c9a24a;--gold2:#e9cf8a;--ink:#2a2440;--ink-soft:#5f5870;
+  --display:"Cormorant Garamond","Cormorant",Garamond,"Times New Roman",serif;--body:"Jost","Futura","Avenir Next","Segoe UI",system-ui,sans-serif;color-scheme:light}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--mist);color:var(--ink);font-family:var(--body);font-weight:300;font-size:1.05rem;line-height:1.72;-webkit-font-smoothing:antialiased}
+a{color:var(--peacock)}
+.nav{position:sticky;top:0;z-index:30;background:rgba(244,241,247,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--stone)}
+.nav .in{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px);display:flex;align-items:center;justify-content:space-between;gap:14px;height:64px}
+.mark{display:inline-flex;align-items:center;gap:10px;font-family:var(--display);font-size:1.35rem;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;color:var(--plum2);white-space:nowrap}
+.mark .em{position:relative;flex:none;width:34px;height:34px;overflow:hidden}
+.mark .em img{position:absolute;max-width:none;width:74px;height:auto;left:-20px;top:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:500 .74rem var(--body);letter-spacing:.16em;text-transform:uppercase;text-decoration:none;padding:11px 18px;border-radius:999px;border:1px solid var(--plum2);background:var(--plum2);color:var(--cream)}
+.btn:hover{background:var(--peacock);border-color:var(--peacock)}
+.btn.ghost{background:transparent;color:var(--plum2)}
+/* hero */
+.hero{position:relative;overflow:hidden;background:radial-gradient(1200px 500px at 85% -10%,rgba(14,124,134,.55),transparent 60%),linear-gradient(150deg,#1e1240 0%,#2f1d5c 45%,#0b4d57 100%);color:var(--cream)}
+.hero .in{position:relative;max-width:1240px;margin:0 auto;padding:clamp(48px,8vw,96px) clamp(16px,4vw,40px) clamp(40px,6vw,64px);display:grid;grid-template-columns:1.25fr .9fr;gap:36px;align-items:center}
+.hero .eyebrow{color:var(--gold2)}
+.hero h1{font-family:var(--display);font-weight:400;font-size:clamp(2.6rem,6.4vw,4.6rem);line-height:1.02;margin:0;color:#fff}
+.hero h1 em{font-style:italic;color:var(--gold2)}
+.hero .sub{font-size:1.08rem;color:rgba(250,244,228,.85);margin:16px 0 20px;max-width:560px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.chips li{border:1px solid rgba(233,207,138,.45);background:rgba(255,255,255,.06);border-radius:999px;padding:6px 14px;font-size:.88rem}
+.chips b{font-weight:500;color:var(--gold2)}
+.mandala{width:100%;max-width:380px;justify-self:center;opacity:.95}
+.stars{position:absolute;inset:0;pointer-events:none;opacity:.6}
+.eyebrow{font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;font-weight:500;color:var(--mauve);margin:0 0 10px}
+/* layout */
+.page{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px);display:grid;grid-template-columns:250px minmax(0,1fr);gap:44px}
+.toc{position:sticky;top:84px;align-self:start;max-height:calc(100vh - 100px);overflow:auto;padding:28px 0 20px}
+.toc p{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--mauve);font-weight:500;margin:0 0 10px}
+.toc ol{list-style:none;margin:0;padding:0;counter-reset:t}
+.toc li a{display:flex;gap:10px;align-items:baseline;padding:6px 10px;border-radius:10px;text-decoration:none;color:var(--ink-soft);font-size:.9rem;line-height:1.35;border-left:2px solid transparent}
+.toc li a span{font-family:var(--display);color:var(--gold);font-size:1.05rem;min-width:20px}
+.toc li a:hover{background:#fff;color:var(--plum2)}
+.toc li a.on{background:#fff;color:var(--plum2);border-left-color:var(--peacock);font-weight:400}
+.tocm{display:none}
+main{min-width:0;padding-bottom:40px}
+h2,h3{font-family:var(--display);font-weight:400;line-height:1.1;margin:0;color:var(--plum2);text-wrap:balance}
+.sec{padding:clamp(30px,5vw,54px) 0 6px;border-bottom:1px solid var(--stone)}
+.sec:last-of-type{border-bottom:0}
+.sh{display:flex;align-items:baseline;gap:14px;margin-bottom:18px}
+.sh .n{font-family:var(--display);font-size:clamp(2.4rem,5vw,3.4rem);line-height:1;color:var(--gold);min-width:1.4em}
+.sh h2{font-size:clamp(1.85rem,4vw,2.6rem)}
+h3{font-size:1.55rem;margin:0 0 8px}
+p{margin:0 0 14px}
+.lead{font-size:1.1rem}
+.card{background:#fff;border-radius:24px;padding:clamp(20px,3.4vw,30px);box-shadow:0 22px 44px -34px rgba(42,26,78,.5);border:1px solid rgba(154,143,168,.25);margin-bottom:18px}
+.tag{display:inline-block;font:500 .68rem var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--peacock);margin-bottom:6px}
+.meta{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 14px;padding:0;list-style:none}
+.meta li{font-size:.78rem;padding:4px 11px;border-radius:999px;background:#f1ecf8;color:var(--plum2)}
+.meta li.g{background:#fbf1d9;color:#7a5a12}
+.meta li.t{background:#e4f3f3;color:var(--peacock2)}
+.task{background:linear-gradient(90deg,#f6f1fb,#fbf7ee);border-left:3px solid var(--gold);border-radius:12px;padding:12px 16px;margin:14px 0 0}
+.task b{color:var(--plum2);font-weight:500}
+.tw{background:#fff;border-radius:18px;border:1px solid rgba(154,143,168,.25);padding:6px 14px;margin:14px 0 18px;overflow-x:auto}
+.tb{width:100%;border-collapse:collapse;font-size:.92rem;font-variant-numeric:tabular-nums}
+.tb th,.tb td{text-align:left;padding:8px 8px;border-bottom:1px solid #f0ecf3;vertical-align:top}
+.tb tr:last-child td,.tb tr:last-child th{border-bottom:0}
+.tb thead th{font-weight:500;font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--mauve);white-space:nowrap}
+.tb tbody th{font-weight:500;color:var(--plum2);white-space:nowrap}
+.tb td.n{white-space:nowrap}
+.tb tr.hl{background:#f7f3fb}
+.tb tr.k{background:#eef7f7}
+/* planets */
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:12px;margin:18px 0 6px}
+.gallery a{display:block;text-decoration:none;text-align:center;color:var(--ink);background:#fff;border-radius:18px;padding:10px 8px 10px;border:1px solid rgba(154,143,168,.25);transition:transform .2s,box-shadow .2s}
+.gallery a:hover{transform:translateY(-3px);box-shadow:0 16px 30px -20px rgba(42,26,78,.6)}
+.gallery svg{width:78px;height:78px;display:block;margin:0 auto 6px}
+.gallery b{display:block;font-family:var(--display);font-size:1.15rem;font-weight:500;color:var(--plum2);line-height:1.1}
+.gallery small{font-size:.72rem;color:var(--ink-soft)}
+.pcard{display:grid;grid-template-columns:132px minmax(0,1fr);gap:22px;align-items:start}
+.pcard .pic svg{width:132px;height:132px;display:block;border-radius:26px;box-shadow:0 18px 34px -18px rgba(14,10,34,.8)}
+.pcard h3{font-size:1.8rem}
+/* chart */
+.chartbox{background:#fff;border-radius:26px;border:1px solid rgba(154,143,168,.25);box-shadow:0 30px 60px -40px rgba(42,26,78,.6);padding:clamp(14px,2.4vw,22px);display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:22px;align-items:start;margin:10px 0 18px}
+.tabs{display:inline-flex;background:#f1ecf8;border-radius:999px;padding:4px;margin-bottom:12px}
+.tabs button{border:0;background:transparent;font:500 .78rem var(--body);letter-spacing:.12em;text-transform:uppercase;color:var(--plum2);padding:8px 16px;border-radius:999px;cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--plum2);color:var(--cream)}
+.ni svg{width:100%;height:auto;display:block}
+.ni .h{cursor:pointer;transition:fill .2s}
+.ni .h:hover{fill:#f6f1fb}
+.ni .h.sel{fill:#efe6fb}
+.ni .h.as{fill:#fbf5e6}
+.ni .pl{cursor:pointer}
+.ni .pl:hover{text-decoration:underline}
+.info{background:linear-gradient(160deg,#f7f3fb,#eef7f7);border-radius:20px;padding:18px 18px 8px;min-height:100%}
+.info h4{font-family:var(--display);font-weight:400;font-size:1.6rem;color:var(--plum2);margin:0 0 4px}
+.info .k{font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--peacock);font-weight:500;margin:0 0 6px}
+.info ul{list-style:none;margin:10px 0 12px;padding:0}
+.info li{display:flex;gap:10px;align-items:center;background:#fff;border-radius:12px;padding:8px 10px;margin-bottom:8px;font-size:.9rem}
+.info li .dot{flex:none;width:10px;height:10px;border-radius:50%}
+.info li b{font-weight:500}
+.hint{font-size:.82rem;color:var(--ink-soft);margin:8px 0 0}
+/* diagrams */
+.fig{margin:14px 0 18px;background:#fff;border-radius:22px;border:1px solid rgba(154,143,168,.25);padding:16px}
+.fig svg{display:block;width:100%;height:auto;margin:0 auto}
+.fig.w6 svg{max-width:620px}.fig.w5 svg{max-width:520px}.fig.w4 svg{max-width:400px}.fig.w3 svg{max-width:320px}
+.fig figcaption{font-size:.85rem;color:var(--ink-soft);text-align:center;margin-top:8px}
+.flow{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px;margin:14px 0 18px;padding:16px;background:#fff;border-radius:22px;border:1px solid rgba(154,143,168,.25)}
+.flow .node{display:flex;flex-direction:column;align-items:center;background:linear-gradient(160deg,#3b2466,#0e6e78);color:var(--cream);border-radius:16px;padding:10px 16px;min-width:96px;text-align:center}
+.flow .node b{font-weight:500;font-size:.98rem}
+.flow .node small{font-size:.74rem;color:var(--gold2)}
+.flow .arr{color:var(--gold);font-size:1.4rem}
+.yogas{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}
+.yogas .card{margin:0}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px;margin:6px 0 16px}
+.grid2 .card{margin:0}
+.bars{display:grid;gap:10px;margin:0}
+.bar{display:grid;grid-template-columns:96px 1fr 104px;gap:10px;align-items:center;font-size:.92rem}
+.bar i{display:block;height:14px;border-radius:999px;background:#eee8f4;overflow:hidden}
+.bar i span{display:block;height:100%;border-radius:999px}
+.bar em{font-style:normal;color:var(--ink-soft);font-variant-numeric:tabular-nums}
+.elem{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:20px;align-items:center;background:#fff;border-radius:22px;border:1px solid rgba(154,143,168,.25);padding:18px;margin:14px 0 18px}
+.lords{display:flex;flex-wrap:wrap;gap:10px;margin:6px 0 16px}
+.lords div{flex:1 1 110px;background:#fff;border-radius:16px;border:1px solid rgba(154,143,168,.25);padding:12px 14px;text-align:center}
+.lords b{display:block;font-family:var(--display);font-size:2rem;line-height:1;color:var(--plum2);font-weight:500}
+.lords span{display:block;font-size:.78rem;color:var(--ink-soft)}
+.lords div.top{background:linear-gradient(160deg,#3b2466,#0e6e78);color:var(--cream);border:0}
+.lords div.top b{color:var(--gold2)}.lords div.top span{color:rgba(250,244,228,.85)}
+.lessons{counter-reset:l;list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.lessons li{counter-increment:l;background:#fff;border-radius:16px;padding:14px 16px 14px 58px;position:relative;border:1px solid rgba(154,143,168,.25)}
+.lessons li::before{content:counter(l);position:absolute;left:16px;top:13px;width:30px;height:30px;border-radius:50%;background:linear-gradient(160deg,#3b2466,#0e6e78);color:var(--gold2);font:500 .9rem var(--body);display:grid;place-items:center}
+.band{position:relative;overflow:hidden;border-radius:30px;background:linear-gradient(150deg,#0e6e78,#2c2358 55%,#3b2466);color:var(--cream);padding:clamp(26px,5vw,50px)}
+.band h2,.band h3{color:#fff}
+.band .eyebrow{color:var(--gold2)}
+.band p,.band li{color:rgba(250,244,228,.9)}
+.formula{list-style:none;padding:0;margin:8px 0 0;display:grid;gap:10px}
+.formula li{font-family:var(--display);font-size:clamp(1.25rem,3vw,1.55rem);line-height:1.3;padding-left:28px;position:relative;margin:0;color:#fff!important}
+.formula li::before{content:"✦";position:absolute;left:0;top:3px;color:var(--gold2);font-size:1rem}
+.nodesimg{margin:12px 0 16px;background:#fff;border-radius:20px;padding:10px;border:1px solid rgba(154,143,168,.25)}
+.nodesimg img{display:block;width:100%;height:auto;border-radius:12px}
+.nodesimg figcaption{font-size:.85rem;color:var(--ink-soft);text-align:center;padding:8px 4px 2px}
+.small{font-size:.86rem;color:var(--ink-soft)}
+footer{background:#1d1338;color:rgba(250,244,228,.8);padding:40px 0 34px;font-size:.92rem;margin-top:30px}
+footer .in{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px);display:grid;grid-template-columns:auto 1fr;gap:26px 40px;align-items:center}
+footer .logo img{width:140px;height:auto;display:block}
+footer nav{display:flex;flex-wrap:wrap;gap:10px 26px;justify-content:flex-end}
+footer nav a{color:var(--cream);text-decoration:none;border-bottom:1px solid rgba(250,244,228,.3)}
+footer nav a:hover{border-color:var(--gold2);color:var(--gold2)}
+footer .copy{grid-column:1/-1;font-size:.82rem;color:rgba(250,244,228,.55);border-top:1px solid rgba(250,244,228,.12);padding-top:16px;margin:0}
+.totop{position:fixed;right:16px;bottom:16px;width:44px;height:44px;border-radius:50%;border:0;background:var(--plum2);color:var(--gold2);font-size:1.2rem;box-shadow:0 10px 24px -10px rgba(0,0,0,.5);cursor:pointer;opacity:0;pointer-events:none;transition:opacity .3s;z-index:40}
+.totop.on{opacity:1;pointer-events:auto}
+@media (max-width:1020px){
+  .page{grid-template-columns:1fr;gap:0}
+  .toc{display:none}
+  .tocm{display:block;position:sticky;top:64px;z-index:20;margin:0 calc(-1*clamp(16px,4vw,40px));background:rgba(244,241,247,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--stone)}
+  .tocm summary{list-style:none;cursor:pointer;padding:12px clamp(16px,4vw,40px);font:500 .78rem var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--plum2);display:flex;justify-content:space-between}
+  .tocm summary::-webkit-details-marker{display:none}
+  .tocm summary::after{content:"▾";color:var(--gold)}
+  .tocm[open] summary::after{content:"▴"}
+  .tocm ol{list-style:none;margin:0;padding:0 clamp(16px,4vw,40px) 14px;columns:2;column-gap:16px;max-height:60vh;overflow:auto}
+  .tocm a{display:block;padding:6px 0;font-size:.9rem;color:var(--ink);text-decoration:none;break-inside:avoid}
+  .tocm a span{color:var(--gold);font-family:var(--display);margin-right:6px}
+  .hero .in{grid-template-columns:1fr}
+  .mandala{max-width:260px}
+  .chartbox{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+  .mark{font-size:1.02rem;letter-spacing:.08em}.mark .em{width:28px;height:28px}.mark .em img{width:61px;left:-16.5px}
+  .nav .btn{padding:9px 12px;font-size:.66rem}
+  .pcard{grid-template-columns:1fr}
+  .pcard .pic svg{width:96px;height:96px}
+  .elem{grid-template-columns:1fr}
+  .tocm ol{columns:1}
+  footer .in{grid-template-columns:1fr}footer nav{justify-content:flex-start}
+  .bar{grid-template-columns:84px 1fr 92px;font-size:.86rem}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.gallery a{transition:none}}
+.why{background:linear-gradient(160deg,#eaf6f6,#f5f1fb);border:1px solid #cfe5e6;border-radius:20px;padding:16px 20px 6px;margin:0 0 20px}
+.why .wk{font:500 .72rem var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--peacock);margin:0 0 8px}
+.why ul{margin:0 0 10px;padding-left:18px}.why li{margin-bottom:5px}.why b{font-weight:500;color:var(--plum2)}
+.gen{background:#faf7fd;border-radius:14px;padding:12px 14px;font-size:.98rem}
+.gen b{font-weight:500;color:var(--peacock)}
+.yd{display:block;color:var(--ink-soft);font-size:.92rem;margin-bottom:8px;padding-bottom:8px;border-bottom:1px dashed #e4dcee}
+
+.tl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px;margin:6px 0 16px}.tl .card{margin:0}
+.dates{list-style:none;padding:0;margin:8px 0 16px;border-left:2px solid #d9cfe8;display:grid;gap:10px}
+.dates li{position:relative;padding:4px 0 4px 22px}
+.dates li::before{content:"";position:absolute;left:-7px;top:12px;width:12px;height:12px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 3px #fbf5e6}
+.dates b{font-weight:500;color:var(--plum2)}
+</style>
+<style>
+.pick{margin-top:26px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:20px;padding:18px;max-width:560px}
+.pick label{display:grid;grid-template-columns:28px 1fr;align-items:center;gap:10px;margin-bottom:10px;color:#f3ecff;font-size:.9rem}
+.pick label b{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--gold);color:var(--plum);font-weight:500}
+.pick select{width:100%;font:400 1rem var(--body);padding:11px 12px;border-radius:12px;border:1px solid rgba(255,255,255,.35);background:#fff;color:var(--ink)}
+.pick .row{display:flex;gap:10px;margin-top:6px;flex-wrap:wrap}
+.pick .btn.ghost{color:#f3ecff;border-color:rgba(255,255,255,.5)}
+.pick .err{color:#ffd0c4;font-size:.85rem;margin:8px 0 0}
+.bichart{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:22px;align-items:start}
+.bichart .ni svg{width:100%;height:auto;display:block}
+.pl{cursor:pointer}.pl:hover,.pl.on{text-decoration:underline;text-underline-offset:3px}
+.pl:focus-visible{outline:2px solid var(--peacock)}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:.85rem;color:#5f5870;margin:10px 0 0}
+.legend i{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px;margin-right:6px}
+.kv{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:6px}
+.kv li{display:flex;justify-content:space-between;gap:12px;border-bottom:1px dashed var(--stone);padding-bottom:5px;font-size:.92rem}
+.kv span{color:#7b7290}
+.vd{display:inline-block;padding:4px 10px;border-radius:999px;font-size:.78rem;font-weight:500;white-space:nowrap}
+.vd.g{background:#e3f3ea;color:#1f6d45}.vd.g2{background:#e6f2f3;color:#0e6a72}.vd.n{background:#f1eef6;color:#5b4b88}.vd.t{background:#fbf0dc;color:#8a5a12}.vd.r{background:#fbe5e0;color:#9a3a22}
+#cmp th small{display:block;font-weight:400;color:#8a8199;font-size:.78rem}
+#cmp th .dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:8px}
+.kuta{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:14px}
+.kc{border-radius:16px;padding:14px;border:1px solid var(--stone);background:#fff}
+.kc p{margin:0}.kc .k{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:#7b7290;margin-bottom:6px}
+.kc.g{border-color:#9fd1b4}.kc.r{border-color:#e8b3a6}.kc.n{border-color:#cbbbe2}
+.d9pair{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.d9pair figure{margin:0}.d9pair svg{width:100%;height:auto}
+.d9pair figcaption{text-align:center;font-size:.85rem;color:#5f5870;margin-top:6px}
+.dash svg{width:100%;height:auto;display:block}
+.pcards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:16px}
+.pc{background:#fff;border:1px solid var(--stone);border-radius:18px;padding:16px}
+.pc h4{margin:0 0 6px;font:500 1.15rem var(--display);color:var(--plum)}
+.pc p{margin:0;font-size:.95rem}
+.score{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:12px 0 18px}
+.score div{background:#fff;border:1px solid var(--stone);border-radius:16px;padding:14px;text-align:center}
+.score b{display:block;font:500 1.6rem var(--display);color:var(--plum)}
+.score span{font-size:.8rem;color:#7b7290}
+.prev{background:#fff7e0;border:1px dashed var(--gold);border-radius:14px;padding:10px 14px;font-size:.88rem;color:#6b5320;margin:0 0 18px}
+@media(max-width:820px){.bichart,.d9pair,.pcards{grid-template-columns:1fr}.kuta{grid-template-columns:1fr}.score{grid-template-columns:1fr 1fr}}
+.nav .lng{margin-left:auto;display:inline-flex;border:1px solid var(--stone);border-radius:999px;padding:2px;background:rgba(255,255,255,.6)}
+.nav .lng button{font:500 .66rem var(--body);letter-spacing:.14em;border:0;background:transparent;color:var(--ink);padding:6px 9px;border-radius:999px;cursor:pointer;line-height:1}
+.nav .lng button[aria-pressed="true"]{background:var(--plum2,#3b2466);color:var(--cream)}
+@media(max-width:420px){.nav .mark{font-size:0}.nav .mark .em{font-size:initial}}
+[hidden]{display:none!important}
+body:not(.hasrep) .toc{display:none}body:not(.hasrep) .page{grid-template-columns:1fr}body:not(.hasrep) .tocm{display:none}
+.hero .cta2{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}.hero .cta2 .btn:not(.ghost){background:var(--gold);color:var(--plum);border-color:var(--gold)}.hero .btn.ghost{color:#f3ecff;border-color:rgba(255,255,255,.5);background:transparent}
+.ff{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:16px 0}
+.fc{background:#fff;border:1px solid var(--stone);border-radius:20px;padding:18px 18px 14px;position:relative}
+.fc h3{margin:0 0 10px;font:500 1.3rem var(--display);color:var(--plum);display:flex;align-items:center;gap:10px}.fc h3 b{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--gold);color:var(--plum);font:500 .9rem var(--body)}
+.fc label{display:block;font-size:.78rem;letter-spacing:.06em;color:#6d6480;margin:10px 0 4px}
+.fc input,.fc select{width:100%;box-sizing:border-box;font:400 1rem var(--body);padding:11px 12px;border-radius:12px;border:1px solid #d9cfe8;background:#fdfcff;color:var(--ink)}
+.fc input:focus,.fc select:focus{outline:2px solid var(--peacock);outline-offset:1px}
+.fc .r2{display:grid;grid-template-columns:1fr 1fr;gap:10px}.fc .r3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
+.fc .chk{display:flex;align-items:center;gap:8px;margin-top:8px;font-size:.88rem;color:#5f5870;letter-spacing:0}.fc .chk input{width:auto}
+.fc .plw{position:relative}.sug{position:absolute;left:0;right:0;top:100%;z-index:20;background:#fff;border:1px solid #d9cfe8;border-radius:12px;box-shadow:0 12px 30px rgba(59,36,102,.15);margin-top:4px;max-height:280px;overflow:auto}
+.sug button{display:block;width:100%;text-align:left;border:0;background:transparent;padding:9px 12px;font:400 .95rem var(--body);color:var(--ink);cursor:pointer}.sug button:hover,.sug button:focus{background:#f4effa}.sug small{display:block;color:#8a8199;font-size:.78rem}.sug p{margin:0;padding:10px 12px;font-size:.88rem;color:#7b7290}
+.pinfo{font-size:.78rem;color:var(--peacock);margin:5px 0 0;min-height:1em}.mantg{border:0;background:none;color:#6b3fa0;font:400 .82rem var(--body);padding:4px 0;cursor:pointer;text-decoration:underline dotted}
+.man{background:#f8f5fc;border-radius:12px;padding:6px 10px 10px;margin-top:6px}.man .btn{margin-top:8px;padding:8px 14px}.man .me{color:#9a3a22;font-size:.82rem;margin:6px 0 0}
+.fgo{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.ferr{color:#9a3a22;margin:10px 0 0}.priv{font-size:.82rem;color:#7b7290;margin:10px 0 0}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:14px}.pp{background:#fff;border:1px solid var(--stone);border-radius:18px;padding:16px}.pp .rl{margin:0;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--peacock)}.pp h3{margin:2px 0 4px;font:500 1.5rem var(--display);color:var(--plum)}.pp .dt{margin:0 0 8px;color:#6d6480;font-size:.9rem}.pp .meta{margin:0}
+.big{text-align:center;margin:22px 0 8px}.big .k{font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:#7b7290;margin:0}.big .sc{margin:4px 0;font:400 1.3rem var(--display);color:#7b7290}.big .sc b{font:500 4rem var(--display);color:var(--plum);vertical-align:-6px}.big .vv{margin:0 0 12px;font-weight:500;color:var(--plum2,#3b2466)}
+.warn{background:#fff9ec;border:1px solid #f0d9a6;border-radius:16px;padding:14px 16px;margin:16px 0}.warn .k{font-weight:500;margin:0 0 4px;color:#8a5a12}.warn p{margin:4px 0}
+.charts{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:16px 0 4px}.charts figure{margin:0;background:#fff;border:1px solid var(--stone);border-radius:18px;padding:10px}.charts svg{width:100%;height:auto;display:block;max-width:330px;margin:0 auto}
+.vd{display:inline-block;padding:4px 10px;border-radius:999px;font-size:.78rem;font-weight:500;white-space:nowrap}
+.vd.g{background:#e3f3ea;color:#1f6d45}.vd.g2{background:#e6f2f3;color:#0e6a72}.vd.n{background:#f1eef6;color:#5b4b88}.vd.t{background:#fbf0dc;color:#8a5a12}.vd.r{background:#fbe5e0;color:#9a3a22}
+.tb tr.tot th,.tb tr.tot td{font-weight:500;background:#faf7fd}
+.kd{background:#fff;border:1px solid var(--stone);border-radius:14px;margin:8px 0;padding:0 14px}.kd summary{cursor:pointer;display:flex;justify-content:space-between;gap:10px;align-items:center;padding:12px 0;list-style:none}.kd summary::-webkit-details-marker{display:none}.kd summary b{font-weight:500;color:var(--plum)}.kd summary:after{content:"▾";color:#9a8fa8;margin-left:6px}.kd[open] summary:after{content:"▴"}.kd p{margin:0 0 10px}
+.mbox{background:#fff;border:1px solid var(--stone);border-radius:16px;padding:14px 16px;margin:14px 0}.mbox .k{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:#7b7290;margin:0 0 4px}.mbox h4{margin:0 0 6px;font:500 1.15rem var(--display);color:var(--plum)}.mbox p{margin:6px 0}
+.mbox.gd,.mbox.gx{border-color:#9fd1b4;background:#f4fbf7}.mbox.tn,.mbox.rx{border-color:#ecc6a0;background:#fff9f1}.mbox.g2x{border-color:#9fcfd3;background:#f2fafa}.mbox.t7x,.mbox.tx{border-color:#e7d29e;background:#fffbf0}.mbox.nx{border-color:#d3c8e4;background:#faf8fd}
+.pcards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:14px}.pc{background:#fff;border:1px solid var(--stone);border-radius:18px;padding:16px}.pc h4{margin:0 0 6px;font:500 1.15rem var(--display);color:var(--plum)}.pc p{margin:4px 0}.pc .vv{font-weight:500;color:var(--plum2,#3b2466)}.pc.gd{border-color:#9fd1b4}.pc.tn{border-color:#ecc6a0}
+.ml{margin:6px 0;padding-left:20px}.ml li{margin:6px 0}
+.mtx{border-collapse:separate;border-spacing:3px;font-size:.82rem;margin:8px 0;min-width:560px}.mtx th{font-weight:500;color:var(--plum);padding:6px 4px;text-align:center}.mtx thead th:first-child{font-size:.7rem;color:#7b7290;font-weight:400;text-align:left}.mtx td{text-align:center;padding:7px 4px;border-radius:8px;font-variant-numeric:tabular-nums}
+.mtx .g,.lgd2 .g{background:#d7efe1;color:#1f6d45}.mtx .g2,.lgd2 .g2{background:#d9eef0;color:#0e6a72}.mtx .t7,.lgd2 .t7{background:#f6eacb;color:#7a5a12}.mtx .t,.lgd2 .t{background:#f8e3c8;color:#8a4a12}.mtx .n,.lgd2 .n{background:#ebe5f3;color:#5b4b88}.mtx .r,.lgd2 .r{background:#f6d6cf;color:#9a3a22}.mtx .na{color:#c0b8cc}
+.abl{columns:2;font-size:.86rem;color:#5f5870;padding-left:18px;margin:10px 0}.abl li{margin:3px 0;break-inside:avoid}
+.lgd2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:6px 16px;margin:10px 0;font-size:.88rem}.lgd2 p{margin:0;display:flex;gap:8px;align-items:baseline}.lgd2 span{display:inline-block;min-width:44px;text-align:center;border-radius:8px;padding:2px 6px;font-weight:500;font-size:.8rem}
+.lk{background:#fff;border:1px solid var(--stone);border-left:4px solid #b9a8d6;border-radius:14px;padding:14px 16px;margin:12px 0}.lk.g{border-left-color:#2e9e57}.lk.g2{border-left-color:#0e7c86}.lk.t{border-left-color:#d99a2b}.lk.r{border-left-color:#c0432a}.lk h4{margin:0 0 6px;font:500 1.15rem var(--display);color:var(--plum)}.lk p{margin:0 0 6px}.lk ul{margin:6px 0 0;padding-left:18px}.lk li{color:#3b2466}
+.hb{background:#fff;border:1px solid var(--stone);border-radius:14px;padding:14px 16px;margin:10px 0}.hb .hh{margin:0;font:500 1.1rem var(--display);color:var(--plum)}.hb .hs{margin:2px 0 8px;font-size:.84rem;color:var(--peacock)}.hb p{margin:6px 0}
+.sgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:14px 0}.sgrid .sc{border:1px solid var(--stone);border-radius:18px;padding:16px;background:#fff}.sgrid .sc.gd{border-color:#9fd1b4;background:#f6fbf8}.sgrid .sc.tn{border-color:#ecc6a0;background:#fffaf3}.sgrid .k{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:#7b7290;margin:0 0 6px}.sgrid h4{margin:10px 0 2px;font:500 1.08rem var(--display);color:var(--plum)}.sgrid p{margin:0 0 4px}
+.tips{list-style:none;padding:0;margin:6px 0}.tips li{padding-left:22px;position:relative;margin:8px 0}.tips li:before{content:"✦";position:absolute;left:0;color:var(--gold)}
+.gl{display:grid;grid-template-columns:1fr 1fr;gap:10px 22px;margin:0}.gl div{break-inside:avoid}.gl dt{font-weight:500;color:var(--plum)}.gl dd{margin:2px 0 0;color:#4d4560;font-size:.94rem}
+abbr.term{text-decoration:none;border-bottom:1px dotted #8a6fb8;cursor:help}
+.gtip{position:absolute;z-index:50;background:#2a1a4e;color:#f3ecff;border-radius:12px;padding:12px 14px;box-shadow:0 14px 34px rgba(20,10,40,.35);font-size:.9rem}.gtip b{color:#f3d98f;font-weight:500}.gtip p{margin:4px 0 0}
+.cta{background:linear-gradient(135deg,#2a1a4e,#0e5a63);color:#f3ecff;border-radius:22px;padding:24px;margin-top:10px}.cta h3{margin:0 0 8px;font:500 1.6rem var(--display);color:#f3d98f}.cta p{margin:0 0 14px}.cta .btn{background:var(--gold);color:var(--plum);border-color:var(--gold)}
+@media(max-width:820px){.ff,.pair,.charts,.pcards,.sgrid,.gl{grid-template-columns:1fr}.abl{columns:1}}
+#prh{display:none}
+body.pdfmode{background:#fff!important}body.pdfmode .nav,body.pdfmode .hero,body.pdfmode .toc,body.pdfmode .tocm,body.pdfmode footer,body.pdfmode .totop,body.pdfmode #form,body.pdfmode #pdfall{display:none!important}
+body.pdfmode .page{display:block!important;padding:0!important;max-width:none!important;width:780px!important;margin:0!important}body.pdfmode main{max-width:none!important;width:780px!important}
+body.pdfmode #prh{display:block!important;padding:6px 0 10px}body.pdfmode #prh h1{font-size:30px;margin:4px 0}body.pdfmode #report>section{margin-top:0!important;padding-top:22px!important}
+body.pdfmode .tw{overflow:visible!important}body.pdfmode .kd summary:after{display:none}
+.pdfov{position:fixed;inset:0;z-index:9999;background:rgba(59,36,102,.82);display:flex;align-items:center;justify-content:center;color:#fff;font:500 1.05rem Jost,sans-serif;text-align:center}
+.pdfov .spin{display:inline-block;width:38px;height:38px;border:3px solid rgba(255,255,255,.3);border-top-color:#fff;border-radius:50%;animation:pdfs 1s linear infinite;margin-bottom:12px}@keyframes pdfs{to{transform:rotate(360deg)}}
+</style></head>
+<body>
+<header class="nav"><div class="in">
+  <a class="mark" href="https://milabrown.pro/"><span class="em" aria-hidden="true"><img src="/mila-logo.svg" alt="" width="74" height="50"></span>Mila Brown</a>
+  <div class="lng" role="group" aria-label="Language / Язык"><button type="button" data-l="ru" lang="ru">RU</button><button type="button" data-l="en" lang="en">EN</button></div>
+  <a class="btn" href="https://milabrown.pro/vedicastrology/?lang=ru" data-t="jy"></a>
+</div></header>
+<section class="hero">
+  <svg class="stars" viewBox="0 0 1200 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><circle cx="286" cy="283" r="1.2" fill="#fff" opacity="0.80"/><circle cx="569" cy="302" r="0.6" fill="#fff" opacity="0.80"/><circle cx="563" cy="286" r="0.9" fill="#fff" opacity="0.85"/><circle cx="564" cy="435" r="1.6" fill="#fff" opacity="0.49"/><circle cx="1033" cy="121" r="0.9" fill="#fff" opacity="0.77"/><circle cx="628" cy="385" r="0.6" fill="#fff" opacity="0.35"/><circle cx="1149" cy="22" r="0.6" fill="#fff" opacity="0.74"/><circle cx="323" cy="309" r="1.6" fill="#fff" opacity="0.68"/><circle cx="1105" cy="205" r="1.6" fill="#fff" opacity="0.83"/><circle cx="161" cy="190" r="0.6" fill="#fff" opacity="0.33"/><circle cx="260" cy="502" r="1.6" fill="#fff" opacity="0.72"/><circle cx="1026" cy="219" r="1.6" fill="#fff" opacity="0.59"/><circle cx="641" cy="212" r="0.9" fill="#fff" opacity="0.79"/><circle cx="818" cy="483" r="1.2" fill="#fff" opacity="0.84"/><circle cx="806" cy="85" r="1.2" fill="#fff" opacity="0.83"/><circle cx="1086" cy="296" r="0.9" fill="#fff" opacity="0.63"/><circle cx="1186" cy="139" r="0.6" fill="#fff" opacity="0.29"/><circle cx="1025" cy="515" r="0.6" fill="#fff" opacity="0.46"/><circle cx="80" cy="466" r="0.6" fill="#fff" opacity="0.43"/><circle cx="923" cy="454" r="0.6" fill="#fff" opacity="0.61"/><circle cx="914" cy="196" r="1.2" fill="#fff" opacity="0.58"/><circle cx="1106" cy="145" r="0.9" fill="#fff" opacity="0.85"/><circle cx="372" cy="40" r="0.6" fill="#fff" opacity="0.82"/><circle cx="1166" cy="152" r="1.2" fill="#fff" opacity="0.34"/><circle cx="51" cy="451" r="1.2" fill="#fff" opacity="0.47"/><circle cx="166" cy="448" r="1.6" fill="#fff" opacity="0.53"/><circle cx="624" cy="335" r="0.6" fill="#fff" opacity="0.62"/><circle cx="1129" cy="264" r="1.6" fill="#fff" opacity="0.63"/><circle cx="859" cy="487" r="1.6" fill="#fff" opacity="0.84"/><circle cx="625" cy="285" r="0.6" fill="#fff" opacity="0.72"/><circle cx="1185" cy="164" r="1.6" fill="#fff" opacity="0.62"/><circle cx="759" cy="31" r="1.2" fill="#fff" opacity="0.53"/><circle cx="815" cy="183" r="1.2" fill="#fff" opacity="0.69"/><circle cx="27" cy="31" r="0.6" fill="#fff" opacity="0.83"/><circle cx="301" cy="237" r="1.2" fill="#fff" opacity="0.36"/><circle cx="222" cy="394" r="1.2" fill="#fff" opacity="0.43"/><circle cx="453" cy="402" r="0.6" fill="#fff" opacity="0.83"/><circle cx="820" cy="68" r="0.9" fill="#fff" opacity="0.64"/><circle cx="323" cy="170" r="1.6" fill="#fff" opacity="0.64"/><circle cx="116" cy="312" r="1.2" fill="#fff" opacity="0.65"/><circle cx="269" cy="421" r="0.9" fill="#fff" opacity="0.30"/><circle cx="890" cy="113" r="1.6" fill="#fff" opacity="0.41"/><circle cx="944" cy="18" r="0.9" fill="#fff" opacity="0.44"/><circle cx="1003" cy="299" r="1.2" fill="#fff" opacity="0.45"/><circle cx="994" cy="44" r="1.2" fill="#fff" opacity="0.60"/><circle cx="506" cy="270" r="1.2" fill="#fff" opacity="0.53"/><circle cx="761" cy="151" r="1.6" fill="#fff" opacity="0.27"/><circle cx="496" cy="104" r="1.6" fill="#fff" opacity="0.82"/><circle cx="1056" cy="513" r="1.6" fill="#fff" opacity="0.59"/><circle cx="1183" cy="373" r="0.6" fill="#fff" opacity="0.70"/><circle cx="1004" cy="345" r="1.2" fill="#fff" opacity="0.58"/><circle cx="1068" cy="448" r="1.2" fill="#fff" opacity="0.32"/><circle cx="293" cy="18" r="0.9" fill="#fff" opacity="0.79"/><circle cx="1080" cy="300" r="0.6" fill="#fff" opacity="0.54"/><circle cx="145" cy="262" r="0.9" fill="#fff" opacity="0.65"/><circle cx="630" cy="215" r="0.6" fill="#fff" opacity="0.45"/><circle cx="303" cy="448" r="1.6" fill="#fff" opacity="0.74"/><circle cx="74" cy="115" r="0.6" fill="#fff" opacity="0.57"/><circle cx="980" cy="89" r="1.2" fill="#fff" opacity="0.80"/><circle cx="967" cy="428" r="0.6" fill="#fff" opacity="0.54"/><circle cx="685" cy="208" r="1.2" fill="#fff" opacity="0.40"/><circle cx="742" cy="270" r="0.6" fill="#fff" opacity="0.53"/><circle cx="932" cy="1" r="0.6" fill="#fff" opacity="0.72"/><circle cx="55" cy="26" r="1.6" fill="#fff" opacity="0.83"/><circle cx="1025" cy="45" r="1.6" fill="#fff" opacity="0.44"/><circle cx="377" cy="183" r="1.6" fill="#fff" opacity="0.60"/><circle cx="433" cy="99" r="1.2" fill="#fff" opacity="0.51"/><circle cx="153" cy="2" r="1.6" fill="#fff" opacity="0.73"/><circle cx="680" cy="22" r="1.6" fill="#fff" opacity="0.61"/><circle cx="939" cy="198" r="0.6" fill="#fff" opacity="0.62"/><circle cx="518" cy="194" r="1.6" fill="#fff" opacity="0.71"/><circle cx="378" cy="494" r="1.6" fill="#fff" opacity="0.53"/><circle cx="294" cy="279" r="0.6" fill="#fff" opacity="0.73"/><circle cx="269" cy="68" r="0.6" fill="#fff" opacity="0.81"/><circle cx="449" cy="467" r="1.2" fill="#fff" opacity="0.32"/><circle cx="829" cy="488" r="1.6" fill="#fff" opacity="0.65"/><circle cx="880" cy="293" r="0.6" fill="#fff" opacity="0.74"/><circle cx="860" cy="246" r="0.9" fill="#fff" opacity="0.71"/><circle cx="53" cy="48" r="0.6" fill="#fff" opacity="0.65"/><circle cx="451" cy="426" r="1.2" fill="#fff" opacity="0.75"/><circle cx="146" cy="439" r="1.6" fill="#fff" opacity="0.75"/><circle cx="1143" cy="301" r="0.6" fill="#fff" opacity="0.27"/><circle cx="921" cy="266" r="0.9" fill="#fff" opacity="0.31"/><circle cx="899" cy="486" r="0.6" fill="#fff" opacity="0.58"/><circle cx="1043" cy="94" r="0.6" fill="#fff" opacity="0.40"/><circle cx="216" cy="130" r="1.6" fill="#fff" opacity="0.40"/><circle cx="719" cy="488" r="1.6" fill="#fff" opacity="0.83"/><circle cx="450" cy="122" r="1.6" fill="#fff" opacity="0.76"/><circle cx="1161" cy="216" r="1.6" fill="#fff" opacity="0.34"/><circle cx="481" cy="462" r="0.9" fill="#fff" opacity="0.31"/></svg>
+  <div class="in"><div>
+      <p class="eyebrow" data-t="eyebrow"></p><h1 data-t="h1"></h1><p class="sub" data-t="sub"></p>
+      <div class="cta2"><a class="btn" href="#form" data-t="go"></a><button class="btn ghost" type="button" id="demo" data-t="demo_btn"></button></div>
+    </div>
+    <svg class="mandala" viewBox="0 0 300 300" aria-hidden="true" font-family="DejaVu Sans,serif"><defs><radialGradient id="mgl" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="rgba(233,207,138,.35)"/><stop offset="1" stop-color="rgba(233,207,138,0)"/></radialGradient></defs><circle cx="150" cy="150" r="148" fill="url(#mgl)"/><circle cx="150" cy="150" r="140" fill="none" stroke="#e9cf8a" stroke-opacity=".7" stroke-width="1.4"/><circle cx="150" cy="150" r="112" fill="none" stroke="#e9cf8a" stroke-opacity=".7" stroke-width="1"/><circle cx="150" cy="150" r="64" fill="none" stroke="#e9cf8a" stroke-opacity=".7" stroke-width="1.4"/><line x1="104.7" y1="195.3" x2="51.0" y2="249.0" stroke="#e9cf8a" stroke-opacity=".45"/><text x="40.9" y="219.0" text-anchor="middle" font-size="14" fill="#e9cf8a" opacity="0.8">♈︎</text><line x1="88.2" y1="166.6" x2="14.8" y2="186.2" stroke="#e9cf8a" stroke-opacity=".45"/><text x="24.0" y="156.0" text-anchor="middle" font-size="14" fill="#e9cf8a" opacity="0.8">♉︎</text><line x1="88.2" y1="133.4" x2="14.8" y2="113.8" stroke="#e9cf8a" stroke-opacity=".45"/><text x="40.9" y="93.0" text-anchor="middle" font-size="14" fill="#e9cf8a" opacity="0.8">♊︎</text><line x1="104.7" y1="104.7" x2="51.0" y2="51.0" stroke="#e9cf8a" stroke-opacity=".45"/><text x="87.0" y="46.9" text-anchor="middle" font-size="14" fill="#e9cf8a" opacity="0.8">♋︎</text><line x1="133.4" y1="88.2" x2="113.8" y2="14.8" stroke="#e9cf8a" stroke-opacity=".45"/><text x="150.0" y="30.0" text-anchor="middle" font-size="17" fill="#fff" opacity="1">♌︎</text><line x1="166.6" y1="88.2" x2="186.2" y2="14.8" stroke="#e9cf8a" stroke-opacity=".45"/><text x="213.0" y="46.9" text-anchor="middle" font-size="14" fill="#e9cf8a" opacity="0.8">♍︎</text><line x1="195.3" y1="104.7" x2="249.0" y2="51.0" stroke="#e9cf8a" stroke-opacity=".45"/><text x="259.1" y="93.0" text-anchor="middle" font-size="14" fill="#e9cf8a" opacity="0.8">♎︎</text><line x1="211.8" y1="133.4" x2="285.2" y2="113.8" stroke="#e9cf8a" stroke-opacity=".45"/><text x="276.0" y="156.0" text-anchor="middle" font-size="14" fill="#e9cf8a" opacity="0.8">♏︎</text><line x1="211.8" y1="166.6" x2="285.2" y2="186.2" stroke="#e9cf8a" stroke-opacity=".45"/><text x="259.1" y="219.0" text-anchor="middle" font-size="14" fill="#e9cf8a" opacity="0.8">♐︎</text><line x1="195.3" y1="195.3" x2="249.0" y2="249.0" stroke="#e9cf8a" stroke-opacity=".45"/><text x="213.0" y="265.1" text-anchor="middle" font-size="14" fill="#e9cf8a" opacity="0.8">♑︎</text><line x1="166.6" y1="211.8" x2="186.2" y2="285.2" stroke="#e9cf8a" stroke-opacity=".45"/><text x="150.0" y="282.0" text-anchor="middle" font-size="14" fill="#e9cf8a" opacity="0.8">♒︎</text><line x1="133.4" y1="211.8" x2="113.8" y2="285.2" stroke="#e9cf8a" stroke-opacity=".45"/><text x="87.0" y="265.1" text-anchor="middle" font-size="14" fill="#e9cf8a" opacity="0.8">♓︎</text><line x1="76.5" y1="223.5" x2="70.8" y2="229.2" stroke="#7fe3d6" stroke-opacity=".7"/><line x1="61.5" y1="204.6" x2="54.7" y2="208.8" stroke="#7fe3d6" stroke-opacity=".7"/><line x1="51.3" y1="182.7" x2="43.7" y2="185.2" stroke="#7fe3d6" stroke-opacity=".7"/><line x1="46.4" y1="159.1" x2="38.4" y2="159.8" stroke="#7fe3d6" stroke-opacity=".7"/><line x1="47.1" y1="134.9" x2="39.2" y2="133.8" stroke="#7fe3d6" stroke-opacity=".7"/><line x1="53.3" y1="111.6" x2="45.9" y2="108.6" stroke="#7fe3d6" stroke-opacity=".7"/><line x1="64.8" y1="90.3" x2="58.3" y2="85.8" stroke="#7fe3d6" stroke-opacity=".7"/><line x1="80.9" y1="72.3" x2="75.5" y2="66.3" stroke="#7fe3d6" stroke-opacity=".7"/><line x1="100.6" y1="58.5" x2="96.8" y2="51.4" stroke="#7fe3d6" stroke-opacity=".7"/><line x1="123.1" y1="49.5" x2="121.0" y2="41.8" stroke="#7fe3d6" stroke-opacity=".7"/><line x1="147.0" y1="46.0" x2="146.7" y2="38.0" stroke="#7fe3d6" stroke-opacity=".7"/><line x1="171.0" y1="48.1" x2="172.6" y2="40.3" stroke="#7fe3d6" stroke-opacity=".7"/><line x1="194.0" y1="55.7" x2="197.3" y2="48.5" stroke="#7fe3d6" stroke-opacity=".7"/><line x1="214.5" y1="68.4" x2="219.5" y2="62.1" stroke="#7fe3d6" stroke-opacity=".7"/><line x1="231.6" y1="85.5" x2="237.9" y2="80.5" stroke="#7fe3d6" stroke-opacity=".7"/><line x1="244.3" y1="106.0" x2="251.5" y2="102.7" stroke="#7fe3d6" stroke-opacity=".7"/><line x1="251.9" y1="129.0" x2="259.7" y2="127.4" stroke="#7fe3d6" stroke-opacity=".7"/><line x1="254.0" y1="153.0" x2="262.0" y2="153.3" stroke="#7fe3d6" stroke-opacity=".7"/><line x1="250.5" y1="176.9" x2="258.2" y2="179.0" stroke="#7fe3d6" stroke-opacity=".7"/><line x1="241.5" y1="199.4" x2="248.6" y2="203.2" stroke="#7fe3d6" stroke-opacity=".7"/><line x1="227.7" y1="219.1" x2="233.7" y2="224.5" stroke="#7fe3d6" stroke-opacity=".7"/><line x1="209.7" y1="235.2" x2="214.2" y2="241.7" stroke="#7fe3d6" stroke-opacity=".7"/><line x1="188.4" y1="246.7" x2="191.4" y2="254.1" stroke="#7fe3d6" stroke-opacity=".7"/><line x1="165.1" y1="252.9" x2="166.2" y2="260.8" stroke="#7fe3d6" stroke-opacity=".7"/><line x1="140.9" y1="253.6" x2="140.2" y2="261.6" stroke="#7fe3d6" stroke-opacity=".7"/><line x1="117.3" y1="248.7" x2="114.8" y2="256.3" stroke="#7fe3d6" stroke-opacity=".7"/><line x1="95.4" y1="238.5" x2="91.2" y2="245.3" stroke="#7fe3d6" stroke-opacity=".7"/><polygon points="150.0,92.0 200.2,179.0 99.8,179.0" fill="none" stroke="#e9cf8a" stroke-opacity=".8"/><polygon points="150.0,208.0 99.8,121.0 200.2,121.0" fill="none" stroke="#7fe3d6" stroke-opacity=".7"/><circle cx="150" cy="150" r="22" fill="#fbe3a0" opacity=".9"/><circle cx="150" cy="150" r="30" fill="none" stroke="#e9cf8a" stroke-dasharray="2 4"/></svg>
+  </div>
+</section>
+<div class="page">
+  <nav class="toc" data-ta="aria-label:contents"><p data-t="contents"></p><ol><li><a href="#s1"><span>1</span><span data-t="t_hdr"></span></a></li><li><a href="#s2"><span>2</span><span data-t="t_intro"></span></a></li><li><a href="#s3"><span>3</span><span data-t="t_kt"></span></a></li><li><a href="#s4"><span>4</span><span data-t="t_ds"></span></a></li><li><a href="#s5"><span>5</span><span data-t="t_mg"></span></a></li><li><a href="#s6"><span>6</span><span data-t="t_mo"></span></a></li><li><a href="#s7"><span>7</span><span data-t="t_lg"></span></a></li><li><a href="#s8"><span>8</span><span data-t="t_mx"></span></a></li><li><a href="#s9"><span>9</span><span data-t="t_lk"></span></a></li><li><a href="#s10"><span>10</span><span data-t="t_hx"></span></a></li><li><a href="#s11"><span>11</span><span data-t="t_dsh"></span></a></li><li><a href="#s12"><span>12</span><span data-t="t_sm"></span></a></li><li><a href="#s13"><span>13</span><span data-t="t_gl"></span></a></li></ol></nav>
+  <main>
+    <div id="prh"></div>
+    <section class="sec" id="form"><div class="sh"><span class="n">✦</span><h2 data-t="f_h"></h2></div><p data-t="f_i"></p>
+      <div class="ff"><div class="fc" id="f0"><h3><b>1</b><span data-t="p1h"></span></h3>
+  <div class="r2"><div><label data-t="l_name" for="nm0"></label><input class="nm" id="nm0" autocomplete="off" maxlength="40"></div><div><label data-t="l_role" for="rl0"></label><select class="rl" id="rl0"></select></div></div>
+  <div class="r2"><div><label data-t="l_date" for="dt0"></label><input class="dt" id="dt0" type="date" min="1900-01-01" max="2030-12-31"></div><div><label data-t="l_time" for="tm0"></label><input class="tm" id="tm0" type="time"></div></div>
+  <label class="chk"><input type="checkbox" class="nt"><span data-t="l_nt"></span></label>
+  <label data-t="l_place" for="pl0"></label><div class="plw"><input class="pl" id="pl0" autocomplete="off" data-ta="placeholder:ph_place"><div class="sug" hidden></div></div>
+  <p class="pinfo"></p><button type="button" class="mantg" data-t="man_tg"></button>
+  <div class="man" hidden><div class="r3"><div><label data-t="l_lat"></label><input class="la" inputmode="decimal" placeholder="55.75"></div><div><label data-t="l_lon"></label><input class="lo" inputmode="decimal" placeholder="37.62"></div><div><label data-t="l_off"></label><input class="of" inputmode="decimal" placeholder="+3"></div></div><button type="button" class="btn ok" data-t="man_ok"></button><p class="me" hidden data-t="man_err"></p></div>
+</div><div class="fc" id="f1"><h3><b>2</b><span data-t="p2h"></span></h3>
+  <div class="r2"><div><label data-t="l_name" for="nm1"></label><input class="nm" id="nm1" autocomplete="off" maxlength="40"></div><div><label data-t="l_role" for="rl1"></label><select class="rl" id="rl1"></select></div></div>
+  <div class="r2"><div><label data-t="l_date" for="dt1"></label><input class="dt" id="dt1" type="date" min="1900-01-01" max="2030-12-31"></div><div><label data-t="l_time" for="tm1"></label><input class="tm" id="tm1" type="time"></div></div>
+  <label class="chk"><input type="checkbox" class="nt"><span data-t="l_nt"></span></label>
+  <label data-t="l_place" for="pl1"></label><div class="plw"><input class="pl" id="pl1" autocomplete="off" data-ta="placeholder:ph_place"><div class="sug" hidden></div></div>
+  <p class="pinfo"></p><button type="button" class="mantg" data-t="man_tg"></button>
+  <div class="man" hidden><div class="r3"><div><label data-t="l_lat"></label><input class="la" inputmode="decimal" placeholder="55.75"></div><div><label data-t="l_lon"></label><input class="lo" inputmode="decimal" placeholder="37.62"></div><div><label data-t="l_off"></label><input class="of" inputmode="decimal" placeholder="+3"></div></div><button type="button" class="btn ok" data-t="man_ok"></button><p class="me" hidden data-t="man_err"></p></div>
+</div></div>
+      <div class="fgo"><button class="btn" type="button" id="go" data-t="go"></button></div><p class="ferr" id="ferr" hidden></p><p class="priv" data-t="privacy"></p>
+    </section>
+    <details class="tocm"><summary data-t="contents"></summary><ol><li><a href="#s1"><span>1</span><span data-t="t_hdr"></span></a></li><li><a href="#s2"><span>2</span><span data-t="t_intro"></span></a></li><li><a href="#s3"><span>3</span><span data-t="t_kt"></span></a></li><li><a href="#s4"><span>4</span><span data-t="t_ds"></span></a></li><li><a href="#s5"><span>5</span><span data-t="t_mg"></span></a></li><li><a href="#s6"><span>6</span><span data-t="t_mo"></span></a></li><li><a href="#s7"><span>7</span><span data-t="t_lg"></span></a></li><li><a href="#s8"><span>8</span><span data-t="t_mx"></span></a></li><li><a href="#s9"><span>9</span><span data-t="t_lk"></span></a></li><li><a href="#s10"><span>10</span><span data-t="t_hx"></span></a></li><li><a href="#s11"><span>11</span><span data-t="t_dsh"></span></a></li><li><a href="#s12"><span>12</span><span data-t="t_sm"></span></a></li><li><a href="#s13"><span>13</span><span data-t="t_gl"></span></a></li></ol></details>
+    <div id="report" hidden><section class="sec" id="s1"><div class="sh"><span class="n">1</span><h2 data-t="h_hdr"></h2></div><div id="hdr"></div></section><section class="sec" id="s2"><div class="sh"><span class="n">2</span><h2 data-t="h_intro"></h2></div><div class="why" data-t="w_intro"></div></section><section class="sec" id="s3"><div class="sh"><span class="n">3</span><h2 data-t="h_kt"></h2></div><div class="why" data-t="w_kt"></div><div id="kx"></div></section><section class="sec" id="s4"><div class="sh"><span class="n">4</span><h2 data-t="h_ds"></h2></div><div class="why" data-t="w_ds"></div><div id="dx"></div></section><section class="sec" id="s5"><div class="sh"><span class="n">5</span><h2 data-t="h_mg"></h2></div><div class="why" data-t="w_mg"></div><div id="mx"></div></section><section class="sec" id="s6"><div class="sh"><span class="n">6</span><h2 data-t="h_mo"></h2></div><div class="why" data-t="w_mo"></div><div id="mox"></div></section><section class="sec" id="s7"><div class="sh"><span class="n">7</span><h2 data-t="h_lg"></h2></div><div class="why" data-t="w_lg"></div><div id="lgx"></div></section><section class="sec" id="s8"><div class="sh"><span class="n">8</span><h2 data-t="h_mx"></h2></div><div class="why" data-t="w_mx"></div><div id="mtx"></div></section><section class="sec" id="s9"><div class="sh"><span class="n">9</span><h2 data-t="h_lk"></h2></div><div class="why" data-t="w_lk"></div><div id="lkx"></div></section><section class="sec" id="s10"><div class="sh"><span class="n">10</span><h2 data-t="h_hx"></h2></div><div class="why" data-t="w_hx"></div><div id="hx"></div></section><section class="sec" id="s11"><div class="sh"><span class="n">11</span><h2 data-t="h_dsh"></h2></div><div class="why" data-t="w_dsh"></div><div id="dsx"></div></section><section class="sec" id="s12"><div class="sh"><span class="n">12</span><h2 data-t="h_sm"></h2></div><div id="smx"></div><div class="cta"><h3 data-t="cta_h"></h3><p data-t="cta_t"></p><a class="btn" href="https://milabrown.pro/?service=12#book" data-t="cta_b"></a></div></section><section class="sec" id="s13"><div class="sh"><span class="n">13</span><h2 data-t="h_gl"></h2></div><div id="glx"></div></section></div>
+  </main>
+</div>
+<footer><div class="in">
+  <a class="logo" href="https://milabrown.pro/" aria-label="Mila Brown"><img src="/mila-logo.svg" alt="Mila Brown" width="140" height="95"></a>
+  <nav data-ta="aria-label:links"><a href="https://milabrown.pro/">milabrown.pro</a><a href="https://milabrown.pro/vedicastrology/?lang=ru" data-t="jy"></a><a href="https://serenitymoonevents.com/">Serenity Moon Events</a><a href="https://portal.milabrown.pro/">Serene Portal</a></nav>
+  <p class="copy" data-t="copy"></p>
+</div></footer>
+<button class="totop" type="button" aria-label="Наверх">↑</button>
+<button class="totop" type="button" data-ta="aria-label:top">↑</button>
+<script src="https://cdn.jsdelivr.net/npm/astronomy-engine@2.1.19/astronomy.browser.min.js"></script>
+<script>window.__TX=window.__TX||{};window.__TX.ru={
+gen:function(n){return n;},loc:function(n){return n;},
+signs:["","Овен","Телец","Близнецы","Рак","Лев","Дева","Весы","Скорпион","Стрелец","Козерог","Водолей","Рыбы"],
+moonIn:["","Овне","Тельце","Близнецах","Раке","Льве","Деве","Весах","Скорпионе","Стрельце","Козероге","Водолее","Рыбах"],
+gn:{As:"Лагна",Su:"Солнце",Mo:"Луна",Ma:"Марс",Me:"Меркурий",Ju:"Юпитер",Ve:"Венера",Sa:"Сатурн",Ra:"Раху",Ke:"Кету"},
+ab:{As:"Лг",Su:"Сл",Mo:"Лн",Ma:"Ма",Me:"Ме",Ju:"Юп",Ve:"Ве",Sa:"Са",Ra:"Ра",Ke:"Ке"},
+role:{he:"Он",she:"Она"},
+nk:["Ашвини","Бхарани","Криттика","Рохини","Мригашира","Ардра","Пунарвасу","Пушья","Ашлеша","Магха","Пурва Пхалгуни","Уттара Пхалгуни","Хаста","Читра","Свати","Вишакха","Анурадха","Джйештха","Мула","Пурва Ашадха","Уттара Ашадха","Шравана","Дхаништха","Шатабхиша","Пурва Бхадрапада","Уттара Бхадрапада","Ревати"],
+varna:["","шудра","вайшья","кшатрий","брахман"],
+vashya:["четвероногие","люди","водные","лесные","насекомые"],
+yoni:["лошадь","слон","коза","змея","змея","собака","кошка","коза","кошка","крыса","крыса","корова","буйвол","тигр","буйвол","тигр","олень","олень","собака","обезьяна","мангуст","обезьяна","лев","лошадь","лев","корова","слон"],
+gana:{D:"дэва",M:"манушья",R:"ракшаса"},
+nadi:{A:"ади (вата)",M:"мадхья (питта)",N:"антья (капха)"},
+rajju:["пада (стопы)","кати (пояс)","набхи (пупок)","кантха (шея)","шира (голова)"],
+kt:{
+ varna:{0:"Варна",1:"Духовный склад: ценности, отношение к долгу и смыслу жизни. Традиционно благоприятно, когда варны совпадают или варна мужчины выше.",hi:["благоприятна","Ваши представления о ценностях и долге созвучны: легче договариваться о главном — что важно в жизни и ради чего вы вместе."],mid:["частично","Ценности немного различаются — это повод чаще говорить о том, что для каждого по-настоящему важно."],lo:["различие","Духовный склад у вас разный. Это не мешает союзу, но важно уважать взгляды партнёра и не пытаться «перевоспитать» его."],plus:"Близкие ценности и отношение к долгу."},
+ vashya:{0:"Вашья",1:"Взаимное притяжение и влияние: насколько естественно партнёры прислушиваются друг к другу. Знаки Луны делятся на группы — люди, четвероногие, водные, лесные и насекомые.",hi:["сильное притяжение","Вы естественно тянетесь друг к другу и легко прислушиваетесь к мнению партнёра — никому не приходится «перетягивать канат»."],mid:["умеренное притяжение","Притяжение есть, но влияние друг на друга не всегда взаимное: иногда один ведёт, а другой подстраивается. Полезно делить инициативу."],lo:["слабое притяжение","Природные «группы» Луны разные: каждому важно сохранять свободу, а взаимное влияние выстраивается постепенно, через уважение."],plus:"Естественное взаимное притяжение."},
+ tara:{0:"Тара",1:"Благополучие, здоровье и удача в совместной жизни. Считается по расстоянию между накшатрами Луны партнёров — в обе стороны.",hi:["благоприятна","Звёзды Луны поддерживают друг друга в обе стороны: рядом с партнёром больше удачи и сил."],mid:["смешанная","В одну сторону счёт благоприятен, в другую — нет. Одному из вас союз даёт больше поддержки; важно, чтобы забота была взаимной."],lo:["неблагоприятна","По традиции этот показатель просит внимательности к здоровью и самочувствию друг друга и бережного ритма жизни."],plus:"Удача и благополучие рядом друг с другом."},
+ yoni:{0:"Йони",1:"Телесная, интимная совместимость. Каждой накшатре соответствует животное-символ: одинаковые или дружественные животные — лучший вариант.",hi:["полная гармония","Ваши «животные-символы» одинаковы: природные ритмы близости, отдыха и телесных потребностей совпадают."],mid:["нейтрально","Ритмы близости и телесные потребности различаются, но совместимы — главное говорить о них открыто и бережно."],lo:["разные ритмы","Животные-символы враждебны по традиции: в близости и быту ритмы могут сильно отличаться. Помогают терпение, нежность и разговор без обид."],plus:"Созвучные ритмы близости."},
+ maitri:{0:"Граха-майтри",1:"«Дружба планет»: дружат ли управители знаков Луны партнёров. Говорит о взаимопонимании и лёгкости общения.",hi:["дружба","Управители ваших Лун дружат: вам легко понимать друг друга, совпадают взгляды и реакции."],mid:["нейтрально","Управители Лун относятся друг к другу ровно: понимание приходит, но иногда требуется больше объяснений."],lo:["вражда","Управители Лун по традиции враждебны: вы по-разному смотрите на вещи. Полезно проговаривать ожидания, а не догадываться."],plus:"Лёгкое взаимопонимание и общий язык."},
+ gana:{0:"Гана",1:"Темперамент: дэва — мягкий и идеалистичный, манушья — практичный и уравновешенный, ракшаса — сильный, независимый и прямой.",hi:["темпераменты созвучны","Ваши темпераменты схожи: вы реагируете на жизнь в похожем ритме и интуитивно понимаете друг друга."],mid:["близкие темпераменты","Темпераменты различаются, но хорошо сочетаются: один смягчает, другой придаёт устойчивость."],lo:["разные темпераменты","Темпераменты сильно различаются (гана-доша): одному нужна мягкость, другому — прямота. Помогают ясные договорённости и уважение к стилю партнёра."],plus:"Похожий темперамент и ритм реакций."},
+ bhakoot:{0:"Бхакут",1:"Взаимное расположение знаков Луны: эмоциональное благополучие, достаток и тема детей. Положения 2/12, 5/9 и 6/8 образуют бхакут-дошу.",hi:["благоприятен","Знаки Луны стоят в благоприятном положении: по традиции это поддерживает эмоциональное согласие, достаток в доме и тему детей."],mid:["частично","Положение знаков Луны смешанное — в одних вопросах вы поддерживаете друг друга, в других нужна гибкость."],lo:["бхакут-доша","Знаки Луны стоят в напряжённом положении. Если управители Лун дружат или совпадают, доша снимается; в остальных случаях помогают внимание к общим финансам и эмоциональной поддержке."],plus:"Эмоциональное согласие и достаток в доме."},
+ nadi:{0:"Нади",1:"Самый весомый показатель: природная конституция (вата, питта, капха), связанная со здоровьем и, по традиции, с потомством. Разные нади — лучший вариант.",hi:["разные","Ваши природные конституции разные и дополняют друг друга — это самый весомый плюс ашта-куты."],mid:["частично","Конституции частично совпадают."],lo:["нади-доша","Ваши нади совпадают — по традиции это нади-доша. Если накшатра одна, а пады разные, доша считается ослабленной. Полезно внимательно относиться к здоровью и ритму друг друга."],plus:"Дополняющие друг друга конституции."}},
+moonSign:["",
+ "Чувства вспыхивают быстро и так же быстро проходят; нужны движение, искренность и свобода действовать.",
+ "Эмоционально устойчив(а), ценит покой, уют, вкусную еду и надёжность; перемены принимает медленно.",
+ "Чувства проходят через слова: важно обсуждать, шутить, узнавать новое; скука ранит сильнее ссор.",
+ "Глубоко чувствует, заботится и ищет безопасности; дом и близкие — главный источник сил.",
+ "Тёплые, щедрые чувства; важно, чтобы его (её) ценили, видели и восхищались.",
+ "Заботится делами: помогает, организует, замечает детали; тревога уходит, когда всё по порядку.",
+ "Ищет гармонии и красоты; трудно переносит конфликты, нуждается в партнёрстве и внимании.",
+ "Сильные, скрытые чувства; ценит верность и глубину, долго помнит и обиды, и тепло.",
+ "Оптимизм и поиск смысла; нужны простор, путешествия, общие идеи и вера в будущее.",
+ "Сдержанные, но надёжные чувства; заботится через ответственность и планы.",
+ "Эмоции через дружбу и идеи; нужна свобода, личное пространство и уважение к своей необычности.",
+ "Тонкая чувствительность и сострадание; мечтательность, интуиция, потребность в тихом прибежище."],
+lagSign:["",
+ "Действует быстро и прямо, любит начинать и брать инициативу.",
+ "Действует размеренно и основательно, ценит стабильность и комфорт.",
+ "Подвижный, любознательный, решает вопросы через общение.",
+ "Мягкий, заботливый, ориентирован на дом и близких.",
+ "Яркий, уверенный, любит быть в центре и вести за собой.",
+ "Практичный, внимательный к деталям, стремится к порядку.",
+ "Дипломатичный, ищет баланс и согласие, ценит партнёрство.",
+ "Интенсивный и настойчивый, действует глубоко и решительно.",
+ "Открытый, оптимистичный, стремится к расширению и смыслу.",
+ "Целеустремлённый и ответственный, строит надолго.",
+ "Независимый и необычный, мыслит широко и по-своему.",
+ "Чуткий и гибкий, живёт интуицией и сочувствием."],
+rmoon:{"11":["Ваши Луны — в одном знаке","Это одно из самых родственных сочетаний. Вы похоже чувствуете, радуетесь и огорчаетесь, у вас близкие привычки и представления об уюте — часто кажется, что партнёр понимает без слов. Обратная сторона — общие слабости: в трудную минуту эмоции могут усиливать друг друга, поэтому полезно, чтобы кто-то один сознательно брал роль спокойного."],
+ "59":["Луны в трине — 5/9","Гармоничное сочетание одной стихии: вы естественно поддерживаете друг друга, разделяете ценности и вдохновляете. Эмоциональный климат пары обычно тёплый и лёгкий."],
+ "311":["Луны в положении 3/11","Дружеская, поддерживающая связь: вам интересно вместе, есть общие цели и круг общения. Чувства выражаются через совместные дела и разговоры."],
+ "77":["Луны напротив друг друга — 7/7","Противоположности притягиваются: каждый даёт другому то, чего ему не хватает. Притяжение сильное, но эмоциональные реакции разные — важно учиться договариваться и видеть в различиях ресурс."],
+ "410":["Луны в квадратуре — 4/10","У вас разные эмоциональные приоритеты — например, одному важнее дом, другому дело. Это рабочая динамика: она требует согласования, но делает союз деятельным."],
+ "212":["Луны в соседних знаках — 2/12","Разные эмоциональные ритмы: то, что успокаивает одного, может не трогать другого. Помогают договорённости о быте, деньгах и личном пространстве."],
+ "68":["Луны в положении 6/8","Самое напряжённое из сочетаний (шадаштака): чувства и реакции нередко не совпадают, возникают недопонимания. Союзу это не мешает, но требует терпения, такта и привычки объяснять свои чувства."]},
+rlag:{"11":["Лагны в одном знаке","Похожий стиль жизни, темп и подход к делам. Легко двигаться вместе, но важно не соревноваться и дать каждому своё пространство."],
+ "59":["Лагны в трине — 5/9","Гармоничное сочетание: близкий подход к жизни и общее видение будущего. Вам легко строить планы и двигаться в одном направлении."],
+ "311":["Лагны в положении 3/11","Дружеская поддержка: вы помогаете друг другу в делах и целях, вместе проще браться за новое."],
+ "77":["Лагны напротив — 7/7","Классическое партнёрское сочетание: вы дополняете друг друга и видите в партнёре то, чего нет в себе. Важно договариваться и не тянуть одеяло на себя."],
+ "410":["Лагны в квадратуре — 4/10","Разные приоритеты и способы действовать. Это энергично, но требует согласования: кто за что отвечает и что важнее сейчас."],
+ "212":["Лагны в соседних знаках — 2/12","Разный жизненный темп и стиль. Полезно уважать привычки друг друга и договариваться о быте и деньгах."],
+ "68":["Ваши Лагны — в напряжённом положении (6/8)","Подход к жизни, темп и способы решать проблемы сильно различаются, поэтому повседневные вопросы могут требовать больше сил. Союзу это не мешает, но нужны терпение, ясные границы и умение замечать хорошее, что каждый приносит в пару."]},
+elpair:{same:"Знаки одной стихии: вы похоже реагируете и легко понимаете эмоциональный язык друг друга.",comp:"Стихии поддерживают друг друга (огонь с воздухом или земля с водой): различия дополняют, а не мешают.",hard:"Стихии разные по природе (огонь с водой или земля с воздухом): нужно больше взаимного понимания и терпения к реакциям партнёра.",mixed:"Стихии нейтральны друг к другу: многое зависит от того, как вы договариваетесь."},
+mleg:{"11":"Один знак: родство натур, сходство и усиление качеств.","59":"Трин: гармония, общие ценности и вдохновение.","311":"Дружба и поддержка, общие интересы и цели.","77":"Оппозиция: притяжение противоположностей, взаимное дополнение.","410":"Квадратура: разные приоритеты, напряжение и совместная работа.","212":"Соседние знаки: разные ритмы, нужны договорённости.","68":"Шадаштака: трение и непонимание, нужны терпение и такт."},
+relw:{"11":"в одном знаке","59":"в трине","311":"в положении 3/11","77":"в противоположных знаках","410":"в квадратуре","212":"в соседних знаках","68":"в положении 6/8"},
+lk:{sumoon:["Солнце и Луна: союз воли и чувств","Солнце одного партнёра и Луна другого стоят в гармоничном положении. Это одно из главных традиционных сочетаний для брака: воля и цели одного поддерживают чувства другого, и вместе вам легче строить общую жизнь.","Воля одного и чувства другого поддерживают друг друга."],
+ sumoonbad:["Солнце и Луна: разные ритмы","Солнце одного и Луна другого стоят в напряжённом положении. То, что один считает разумным решением, другой может пережить как невнимание к чувствам. Близости это не мешает, но важно объяснять мотивы и спрашивать партнёра не только о том, что он думает, но и о том, что он чувствует.","Воля одного и чувства другого не всегда совпадают."],
+ moonlagna:["Луна на Лагне партнёра","Луна одного партнёра стоит в знаке Лагны другого или напротив него. Это одно из самых тёплых сочетаний: человек интуитивно чувствует партнёра, угадывает его настроение и потребности, а тот ощущает рядом принятие и заботу.","Сильное эмоциональное узнавание и принятие."],
+ venmars:["Венера и Марс: притяжение","Венера одного и Марс другого стоят вместе, напротив или в трине. Классический показатель влечения, страсти и романтики. Чтобы огонь не превращался в споры, полезно направлять энергию на общие дела и радость.","Живое влечение и романтика."],
+ venus:["Венера: нежность и симпатия","Венера одного партнёра гармонично связана с Луной или Лагной другого. Рядом с этим человеком легко почувствовать себя любимым и красивым, в отношениях много нежности и удовольствия.","Нежность и симпатия."],
+ jupiter:["Юпитер: покровительство","Юпитер одного стоит на Луне, Лагне или Венере другого — в том же знаке или в трине. Это контакт благословения: рядом с партнёром человек растёт, становится увереннее, а союз обретает смысл и добрую перспективу.","Покровительство, доверие и рост."],
+ saturn:["Сатурн: серьёзность и долговечность","Сатурн одного стоит на личной точке другого или напротив неё. Связь серьёзная и ответственная: она учит зрелости и помогает строить надолго, но иногда ощущается как давление. Важно, чтобы строгость сочеталась с теплом.","Серьёзность и долговечность связи."],
+ nodes:["Кармическая связь узлов","Раху или Кету одного стоит на Луне, Солнце, Венере или Лагне другого. Такие контакты ощущаются судьбоносными: Раху приносит притяжение и новизну, Кету — чувство давнего знакомства, а иногда и отстранённость. Опорой должны быть общие ценности и повседневная забота.","Ощущение судьбоносной встречи."],
+ h7:["Планеты в 7-м доме партнёра","Планеты одного партнёра попадают в 7-й дом другого — дом брака. Человек напрямую включает тему союза в судьбе партнёра и воспринимается как естественный спутник. Юпитер и Венера приносят тепло, Сатурн — обязательства, Марс — страсть и споры, узлы — кармическую силу.","Сильная тема партнёрства."]},
+house:["","личность, тело, самоощущение","деньги, семья, речь, ценности","смелость, общение, обучение, поездки","дом, мать, душевный покой, жильё","любовь, дети, творчество, радость","работа, режим, здоровье, повседневные задачи","брак и партнёрство","глубокие перемены, совместные ресурсы, тайное","удача, вера, учителя, мировоззрение","карьера, статус, дела в мире","доходы, друзья, цели и мечты","отдых, уединение, сон, духовность, заграница"],
+pe:{Su:"планета воли и достоинства — приносит свет, уверенность и желание проявить себя.",Mo:"планета чувств и заботы — приносит тепло, эмоциональную близость и ощущение дома.",Ma:"планета энергии и страсти — приносит решимость, азарт и движение, но может обострять споры.",Me:"планета ума и общения — приносит разговоры, идеи, обучение и лёгкость в делах.",Ju:"планета мудрости и поддержки — приносит рост, доверие, оптимизм и благословение.",Ve:"планета любви и красоты — приносит нежность, удовольствие, гармонию и романтику.",Sa:"планета ответственности и зрелости — приносит серьёзность, структуру и обязательства.",Ra:"теневая планета притяжения и новизны — приносит сильный интерес, амбиции и необычный опыт.",Ke:"теневая планета отрешённости и духовности — приносит чувство давнего знакомства и переосмысление."},
+hx:{
+ soft:["","Рядом с партнёром легче быть собой, чувствовать себя принятым и красивым.","Отношения поддерживают достаток, семейные ценности и тёплую речь.","Общение лёгкое и приятное, хочется вместе путешествовать и учиться.","Дом наполняется уютом и спокойствием — это хорошее сочетание для общей жизни.","Одно из самых романтичных положений: радость, творчество, тема детей.","Партнёр помогает в повседневных делах и заботится о здоровье.","Сильный показатель брака: партнёр воспринимается как «свой» человек.","Связь глубокая и доверительная, помогает пройти через перемены.","Партнёр вдохновляет, становится учителем и источником веры.","Союз поддерживает карьеру и репутацию.","Отношения приносят дружбу, исполнение желаний и общие цели.","Рядом с партнёром легче отдыхать и восстанавливаться; следите за общими расходами."],
+ mind:["","Партнёр стимулирует ум и помогает лучше понимать себя.","Хорошо для общих финансовых планов и разговоров о ценностях.","Живое общение, общие интересы, обмен знаниями.","Дома много разговоров и обсуждений — иногда стоит и помолчать вместе.","Игры, творчество, интеллектуальный флирт.","Помощь в делах, планировании и бытовой организации.","Партнёрство как диалог: важно говорить открыто.","Интерес к глубоким темам, исследованиям, психологии.","Совместная учёба, путешествия, обмен идеями о смысле жизни.","Деловое сотрудничество и общие проекты.","Общий круг общения, новые знакомства и цели.","Разговоры о сокровенном; иногда недосказанность."],
+ hard:["","Придаёт энергии и решимости, но может вызывать соперничество — важно не давить.","Влияет на финансы и семейные решения; следите за резкими словами.","Даёт смелость и инициативу; хорошо направлять её в общие дела и спорт.","В доме может быть оживлённо и горячо — помогают договорённости и спокойные ритуалы.","Страсть и яркие чувства; полезно не превращать любовь в борьбу за лидерство.","Мотивирует на работу и здоровье, но может приносить критику — лучше поддерживать, чем требовать.","Сильное влечение и споры; партнёрству нужны правила честной игры.","Интенсивная связь, которая меняет обоих; важно доверие в общих ресурсах.","Влияет на взгляды и убеждения; уважайте философию друг друга.","Подталкивает к амбициям и карьерным решениям; хорошо, если цели общие.","Энергия для общих целей и дружеского круга.","Может тратить силы и деньги; нужен отдых и прозрачность в расходах."],
+ sat:["","Учит ответственности и зрелости, но иногда ощущается как давление — нужны тепло и похвала.","Серьёзное отношение к деньгам и семье; помогает копить, но может сдерживать радость.","Общение требует времени, зато приносит основательные результаты.","Дом строится надолго, но не хватает лёгкости — берегите семейные праздники.","Любовь серьёзная и верная, но выражается сдержанно — не стесняйтесь нежности.","Помогает выстроить режим и дисциплину; не превращайте заботу в контроль.","Показатель долгих обязательств: союз проверяется временем и становится прочнее.","Глубокие уроки и трансформация; важно доверие и терпение.","Серьёзный взгляд на жизнь, поиск наставников; уважайте убеждения друг друга.","Помощь в карьере через упорный труд и стратегию.","Долгосрочные цели и надёжные друзья; успех приходит постепенно.","Тема уединения и отдыха; полезно не замыкаться друг от друга."],
+ ra:["","Сильное притяжение и интерес; важно видеть реального человека, а не идеал.","Амбиции в деньгах и статусе семьи; осторожно с рискованными тратами.","Смелые идеи и необычные поездки, много новой информации.","Желание перемен в доме и быте; полезно сохранять опору.","Яркая, захватывающая романтика; не забывайте о реальности.","Новые подходы к работе и здоровью; избегайте крайностей.","Сильная, судьбоносная тема партнёрства; проверяйте ожидания временем.","Интенсивная, почти магнетическая связь; нужны прозрачность и доверие.","Новые взгляды, учителя, путешествия; не теряйте свои корни.","Мощный стимул для карьеры; важно сохранять честность.","Новые знакомства, сообщества и большие цели.","Интерес к заграничному, духовному, тайному; берегите сон и бюджет."],
+ ke:["","Ощущение давнего знакомства; помогает переосмыслить себя, но берегите внимание к телу.","Иногда безразличие к деньгам и семейным традициям — договаривайтесь о бюджете.","Интуитивное понимание без слов, но разговоры порой обрываются.","Тяга к уединению и переменам в доме; важны общие ритуалы и уют.","Духовная, не совсем «земная» любовь; добавляйте лёгкости и игры.","Помогает отпускать лишние заботы, но режим может «плыть».","Кармическая связь: сильное узнавание и временами отстранённость.","Глубокая духовная связь, интерес к тайному и исцелению.","Общий духовный поиск и вера.","Пересмотр карьерных целей, меньше гонки за статусом.","Избирательность в друзьях и целях — меньше, но глубже.","Духовность, медитация и тишина вместе."]},
+dk:{same:["Вы в периодах одной планеты","Ваши текущие махадаши управляются одной планетой: приоритеты и темы жизни сейчас схожи, вам легко двигаться в одном направлении.","Похожие приоритеты в текущих периодах."],
+ friend:["Управители периодов дружат","Управители ваших текущих махадаш дружественны: сейчас вам легче поддерживать устремления друг друга и строить общие планы.","Периоды поддерживают друг друга."],
+ neutral:["Управители периодов нейтральны","Управители махадаш относятся друг к другу ровно: у каждого свои темы, но они не мешают союзу.","Нейтральные периоды."],
+ mix:["Смешанное сочетание периодов","Один управитель дружелюбен к другому, а тот — нет. Поддержка может казаться неравной; полезно чаще спрашивать, что важно партнёру сейчас.","Поддержка в периодах неравная."],
+ enemy:["Управители периодов не ладят","Управители текущих махадаш по натуре враждебны. Приоритеты сейчас могут расходиться: одного тянет в одну сторону, другого — в другую. Это говорит не о чувствах, а о времени: оно учит договариваться и помнить, что периоды меняются.","Сейчас жизнь тянет вас в разные стороны."],
+ n:["Периоды","Недостаточно данных для сравнения периодов.",""]},
+mdth:{Su:"самовыражение, признание, лидерство",Mo:"чувства, семья, дом",Ma:"действие, смелость, усилия",Me:"учёба, общение, дела",Ju:"рост, мудрость, смысл",Ve:"любовь, красота, удовольствие",Sa:"ответственность, труд, зрелость",Ra:"амбиции, перемены, новое",Ke:"переосмысление, духовность, отпускание"},
+gl:{ashtakoota:["Ашта-кута","Индийская система совместимости по Луне: восемь показателей (кут), вместе — до 36 баллов. От 18 баллов союз по традиции считается допустимым, от 25 — хорошим."],
+ kuta:["Кута","Один из восьми показателей ашта-куты. У каждой куты свой максимум баллов: чем ближе к нему, тем лучше."],
+ varna:["Варна · 1 балл","Духовный склад: брахман — знание, кшатрий — действие и защита, вайшья — практичность, шудра — служение. Это не «лучше» или «хуже», а разные натуры."],
+ vashya:["Вашья · до 2 баллов","Взаимное притяжение и влияние. Знаки Луны делятся на группы — люди, четвероногие, водные, лесные, насекомые."],
+ tara:["Тара · до 3 баллов","Благополучие и удача в совместной жизни; считается по расстоянию между накшатрами Луны в обе стороны."],
+ yoni:["Йони · до 4 баллов","Телесная, интимная совместимость по животным-символам накшатр."],
+ maitri:["Граха-майтри · до 5 баллов","«Дружба планет»: дружат ли управители знаков Луны партнёров."],
+ gana:["Гана · до 6 баллов","Темперамент: дэва — мягкость и идеализм, манушья — практичность, ракшаса — сила, независимость и прямота."],
+ bhakoot:["Бхакут · до 7 баллов","Взаимное расположение знаков Луны: эмоциональное благополучие, достаток и тема детей."],
+ nadi:["Нади · до 8 баллов","Природная конституция — ади (вата), мадхья (питта), антья (капха). Разные нади — лучший вариант."],
+ dosha:["Доша","«Изъян»: сочетание, которое традиция считает неблагоприятным для брака. У многих дош есть правила снятия; это повод быть внимательнее, а не приговор."],
+ mahendra:["Махендра","Проверка южноиндийской традиции: благополучие и рост семьи, достаток, дети."],
+ stri:["Стри-диргха","«Долгое счастье женщины»: насколько далеко накшатра мужчины стоит от накшатры женщины."],
+ rajju:["Раджу","Накшатры делятся на пять групп — «частей тела». Одна и та же раджу у обоих — раджу-доша, она просит бережности."],
+ vedha:["Ведха","«Пронзание»: пары накшатр, которые по традиции мешают друг другу."],
+ manglik:["Манглик-доша","Марс в 1, 2, 4, 7, 8 или 12-м доме от Лагны, Луны или Венеры. По традиции добавляет остроты; если доша есть у обоих, она уравновешивается."],
+ nakshatra:["Накшатра","Лунное созвездие: зодиак делится на 27 накшатр. На накшатре Луны построены почти все куты."],
+ lagna:["Лагна (Асцендент)","Знак, восходивший на востоке в момент рождения. От неё считаются дома, поэтому важно точное время рождения."],
+ house:["Дом (бхава)","Одна из двенадцати сфер жизни: 1-й — сам человек, 4-й — дом, 5-й — любовь и дети, 7-й — брак, 10-й — карьера."],
+ dasha:["Махадаша","Большой период жизни (6–20 лет), окрашенный темами одной планеты. «Венера / Сатурн» — махадаша и подпериод."],
+ shadashtaka:["Шадаштака","Знаки в 6-м и 8-м положении друг от друга — самое напряжённое сочетание; требует терпения, но союзу не мешает."],
+ trine:["Трин","Знаки в 5-м и 9-м положении — одной стихии; гармоничное сочетание."],
+ nodes:["Раху и Кету","Лунные узлы: Раху — желания и новизна, Кету — отрешённость и чувство давнего знакомства."]},
+demo:[{name:"Иван",role:"he",date:"1987-03-02",time:"08:30",noTime:false,place:"Москва, Россия",lat:55.7522,lon:37.6156,tz:"Europe/Moscow"},{name:"Мария",role:"she",date:"1990-07-15",time:"14:00",noTime:false,place:"Москва, Россия",lat:55.7522,lon:37.6156,tz:"Europe/Moscow"}],
+ui:{title:"Совместимость двух карт · Джйотиш · Mila Brown",eyebrow:"Джйотиш · Совместимость партнёров",h1:"Совместимость <em>двух карт</em>",sub:"Введите дату, время и место рождения — свои и партнёра. Расчёт выполняется прямо в браузере: ашта-кута, доши, Манглик, Луна и Лагна, связи между картами, дома и периоды.",
+ jy:"Джйотиш",contents:"Содержание",top:"Наверх",links:"Ссылки",copy:"© Mila Brown · Raleigh, NC · Совместимость в Джйотиш",lang:"Язык",
+ f_h:"Данные рождения",f_i:"Время рождения важно для Лагны и домов. Если время неизвестно, отметьте это — часть разделов будет рассчитана приблизительно.",p1h:"Первый человек",p2h:"Второй человек",
+ l_name:"Имя",l_role:"Роль",he:"Он",she:"Она",l_date:"Дата рождения",l_time:"Время рождения",l_nt:"Время неизвестно",l_place:"Город рождения",ph_place:"Начните вводить город…",man_tg:"Нет вашего города? Ввести координаты",l_lat:"Широта",l_lon:"Долгота",l_off:"Часовой пояс, UTC±",man_ok:"Сохранить",man_err:"Проверьте числа",
+ go:"Рассчитать совместимость",demo_btn:"Пример отчёта",ferr:"Заполните имя, дату, время (или отметьте «время неизвестно») и выберите город из списка для обоих.",nolib:"Не удалось загрузить астрономическую библиотеку. Обновите страницу.",noplace:"Ничего не найдено — попробуйте по-другому или введите координаты.",coords:"Координаты: {la}, {lo} · {tz}",privacy:"Данные не отправляются на сервер и не сохраняются — расчёт идёт в вашем браузере.",
+ t_hdr:"Ваша пара",t_intro:"О совместимости",t_kt:"Ашта-кута",t_ds:"Доши и проверки",t_mg:"Манглик-доша",t_mo:"Луна и Луна",t_lg:"Лагна и Лагна",t_mx:"Таблица планет",t_lk:"Ключевые связи",t_hx:"Планеты в домах",t_dsh:"Текущие периоды",t_sm:"Итог",t_gl:"Словарь",
+ h_hdr:"Совместимость партнёров",h_intro:"Как читать этот отчёт",h_kt:"Ашта-кута",h_ds:"Доши и дополнительные проверки",h_mg:"Манглик-доша",h_mo:"Луна и Луна",h_lg:"Лагна и Лагна",h_mx:"Таблица взаимных положений планет",h_lk:"Ключевые связи между картами",h_hx:"Планеты партнёра в ваших домах",h_dsh:"Текущие периоды",h_sm:"Итог: на чём держится ваш союз",h_gl:"Словарь: термины простыми словами",
+ w_intro:"<p>Совместимость в ведической астрологии — это не ответ «подходите вы друг другу или нет», а возможность лучше понять, как вы взаимодействуете: в чём ваши сильные стороны, где легко найти общий язык, а где могут возникать разногласия.</p><p>В отчёте сравниваются ваши карты разными методами Джйотиш: классическая ашта-кута по Луне и южноиндийские проверки, Манглик-доша, знаки Луны и Лагны, взаимные положения всех планет, планеты партнёра в ваших домах и текущие периоды.</p><p>Не воспринимайте результат как приговор. Благоприятные показатели говорят об опорах союза, менее благоприятные — о том, где нужны внимание и договорённости. Идеальной совместимости по всем показателям практически не бывает — и она не обязательна для счастья.</p><p class=\"small\">Санскритские термины подчёркнуты пунктиром — нажмите, и появится пояснение. Все они собраны в словаре в конце.</p>",
+ w_kt:"<p>Ашта-кута, или гуна-милан, — традиционная индийская система оценки совместимости по положению Луны: знакам и накшатрам обоих партнёров. Восемь показателей вместе дают до 36 баллов. Расчёт традиционно ведётся от невесты к жениху, поэтому для некоторых кут важно, кто есть кто.</p><p>Баллы сами по себе не определяют, насколько счастливым будет союз: ашта-кута смотрит только на Луну. Поэтому дальше её результаты дополняются другими методами.</p>",
+ w_ds:"<p>Кроме баллов, традиция обращает внимание на доши — сочетания, требующие бережности, — и на четыре проверки южноиндийской школы: махендру, стри-диргху, раджу и ведху. Баллов они не дают, но дополняют картину.</p>",
+ w_mg:"<p>Манглик-доша — положение Марса в 1, 2, 4, 7, 8 или 12-м доме от Лагны, Луны или Венеры. Считается, что она добавляет в союз остроты и споров. Если доша есть у обоих, по классическим правилам она уравновешивается; некоторые положения Марса её ослабляют.</p>",
+ w_mo:"<p>Луна отвечает за чувства, привычки и эмоциональные потребности — за всё, что даёт человеку покой. Сочетание знаков Луны показывает, насколько легко вам жить рядом изо дня в день.</p>",
+ w_lg:"<p>Лагна — это тело, характер и жизненный подход. Сравнение Лагн показывает, насколько похож ваш стиль жизни: темп, манера решать вопросы, отношение к быту и людям. Показатель точен только при достоверном времени рождения.</p>",
+ w_mx:"<p>Каждая планета одного партнёра сопоставлена с каждой планетой другого. В клетке — расстояние между знаками, цвет подсказывает характер связи. Начинайте с главного: Луна — чувства, Лагна — характер, Венера — любовь, Марс — страсть, Солнце — воля.</p>",
+ w_lk:"<p>Среди всех положений планет есть сочетания, на которые астролог смотрит в первую очередь: Солнце и Луна — союз воли и чувств, Венера и Марс — влечение, Юпитер — покровительство, Сатурн — долговечность, Раху и Кету — кармическая сила. Ниже собраны те, что есть в ваших картах.</p>",
+ w_hx:"<p>Когда карты накладываются друг на друга, видно, в какие дома одного попадают планеты другого. Если планета партнёра стоит в вашем доме, именно в эту сферу жизни союз приносит её качества: Венера — нежность, Юпитер — поддержку, Сатурн — ответственность. Трудные сочетания описаны как задачи, а не как приговор.</p>",
+ w_dsh:"<p>В Джйотиш жизнь разворачивается через периоды-махадаши; каждый окрашен темами одной планеты. Когда управители ваших периодов ладят, легче двигаться в одном направлении; когда нет — приоритеты на время расходятся.</p>",
+ notime_s:"(время неизвестно)",lagna:"Лагна",moon:"Луна",nakpada:"накшатра {n} ({p}-я пада)",of36:"из 36",of:"из",pts:"Баллы",total:"Итого",pdf:"⬇ Скачать PDF",pdfwait:"Готовим PDF… это займёт несколько секунд",
+ acc_h:"О точности времени рождения",acc:"От времени рождения зависят Лагна, дома и Манглик-доша: ошибка в 10–20 минут может сдвинуть Асцендент в соседний знак. Куты и знак Луны к минутам почти не чувствительны, но если Луна стояла у самой границы накшатры или знака, и они могут измениться.",
+ notime_warn:"Для одного из партнёров время неизвестно: Лагна и дома рассчитаны от знака Луны, раздел «Лагна и Лагна» не показывается.",chart_note:"Карты в северо-индийском стиле: верхний ромб — 1-й дом (Лагна), маленькие цифры — номера знаков. Сидерический зодиак, айанамша Лахири, средний узел.",
+ v1:"Совместимость требует внимания",v2:"Допустимая совместимость",v3:"Хорошая совместимость",v4:"Высокая совместимость",v5:"Очень высокая совместимость",
+ v1_t:"Баллов меньше 18 — по традиции это повод отнестись к союзу внимательно. Но ашта-кута учитывает только Луну: многие пары с невысоким баллом прекрасно живут вместе, если понимают различия и умеют договариваться. Смотрите дальше — остальные показатели часто меняют картину.",
+ v2_t:"Это допустимая совместимость: у вас есть общие опоры, и есть области, где понадобится больше внимания друг к другу. Именно такие союзы часто становятся крепкими благодаря осознанности обоих.",
+ v3_t:"Хорошая совместимость: по Луне вы во многом созвучны, а различия скорее дополняют, чем мешают. Остальные разделы покажут, на что опереться и где быть бережнее.",
+ v4_t:"Высокая совместимость: вы хорошо чувствуете друг друга, у вас схожие эмоциональные потребности и привычки. Многое зависит от остальных показателей и вашего внимания друг к другу.",
+ v5_t:"Это очень высокая совместимость, которая встречается нечасто. По Луне вы удивительно созвучны: хорошо чувствуете друг друга, и рядом друг с другом вам спокойно. Но высокий балл — это хорошая почва, а не готовый урожай.",
+ v1_s:"Совместимость по Луне невысокая, поэтому особенно важны другие опоры союза и осознанная работа над отношениями.",v2_s:"У союза есть опоры и задачи — ниже собрано главное.",v3_s:"Хорошая совместимость: здесь собраны ваши опоры и то, о чём стоит помнить.",v4_s:"Высокая совместимость: ниже главное из отчёта — ваши опоры и точки внимания.",v5_s:"Это очень высокая совместимость, которая встречается нечасто. Здесь собрано главное — опоры союза и то немногое, о чём стоит помнить.",
+ taraA:"{a}-я от него",taraB:"{b}-я от неё",
+ doshas:"Доши в кутах",dosha_yes:"Есть доши, требующие внимания",dosha_no:"Серьёзных дош нет",dosha_no_t:"Серьёзных дош в кутах нет — ни нади-доши, ни бхакут-доши, ни гана-доши. Это хорошая основа, на которой легче строить союз.",
+ d_nadi:"<b>Нади-доша:</b> нади совпадают — традиция советует бережно относиться к здоровью и ритму друг друга.",d_nadi_c:"<b>Нади-доша ослаблена:</b> накшатра одна, но пады разные.",d_bhakoot:"<b>Бхакут-доша:</b> знаки Луны в напряжённом положении — важны эмоциональная поддержка и согласие в финансах.",d_bhakoot_c:"<b>Бхакут-доша снята:</b> управители знаков Луны дружат или совпадают.",d_gana:"<b>Гана-доша:</b> темпераменты сильно различаются — помогают ясные договорённости.",
+ south_i:"Четыре проверки южноиндийской традиции. Махендра и стри-диргха говорят о благополучии семьи и женщины в браке, раджу и ведха — о возможных препятствиях.",
+ mah_y:"Махендра есть",mah_n:"Махендры нет",mah_yt:"По традиции это поддерживает рост семьи, достаток и детей.",mah_nt:"Махендры в паре нет — это нейтральный показатель, который сам по себе проблемой не считается.",
+ sd_good:"Стри-диргха благоприятна",sd_mid:"Стри-диргха умеренная",sd_bad:"Стри-диргхи нет",sd_goodt:"Накшатра мужчины далеко от накшатры женщины: по традиции это поддерживает благополучие и долгое счастье женщины в браке.",sd_midt:"Расстояние между накшатрами среднее — показатель умеренно благоприятный.",sd_badt:"Накшатры близко друг к другу — традиция советует мужчине особенно заботиться о благополучии партнёрши.",
+ rj_y:"Раджу-доша",rj_n:"Раджу разные",rj_yt:"Обе накшатры относятся к одной группе — {r}. Это раджу-доша: по традиции она просит бережности друг к другу и внимания к общему благополучию.",rj_nt:"Накшатры партнёров относятся к разным раджу — раджу-доши нет.",
+ vd_y:"Есть ведха",vd_n:"Ведхи нет",vd_yt:"Накшатры образуют ведху — традиция говорит о препятствиях и задержках, которые паре предстоит проходить вместе.",vd_nt:"Накшатры не образуют ведхи — этого препятствия нет.",
+ mg_none:"Манглик-доши нет.",mg_mars:"Марс {h}",mg_from_As:"в {n}-м доме от Лагны",mg_from_Mo:"в {n}-м от Луны",mg_from_Ve:"в {n}-м от Венеры",mg_weak:"ослаблена",
+ mc_own:"Марс в своём знаке",mc_exalt:"Марс в экзальтации",mc_juconj:"Марс с Юпитером",mc_juasp:"аспект Юпитера на Марс",mc_h2:"Марс во 2-м в знаке Меркурия",mc_h4:"Марс в 4-м в своём знаке",mc_h7:"Марс в 7-м в Козероге или Раке",mc_h8:"Марс в 8-м в знаке Юпитера",mc_h12:"Марс в 12-м в знаке Венеры",
+ mg_both_h:"Манглик-доша у обоих",mg_both_t:"Доша есть у обоих партнёров, и по классическим правилам она взаимно уравновешивается. Вы оба энергичны и готовы бороться за своё — главное направлять эту силу на общие цели, а не друг против друга.",
+ mg_one_h:"Манглик-доша у одного партнёра",mg_one_t:"Доша есть только у партнёра {n}. По традиции это добавляет остроты и споров; помогают спокойные договорённости, спорт и общие дела, в которые можно направить энергию Марса.",
+ mg_weak_h:"Манглик-доша ослаблена",mg_weak_t:"Марс стоит в «манглик»-доме, но положение ослабляет дошу. Особых мер не требуется — достаточно внимания к спорам и темпераменту.",
+ mg_none_h:"Манглик-доши нет",mg_none_t:"Ни у одного из партнёров Марс не создаёт Манглик-доши — по этому показателю союз спокоен.",
+ mg_notime:"Без точного времени рождения проверка от Лагны не выполняется.",
+ moon_pair:"Луна в {a} и Луна в {b}",lg_notime:"Для сравнения Лагн нужно время рождения обоих партнёров.",
+ mcount:"Всего сочетаний: гармоничных {g}, поддерживающих {s}, смешанных {m}, напряжённых {r}.",
+ lk_item:"{a} и {b} — {r}",lk_h7:"В 7-м доме ({b}) — {p} ({a})",lk_none:"Особых ключевых связей между картами не найдено — союз строится на остальных показателях.",
+ hh:"Планеты: {a} → дома: {b}",hb:"{p} ({n}) — в {h}-м доме ({b})",hsph:"{h}-й дом",h_note:"Дома считаются от Лагны того, в чью карту попадают планеты.",h_notime:"Для партнёра без времени рождения дома считаются от знака Луны.",
+ until:"до",md_until:"махадаша до",md_themes:"Темы текущих периодов: {a} — {ta}; {b} — {tb}.",
+ s_plus:"На что опирается союз",s_minus:"Где нужна бережность",s_tips:"Что помогает вашей паре",s_plus_none:"Опоры союза проявляются через осознанную работу пары.",s_minus_none:"Явных точек напряжения не видно.",
+ s_south:"Южноиндийские проверки",s_southt:"Нет раджу-доши и ведхи — традиционных препятствий в паре.",
+ s_nadi:"Нади-доша",s_nadit:"Одинаковые конституции: важно беречь здоровье и ритм друг друга.",s_bk:"Бхакут-доша",s_bkt:"Знаки Луны в напряжённом положении: нужна эмоциональная поддержка.",s_gana:"Разные темпераменты",s_ganat:"Одному нужна мягкость, другому прямота.",
+ s_mg:"Манглик-доша у одного",s_mgt:"Энергия Марса просит выхода в общих делах, а не в спорах.",s_lg:"Лагны — в напряжённом положении",s_lgt:"Разные жизненные подходы: в важных решениях не сразу приходите к общему.",s_rjt:"Традиция просит бережности к общему благополучию.",
+ tip0:"Учитывайте настроение друг друга: важные разговоры начинайте, когда оба спокойны.",tip1:"Берегите время, которое принадлежит только вам двоим.",tip_nadi:"Заботьтесь о режиме, сне и здоровье — своём и партнёра.",tip_pace:"В важных решениях не торопитесь: выслушайте позицию партнёра целиком и ищите вариант, в котором учтены оба взгляда.",tip_dasha:"Поддерживайте планы друг друга, даже если сейчас они в разных сферах.",tip_mars:"Направляйте энергию в спорт и общие проекты, а не в споры.",
+ s_end:"Все эти показатели описывают природные склонности двух людей, а не готовый сценарий. Тепло, уважение и бережность друг к другу всегда остаются вашим выбором — именно они в итоге определяют, каким будет союз.",
+ cta_h:"Вместо заключения",cta_t:"Этот отчёт составлен по классическим правилам совместимости и описывает главные тенденции. На личной консультации я смотрю обе карты целиком — все планеты, их силу, Навамшу и периоды, которые вы проходите, — и отвечаю на ваши вопросы об отношениях.",cta_b:"Записаться на консультацию"}
+};
+</script>
+<script>window.__TX=window.__TX||{};window.__TX.en={
+gen:function(n){return n;},loc:function(n){return n;},
+signs:["","Aries","Taurus","Gemini","Cancer","Leo","Virgo","Libra","Scorpio","Sagittarius","Capricorn","Aquarius","Pisces"],
+moonIn:["","Aries","Taurus","Gemini","Cancer","Leo","Virgo","Libra","Scorpio","Sagittarius","Capricorn","Aquarius","Pisces"],
+gn:{As:"Lagna",Su:"Sun",Mo:"Moon",Ma:"Mars",Me:"Mercury",Ju:"Jupiter",Ve:"Venus",Sa:"Saturn",Ra:"Rahu",Ke:"Ketu"},
+ab:{As:"As",Su:"Su",Mo:"Mo",Ma:"Ma",Me:"Me",Ju:"Ju",Ve:"Ve",Sa:"Sa",Ra:"Ra",Ke:"Ke"},
+role:{he:"He",she:"She"},
+nk:["Ashwini","Bharani","Krittika","Rohini","Mrigashira","Ardra","Punarvasu","Pushya","Ashlesha","Magha","Purva Phalguni","Uttara Phalguni","Hasta","Chitra","Swati","Vishakha","Anuradha","Jyeshtha","Mula","Purva Ashadha","Uttara Ashadha","Shravana","Dhanishta","Shatabhisha","Purva Bhadrapada","Uttara Bhadrapada","Revati"],
+varna:["","shudra","vaishya","kshatriya","brahmin"],
+vashya:["quadruped","human","water","wild","insect"],
+yoni:["horse","elephant","goat","serpent","serpent","dog","cat","goat","cat","rat","rat","cow","buffalo","tiger","buffalo","tiger","deer","deer","dog","monkey","mongoose","monkey","lion","horse","lion","cow","elephant"],
+gana:{D:"deva",M:"manushya",R:"rakshasa"},
+nadi:{A:"adi (vata)",M:"madhya (pitta)",N:"antya (kapha)"},
+rajju:["pada (feet)","kati (waist)","nabhi (navel)","kantha (neck)","shira (head)"],
+kt:{
+ varna:{0:"Varna",1:"Spiritual make-up: values, the attitude to duty and the meaning of life. Traditionally it is favourable when the varnas match or the man's varna is higher.",hi:["favourable","Your ideas of values and duty are in tune: it is easier to agree on the essentials — what matters in life and what you are together for."],mid:["partial","Your values differ a little — a reason to talk more often about what truly matters to each of you."],lo:["different","Your spiritual make-up differs. This does not get in the way of the union, but it is important to respect your partner's views and not try to “re-educate” them."],plus:"Shared values and attitude to duty."},
+ vashya:{0:"Vashya",1:"Mutual attraction and influence: how naturally the partners listen to each other. Moon signs fall into groups — human, quadruped, water, wild and insect.",hi:["strong attraction","You are naturally drawn to each other and easily listen to your partner's view — nobody has to play tug-of-war."],mid:["moderate attraction","The attraction is there, but influence is not always mutual: sometimes one leads and the other adapts. It helps to share the initiative."],lo:["weak attraction","Your Moon groups differ: each of you needs to keep some freedom, and mutual influence builds gradually, through respect."],plus:"Natural mutual attraction."},
+ tara:{0:"Tara",1:"Well-being, health and luck in life together. Counted from the distance between the partners' Moon nakshatras — in both directions.",hi:["favourable","The Moon stars support each other in both directions: next to your partner there is more luck and strength."],mid:["mixed","The count is favourable in one direction but not the other. One of you gets more support from the union; it is important that care flows both ways."],lo:["unfavourable","Traditionally this indicator asks for attention to each other's health and well-being and for a gentle rhythm of life."],plus:"Luck and well-being next to each other."},
+ yoni:{0:"Yoni",1:"Physical, intimate compatibility. Each nakshatra has an animal symbol; the same or friendly animals are the best match.",hi:["full harmony","Your animal symbols are the same: your natural rhythms of closeness, rest and physical needs match."],mid:["neutral","Your rhythms of closeness and physical needs differ but are compatible — the key is to talk about them openly and gently."],lo:["different rhythms","Your animal symbols are traditionally hostile: in intimacy and everyday life your rhythms may differ a lot. Patience, tenderness and talking without hurt help."],plus:"Matching rhythms of closeness."},
+ maitri:{0:"Graha Maitri",1:"“Friendship of the planets”: whether the lords of the partners' Moon signs are friends. It speaks of mutual understanding and ease of communication.",hi:["friendship","The lords of your Moons are friends: it is easy to understand each other, and your views and reactions match."],mid:["neutral","The lords of your Moons are neutral to each other: understanding comes, but sometimes needs more explaining."],lo:["enmity","The lords of your Moons are traditionally hostile: you see things differently. It helps to state your expectations rather than guess."],plus:"Easy understanding and a common language."},
+ gana:{0:"Gana",1:"Temperament: deva — gentle and idealistic, manushya — practical and balanced, rakshasa — strong, independent and direct.",hi:["temperaments in tune","Your temperaments are alike: you react to life at a similar pace and understand each other intuitively."],mid:["close temperaments","Your temperaments differ but go well together: one softens, the other gives stability."],lo:["different temperaments","Your temperaments differ strongly (gana dosha): one needs gentleness, the other directness. Clear agreements and respect for your partner's style help."],plus:"Similar temperament and pace of reaction."},
+ bhakoot:{0:"Bhakoot",1:"The mutual position of the Moon signs: emotional well-being, prosperity and children. The 2/12, 5/9 and 6/8 positions form bhakoot dosha.",hi:["favourable","Your Moon signs are well placed: traditionally this supports emotional harmony, prosperity at home and children."],mid:["partial","The position of your Moon signs is mixed — you support each other in some matters and need flexibility in others."],lo:["bhakoot dosha","Your Moon signs are in a tense position. If the Moon lords are friends or the same, the dosha is cancelled; otherwise attention to shared finances and emotional support helps."],plus:"Emotional harmony and prosperity at home."},
+ nadi:{0:"Nadi",1:"The weightiest indicator: the natural constitution (vata, pitta, kapha), linked to health and, traditionally, to offspring. Different nadis are best.",hi:["different","Your natural constitutions differ and complement each other — the biggest plus of ashtakoota."],mid:["partial","Your constitutions partly match."],lo:["nadi dosha","Your nadis are the same — traditionally this is nadi dosha. If the nakshatra is the same but the padas differ, the dosha is considered weakened. It helps to care for each other's health and rhythm."],plus:"Constitutions that complement each other."}},
+moonSign:["",
+ "Feelings flare up quickly and pass just as fast; needs movement, sincerity and freedom to act.",
+ "Emotionally steady, values calm, comfort, good food and reliability; accepts change slowly.",
+ "Feelings travel through words: needs to talk, joke and learn new things; boredom hurts more than quarrels.",
+ "Feels deeply, cares and seeks safety; home and loved ones are the main source of strength.",
+ "Warm, generous feelings; needs to be valued, seen and admired.",
+ "Cares through action: helps, organises, notices details; anxiety eases when everything is in order.",
+ "Seeks harmony and beauty; finds conflict hard, needs partnership and attention.",
+ "Strong, hidden feelings; values loyalty and depth, long remembers both hurts and warmth.",
+ "Optimism and a search for meaning; needs space, travel, shared ideas and faith in the future.",
+ "Reserved but reliable feelings; cares through responsibility and plans.",
+ "Emotions through friendship and ideas; needs freedom, personal space and respect for being different.",
+ "Fine sensitivity and compassion; dreamy, intuitive, needs a quiet refuge."],
+lagSign:["",
+ "Acts quickly and directly, likes to start things and take the initiative.",
+ "Acts steadily and thoroughly, values stability and comfort.",
+ "Agile and curious, solves things through communication.",
+ "Gentle and caring, focused on home and loved ones.",
+ "Bright and confident, likes to be at the centre and lead.",
+ "Practical, attentive to detail, strives for order.",
+ "Diplomatic, seeks balance and agreement, values partnership.",
+ "Intense and persistent, acts deeply and decisively.",
+ "Open and optimistic, strives for growth and meaning.",
+ "Purposeful and responsible, builds for the long term.",
+ "Independent and unusual, thinks broadly and in their own way.",
+ "Sensitive and flexible, lives by intuition and compassion."],
+rmoon:{"11":["Your Moons are in the same sign","One of the most kindred combinations. You feel, rejoice and grieve in similar ways, with close habits and ideas of comfort — it often seems your partner understands without words. The flip side is shared weaknesses: in hard moments emotions can feed each other, so it helps if one of you consciously takes the role of the calm one."],
+ "59":["Moons in trine — 5/9","A harmonious combination of one element: you naturally support each other, share values and inspire. The emotional climate of the couple is usually warm and easy."],
+ "311":["Moons in a 3/11 position","A friendly, supportive bond: you enjoy being together and share goals and friends. Feelings are expressed through shared activities and conversation."],
+ "77":["Moons opposite each other — 7/7","Opposites attract: each gives the other what they lack. The attraction is strong, but your emotional reactions differ — it is important to learn to agree and to see the differences as a resource."],
+ "410":["Moons square — 4/10","You have different emotional priorities — for example, home matters more to one and work to the other. It is a working dynamic: it needs agreement but makes the union active."],
+ "212":["Moons in neighbouring signs — 2/12","Different emotional rhythms: what calms one may not touch the other. Agreements about daily life, money and personal space help."],
+ "68":["Moons in a 6/8 position","The most tense combination (shadashtaka): feelings and reactions often do not match and misunderstandings arise. It does not prevent the union, but it calls for patience, tact and the habit of explaining your feelings."]},
+rlag:{"11":["Lagnas in the same sign","A similar lifestyle, pace and approach. It is easy to move together, but it is important not to compete and to give each other space."],
+ "59":["Lagnas in trine — 5/9","A harmonious combination: a close approach to life and a shared vision of the future. It is easy to make plans and move in the same direction."],
+ "311":["Lagnas in a 3/11 position","Friendly support: you help each other with tasks and goals, and it is easier to take on new things together."],
+ "77":["Lagnas opposite — 7/7","A classic partnership combination: you complement each other and see in your partner what you lack. It is important to agree and not pull the blanket to your side."],
+ "410":["Lagnas square — 4/10","Different priorities and ways of acting. Energetic, but it calls for agreement on who is responsible for what and what matters most now."],
+ "212":["Lagnas in neighbouring signs — 2/12","A different pace and style of life. It helps to respect each other's habits and agree on daily life and money."],
+ "68":["Your Lagnas are in a tense position (6/8)","Your approach to life, pace and ways of solving problems differ a lot, so everyday matters may take more effort. It does not prevent the union, but it needs patience, clear boundaries and noticing the good each of you brings."]},
+elpair:{same:"Signs of the same element: you react in similar ways and easily understand each other's emotional language.",comp:"The elements support each other (fire with air or earth with water): differences complement rather than hinder.",hard:"The elements are different by nature (fire with water or earth with air): more mutual understanding and patience with your partner's reactions are needed.",mixed:"The elements are neutral to each other: a lot depends on how you agree."},
+mleg:{"11":"Same sign: kindred natures, similarity and amplified qualities.","59":"Trine: harmony, shared values and inspiration.","311":"Friendship and support, shared interests and goals.","77":"Opposition: opposites attract and complement each other.","410":"Square: different priorities, tension and working together.","212":"Neighbouring signs: different rhythms, agreements needed.","68":"Shadashtaka: friction and misunderstanding, patience and tact needed."},
+relw:{"11":"are in the same sign","59":"are in trine","311":"are in a 3/11 position","77":"are in opposite signs","410":"are square","212":"are in neighbouring signs","68":"are in a 6/8 position"},
+lk:{sumoon:["Sun and Moon: a union of will and feeling","The Sun of one partner and the Moon of the other are in a harmonious position. This is one of the main traditional combinations for marriage: one person's will and goals support the other's feelings, and together it is easier to build a shared life.","One's will and the other's feelings support each other."],
+ sumoonbad:["Sun and Moon: different rhythms","The Sun of one and the Moon of the other are in a tense position. What one sees as a sensible decision, the other may feel as inattention to their emotions. It does not prevent closeness, but it is important to explain your motives and ask your partner not only what they think but also what they feel.","One's will and the other's feelings do not always match."],
+ moonlagna:["Moon on the partner's Lagna","The Moon of one partner is in the sign of the other's Lagna or opposite it. One of the warmest combinations: the person intuitively senses the partner, guesses their mood and needs, and the partner feels accepted and cared for.","Strong emotional recognition and acceptance."],
+ venmars:["Venus and Mars: attraction","The Venus of one and the Mars of the other are together, opposite or in trine. A classic sign of attraction, passion and romance. To keep the fire from turning into arguments, channel the energy into shared projects and joy.","Lively attraction and romance."],
+ venus:["Venus: tenderness and affection","The Venus of one partner is harmoniously linked with the other's Moon or Lagna. Next to this person it is easy to feel loved and beautiful, and the relationship holds a lot of tenderness and pleasure.","Tenderness and affection."],
+ jupiter:["Jupiter: protection","The Jupiter of one is on the Moon, Lagna or Venus of the other — in the same sign or in trine. A contact of blessing: next to the partner a person grows and becomes more confident, and the union gains meaning and a good outlook.","Protection, trust and growth."],
+ saturn:["Saturn: seriousness and durability","The Saturn of one is on a personal point of the other or opposite it. The bond is serious and responsible: it teaches maturity and helps build for the long term, but can sometimes feel like pressure. It is important that strictness goes with warmth.","A serious, lasting bond."],
+ nodes:["Karmic bond of the nodes","The Rahu or Ketu of one is on the Moon, Sun, Venus or Lagna of the other. Such contacts feel fated: Rahu brings attraction and novelty, Ketu a sense of old acquaintance and sometimes detachment. Shared values and everyday care should be the foundation.","A sense of a fated meeting."],
+ h7:["Planets in the partner's 7th house","The planets of one partner fall in the other's 7th house — the house of marriage. The person directly brings the theme of union into the partner's life and is felt as a natural companion. Jupiter and Venus bring warmth, Saturn commitment, Mars passion and arguments, the nodes karmic force.","A strong theme of partnership."]},
+house:["","personality, body, sense of self","money, family, speech, values","courage, communication, learning, short trips","home, mother, peace of mind, housing","love, children, creativity, joy","work, routine, health, daily tasks","marriage and partnership","deep change, shared resources, the hidden","fortune, faith, teachers, worldview","career, status, public life","income, friends, goals and dreams","rest, solitude, sleep, spirituality, abroad"],
+pe:{Su:"the planet of will and dignity — brings light, confidence and the wish to shine.",Mo:"the planet of feeling and care — brings warmth, emotional closeness and a sense of home.",Ma:"the planet of energy and passion — brings determination, drive and movement, but can sharpen arguments.",Me:"the planet of mind and communication — brings conversation, ideas, learning and ease in practical matters.",Ju:"the planet of wisdom and support — brings growth, trust, optimism and blessing.",Ve:"the planet of love and beauty — brings tenderness, pleasure, harmony and romance.",Sa:"the planet of responsibility and maturity — brings seriousness, structure and commitment.",Ra:"the shadow planet of attraction and novelty — brings strong interest, ambition and unusual experience.",Ke:"the shadow planet of detachment and spirituality — brings a sense of old acquaintance and rethinking."},
+hx:{
+ soft:["","Next to the partner it is easier to be yourself and feel accepted and beautiful.","The relationship supports prosperity, family values and warm speech.","Communication is easy and pleasant; you want to travel and learn together.","Home fills with comfort and calm — a good combination for living together.","One of the most romantic placements: joy, creativity, the theme of children.","The partner helps with daily tasks and cares about health.","A strong marriage indicator: the partner feels like “one's own” person.","The bond is deep and trusting and helps you through change.","The partner inspires and becomes a teacher and a source of faith.","The union supports career and reputation.","The relationship brings friendship, fulfilled wishes and shared goals.","Next to the partner it is easier to rest and recover; watch shared spending."],
+ mind:["","The partner stimulates the mind and helps you understand yourself better.","Good for shared financial plans and talks about values.","Lively conversation, shared interests, exchange of knowledge.","Lots of talk and discussion at home — sometimes it is worth being quiet together.","Games, creativity, intellectual flirting.","Help with tasks, planning and household organisation.","Partnership as dialogue: speaking openly matters.","Interest in deep topics, research, psychology.","Studying together, travel, exchanging ideas about the meaning of life.","Business cooperation and shared projects.","A shared circle, new acquaintances and goals.","Talks about intimate things; sometimes things are left unsaid."],
+ hard:["","Gives energy and determination but can create rivalry — avoid pushing.","Affects finances and family decisions; watch out for harsh words.","Gives courage and initiative; channel it into shared projects and sport.","Home can be lively and heated — agreements and calm rituals help.","Passion and vivid feelings; do not turn love into a fight for leadership.","Motivates work and health but can bring criticism — support rather than demand.","Strong attraction and arguments; the partnership needs fair rules.","An intense bond that changes both of you; trust around shared resources matters.","Affects views and beliefs; respect each other's philosophy.","Pushes ambition and career decisions; good if your goals are shared.","Energy for shared goals and friends.","Can drain strength and money; rest and transparency in spending are needed."],
+ sat:["","Teaches responsibility and maturity but can feel like pressure — warmth and praise are needed.","A serious attitude to money and family; helps saving but can hold back joy.","Communication takes time but brings solid results.","A home built to last, but lightness can be missing — keep family celebrations.","Love that is serious and loyal but expressed with restraint — do not be shy with tenderness.","Helps build routine and discipline; do not let care turn into control.","A sign of long commitment: the union is tested by time and grows stronger.","Deep lessons and transformation; trust and patience matter.","A serious view of life, a search for mentors; respect each other's beliefs.","Career help through hard work and strategy.","Long-term goals and reliable friends; success comes gradually.","The theme of solitude and rest; do not shut yourselves off from each other."],
+ ra:["","Strong attraction and interest; it is important to see the real person, not an ideal.","Ambition for money and family status; be careful with risky spending.","Bold ideas and unusual trips, lots of new information.","A wish for change at home; keep a foundation.","Vivid, exciting romance; do not forget reality.","New approaches to work and health; avoid extremes.","A strong, fated partnership theme; test expectations with time.","An intense, almost magnetic bond; transparency and trust are needed.","New views, teachers, travel; do not lose your roots.","A powerful career stimulus; it is important to stay honest.","New acquaintances, communities and big goals.","Interest in the foreign, spiritual and hidden; protect sleep and budget."],
+ ke:["","A sense of old acquaintance; helps rethink yourself, but keep attention on the body.","Sometimes indifference to money and family traditions — agree on a budget.","Intuitive understanding without words, but conversations sometimes break off.","A pull towards solitude and changes at home; shared rituals and comfort matter.","Spiritual, not quite “earthly” love; add lightness and play.","Helps let go of needless worries, but routine may drift.","A karmic bond: strong recognition and at times detachment.","A deep spiritual bond, interest in the hidden and in healing.","A shared spiritual search and faith.","Rethinking career goals, less chasing of status.","Selective with friends and goals — fewer but deeper.","Spirituality, meditation and silence together."]},
+dk:{same:["You are in periods of the same planet","Your current mahadashas are ruled by the same planet: your priorities and life themes are similar now, and it is easy to move in one direction.","Similar priorities in the current periods."],
+ friend:["The period lords are friends","The lords of your current mahadashas are friendly: now it is easier to support each other's aims and build shared plans.","The periods support each other."],
+ neutral:["The period lords are neutral","The mahadasha lords are neutral to each other: each has their own themes, but they do not hinder the union.","Neutral periods."],
+ mix:["A mixed combination of periods","One lord is friendly to the other but not the other way round. Support may feel uneven; ask more often what matters to your partner now.","Uneven support in the periods."],
+ enemy:["The period lords do not get along","The lords of your current mahadashas are hostile by nature. Your priorities may diverge now: one is pulled one way, the other another. This speaks of timing, not feelings: it teaches you to agree and to remember that periods change.","Right now life pulls you in different directions."],
+ n:["Periods","Not enough data to compare the periods.",""]},
+mdth:{Su:"self-expression, recognition, leadership",Mo:"feelings, family, home",Ma:"action, courage, effort",Me:"study, communication, business",Ju:"growth, wisdom, meaning",Ve:"love, beauty, pleasure",Sa:"responsibility, work, maturity",Ra:"ambition, change, the new",Ke:"rethinking, spirituality, letting go"},
+gl:{ashtakoota:["Ashtakoota","The Indian system of compatibility by the Moon: eight indicators (kutas), up to 36 points in total. Traditionally 18+ is acceptable and 25+ is good."],
+ kuta:["Kuta","One of the eight ashtakoota indicators. Each kuta has its own maximum: the closer to it, the better."],
+ varna:["Varna · 1 point","Spiritual make-up: brahmin — knowledge, kshatriya — action and protection, vaishya — practicality, shudra — service. Not “better” or “worse”, just different natures."],
+ vashya:["Vashya · up to 2 points","Mutual attraction and influence. Moon signs fall into groups — human, quadruped, water, wild, insect."],
+ tara:["Tara · up to 3 points","Well-being and luck in life together; counted from the distance between the Moon nakshatras in both directions."],
+ yoni:["Yoni · up to 4 points","Physical, intimate compatibility by the animal symbols of the nakshatras."],
+ maitri:["Graha Maitri · up to 5 points","“Friendship of the planets”: whether the lords of the partners' Moon signs are friends."],
+ gana:["Gana · up to 6 points","Temperament: deva — gentleness and idealism, manushya — practicality, rakshasa — strength, independence and directness."],
+ bhakoot:["Bhakoot · up to 7 points","The mutual position of the Moon signs: emotional well-being, prosperity and children."],
+ nadi:["Nadi · up to 8 points","Natural constitution — adi (vata), madhya (pitta), antya (kapha). Different nadis are best."],
+ dosha:["Dosha","“Flaw”: a combination tradition considers unfavourable for marriage. Many doshas have cancellation rules; it is a reason for care, not a verdict."],
+ mahendra:["Mahendra","A South Indian check: growth of the family, prosperity, children."],
+ stri:["Stri Dirgha","“Long happiness of the woman”: how far the man's nakshatra is from the woman's."],
+ rajju:["Rajju","The nakshatras are divided into five groups — “parts of the body”. The same rajju for both is rajju dosha, which asks for care."],
+ vedha:["Vedha","“Piercing”: pairs of nakshatras that traditionally obstruct each other."],
+ manglik:["Manglik dosha","Mars in the 1st, 2nd, 4th, 7th, 8th or 12th house from the Lagna, Moon or Venus. Traditionally it adds sharpness; if both have it, it balances out."],
+ nakshatra:["Nakshatra","A lunar mansion: the zodiac is divided into 27 nakshatras. Almost all kutas are built on the Moon's nakshatra."],
+ lagna:["Lagna (Ascendant)","The sign rising in the east at the moment of birth. The houses are counted from it, so an exact birth time matters."],
+ house:["House (bhava)","One of the twelve areas of life: 1st — the person, 4th — home, 5th — love and children, 7th — marriage, 10th — career."],
+ dasha:["Mahadasha","A major life period (6–20 years) coloured by the themes of one planet. “Venus / Saturn” means mahadasha and sub-period."],
+ shadashtaka:["Shadashtaka","Signs 6th and 8th from each other — the most tense combination; calls for patience but does not prevent the union."],
+ trine:["Trine","Signs 5th and 9th from each other — of the same element; a harmonious combination."],
+ nodes:["Rahu and Ketu","The lunar nodes: Rahu — desire and novelty, Ketu — detachment and a sense of old acquaintance."]},
+demo:[{name:"John",role:"he",date:"1987-03-02",time:"08:30",noTime:false,place:"London, United Kingdom",lat:51.5085,lon:-0.1257,tz:"Europe/London"},{name:"Mary",role:"she",date:"1990-07-15",time:"14:00",noTime:false,place:"London, United Kingdom",lat:51.5085,lon:-0.1257,tz:"Europe/London"}],
+ui:{title:"Compatibility of two charts · Jyotish · Mila Brown",eyebrow:"Jyotish · Partner compatibility",h1:"Compatibility <em>of two charts</em>",sub:"Enter the date, time and place of birth for yourself and your partner. Everything is calculated right in your browser: ashtakoota, doshas, Manglik, Moon and Lagna, links between the charts, houses and periods.",
+ jy:"Jyotish",contents:"Contents",top:"Back to top",links:"Links",copy:"© Mila Brown · Raleigh, NC · Jyotish compatibility",lang:"Language",
+ f_h:"Birth details",f_i:"The birth time matters for the Lagna and the houses. If the time is unknown, tick the box — some sections will then be approximate.",p1h:"First person",p2h:"Second person",
+ l_name:"Name",l_role:"Role",he:"He",she:"She",l_date:"Date of birth",l_time:"Time of birth",l_nt:"Time unknown",l_place:"City of birth",ph_place:"Start typing a city…",man_tg:"City not listed? Enter coordinates",l_lat:"Latitude",l_lon:"Longitude",l_off:"Time zone, UTC±",man_ok:"Save",man_err:"Please check the numbers",
+ go:"Calculate compatibility",demo_btn:"Sample report",ferr:"Please fill in the name, date, time (or tick “time unknown”) and choose a city from the list for both people.",nolib:"The astronomy library could not load. Please refresh the page.",noplace:"Nothing found — try another spelling or enter coordinates.",coords:"Coordinates: {la}, {lo} · {tz}",privacy:"Your data is not sent to a server or stored — the calculation runs in your browser.",
+ t_hdr:"Your couple",t_intro:"About compatibility",t_kt:"Ashtakoota",t_ds:"Doshas and checks",t_mg:"Manglik dosha",t_mo:"Moon and Moon",t_lg:"Lagna and Lagna",t_mx:"Planet table",t_lk:"Key links",t_hx:"Planets in houses",t_dsh:"Current periods",t_sm:"Summary",t_gl:"Glossary",
+ h_hdr:"Partner compatibility",h_intro:"How to read this report",h_kt:"Ashtakoota",h_ds:"Doshas and additional checks",h_mg:"Manglik dosha",h_mo:"Moon and Moon",h_lg:"Lagna and Lagna",h_mx:"Table of mutual planet positions",h_lk:"Key links between the charts",h_hx:"Your partner's planets in your houses",h_dsh:"Current periods",h_sm:"Summary: what your union rests on",h_gl:"Glossary: terms in plain words",
+ w_intro:"<p>Compatibility in Vedic astrology is not a yes-or-no answer to whether you suit each other, but a way to understand better how you interact: what your strengths are, where it is easy to find a common language and where disagreements may arise.</p><p>The report compares your charts with several Jyotish methods: classic ashtakoota by the Moon and South Indian checks, Manglik dosha, the Moon and Lagna signs, the mutual positions of all planets, your partner's planets in your houses and the current periods.</p><p>Do not take the result as a verdict. Favourable indicators show what the union rests on; less favourable ones show where attention and agreement are needed. Perfect compatibility on every indicator hardly exists — and it is not necessary for happiness.</p><p class=\"small\">Sanskrit terms are underlined with dots — tap one to see an explanation. They are all collected in the glossary at the end.</p>",
+ w_kt:"<p>Ashtakoota, or guna milan, is the traditional Indian system for assessing compatibility by the position of the Moon: the signs and nakshatras of both partners. Eight indicators together give up to 36 points. Traditionally it is counted from the bride to the groom, so for some kutas it matters who is who.</p><p>The points alone do not decide how happy a union will be: ashtakoota looks only at the Moon. That is why its results are complemented by other methods below.</p>",
+ w_ds:"<p>Besides the points, tradition looks at doshas — combinations that call for care — and at four checks of the South Indian school: mahendra, stri dirgha, rajju and vedha. They give no points but complete the picture.</p>",
+ w_mg:"<p>Manglik dosha is Mars in the 1st, 2nd, 4th, 7th, 8th or 12th house from the Lagna, Moon or Venus. It is thought to add sharpness and arguments to a union. If both partners have it, by classical rules it balances out; some placements of Mars weaken it.</p>",
+ w_mo:"<p>The Moon governs feelings, habits and emotional needs — everything that brings a person peace. The combination of Moon signs shows how easy it is for you to live side by side day after day.</p>",
+ w_lg:"<p>The Lagna is the body, character and approach to life. Comparing the Lagnas shows how similar your lifestyles are: pace, way of solving problems, attitude to daily life and people. It is accurate only with a reliable birth time.</p>",
+ w_mx:"<p>Every planet of one partner is compared with every planet of the other. Each cell shows the distance between the signs, and the colour hints at the nature of the link. Start with the main ones: Moon — feelings, Lagna — character, Venus — love, Mars — passion, Sun — will.</p>",
+ w_lk:"<p>Among all planet positions there are combinations an astrologer looks at first: Sun and Moon — a union of will and feeling, Venus and Mars — attraction, Jupiter — protection, Saturn — durability, Rahu and Ketu — karmic force. Those present in your charts are collected below.</p>",
+ w_hx:"<p>When the charts are laid over each other, you can see which houses of one person the other's planets fall into. If your partner's planet is in your house, the union brings that planet's qualities into this area of your life: Venus — tenderness, Jupiter — support, Saturn — responsibility. Difficult combinations are described as tasks, not verdicts.</p>",
+ w_dsh:"<p>In Jyotish life unfolds through mahadasha periods, each coloured by the themes of one planet. When the lords of your periods get along, it is easier to move in one direction; when they do not, your priorities diverge for a while.</p>",
+ notime_s:"(time unknown)",lagna:"Lagna",moon:"Moon",nakpada:"nakshatra {n} (pada {p})",of36:"of 36",of:"of",pts:"Points",total:"Total",pdf:"⬇ Download PDF",pdfwait:"Preparing your PDF… this takes a few seconds",
+ acc_h:"About the accuracy of the birth time",acc:"The Lagna, the houses and Manglik dosha depend on the birth time: an error of 10–20 minutes can move the Ascendant into the next sign. The kutas and the Moon sign are hardly sensitive to minutes, but if the Moon was right at the edge of a nakshatra or sign, they can change too.",
+ notime_warn:"The birth time is unknown for one partner: the Lagna and houses are counted from the Moon sign, and the “Lagna and Lagna” section is not shown.",chart_note:"North Indian style charts: the top diamond is the 1st house (Lagna); the small numbers are sign numbers. Sidereal zodiac, Lahiri ayanamsa, mean node.",
+ v1:"Compatibility needs attention",v2:"Acceptable compatibility",v3:"Good compatibility",v4:"High compatibility",v5:"Very high compatibility",
+ v1_t:"Fewer than 18 points — traditionally a reason to look at the union carefully. But ashtakoota considers only the Moon: many couples with a modest score live happily together when they understand their differences and know how to agree. Read on — the other indicators often change the picture.",
+ v2_t:"This is acceptable compatibility: you have shared foundations and areas that will need more attention to each other. Such unions often become strong thanks to the awareness of both.",
+ v3_t:"Good compatibility: by the Moon you are in tune in many ways, and your differences complement rather than hinder. The other sections show what to rely on and where to be gentler.",
+ v4_t:"High compatibility: you sense each other well and have similar emotional needs and habits. A lot depends on the other indicators and on your attention to each other.",
+ v5_t:"This is very high compatibility, which is rare. By the Moon you are remarkably in tune: you feel each other well, and you are at peace together. But a high score is good soil, not a ready harvest.",
+ v1_s:"Moon compatibility is modest, so the union's other foundations and conscious work on the relationship are especially important.",v2_s:"The union has foundations and tasks — the essentials are collected below.",v3_s:"Good compatibility: here are your foundations and what to keep in mind.",v4_s:"High compatibility: below is the essence of the report — your foundations and points of attention.",v5_s:"This is very high compatibility, which is rare. Here is the essence — what the union rests on and the few things worth remembering.",
+ taraA:"{a} from him",taraB:"{b} from her",
+ doshas:"Doshas in the kutas",dosha_yes:"There are doshas that need attention",dosha_no:"No serious doshas",dosha_no_t:"There are no serious doshas in the kutas — no nadi dosha, bhakoot dosha or gana dosha. This is a good foundation for building a union.",
+ d_nadi:"<b>Nadi dosha:</b> your nadis match — tradition advises care for each other's health and rhythm.",d_nadi_c:"<b>Nadi dosha weakened:</b> same nakshatra but different padas.",d_bhakoot:"<b>Bhakoot dosha:</b> the Moon signs are in a tense position — emotional support and agreement about finances matter.",d_bhakoot_c:"<b>Bhakoot dosha cancelled:</b> the lords of the Moon signs are friends or the same.",d_gana:"<b>Gana dosha:</b> your temperaments differ strongly — clear agreements help.",
+ south_i:"Four checks of the South Indian tradition. Mahendra and stri dirgha speak of the well-being of the family and of the woman in marriage; rajju and vedha of possible obstacles.",
+ mah_y:"Mahendra present",mah_n:"No mahendra",mah_yt:"Traditionally this supports the growth of the family, prosperity and children.",mah_nt:"There is no mahendra in the couple — a neutral indicator that is not a problem in itself.",
+ sd_good:"Stri dirgha favourable",sd_mid:"Stri dirgha moderate",sd_bad:"No stri dirgha",sd_goodt:"The man's nakshatra is far from the woman's: traditionally this supports the woman's well-being and long happiness in marriage.",sd_midt:"The distance between the nakshatras is medium — a moderately favourable indicator.",sd_badt:"The nakshatras are close to each other — tradition advises the man to take special care of his partner's well-being.",
+ rj_y:"Rajju dosha",rj_n:"Different rajju",rj_yt:"Both nakshatras belong to the same group — {r}. This is rajju dosha: traditionally it asks for care for each other and for the shared well-being.",rj_nt:"The partners' nakshatras belong to different rajju — there is no rajju dosha.",
+ vd_y:"Vedha present",vd_n:"No vedha",vd_yt:"The nakshatras form vedha — tradition speaks of obstacles and delays the couple will go through together.",vd_nt:"The nakshatras do not form vedha — this obstacle is absent.",
+ mg_none:"no Manglik dosha.",mg_mars:"Mars {h}",mg_from_As:"in house {n} from the Lagna",mg_from_Mo:"house {n} from the Moon",mg_from_Ve:"house {n} from Venus",mg_weak:"weakened",
+ mc_own:"Mars in its own sign",mc_exalt:"Mars exalted",mc_juconj:"Mars with Jupiter",mc_juasp:"Jupiter aspects Mars",mc_h2:"Mars in the 2nd in a sign of Mercury",mc_h4:"Mars in the 4th in its own sign",mc_h7:"Mars in the 7th in Capricorn or Cancer",mc_h8:"Mars in the 8th in a sign of Jupiter",mc_h12:"Mars in the 12th in a sign of Venus",
+ mg_both_h:"Manglik dosha in both",mg_both_t:"Both partners have the dosha, and by classical rules it balances out. You are both energetic and ready to fight for what matters — the key is to point this strength at shared goals, not at each other.",
+ mg_one_h:"Manglik dosha in one partner",mg_one_t:"Only {n} has the dosha. Traditionally it adds sharpness and arguments; calm agreements, sport and shared projects that absorb Mars's energy help.",
+ mg_weak_h:"Manglik dosha weakened",mg_weak_t:"Mars is in a “manglik” house, but its position weakens the dosha. No special measures are needed — just attention to arguments and temperament.",
+ mg_none_h:"No Manglik dosha",mg_none_t:"Mars does not form Manglik dosha for either partner — the union is calm on this count.",
+ mg_notime:"Without an exact birth time the check from the Lagna is not done.",
+ moon_pair:"Moon in {a} and Moon in {b}",lg_notime:"Comparing the Lagnas needs the birth time of both partners.",
+ mcount:"Total combinations: harmonious {g}, supportive {s}, mixed {m}, tense {r}.",
+ lk_item:"{a} and {b} {r}",lk_h7:"In {b}’s 7th house: {p} ({a})",lk_none:"No special key links were found between the charts — the union rests on the other indicators.",
+ hh:"Planets of {a} in the houses of {b}",hb:"{n}’s {p} in {b}’s house {h}",hsph:"House {h}",h_note:"Houses are counted from the Lagna of the person whose chart the planets fall into.",h_notime:"For a partner without a birth time, houses are counted from the Moon sign.",
+ until:"until",md_until:"mahadasha until",md_themes:"Right now {a} is focused on {ta}; {b} on {tb}.",
+ s_plus:"What the union rests on",s_minus:"Where care is needed",s_tips:"What helps your couple",s_plus_none:"The union's foundations show through the couple's conscious work.",s_minus_none:"No clear points of tension are visible.",
+ s_south:"South Indian checks",s_southt:"No rajju dosha and no vedha — no traditional obstacles in the couple.",
+ s_nadi:"Nadi dosha",s_nadit:"Matching constitutions: care for each other's health and rhythm.",s_bk:"Bhakoot dosha",s_bkt:"The Moon signs are in a tense position: emotional support is needed.",s_gana:"Different temperaments",s_ganat:"One needs gentleness, the other directness.",
+ s_mg:"Manglik dosha in one",s_mgt:"Mars's energy needs an outlet in shared projects, not arguments.",s_lg:"The Lagnas are in a tense position",s_lgt:"Different approaches to life: in important decisions you may not agree straight away.",s_rjt:"Tradition asks for care for the shared well-being.",
+ tip0:"Consider each other's mood: start important conversations when you are both calm.",tip1:"Protect the time that belongs only to the two of you.",tip_nadi:"Look after routine, sleep and health — yours and your partner's.",tip_pace:"Do not rush important decisions: hear your partner's position in full and look for an option that includes both views.",tip_dasha:"Support each other's plans, even if they are in different areas right now.",tip_mars:"Channel energy into sport and shared projects, not into arguments.",
+ s_end:"All these indicators describe the natural tendencies of two people, not a ready-made script. Warmth, respect and care for each other always remain your choice — and in the end they decide what the union will be.",
+ cta_h:"In place of a conclusion",cta_t:"This report follows the classical rules of compatibility and describes the main tendencies. In a personal consultation I look at both charts as a whole — all the planets, their strength, the Navamsha and the periods you are going through — and answer your questions about the relationship.",cta_b:"Book a consultation"}
+};
+</script>
+<script>(function(){
+var D=document,AE=window.Astronomy,X=window.__TX;
+var LANG=(function(){var l;try{l=new URLSearchParams(location.search).get("lang");}catch(e){}if(l!=="en"&&l!=="ru"){try{l=localStorage.getItem("mbLang");}catch(e){}}return l==="en"?"en":"ru";})();
+var T=function(){return X[LANG];};
+function u(k){var v=X[LANG].ui[k];return v==null?k:v;}
+function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
+function fill(s,o){return String(s).replace(/\{(\w+)\}/g,function(_,k){return o[k]!=null?o[k]:"";});}
+var $=function(id){return D.getElementById(id);};
+
+/* ---------------- astronomy ---------------- */
+var norm=function(x){return ((x%360)+360)%360;};
+function jd(d){return d.getTime()/864e5+2440587.5;}
+function ayan(d){return 23.853+(50.2876/3600)*((jd(d)-2451545)/365.25);}
+function meanNode(d){var t=(jd(d)-2451545)/36525;return norm(125.0445479-1934.1362891*t+0.0020754*t*t+Math.pow(t,3)/467441-Math.pow(t,4)/60616000);}
+var BODY={Su:"Sun",Mo:"Moon",Ma:"Mars",Me:"Mercury",Ju:"Jupiter",Ve:"Venus",Sa:"Saturn"};
+function trop(k,d){if(k==="Ra")return meanNode(d);if(k==="Ke")return norm(meanNode(d)+180);if(k==="Mo")return AE.Ecliptic(AE.GeoMoon(d)).elon;return AE.Ecliptic(AE.GeoVector(AE.Body[BODY[k]],d,true)).elon;}
+function sid(k,d){return norm(trop(k,d)-ayan(d));}
+function ascTrop(d,lat,lon){var g=AE.SiderealTime(d)*15,r=norm(g+lon)*Math.PI/180,t=(jd(d)-2451545)/36525,e=(23.4392911-0.0130042*t)*Math.PI/180,f=lat*Math.PI/180;
+ return norm(Math.atan2(Math.cos(r),-(Math.sin(r)*Math.cos(e)+Math.tan(f)*Math.sin(e)))*180/Math.PI);}
+function tzParts(ms,tz){var p={};new Intl.DateTimeFormat("en-US",{timeZone:tz,hourCycle:"h23",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",second:"2-digit"}).formatToParts(new Date(ms)).forEach(function(x){p[x.type]=x.value;});return p;}
+function tzOff(ms,tz){var p=tzParts(ms,tz);return Date.UTC(+p.year,+p.month-1,+p.day,+p.hour%24,+p.minute,+p.second)-ms;}
+function toUtc(y,mo,d,h,mi,tz,off){var g=Date.UTC(y,mo-1,d,h,mi);if(tz){var o=tzOff(g,tz),x=g-o,o2=tzOff(x,tz);if(o2!==o)x=g-o2;return new Date(x);}return new Date(g-(off||0)*36e5);}
+var NAKW=40/3,KEYS=["Su","Mo","Ma","Me","Ju","Ve","Sa","Ra","Ke"];
+var NKL=["Ke","Ve","Su","Mo","Ma","Ra","Ju","Sa","Me"],DY={Ke:7,Ve:20,Su:6,Mo:10,Ma:7,Ra:18,Ju:16,Sa:19,Me:17},YR=365.25*864e5;
+function pos(lon){var s=Math.floor(lon/30),n=Math.floor(lon/NAKW);return {lon:lon,s:s+1,deg:lon-s*30,nk:n,pd:Math.floor((lon-n*NAKW)/(NAKW/4))+1};}
+function chart(p){
+ var dt=p.date.split("-").map(Number),tm=(p.noTime?"12:00":p.time).split(":").map(Number);
+ var d=toUtc(dt[0],dt[1],dt[2],tm[0],tm[1],p.tz,p.off);
+ var P={};KEYS.forEach(function(k){var o=pos(sid(k,d));if(k!=="Su"&&k!=="Mo"&&k!=="Ra"&&k!=="Ke"){var a=sid(k,new Date(d.getTime()-432e5)),b=sid(k,new Date(d.getTime()+432e5));o.R=norm(b-a)>180;}P[k]=o;});
+ P.As=p.noTime?null:pos(norm(ascTrop(d,p.lat,p.lon)-ayan(d)));
+ var m=P.Mo.lon,n=Math.floor(m/NAKW),fr=(m-n*NAKW)/NAKW,lord=NKL[n%9],t=d.getTime()-fr*DY[lord]*YR,i=NKL.indexOf(lord),now=Date.now(),cur=null;
+ for(var j=0;j<18&&!cur;j++){var k=NKL[(i+j)%9],e=t+DY[k]*YR;if(now<e){var ii=NKL.indexOf(k),tt=t;for(var q=0;q<9;q++){var a=NKL[(ii+q)%9],ln=DY[k]*DY[a]/120*YR;if(now<tt+ln){cur={md:k,ad:a,mdEnd:e,adEnd:tt+ln};break;}tt+=ln;}}t=e;}
+ return {name:p.name,role:p.role,date:d,inp:p,P:P,L:P.As?P.As.s:P.Mo.s,noTime:!!p.noTime,dasha:cur};
+}
+
+/* ---------------- tables ---------------- */
+var LORD=["","Ma","Ve","Me","Mo","Su","Me","Ve","Ma","Ju","Sa","Sa","Ju"];
+var FR={Su:{f:["Mo","Ma","Ju"],e:["Ve","Sa"]},Mo:{f:["Su","Me"],e:[]},Ma:{f:["Su","Mo","Ju"],e:["Me"]},Me:{f:["Su","Ve"],e:["Mo"]},Ju:{f:["Su","Mo","Ma"],e:["Me","Ve"]},Ve:{f:["Me","Sa"],e:["Su","Mo"]},Sa:{f:["Me","Ve"],e:["Su","Mo","Ma"]},Ra:{f:["Me","Ve","Sa"],e:["Su","Mo","Ma"]},Ke:{f:["Ma","Ve","Sa"],e:["Su","Mo"]}};
+function fr(a,b){if(a===b)return "f";var x=FR[a];return x.f.indexOf(b)>=0?"f":x.e.indexOf(b)>=0?"e":"n";}
+var VAR=[0,3,2,1,4,3,2,1,4,3,2,1,4];
+var VM=[[2,1,1,0.5,1],[1,2,0.5,0,1],[1,0.5,2,1,1],[0,0,0,2,0],[1,1,1,0,2]];
+function vashya(m){var s=m.s,d=m.deg;if(s===1||s===2)return 0;if(s===9)return d<15?1:0;if(s===10)return d<15?0:2;if(s===3||s===6||s===7||s===11)return 1;if(s===4||s===12)return 2;if(s===5)return 3;return 4;}
+var YI=[0,1,2,3,3,4,5,2,5,6,6,7,8,9,8,9,10,10,4,11,12,11,13,0,13,7,1];
+var YM=[[4,2,2,3,2,2,2,1,0,1,3,3,2,1],[2,4,3,3,2,2,2,2,3,1,2,3,2,0],[2,3,4,2,1,2,1,3,3,1,2,0,3,1],[3,3,2,4,2,1,1,1,1,2,2,2,0,2],[2,2,1,2,4,2,1,2,2,1,0,2,1,1],[2,2,2,1,2,4,0,2,2,1,3,3,2,1],[2,2,1,1,1,0,4,2,2,2,2,2,1,2],[1,2,3,1,2,2,2,4,3,0,3,2,2,1],[0,3,3,1,2,2,2,3,4,1,2,2,2,1],[1,1,1,2,1,1,2,0,1,4,1,1,2,1],[3,2,2,2,0,3,2,3,2,1,4,2,2,1],[3,3,0,2,2,3,2,2,2,1,2,4,3,2],[2,2,3,0,1,2,1,2,2,2,2,3,4,2],[1,0,1,2,1,1,2,1,1,1,1,2,2,4]];
+var GANA="DMRMDMDDRRMMDRDRDRRMMDRRMMD",NADI="AMNNMAAMNNMAAMNNMAAMNNMAAMN";
+var GM={D:{D:6,M:6,R:1},M:{D:5,M:6,R:0},R:{D:1,M:0,R:6}};
+var RAJ=[0,1,2,3,4,3,2,1,0];
+var VEDHA=[[0,17],[1,16],[2,15],[3,14],[5,21],[6,20],[7,19],[8,18],[9,26],[10,25],[11,24],[12,23],[4,13],[4,22],[13,22]];
+var ELI=[0,1,2,3,4,1,2,3,4,1,2,3,4];
+function rel(a,b){var d=((b-a+12)%12)+1;return d+"/"+(((14-d)%12)||12);}
+function relKey(a,b){var d=((b-a+12)%12)+1,m=Math.min(d,14-d);var k={1:"11",2:"212",3:"311",4:"410",5:"59",6:"68",7:"77"}[m<=7?m:14-m];return d===12?"212":d===11?"311":d===10?"410":d===9?"59":d===8?"68":k;}
+var RCLS={"11":"g","59":"g","311":"g2","77":"t7","410":"t","212":"n","68":"r"};
+function hs(L,s){return ((s-L+12)%12)+1;}
+
+/* ---------------- report ---------------- */
+var R={};
+function nmOf(c){return esc(c.name);}
+function card(t,x,c){return '<div class="pc'+(c?" "+c:"")+'"><h4>'+t+'</h4>'+x+'</div>';}
+function term(k,txt){return '<abbr class="term" tabindex="0" data-g="'+k+'">'+(txt||T().gl[k][0])+'</abbr>';}
+function score(v){return v%1?v.toFixed(1).replace(".",LANG==="ru"?",":"."):String(v);}
+function signN(s){return T().signs[s];}
+function pn(k){return T().gn[k];}
+function pnG(k){return LANG==="ru"?T().gg[k]:T().gn[k];}
+
+function kootas(A,B){
+ var ma=A.P.Mo,mb=B.P.Mo,na=ma.nk,nb=mb.nk,rows=[],tot=0;
+ function add(key,sc,mx,va,vb,ex){rows.push({k:key,sc:sc,mx:mx,va:va,vb:vb,ex:ex||""});tot+=sc;}
+ var X_=T();
+ add("varna",VAR[ma.s]>=VAR[mb.s]?1:0,1,X_.varna[VAR[ma.s]],X_.varna[VAR[mb.s]]);
+ var va=vashya(ma),vb=vashya(mb);add("vashya",VM[va][vb],2,X_.vashya[va],X_.vashya[vb]);
+ var t1=((nb-na+27)%27)%9,t2=((na-nb+27)%27)%9,bad=[2,4,6],g1=bad.indexOf(t1)<0,g2=bad.indexOf(t2)<0;
+ add("tara",(g1&&g2)?3:(g1||g2)?1.5:0,3,fill(u("taraA"),{a:((na-nb+27)%27)+1}),fill(u("taraB"),{b:((nb-na+27)%27)+1}));
+ add("yoni",YM[YI[na]][YI[nb]],4,X_.yoni[na],X_.yoni[nb]);
+ var la=LORD[ma.s],lb=LORD[mb.s],f1=fr(la,lb),f2=fr(lb,la),pair=[f1,f2].sort().join(""),gm=la===lb?5:{ff:5,fn:4,nn:3,ef:1,en:0.5,ee:0}[pair];
+ add("maitri",gm,5,pn(la),pn(lb));
+ add("gana",GM[GANA[na]][GANA[nb]],6,X_.gana[GANA[na]],X_.gana[GANA[nb]]);
+ var rk=relKey(ma.s,mb.s),bkBad=rk==="212"||rk==="59"||rk==="68",bcanc=bkBad&&(la===lb||pair==="ff");
+ add("bhakoot",bkBad?0:7,7,signN(ma.s),signN(mb.s),rel(ma.s,mb.s));
+ var sn=NADI[na]===NADI[nb],ncanc=sn&&na===nb&&ma.pd!==mb.pd;
+ add("nadi",sn?0:8,8,X_.nadi[NADI[na]],X_.nadi[NADI[nb]]);
+ return {rows:rows,tot:tot,bkBad:bkBad,bcanc:bcanc,nadiBad:sn,ncanc:ncanc,ganaBad:GM[GANA[na]][GANA[nb]]<=1,na:na,nb:nb};
+}
+function verdict(t){return t>=33?"v5":t>=29?"v4":t>=25?"v3":t>=18?"v2":"v1";}
+function south(A,B){
+ // bride = B (role she) unless roles say otherwise; groom = A
+ var g=A.P.Mo.nk,b=B.P.Mo.nk,cnt=((g-b+27)%27)+1;
+ var mah=[4,7,10,13,16,19,22,25].indexOf(cnt)>=0;
+ var sd=cnt>13?"good":cnt>=9?"mid":"bad";
+ var rj=RAJ[g%9]===RAJ[b%9];
+ var vd=VEDHA.some(function(p){return (p[0]===g&&p[1]===b)||(p[0]===b&&p[1]===g);});
+ return {mah:mah,sd:sd,rj:rj,rjName:T().rajju[RAJ[g%9]],vd:vd,cnt:cnt};
+}
+function mangal(c){
+ var ma=c.P.Ma,from=[["As",c.noTime?null:c.L],["Mo",c.P.Mo.s],["Ve",c.P.Ve.s]],hits=[];
+ from.forEach(function(f){if(f[1]==null)return;var h=hs(f[1],ma.s);if([1,2,4,7,8,12].indexOf(h)>=0)hits.push([f[0],h]);});
+ var canc=[];
+ if(ma.s===1||ma.s===8)canc.push("own");if(ma.s===10)canc.push("exalt");
+ var ju=c.P.Ju.s,dj=hs(ju,ma.s);if(dj===1)canc.push("juconj");else if([5,7,9].indexOf(dj)>=0)canc.push("juasp");
+ var hl=!c.noTime&&hs(c.L,ma.s);
+ if(hl===2&&(ma.s===3||ma.s===6))canc.push("h2");if(hl===4&&(ma.s===1||ma.s===8))canc.push("h4");if(hl===7&&(ma.s===10||ma.s===4))canc.push("h7");if(hl===8&&(ma.s===9||ma.s===12))canc.push("h8");if(hl===12&&(ma.s===2||ma.s===7))canc.push("h12");
+ return {hits:hits,canc:canc,has:hits.length>0,eff:hits.length>0&&canc.length===0};
+}
+function moonText(A,B){
+ var a=A.P.Mo.s,b=B.P.Mo.s,k=relKey(a,b),ea=ELI[a],eb=ELI[b],ep=ea===eb?"same":((ea===1&&eb===3)||(ea===3&&eb===1)||(ea===2&&eb===4)||(ea===4&&eb===2))?"comp":((ea+eb===5&&ea!==eb)?"hard":"mixed");
+ return {k:k,ep:ep,a:a,b:b};
+}
+function matrix(A,B){
+ var keys=["As","Mo","Su","Ve","Ma","Me","Ju","Sa","Ra","Ke"],cnt={g:0,g2:0,m:0,r:0},rows=[];
+ keys.forEach(function(rk){var pb=rk==="As"?(B.noTime?null:B.L):B.P[rk].s;var row=[];keys.forEach(function(ck){var pa=ck==="As"?(A.noTime?null:A.L):A.P[ck].s;if(pa==null||pb==null){row.push(null);return;}var k=relKey(pa,pb);row.push(k);var c=RCLS[k];if(c==="g")cnt.g++;else if(c==="g2")cnt.g2++;else if(c==="t7"||c==="t")cnt.m++;else cnt.r++;});rows.push([rk,row]);});
+ return {keys:keys,rows:rows,cnt:cnt};
+}
+function sgn(c,k){return k==="As"?(c.noTime?null:c.L):c.P[k].s;}
+function links(A,B){
+ var out=[];function same(x,y){return x!=null&&y!=null&&x===y;}
+ function pairs(pa,pb,test){var r=[];[[A,B],[B,A]].forEach(function(z){pa.forEach(function(a){pb.forEach(function(b){var x=sgn(z[0],a),y=sgn(z[1],b);if(x!=null&&y!=null){var k=relKey(x,y);if(test(k,x,y))r.push([z[0],a,z[1],b,k]);}});});});return r;}
+ var sm=pairs(["Su"],["Mo"],function(k){return k==="11"||k==="59"||k==="311"||k==="77";});
+ var smb=pairs(["Su"],["Mo"],function(k){return k==="212"||k==="68";});
+ if(sm.length)out.push({id:"sumoon",tone:"g",items:sm});
+ if(smb.length)out.push({id:"sumoonbad",tone:"r",items:smb});
+ var ml=pairs(["Mo"],["As"],function(k){return k==="11"||k==="77";});if(ml.length)out.push({id:"moonlagna",tone:"g",items:ml});
+ var vm=pairs(["Ve"],["Ma"],function(k){return k==="11"||k==="77"||k==="59";});if(vm.length)out.push({id:"venmars",tone:"g",items:vm});
+ var vv=pairs(["Ve"],["Mo","As"],function(k){return k==="11"||k==="59";});if(vv.length)out.push({id:"venus",tone:"g",items:vv});
+ var jp=pairs(["Ju"],["Mo","As","Ve"],function(k){return k==="11"||k==="59";});if(jp.length)out.push({id:"jupiter",tone:"g",items:jp});
+ var sa=pairs(["Sa"],["Mo","Su","Ve","As"],function(k){return k==="11"||k==="77";});if(sa.length)out.push({id:"saturn",tone:"t",items:sa});
+ var nd=pairs(["Ra","Ke"],["Mo","Su","Ve","As"],function(k){return k==="11";});if(nd.length)out.push({id:"nodes",tone:"t",items:nd});
+ var h7=[];[[A,B],[B,A]].forEach(function(z){if(z[1].noTime)return;var ps=KEYS.filter(function(k){return hs(z[1].L,z[0].P[k].s)===7;});if(ps.length)h7.push([z[0],ps,z[1]]);});
+ if(h7.length)out.push({id:"h7",tone:"g2",h7:h7});
+ return out;
+}
+function houses(G,Rc){ // planets of G in houses of Rc
+ var by={};KEYS.forEach(function(k){var h=hs(Rc.L,G.P[k].s);(by[h]=by[h]||[]).push(k);});
+ return Object.keys(by).map(Number).sort(function(a,b){return a-b;}).map(function(h){return [h,by[h]];});
+}
+var GRP={Mo:"soft",Ve:"soft",Ju:"soft",Me:"mind",Su:"hard",Ma:"hard",Sa:"sat",Ra:"ra",Ke:"ke"};
+
+function niChart(c,lab){
+ var s=260,h=s/2,q=s/4,TT=[h,0],RR=[s,h],BB=[h,s],LL=[0,h],tl=[0,0],tr=[s,0],br=[s,s],bl=[0,s],cc=[h,h],q1=[q,q],q2=[3*q,q],q3=[3*q,3*q],q4=[q,3*q];
+ var PP={1:[TT,q2,cc,q1],2:[tl,TT,q1],3:[tl,q1,LL],4:[LL,q1,cc,q4],5:[LL,q4,bl],6:[bl,q4,BB],7:[BB,q4,cc,q3],8:[BB,q3,br],9:[br,q3,RR],10:[RR,q3,cc,q2],11:[RR,q2,tr],12:[tr,q2,TT]};
+ var GC={As:"#8a5530",Su:"#e09a1c",Mo:"#7c7899",Ma:"#c0432a",Me:"#2f8a5a",Ju:"#d9822b",Ve:"#c2449a",Sa:"#3b4a9a",Ra:"#5b4b88",Ke:"#0e7c86"};
+ var o='<svg viewBox="-2 -2 264 290" role="img" aria-label="'+esc(lab)+'" font-family="Jost,sans-serif">';
+ for(var n=1;n<=12;n++){var p=PP[n],x=0,y=0;p.forEach(function(v){x+=v[0];y+=v[1];});x/=p.length;y/=p.length;
+  o+='<path d="M'+p.map(function(v){return v[0]+" "+v[1];}).join(" L")+'Z" fill="'+(n===1?"#fbf5e6":"#fff")+'" stroke="#b9a8d6" stroke-width="1.2"/>';
+  var sg=((c.L+n-2)%12)+1,list=KEYS.filter(function(k){return c.P[k].s===sg;});if(n===1&&!c.noTime)list.unshift("As");
+  var y0=y-list.length*7;
+  list.forEach(function(k,i){o+='<text x="'+x.toFixed(1)+'" y="'+(y0+i*14+4).toFixed(1)+'" text-anchor="middle" font-size="12" font-weight="500" fill="'+GC[k]+'">'+T().ab[k]+(c.P[k]&&c.P[k].R?"ᴿ":"")+'</text>';});
+  o+='<text x="'+x.toFixed(1)+'" y="'+(y0+list.length*14+6).toFixed(1)+'" text-anchor="middle" font-size="9.5" fill="#9a8fa8">'+sg+'</text>';}
+ o+='<rect x="0" y="0" width="'+s+'" height="'+s+'" fill="none" stroke="#3b2466" stroke-width="2"/>';
+ o+='<text x="130" y="282" text-anchor="middle" font-size="13" font-weight="500" fill="#3b2466">'+esc(lab)+'</text></svg>';
+ return o;
+}
+
+function render(A,B){
+ var X_=T();R={A:A,B:B};
+ var K=kootas(A,B),SO=south(A,B),MA=mangal(A),MB=mangal(B),MO=moonText(A,B),MX=matrix(A,B),LK=links(A,B);
+ var anyNoTime=A.noTime||B.noTime,h="",cards=[];
+ // ---- s1 header
+ function pcard(c){var mo=c.P.Mo;return '<div class="pp"><p class="rl">'+esc(X_.role[c.role]||"")+'</p><h3>'+esc(c.name)+'</h3><p class="dt">'+esc(c.inp.date.split("-").reverse().join("."))+' '+(c.noTime?u("notime_s"):esc(c.inp.time))+(c.inp.place?', '+esc(c.inp.place):'')+'</p><ul class="meta"><li>'+u("lagna")+': <b>'+(c.noTime?"—":signN(c.L))+'</b></li><li>'+u("moon")+': <b>'+signN(mo.s)+'</b>, '+fill(u("nakpada"),{n:X_.nk[mo.nk],p:mo.pd})+'</li></ul></div>';}
+ $("hdr").innerHTML='<div class="pair">'+pcard(A)+pcard(B)+'</div>'+
+  '<div class="big"><p class="k">'+term("ashtakoota")+'</p><p class="sc"><b>'+score(K.tot)+'</b> '+u("of36")+'</p><p class="vv">'+u(verdict(K.tot))+'</p><button class="btn" type="button" id="pdfall">'+u("pdf")+'</button></div>'+
+  '<div class="warn"><p class="k">'+u("acc_h")+'</p><p>'+u("acc")+'</p>'+(anyNoTime?'<p><b>'+u("notime_warn")+'</b></p>':'')+'</div>'+
+  '<div class="charts"><figure>'+niChart(A,A.name)+'</figure><figure>'+niChart(B,B.name)+'</figure></div><p class="small">'+u("chart_note")+'</p>';
+ // ---- s3 ashtakoota
+ h='<div class="tw"><table class="tb"><thead><tr><th>'+term("kuta")+'</th><th>'+esc(A.name)+' — '+esc(B.name)+'</th><th>'+u("pts")+'</th></tr></thead><tbody>'+
+  K.rows.map(function(r){var c=r.sc>=r.mx?"g":r.sc>=r.mx*0.5?"n":"r";return '<tr><th>'+term(r.k,X_.kt[r.k][0])+'</th><td>'+esc(r.va)+' — '+esc(r.vb)+(r.ex?' · '+r.ex:'')+'</td><td><span class="vd '+c+'">'+score(r.sc)+' '+u("of")+' '+r.mx+'</span></td></tr>';}).join("")+
+  '<tr class="tot"><th>'+u("total")+'</th><td>'+u(verdict(K.tot))+'</td><td><span class="vd g2">'+score(K.tot)+' '+u("of")+' 36</span></td></tr></tbody></table></div>';
+ h+='<p class="lead">'+u(verdict(K.tot)+"_t")+'</p>';
+ h+=K.rows.map(function(r){var lv=r.sc>=r.mx?"hi":r.sc>0?"mid":"lo",tx=X_.kt[r.k];return '<details class="kd"><summary><b>'+tx[0]+' — '+score(r.sc)+' '+u("of")+' '+r.mx+'</b><span class="vd '+(lv==="hi"?"g":lv==="mid"?"n":"r")+'">'+tx[lv][0]+'</span></summary><p>'+tx[1]+'</p><p>'+tx[lv][1]+'</p></details>';}).join("");
+ $("kx").innerHTML=h;
+ // ---- s4 doshas
+ var ds=[];if(K.nadiBad)ds.push(K.ncanc?"nadi_c":"nadi");if(K.bkBad)ds.push(K.bcanc?"bhakoot_c":"bhakoot");if(K.ganaBad)ds.push("gana");
+ h='<div class="mbox '+(ds.filter(function(x){return x.indexOf("_c")<0;}).length?"tn":"gd")+'"><p class="k">'+u("doshas")+'</p><h4>'+u(ds.length?"dosha_yes":"dosha_no")+'</h4><p>'+(ds.length?ds.map(function(d){return u("d_"+d);}).join(" "):u("dosha_no_t"))+'</p></div>';
+ h+='<p>'+u("south_i")+'</p><div class="pcards">';
+ h+=card(term("mahendra"),'<p class="vv">'+u(SO.mah?"mah_y":"mah_n")+'</p><p>'+u(SO.mah?"mah_yt":"mah_nt")+'</p>',SO.mah?"gd":"");
+ h+=card(term("stri"),'<p class="vv">'+u("sd_"+SO.sd)+'</p><p>'+u("sd_"+SO.sd+"t")+'</p>',SO.sd==="good"?"gd":SO.sd==="bad"?"tn":"");
+ h+=card(term("rajju"),'<p class="vv">'+u(SO.rj?"rj_y":"rj_n")+'</p><p>'+fill(u(SO.rj?"rj_yt":"rj_nt"),{r:SO.rjName})+'</p>',SO.rj?"tn":"gd");
+ h+=card(term("vedha"),'<p class="vv">'+u(SO.vd?"vd_y":"vd_n")+'</p><p>'+u(SO.vd?"vd_yt":"vd_nt")+'</p>',SO.vd?"tn":"gd");
+ h+='</div>';$("dx").innerHTML=h;
+ // ---- s5 mangal
+ function mline(c,m){var s='<li><b>'+esc(c.name)+':</b> ';if(!m.has)return s+u("mg_none")+'</li>';
+  s+=fill(u("mg_mars"),{h:m.hits.map(function(x){return fill(u("mg_from_"+x[0]),{n:x[1]});}).join(", ")});
+  if(m.canc.length)s+='; '+u("mg_weak")+': '+m.canc.map(function(x){return u("mc_"+x);}).join(", ");return s+'</li>';}
+ var mk=MA.eff&&MB.eff?"both":MA.eff||MB.eff?"one":(MA.has||MB.has)?"weak":"none";
+ $("mx").innerHTML='<ul class="ml">'+mline(A,MA)+mline(B,MB)+'</ul><div class="mbox '+(mk==="one"?"tn":"gd")+'"><h4>'+u("mg_"+mk+"_h")+'</h4><p>'+fill(u("mg_"+mk+"_t"),{n:esc((MA.eff?A:B).name)})+'</p></div>'+(anyNoTime?'<p class="small">'+u("mg_notime")+'</p>':'');
+ // ---- s6 moon
+ h='<h3>'+fill(u("moon_pair"),{a:X_.moonIn[MO.a],b:X_.moonIn[MO.b]})+'</h3>';
+ h+='<div class="pcards">'+card(esc(A.name)+' · '+signN(MO.a),'<p>'+X_.moonSign[MO.a]+'</p>')+card(esc(B.name)+' · '+signN(MO.b),'<p>'+X_.moonSign[MO.b]+'</p>')+'</div>';
+ h+='<div class="mbox '+RCLS[MO.k]+'x"><p class="k">'+rel(MO.a,MO.b)+'</p><h4>'+X_.rmoon[MO.k][0]+'</h4><p>'+X_.rmoon[MO.k][1]+'</p><p>'+X_.elpair[MO.ep]+'</p></div>';
+ $("mox").innerHTML=h;
+ // ---- s7 lagna
+ if(anyNoTime){$("lgx").innerHTML='<p class="small">'+u("lg_notime")+'</p>';}
+ else{var lk=relKey(A.L,B.L);$("lgx").innerHTML='<h3>'+signN(A.L)+' · '+signN(B.L)+'</h3><div class="pcards">'+card(esc(A.name)+' · '+signN(A.L),'<p>'+X_.lagSign[A.L]+'</p>')+card(esc(B.name)+' · '+signN(B.L),'<p>'+X_.lagSign[B.L]+'</p>')+'</div><div class="mbox '+RCLS[lk]+'x"><p class="k">'+rel(A.L,B.L)+'</p><h4>'+X_.rlag[lk][0]+'</h4><p>'+X_.rlag[lk][1]+'</p></div>';R.lk=lk;}
+ // ---- s8 matrix
+ h='<div class="tw"><table class="mtx"><thead><tr><th>'+esc(B.name)+' \\ '+esc(A.name)+'</th>'+MX.keys.map(function(k){return '<th>'+X_.ab[k]+'</th>';}).join("")+'</tr></thead><tbody>'+
+  MX.rows.map(function(r){return '<tr><th>'+X_.ab[r[0]]+'</th>'+r[1].map(function(k){if(!k)return '<td class="na">—</td>';var d=k==="11"?"1/1":k==="212"?"2/12":k==="311"?"3/11":k==="410"?"4/10":k==="59"?"5/9":k==="68"?"6/8":"7/7";return '<td class="'+RCLS[k]+'">'+d+'</td>';}).join("")+'</tr>';}).join("")+'</tbody></table></div>';
+ h+='<ul class="abl">'+MX.keys.map(function(k){var a=sgn(A,k),b=sgn(B,k);return '<li><b>'+X_.ab[k]+'</b> — '+pn(k)+': '+(a?signN(a):"—")+' ('+esc(A.name)+'), '+(b?signN(b):"—")+' ('+esc(B.name)+')</li>';}).join("")+'</ul>';
+ h+='<div class="lgd2">'+["11","59","311","77","410","212","68"].map(function(k){return '<p><span class="'+RCLS[k]+'">'+(k==="11"?"1/1":k==="59"?"5/9":k==="311"?"3/11":k==="77"?"7/7":k==="410"?"4/10":k==="212"?"2/12":"6/8")+'</span>'+X_.mleg[k]+'</p>';}).join("")+'</div>';
+ h+='<p>'+fill(u("mcount"),{g:MX.cnt.g,s:MX.cnt.g2,m:MX.cnt.m,r:MX.cnt.r})+'</p>';
+ $("mtx").innerHTML=h;
+ // ---- s9 links
+ function who(c,k){return LANG==="ru"?pn(k)+" ("+esc(c.name)+")":esc(c.name)+"’s "+pn(k);}
+ h=LK.length?LK.map(function(l){var tx=X_.lk[l.id],li="";
+  if(l.items)li=l.items.map(function(it){return '<li>'+fill(u("lk_item"),{a:who(it[0],it[1]),b:who(it[2],it[3]),r:X_.relw[it[4]]})+'</li>';}).join("");
+  if(l.h7)li=l.h7.map(function(it){return '<li>'+fill(u("lk_h7"),{b:esc(T().gen(it[2].name)),p:it[1].map(pn).join(", "),a:esc(T().gen(it[0].name))})+'</li>';}).join("");
+  return '<div class="lk '+l.tone+'"><h4>'+tx[0]+'</h4><p>'+tx[1]+'</p><ul>'+li+'</ul></div>';}).join(""):'<p>'+u("lk_none")+'</p>';
+ $("lkx").innerHTML=h;
+ // ---- s10 houses
+ function hblock(G,Rc){var s='<h3>'+fill(u("hh"),{a:esc(T().gen(G.name)),b:esc(T().loc(Rc.name))})+'</h3>';
+  houses(G,Rc).forEach(function(z){var hN=z[0],ps=z[1];s+='<div class="hb"><p class="hh">'+fill(u("hb"),{p:ps.map(pn).join(", "),n:esc(T().gen(G.name)),h:hN,b:esc(T().gen(Rc.name))})+'</p><p class="hs">'+fill(u("hsph"),{h:hN})+': '+X_.house[hN]+'</p>'+
+   ps.map(function(k){return '<p><b>'+pn(k)+'</b> — '+X_.pe[k]+' '+X_.hx[GRP[k]][hN]+'</p>';}).join("")+'</div>';});return s;}
+ $("hx").innerHTML='<p class="small">'+u(anyNoTime?"h_notime":"h_note")+'</p>'+hblock(B,A)+hblock(A,B);
+ // ---- s11 dasha
+ function dl(c){var d=c.dasha;return d?'<li><b>'+esc(c.name)+':</b> '+pn(d.md)+' / '+pn(d.ad)+' ('+u("until")+' '+new Date(d.adEnd).toLocaleDateString(LANG==="ru"?"ru-RU":"en-GB")+'; '+u("md_until")+' '+new Date(d.mdEnd).getFullYear()+')</li>':"";}
+ var da=A.dasha,db=B.dasha,dk=!da||!db?"n":da.md===db.md?"same":(function(){var x=fr(da.md,db.md),y=fr(db.md,da.md);return x==="e"||y==="e"?(x==="f"||y==="f"?"mix":"enemy"):(x==="f"&&y==="f")?"friend":"neutral";})();
+ $("dsx").innerHTML='<ul class="ml">'+dl(A)+dl(B)+'</ul><div class="mbox '+(dk==="enemy"?"tn":dk==="friend"||dk==="same"?"gd":"")+'"><h4>'+X_.dk[dk][0]+'</h4><p>'+X_.dk[dk][1]+'</p><p>'+fill(u("md_themes"),{a:esc(A.name),ta:X_.mdth[da.md],b:esc(B.name),tb:X_.mdth[db.md]})+'</p></div>';
+ // ---- s12 summary
+ var plus=[],minus=[];
+ K.rows.forEach(function(r){if(r.mx>=5&&r.sc>=r.mx)plus.push([X_.kt[r.k][0]+' — '+score(r.sc)+' '+u("of")+' '+r.mx,X_.kt[r.k].plus]);});
+ LK.forEach(function(l){if(l.tone==="g"&&plus.length<6)plus.push([X_.lk[l.id][0],X_.lk[l.id][2]]);});
+ if(!SO.rj&&!SO.vd&&plus.length<6)plus.push([u("s_south"),u("s_southt")]);
+ if(K.nadiBad&&!K.ncanc)minus.push([u("s_nadi"),u("s_nadit")]);if(K.bkBad&&!K.bcanc)minus.push([u("s_bk"),u("s_bkt")]);if(K.ganaBad)minus.push([u("s_gana"),u("s_ganat")]);
+ if(mk==="one")minus.push([u("s_mg"),u("s_mgt")]);
+ LK.forEach(function(l){if(l.tone==="r")minus.push([X_.lk[l.id][0],X_.lk[l.id][2]]);});
+ if(R.lk==="68"||R.lk==="212")minus.push([u("s_lg"),u("s_lgt")]);
+ if(dk==="enemy")minus.push([X_.dk.enemy[0],X_.dk.enemy[2]]);
+ if(SO.rj)minus.push([u("rj_y"),u("s_rjt")]);
+ var tips=[u("tip0")];if(minus.some(function(m){return m[0]===u("s_nadi");}))tips.push(u("tip_nadi"));if(R.lk==="68"||R.lk==="212"||K.ganaBad)tips.push(u("tip_pace"));if(dk==="enemy"||dk==="mix")tips.push(u("tip_dasha"));if(mk==="one")tips.push(u("tip_mars"));tips.push(u("tip1"));
+ $("smx").innerHTML='<p class="lead">'+u(verdict(K.tot)+"_s")+'</p><div class="sgrid"><div class="sc gd"><p class="k">'+u("s_plus")+'</p>'+(plus.length?plus.map(function(p){return '<h4>'+p[0]+'</h4><p>'+p[1]+'</p>';}).join(""):'<p>'+u("s_plus_none")+'</p>')+'</div><div class="sc tn"><p class="k">'+u("s_minus")+'</p>'+(minus.length?minus.map(function(p){return '<h4>'+p[0]+'</h4><p>'+p[1]+'</p>';}).join(""):'<p>'+u("s_minus_none")+'</p>')+'</div></div><div class="mbox"><p class="k">'+u("s_tips")+'</p><ul class="tips">'+tips.map(function(t){return '<li>'+t+'</li>';}).join("")+'</ul></div><p>'+u("s_end")+'</p>';
+ // ---- glossary
+ $("glx").innerHTML='<dl class="gl">'+Object.keys(X_.gl).map(function(k){return '<div id="g-'+k+'"><dt>'+X_.gl[k][0]+'</dt><dd>'+X_.gl[k][1]+'</dd></div>';}).join("")+'</dl>';
+ $("report").hidden=false;D.body.classList.add("hasrep");
+ $("pdfall").addEventListener("click",makePdf);
+ $("prh").innerHTML='<p class="eyebrow">'+u("eyebrow")+'</p><h1>'+esc(A.name)+' × '+esc(B.name)+'</h1><p>milabrown.pro · '+new Date().toLocaleDateString(LANG==="ru"?"ru-RU":"en-GB")+'</p>';
+}
+
+/* ---------------- term tooltips ---------------- */
+var tip=null;
+D.addEventListener("click",function(e){var t=e.target.closest&&e.target.closest(".term");if(tip){tip.remove();tip=null;}if(!t)return;var g=T().gl[t.getAttribute("data-g")];if(!g)return;
+ tip=D.createElement("div");tip.className="gtip";tip.innerHTML='<b>'+g[0]+'</b><p>'+g[1]+'</p>';D.body.appendChild(tip);var r=t.getBoundingClientRect(),w=Math.min(320,window.innerWidth-24);tip.style.width=w+"px";
+ tip.style.left=Math.max(12,Math.min(window.innerWidth-w-12,r.left+window.scrollX))+"px";tip.style.top=(r.bottom+window.scrollY+8)+"px";e.stopPropagation();});
+D.addEventListener("keydown",function(e){if(e.key==="Escape"&&tip){tip.remove();tip=null;}if(e.key==="Enter"&&e.target.classList&&e.target.classList.contains("term"))e.target.click();});
+
+/* ---------------- form ---------------- */
+var F=[null,null];
+function person(i){
+ var b=$("f"+i),q=function(s){return b.querySelector(s);};
+ var g=F[i]||{};
+ return {name:q(".nm").value.trim(),role:q(".rl").value,date:q(".dt").value,time:q(".tm").value,noTime:q(".nt").checked,place:g.place||"",lat:g.lat,lon:g.lon,tz:g.tz,off:g.off};
+}
+function setupPlace(i){
+ var b=$("f"+i),inp=b.querySelector(".pl"),box=b.querySelector(".sug"),man=b.querySelector(".man"),tmr=null,ctl=null;
+ function pick(r){F[i]={place:r.name+(r.admin1?", "+r.admin1:"")+(r.country?", "+r.country:""),lat:r.latitude,lon:r.longitude,tz:r.timezone};inp.value=F[i].place;box.innerHTML="";box.hidden=true;b.querySelector(".pinfo").textContent=fill(u("coords"),{la:r.latitude.toFixed(2),lo:r.longitude.toFixed(2),tz:r.timezone});save();}
+ inp.addEventListener("input",function(){F[i]=null;b.querySelector(".pinfo").textContent="";clearTimeout(tmr);var v=inp.value.trim();if(v.length<2){box.hidden=true;return;}
+  tmr=setTimeout(function(){if(ctl)ctl.abort();ctl=window.AbortController?new AbortController():null;
+   fetch("https://geocoding-api.open-meteo.com/v1/search?count=7&format=json&language="+LANG+"&name="+encodeURIComponent(v),ctl?{signal:ctl.signal}:{}).then(function(r){return r.json();}).then(function(j){
+    var rs=(j.results||[]).filter(function(r){return r.timezone;});box.innerHTML=rs.length?rs.map(function(r,k){return '<button type="button" data-k="'+k+'">'+esc(r.name)+'<small>'+esc([r.admin1,r.country].filter(Boolean).join(", "))+'</small></button>';}).join(""):'<p>'+u("noplace")+'</p>';
+    box.hidden=false;box.querySelectorAll("button").forEach(function(bt){bt.addEventListener("click",function(){pick(rs[+bt.getAttribute("data-k")]);});});
+   }).catch(function(){});},300);});
+ b.querySelector(".mantg").addEventListener("click",function(){man.hidden=!man.hidden;});
+ man.querySelector(".ok").addEventListener("click",function(){var la=parseFloat(man.querySelector(".la").value.replace(",",".")),lo=parseFloat(man.querySelector(".lo").value.replace(",",".")),of=parseFloat(man.querySelector(".of").value.replace(",","."));
+  if(isNaN(la)||isNaN(lo)||isNaN(of)){man.querySelector(".me").hidden=false;return;}man.querySelector(".me").hidden=true;
+  F[i]={place:inp.value.trim()||(la.toFixed(2)+", "+lo.toFixed(2)),lat:la,lon:lo,tz:null,off:of};b.querySelector(".pinfo").textContent=fill(u("coords"),{la:la.toFixed(2),lo:lo.toFixed(2),tz:"UTC"+(of>=0?"+":"")+of});man.hidden=true;save();});
+ b.querySelector(".nt").addEventListener("change",function(){b.querySelector(".tm").disabled=this.checked;});
+}
+function valid(p){return p.name&&p.date&&(p.noTime||p.time)&&p.lat!=null;}
+function save(){try{sessionStorage.setItem("mbCompat",JSON.stringify([person(0),person(1)]));}catch(e){}}
+function load(ps){ps.forEach(function(p,i){var b=$("f"+i);b.querySelector(".nm").value=p.name||"";b.querySelector(".rl").value=p.role||(i?"she":"he");b.querySelector(".dt").value=p.date||"";b.querySelector(".tm").value=p.time||"";b.querySelector(".nt").checked=!!p.noTime;b.querySelector(".tm").disabled=!!p.noTime;
+ if(p.lat!=null){F[i]={place:p.place,lat:p.lat,lon:p.lon,tz:p.tz,off:p.off};b.querySelector(".pl").value=p.place||"";b.querySelector(".pinfo").textContent=fill(u("coords"),{la:(+p.lat).toFixed(2),lo:(+p.lon).toFixed(2),tz:p.tz||("UTC"+(p.off>=0?"+":"")+p.off)});}});}
+function run(scroll){
+ var a=person(0),b=person(1),er=$("ferr");
+ if(!valid(a)||!valid(b)){er.textContent=u("ferr");er.hidden=false;return;}er.hidden=true;
+ if(!AE){er.textContent=u("nolib");er.hidden=false;return;}
+ var A=chart(a),B=chart(b);
+ if(A.role==="she"&&B.role!=="she"){var t=A;A=B;B=t;} // groom first for ashtakoota
+ render(A,B);save();
+ try{history.replaceState(null,"",location.pathname+location.search+"#r="+encodeURIComponent(btoa(unescape(encodeURIComponent(JSON.stringify([a,b]))))));}catch(e){}
+ if(scroll!==false)setTimeout(function(){$("report").scrollIntoView({behavior:"smooth"});},60);
+}
+$("go").addEventListener("click",function(){run();});
+$("demo").addEventListener("click",function(){load(X[LANG].demo);run();});
+setupPlace(0);setupPlace(1);
+D.querySelectorAll("#form input,#form select").forEach(function(e){e.addEventListener("change",save);});
+
+/* ---------------- PDF ---------------- */
+function lj(src){return new Promise(function(res,rej){var s=D.createElement("script");s.src=src;s.onload=res;s.onerror=rej;D.head.appendChild(s);});}
+var BUSY=false;
+async function makePdf(){
+ if(BUSY)return;BUSY=true;var ov=D.createElement("div");ov.className="pdfov";ov.innerHTML='<div><span class="spin"></span><p>'+u("pdfwait")+'</p></div>';D.body.appendChild(ov);var sy=window.scrollY;
+ try{
+  if(!window.html2canvas)await lj("https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js");
+  if(!window.jspdf)await lj("https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js");
+  D.body.classList.add("pdfmode");D.querySelectorAll("details.kd").forEach(function(d){d.setAttribute("data-o",d.open?"1":"");d.open=true;});
+  if(D.fonts&&D.fonts.ready)await D.fonts.ready;await new Promise(function(r){setTimeout(r,250);});
+  var els=[$("prh")].concat([].slice.call(D.querySelectorAll("#report>section")).filter(function(s){return !s.hidden;}));
+  var pdf=new window.jspdf.jsPDF({unit:"mm",format:"a4",compress:true}),M=12,CW=186,PH=273,y=0;
+  var ATOM=".pc,.pp,.big,.warn,figure,tr,li,.mbox,.why,.sh,h2,h3,h4,.kd,.lk,.hb>p,.hh,.sc>p,.sc>h4,.gl>div,section>p,.lgd2>p,.tw,.charts";
+  for(var e=0;e<els.length;e++){var el=els[e];if(!el)continue;
+   var r0=el.getBoundingClientRect(),W=el.offsetWidth,H=Math.ceil(r0.height),k=CW/W;
+   var atoms=[].slice.call(el.querySelectorAll(ATOM)).map(function(x){var r=x.getBoundingClientRect();return [r.top-r0.top,r.bottom-r0.top];});
+   [].slice.call(el.querySelectorAll("h2,h3,h4,.sh,.k,.hh")).forEach(function(h){var nx=h.nextElementSibling;if(!nx)return;var a=h.getBoundingClientRect(),b=nx.getBoundingClientRect();atoms.push([a.top-r0.top,Math.min(b.bottom,a.bottom+220)-r0.top]);});
+   var big=atoms.filter(function(t){return t[1]-t[0]<(PH/k)*0.9;});
+   var cand=big.map(function(t){return Math.ceil(t[1]);}).concat(big.map(function(t){return Math.floor(t[0]);})).filter(function(c){return c>0&&c<H;});
+   cand=cand.filter(function(c){return !big.some(function(t){return t[0]<c-2&&t[1]>c+2;});}).sort(function(p,q){return p-q;});
+   var cv=await window.html2canvas(el,{scale:2,backgroundColor:"#ffffff",useCORS:true,logging:false}),sc=cv.width/W,top=0;
+   while(top<H-2){var avail=(PH-y)/k,end;if(H-top<=avail)end=H;else{end=0;for(var i=0;i<cand.length;i++)if(cand[i]>top+20&&cand[i]<=top+avail)end=cand[i];if(!end){if(y>0){pdf.addPage();y=0;continue;}end=Math.floor(top+avail);}}
+    var pc=D.createElement("canvas");pc.width=cv.width;pc.height=Math.max(1,Math.round((end-top)*sc));var g=pc.getContext("2d");g.fillStyle="#fff";g.fillRect(0,0,pc.width,pc.height);g.drawImage(cv,0,Math.round(top*sc),cv.width,pc.height,0,0,cv.width,pc.height);
+    pdf.addImage(pc.toDataURL("image/jpeg",0.9),"JPEG",M,M+y,CW,(end-top)*k);y+=(end-top)*k;top=end;if(top<H-2){pdf.addPage();y=0;}else y+=5;}
+   if(y>PH-25&&e<els.length-1){pdf.addPage();y=0;}}
+  var n=pdf.getNumberOfPages();for(var pg=1;pg<=n;pg++){pdf.setPage(pg);pdf.setFontSize(8);pdf.setTextColor(150,140,170);pdf.text("Mila Brown · Jyotish · milabrown.pro",M,292);pdf.text(pg+" / "+n,210-M,292,{align:"right"});}
+  pdf.save((R.A.name+"_"+R.B.name).replace(/[^A-Za-zА-Яа-яЁё0-9]+/g,"-")+"_compatibility.pdf");
+ }catch(err){console.error(err);}
+ finally{D.body.classList.remove("pdfmode");D.querySelectorAll("details.kd").forEach(function(d){d.open=d.getAttribute("data-o")==="1";});ov.remove();window.scrollTo(0,sy);BUSY=false;}
+}
+
+/* ---------------- static UI + language ---------------- */
+function ui(){
+ D.documentElement.lang=LANG;D.title=u("title");
+ D.querySelectorAll("[data-t]").forEach(function(e){e.innerHTML=u(e.getAttribute("data-t"));});
+ D.querySelectorAll("[data-ta]").forEach(function(e){e.getAttribute("data-ta").split("|").forEach(function(p){var k=p.split(":");e.setAttribute(k[0],u(k[1]));});});
+ D.querySelectorAll(".rl").forEach(function(s,i){var v=s.value||(i?"she":"he");s.innerHTML='<option value="he">'+u("he")+'</option><option value="she">'+u("she")+'</option>';s.value=v;});
+ D.querySelectorAll(".lng button").forEach(function(b){b.setAttribute("aria-pressed",b.getAttribute("data-l")===LANG?"true":"false");});
+ D.querySelectorAll('a[href*="lang=ru"]').forEach(function(a){a.href=a.getAttribute("href").replace(/lang=(ru|en)/,"lang="+LANG);});
+}
+D.querySelectorAll(".lng button").forEach(function(b){b.addEventListener("click",function(){var l=b.getAttribute("data-l");if(l===LANG)return;LANG=l;try{localStorage.setItem("mbLang",l);}catch(e){}ui();if(R.A)render(R.A,R.B);});});
+ui();
+(function(){var ps=null;try{var m=location.hash.match(/r=([^&]+)/);if(m)ps=JSON.parse(decodeURIComponent(escape(atob(decodeURIComponent(m[1])))));}catch(e){}
+ if(!ps){try{ps=JSON.parse(sessionStorage.getItem("mbCompat")||"null");}catch(e){}}
+ if(ps){load(ps);if(valid(ps[0])&&valid(ps[1]))run(false);}})();
+window.__compatDebug={chart:chart,render:render};
+})();
+</script>
+<script>(function(){var links=[].slice.call(document.querySelectorAll(".toc a"));var secs=links.map(function(a){return document.querySelector(a.getAttribute("href"));});
+function spy(){var y=window.scrollY+120,cur=0;secs.forEach(function(s,i){if(s&&!s.hidden&&s.offsetTop<=y)cur=i;});links.forEach(function(a,i){a.classList.toggle("on",i===cur);});document.querySelector(".totop").classList.toggle("on",window.scrollY>700);}
+window.addEventListener("scroll",spy,{passive:true});spy();document.querySelector(".totop").addEventListener("click",function(){window.scrollTo({top:0,behavior:"smooth"});});
+var m=document.querySelector(".tocm");if(m)m.addEventListener("click",function(e){if(e.target.closest("a"))m.removeAttribute("open");});})();</script>
+</body></html>
