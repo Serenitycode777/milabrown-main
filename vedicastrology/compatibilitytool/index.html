@@ -196,14 +196,14 @@ footer .copy{grid-column:1/-1;font-size:.82rem;color:rgba(250,244,228,.55);borde
 .back{display:inline-block;color:#e9dff8;font:400 .85rem var(--body);text-decoration:none;margin:0 0 10px;opacity:.9}.back:hover{opacity:1;text-decoration:underline}
 .thint{margin:4px 0 12px;font-size:.88rem;color:#5c5470}.thint summary{cursor:pointer;color:#6b3fa0;list-style:none}.thint summary::-webkit-details-marker{display:none}.thint summary::before{content:"ⓘ ";}.thint div{margin:8px 0 0;padding:12px 14px;background:#fbf8ff;border:1px solid #e3d9f2;border-radius:12px}
 .disc{font-size:.8rem;line-height:1.55;color:#7b7290;margin:10px 0 0}#disc{border-bottom:0}
-.mailbox{margin:16px auto 0;max-width:560px;text-align:center}.mailbox summary{cursor:pointer;color:#6b3fa0;font:500 .8rem var(--body);letter-spacing:.12em;text-transform:uppercase;list-style:none}.mailbox summary::-webkit-details-marker{display:none}
+.mailbox{margin:16px auto 0;max-width:560px;text-align:center}.mailbox summary{display:none;cursor:pointer;display:none;align-items:center;gap:8px;color:var(--plum2);border:1px solid var(--plum2);border-radius:999px;padding:11px 18px;font:500 .74rem var(--body);letter-spacing:.16em;text-transform:uppercase;list-style:none}.mailbox summary:hover{background:rgba(91,75,136,.08)}.mailbox summary::-webkit-details-marker{display:none}
 .mailbox .mrow{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}.mailbox .mrow input[type=email]{flex:1 1 220px;box-sizing:border-box;font:400 1rem var(--body);padding:11px 12px;border-radius:12px;border:1px solid #d9cfe8;background:#fdfcff;color:var(--ink)}
 .mailbox .chk{display:flex;gap:8px;align-items:flex-start;text-align:left;margin-top:10px;font-size:.84rem;color:#5c5470}.mailbox .mlst{min-height:1.2em;margin:8px 0 0;font-size:.86rem;color:var(--peacock)}.mailbox .mlst.bad{color:#9a3a22}
 @media print{
  @page{size:A4;margin:12mm}
  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
  body{background:#fff!important}
- .nav,.hero,.toc,.tocm,footer,.totop,#form,#pdfall,#prnt,.mailbox,.back,.pdfov{display:none!important}
+ .nav,.hero,.toc,.tocm,footer,.totop,#form,#pdfall,#prnt,#mlopen,.mailbox,.back,.pdfov{display:none!important}
  .page{display:block!important;padding:0!important;max-width:none!important;width:auto!important}main{max-width:none!important;width:auto!important}
  #prh{display:block!important;padding:0 0 8px}
  #report>section{break-inside:auto}
@@ -300,7 +300,7 @@ abbr.term{text-decoration:none;border-bottom:1px dotted #8a6fb8;cursor:help}
 body.pdfmode{background:#fff!important}body.pdfmode .nav,body.pdfmode .hero,body.pdfmode .toc,body.pdfmode .tocm,body.pdfmode footer,body.pdfmode .totop,body.pdfmode #form,body.pdfmode #pdfall{display:none!important}
 body.pdfmode .page{display:block!important;padding:0!important;max-width:none!important;width:780px!important;margin:0!important}body.pdfmode main{max-width:none!important;width:780px!important}
 body.pdfmode #prh{display:block!important;padding:6px 0 10px}body.pdfmode #prh h1{font-size:30px;margin:4px 0}body.pdfmode #report>section{margin-top:0!important;padding-top:22px!important}
-body.pdfmode .mailbox,body.pdfmode #prnt,body.pdfmode .back{display:none!important}body.pdfmode .tw{overflow:visible!important}body.pdfmode .kd summary:after{display:none}
+body.pdfmode .mailbox,body.pdfmode #mlopen,body.pdfmode #prnt,body.pdfmode .back{display:none!important}body.pdfmode .tw{overflow:visible!important}body.pdfmode .kd summary:after{display:none}
 .pdfov{position:fixed;inset:0;z-index:9999;background:rgba(59,36,102,.82);display:flex;align-items:center;justify-content:center;color:#fff;font:500 1.05rem Jost,sans-serif;text-align:center}
 .pdfov .spin{display:inline-block;width:38px;height:38px;border:3px solid rgba(255,255,255,.3);border-top-color:#fff;border-radius:50%;animation:pdfs 1s linear infinite;margin-bottom:12px}@keyframes pdfs{to{transform:rotate(360deg)}}
 </style></head>
@@ -854,7 +854,7 @@ function render(A,B){
  // ---- s1 header
  function pcard(c){var mo=c.P.Mo;return '<div class="pp"><p class="rl">'+esc(X_.role[c.role]||"")+'</p><h3>'+esc(c.name)+'</h3><p class="dt">'+esc(c.inp.date.split("-").reverse().join("."))+' '+(c.noTime?u("notime_s"):esc(c.inp.time))+(c.inp.place?', '+esc(c.inp.place):'')+'</p><ul class="meta"><li>'+u("lagna")+': <b>'+(c.noTime?"—":signN(c.L))+'</b></li><li>'+u("moon")+': <b>'+signN(mo.s)+'</b>, '+fill(u("nakpada"),{n:X_.nk[mo.nk],p:mo.pd})+'</li></ul></div>';}
  $("hdr").innerHTML='<div class="pair">'+pcard(A)+pcard(B)+'</div>'+
-  '<div class="big"><p class="k">'+term("ashtakoota")+'</p><p class="sc"><b>'+score(K.tot)+'</b> '+u("of36")+'</p><p class="vv">'+u(verdict(K.tot))+'</p><button class="btn" type="button" id="pdfall">'+u("pdf")+'</button> <button class="btn ghost" type="button" id="prnt">'+u("print")+'</button></div>'+
+  '<div class="big"><p class="k">'+term("ashtakoota")+'</p><p class="sc"><b>'+score(K.tot)+'</b> '+u("of36")+'</p><p class="vv">'+u(verdict(K.tot))+'</p><button class="btn" type="button" id="pdfall">'+u("pdf")+'</button> <button class="btn ghost" type="button" id="prnt">'+u("print")+'</button> <button class="btn ghost" type="button" id="mlopen">'+u("ml_s")+'</button></div>'+
   '<div class="warn"><p class="k">'+u("acc_h")+'</p><p>'+u("acc")+'</p>'+(anyNoTime?'<p><b>'+u("notime_warn")+'</b></p>':'')+'</div>'+
   '<div class="charts"><figure>'+niChart(A,A.name)+'</figure><figure>'+niChart(B,B.name)+'</figure></div><p class="small">'+u("chart_note")+'</p>';
  // ---- s3 ashtakoota
@@ -925,7 +925,7 @@ function render(A,B){
  $("smx").innerHTML='<p class="lead">'+u(verdict(K.tot)+"_s")+'</p><div class="sgrid"><div class="sc gd"><p class="k">'+u("s_plus")+'</p>'+(plus.length?plus.map(function(p){return '<h4>'+p[0]+'</h4><p>'+p[1]+'</p>';}).join(""):'<p>'+u("s_plus_none")+'</p>')+'</div><div class="sc tn"><p class="k">'+u("s_minus")+'</p>'+(minus.length?minus.map(function(p){return '<h4>'+p[0]+'</h4><p>'+p[1]+'</p>';}).join(""):'<p>'+u("s_minus_none")+'</p>')+'</div></div><div class="mbox"><p class="k">'+u("s_tips")+'</p><ul class="tips">'+tips.map(function(t){return '<li>'+t+'</li>';}).join("")+'</ul></div><p>'+u("s_end")+'</p>';
  // ---- glossary
  $("glx").innerHTML='<dl class="gl">'+Object.keys(X_.gl).map(function(k){return '<div id="g-'+k+'"><dt>'+X_.gl[k][0]+'</dt><dd>'+X_.gl[k][1]+'</dd></div>';}).join("")+'</dl>';
- $("report").hidden=false;D.body.classList.add("hasrep");
+ var mbg=D.querySelector("#hdr .big");if(mbg&&mbg.parentNode)mbg.parentNode.insertBefore($("mailbox"),mbg.nextSibling);$("report").hidden=false;D.body.classList.add("hasrep");
  $("pdfall").addEventListener("click",makePdf);
  $("prh").innerHTML='<p class="eyebrow">'+u("eyebrow")+'</p><h1>'+esc(A.name)+' × '+esc(B.name)+'</h1><p>milabrown.pro · '+new Date().toLocaleDateString(LANG==="ru"?"ru-RU":"en-GB")+'</p>';
 }
@@ -981,6 +981,7 @@ $("swp").addEventListener("click",function(){
  load([b,a]);save();
  if(!$("report").hidden&&valid(b)&&valid(a))run(false);});
 D.addEventListener("click",function(e){if(e.target.closest&&e.target.closest("#prnt"))window.print();});
+D.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest("#mlopen");if(!b)return;var d=$("mailbox").querySelector("details");d.open=!d.open;if(d.open){$("mlem").focus();}});
 window.addEventListener("beforeprint",function(){D.querySelectorAll("details.kd").forEach(function(d){d.setAttribute("data-po",d.open?"1":"");d.open=true;});});
 window.addEventListener("afterprint",function(){D.querySelectorAll("details.kd").forEach(function(d){d.open=d.getAttribute("data-po")==="1";});});
 $("mlgo").addEventListener("click",function(){
