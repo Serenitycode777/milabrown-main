@@ -104,6 +104,30 @@ footer .arrow svg{width:18px;height:18px}
 .lang button.on{background:var(--cream);color:var(--amethyst);font-weight:500}
 .hint{position:fixed;bottom:64px;left:50%;transform:translateX(-50%);font-size:12px;color:var(--soft);background:rgba(255,255,255,.85);padding:6px 14px;border-radius:999px;pointer-events:none;opacity:0;transition:.4s;z-index:9}
 .hint.show{opacity:1}
+/* after payment: download / email */
+#paid{margin:auto;border:0;padding:0;border-radius:22px;width:min(520px,calc(100% - 24px));max-height:calc(100dvh - 24px);overflow:auto;box-shadow:0 30px 80px rgba(46,40,64,.45);color:var(--ink)}
+#paid::backdrop{background:rgba(46,40,64,.55)}
+#paid .ph{background:var(--amethyst);color:#fff;padding:22px 26px 18px;display:flex;gap:16px;align-items:center}
+#paid .ph img{width:62px;border-radius:4px;box-shadow:0 6px 16px rgba(0,0,0,.35);flex:none}
+#paid .ph h3{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:26px;line-height:1.1}
+#paid .ph p{font-size:13px;color:#e4dcf3;margin-top:4px}
+#paid .pb{padding:20px 26px 24px;display:grid;gap:14px}
+#paid .lbl{font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--mauve)}
+#paid .dl{display:flex;gap:10px;flex-wrap:wrap}
+#paid .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 18px;border-radius:999px;background:var(--indigo);color:var(--cream);font-size:13px;letter-spacing:.08em;flex:1 1 180px}
+#paid .btn:hover{background:var(--amethyst)}
+#paid .btn.gold{background:var(--gold);color:#2b2140}
+#paid .btn[disabled]{opacity:.55;cursor:wait}
+#paid .btn svg{width:16px;height:16px}
+#paid hr{border:0;border-top:1px solid var(--mist)}
+#paid input[type=email]{width:100%;padding:12px 14px;border:1px solid var(--stone);border-radius:12px;font:inherit;font-size:15px}
+#paid .ck{display:flex;gap:18px;flex-wrap:wrap;font-size:14px;color:var(--soft)}
+#paid .ck label{display:inline-flex;align-items:center;gap:8px;cursor:pointer}
+#paid .ck input{width:18px;height:18px;accent-color:var(--indigo)}
+#paid .msg{font-size:13.5px;line-height:1.5;color:var(--soft);min-height:1em}
+#paid .msg.err{color:#a1423b}#paid .msg.ok{color:#2f7a5b}
+#paid .x{position:absolute;top:10px;right:12px;width:34px;height:34px;border-radius:50%;color:#fff;font-size:18px}
+#paid .x:hover{background:rgba(255,255,255,.15)}
 </style>
 </head>
 <body>
@@ -135,6 +159,22 @@ footer .arrow svg{width:18px;height:18px}
 </div>
 <div id="scrim"></div>
 <div id="lens"></div>
+<dialog id="paid" aria-labelledby="pdT">
+ <button class="x" type="button" data-x aria-label="Close">✕</button>
+ <div class="ph"><img src="pages/p-001.jpg" alt=""><div><h3 id="pdT"></h3><p id="pdS"></p></div></div>
+ <div class="pb">
+  <span class="lbl" id="pdDl"></span>
+  <div class="dl"><button class="btn" type="button" data-dl="en"></button><button class="btn" type="button" data-dl="ru"></button></div>
+  <hr>
+  <span class="lbl" id="pdEm"></span>
+  <form id="pdForm" style="display:grid;gap:12px">
+   <input type="email" id="pdEmail" required autocomplete="email">
+   <div class="ck"><label><input type="checkbox" value="en" checked> <span id="pdCkEn"></span></label><label><input type="checkbox" value="ru" checked> <span id="pdCkRu"></span></label></div>
+   <button class="btn gold" type="submit" id="pdSend"></button>
+  </form>
+  <p class="msg" id="pdMsg" aria-live="polite"></p>
+ </div>
+</dialog>
 <script src="page-flip.js"></script>
 <script>
 /* ===== settings you may change ===== */
@@ -163,13 +203,15 @@ const RU_SECTIONS=[
  {k:"Часть V",t:"Ваш набор инструментов",p:124,items:[["Семь базовых практик",125],["Трекеры и вопросы для дневника",132],["Когда обратиться за помощью",135],["Рекомендуемое чтение",136],["Рисунки и заметки",137],["Глоссарий",139],["Об авторе",141],["Бесплатные ресурсы",142],["Продолжить путь",143]]}
 ];
 const I18N={
- en:{title:"Serenity World: Journey to yourself · Read online · Mila Brown",mag:"Magnifier",buy:"Get the full book",buyNow:"Get the book",contents:"Contents",
+ en:{pd:{t:"Thank you for your purchase!",s:"Your copy of Serenity World is ready.",dl:"Download the book (PDF)",en:"English edition",ru:"Russian edition",em:"Send the PDF to my email",ckEn:"English",ckRu:"Russian",send:"Send to my email",sending:"Sending…",sent:e=>`Sent to ${e}. Please check your inbox (and the spam folder).`,pick:"Please choose at least one language.",wait:"Preparing your download…",getBook:"Download the book",notPaid:"We couldn't confirm this payment yet. Please refresh the page in a minute, or write to mila@milabrown.pro.",missing:"The book file is being prepared. Please write to mila@milabrown.pro and Mila will send it to you.",err:"Something went wrong. Please try again, or write to mila@milabrown.pro.",many:"Too many attempts. Please try again later.",close:"Close"},
+  title:"Serenity World: Journey to yourself · Read online · Mila Brown",mag:"Magnifier",buy:"Get the full book",buyNow:"Get the book",contents:"Contents",
   cta:"<b>Continue your journey with the full book.</b> <span class=\"x\"> Choose an amount from $5 to $21.</span>",
   hint:"Move over the page to read closer · scroll to change zoom · arrows turn pages",
   legend:n=>`<b>Free to read.</b> Pages 1–${n} are open. Pages with a lock are shown as a faded preview. To download the complete book, choose an amount between $5 and $21 that feels right for you.`,
   one:(a,t)=>`Page ${a} of ${t}`,two:(l,r,t)=>`Pages ${l}–${r} of ${t}`,
   lockT:"Continue your journey with the full book",lockB:"The first 50 pages of Serenity World book is free to read. To download the complete book, choose an amount between $5 and $21 that feels right for you. It's available in English and Russian languages.",lockS:"Thank you for supporting my work. Much appreciated.",page:"Page",locked:"Preview page (locked)"},
- ru:{title:"Serenity World: Путешествие к себе · Читать онлайн · Мила Браун",mag:"Лупа",buy:"Получить полную книгу",buyNow:"Получить книгу",contents:"Оглавление",
+ ru:{pd:{t:"Спасибо за покупку!",s:"Ваш экземпляр Serenity World готов.",dl:"Скачать книгу (PDF)",en:"Английская версия",ru:"Русская версия",em:"Отправить PDF на мой email",ckEn:"Английская",ckRu:"Русская",send:"Отправить на email",sending:"Отправляем…",sent:e=>`Отправлено на ${e}. Проверьте почту (и папку «Спам»).`,pick:"Выберите хотя бы один язык.",wait:"Готовим скачивание…",getBook:"Скачать книгу",notPaid:"Пока не удалось подтвердить оплату. Обновите страницу через минуту или напишите на mila@milabrown.pro.",missing:"Файл книги готовится. Напишите на mila@milabrown.pro, и Мила пришлёт его вам.",err:"Что-то пошло не так. Попробуйте ещё раз или напишите на mila@milabrown.pro.",many:"Слишком много попыток. Попробуйте позже.",close:"Закрыть"},
+  title:"Serenity World: Путешествие к себе · Читать онлайн · Мила Браун",mag:"Лупа",buy:"Получить полную книгу",buyNow:"Получить книгу",contents:"Оглавление",
   cta:"<b>Продолжите путь с полной книгой.</b> <span class=\"x\"> Выберите сумму от $5 до $21.</span>",
   hint:"Наведите на страницу, чтобы рассмотреть ближе · колесо мыши меняет увеличение · стрелки листают",
   legend:n=>`<b>Бесплатно для чтения.</b> Страницы 1–${n} открыты. Страницы с замком показаны в блёклом виде. Чтобы скачать полную книгу, выберите сумму от $5 до $21, которая кажется вам правильной.`,
@@ -203,7 +245,7 @@ buildNav();
 function applyLang(){document.documentElement.lang=LANG;document.title=L().title;
  $('#magL').textContent=L().mag;$('#buyL').textContent=L().buy;$('#buyCta').textContent=L().buyNow;$('#ctaTxt').innerHTML=L().cta;
  document.querySelectorAll('#book .page').forEach(d=>{const n=+d.dataset.n;const im=d.querySelector('img.pg');im.src=src(n);im.alt=n>OPEN_UNTIL?L().locked:L().page+' '+n;const lt=d.querySelector('.lt');if(lt){lt.textContent=L().lockT;d.querySelector('.lb').textContent=L().lockB;d.querySelector('.ls').textContent=L().lockS}});
- document.querySelectorAll('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.l===LANG));
+ document.querySelectorAll('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.l===LANG));paidText();
  buildNav();update()}
 document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>{LANG=b.dataset.l;try{localStorage.setItem('swLang',LANG)}catch(e){}applyLang()});
 nav.addEventListener('click',e=>{
@@ -236,6 +278,29 @@ $('#prev').onclick=()=>flip.flipPrev();$('#next').onclick=()=>flip.flipNext();
 addEventListener('keydown',e=>{if(e.key==='ArrowRight')flip.flipNext();if(e.key==='ArrowLeft')flip.flipPrev();if(e.key==='Escape'&&document.body.classList.contains('mag'))setMag(false)});
 $('#menuBtn').onclick=()=>document.body.classList.toggle('menu');$('#scrim').onclick=()=>document.body.classList.remove('menu');
 $('#fsBtn').onclick=()=>{document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen&&document.documentElement.requestFullscreen()};
+
+/* ===== after payment: download in EN/RU or send the PDF by email ===== */
+const BOOK_FN="https://sldavkemqnsruvgghnbm.supabase.co/functions/v1/book-access";
+const BOOK_KEY="sb_publishable_CqLtNh6mFW-VVRP0P23_jA_D-UUrkVr"; // public key, designed to be in web pages
+let PAID=(()=>{const q=new URLSearchParams(location.search).get('paid');if(q&&/^cs_(live|test)_[A-Za-z0-9]+$/.test(q)){try{localStorage.setItem('swPaid',q)}catch(e){}return q}try{return localStorage.getItem('swPaid')}catch(e){return null}})();
+const pd=$('#paid'),pdMsg=$('#pdMsg');
+function pdSay(t,c){pdMsg.textContent=t||'';pdMsg.className='msg'+(c?' '+c:'')}
+async function bookCall(b){const r=await fetch(BOOK_FN,{method:'POST',headers:{'Content-Type':'application/json',apikey:BOOK_KEY,Authorization:'Bearer '+BOOK_KEY},body:JSON.stringify(Object.assign({session:PAID},b))});let j={};try{j=await r.json()}catch(e){}if(!r.ok||!j.ok){const P=L().pd;throw new Error(j.error==='not_paid'||j.error==='not_found'?P.notPaid:/^file_missing/.test(j.error||'')?P.missing:j.error==='too_many'?P.many:P.err)}return j}
+const DLI='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>';
+function paidText(){if(!PAID)return;const P=L().pd;$('#pdT').textContent=P.t;$('#pdS').textContent=P.s;$('#pdDl').textContent=P.dl;$('#pdEm').textContent=P.em;
+ pd.querySelector('[data-dl=en]').innerHTML=DLI+P.en;pd.querySelector('[data-dl=ru]').innerHTML=DLI+P.ru;
+ $('#pdCkEn').textContent=P.ckEn;$('#pdCkRu').textContent=P.ckRu;$('#pdSend').textContent=P.send;pd.querySelector('[data-x]').setAttribute('aria-label',P.close);
+ $('#buyL').textContent=P.getBook;$('#buyCta').textContent=P.getBook}
+function openPaid(){paidText();pdSay('');if(!pd.open)pd.showModal()}
+if(PAID){
+ ['#buyTop','#buyCta'].forEach(s=>{const a=$(s);a.removeAttribute('href');a.removeAttribute('target');a.setAttribute('role','button');a.style.cursor='pointer';a.onclick=e=>{e.preventDefault();openPaid()}});
+ pd.addEventListener('click',e=>{if(e.target===pd||e.target.closest('[data-x]'))pd.close()});
+ pd.querySelectorAll('[data-dl]').forEach(b=>b.onclick=async()=>{b.disabled=true;pdSay(L().pd.wait);try{const j=await bookCall({langs:[b.dataset.dl]});pdSay('');location.href=j.links[b.dataset.dl]}catch(e){pdSay(e.message,'err')}b.disabled=false});
+ $('#pdForm').onsubmit=async e=>{e.preventDefault();const langs=[...pd.querySelectorAll('.ck input:checked')].map(x=>x.value);if(!langs.length){pdSay(L().pd.pick,'err');return}
+  const em=$('#pdEmail').value.trim(),b=$('#pdSend');b.disabled=true;b.textContent=L().pd.sending;pdSay('');
+  try{await bookCall({action:'email',email:em,langs,lang:LANG});pdSay(L().pd.sent(em),'ok')}catch(err){pdSay(err.message,'err')}b.disabled=false;b.textContent=L().pd.send};
+ if(new URLSearchParams(location.search).get('paid'))setTimeout(()=>{openPaid();bookCall({langs:['en']}).then(j=>{if(j.email&&!$('#pdEmail').value)$('#pdEmail').value=j.email}).catch(e=>pdSay(e.message,'err'))},500);
+}
 
 /* magnifier */
 let Z=2.5;const lens=$('#lens'),catcher=$('#catcher');
