@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="description" content="Mila Brown shop: gift cards, candles, essential oils, sound bowls, aroma rollers and meditation sets.">
 <meta property="og:title" content="Shop · Mila Brown">
-<meta property="og:description" content="Gift cards, candles, essential oils, sound bowls, aroma rollers and meditation sets, chosen by Mila.">
+<meta property="og:description" content="Gift cards, books, candles, essential oils, sound bowls, aroma rollers and meditation sets, chosen by Mila.">
 <meta property="og:image" content="https://milabrown.pro/gift-card.webp">
 <meta property="og:url" content="https://milabrown.pro/shop/">
 <meta name="theme-color" content="#5b4b88">
@@ -58,7 +58,7 @@ footer a{color:var(--cream)}
   <section class="hero wrap">
     <p class="eyebrow" data-i="eyebrow">Shop</p>
     <h1 data-i="title">Tools for a calm, balanced life</h1>
-    <p class="lede" data-i="lede">Gift cards, candles, essential oils, sound bowls, aroma rollers and meditation sets, chosen with care for your home practice.</p>
+    <p class="lede" data-i="lede">Gift cards, books, candles, essential oils, sound bowls, aroma rollers and meditation sets, chosen with care for your home practice.</p>
   </section>
   <div class="wrap"><div id="shop"></div></div>
 </main>
@@ -70,7 +70,7 @@ footer a{color:var(--cream)}
   let lang = q === "ru" || q === "en" ? q : "";
   try { if (lang) localStorage.setItem("mb-lang", lang); else lang = localStorage.getItem("mb-lang") || ((navigator.language || "").toLowerCase().startsWith("ru") ? "ru" : "en"); } catch (e) { lang = lang || "en"; }
   const RU = { home: "Главная", book: "Записаться", portal: "Serene Portal", eyebrow: "Магазин", title: "Всё для спокойной и гармоничной жизни",
-    lede: "Подарочные сертификаты, свечи, эфирные масла, поющие чаши, аромароллеры и наборы для медитации, выбранные с заботой для вашей практики дома.", back: "На milabrown.pro", contact: "Контакты" };
+    lede: "Подарочные сертификаты, книги, свечи, эфирные масла, поющие чаши, аромароллеры и наборы для медитации, выбранные с заботой для вашей практики дома.", back: "На milabrown.pro", contact: "Контакты" };
   if (lang === "ru") { document.documentElement.lang = "ru"; document.title = "Магазин · Mila Brown"; document.querySelectorAll("[data-i]").forEach((el) => { if (RU[el.dataset.i]) el.textContent = RU[el.dataset.i]; }); }
   document.querySelectorAll("[data-l]").forEach((a) => { a.setAttribute("aria-current", String(a.dataset.l === lang)); a.href = "?lang=" + a.dataset.l + location.hash; });
   const el = document.getElementById("shop");
