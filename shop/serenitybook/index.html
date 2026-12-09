@@ -180,7 +180,9 @@ footer .arrow svg{width:18px;height:18px}
 /* ===== settings you may change ===== */
 const BUY_URL = "https://buy.stripe.com/6oUbJ10yW0fQ3JP0Hd5Ne0i";   // where the "Buy" buttons go
 const TOTAL = 144;          // pages in the book
-const OPEN_UNTIL = 50;      // pages 1–50 are readable; 51–144 are locked preview
+const OPEN_UNTIL = 50;      // pages 1–50 are readable
+const OPEN_FROM = 141;      // ...and pages 141–144 are readable too; 51–140 are locked preview
+const isLocked=n=>n>OPEN_UNTIL&&n<OPEN_FROM;
 /* ==================================== */
 const SECTIONS=[
  {k:"Start",t:"Welcome",p:1,items:[["Cover",1],["Before you begin",3],["Contents",5],["A word from Mila",7],["How to use this book",8]]},
@@ -207,28 +209,28 @@ const I18N={
   title:"Serenity World: Journey to yourself · Read online · Mila Brown",mag:"Magnifier",buy:"Get the full book",buyNow:"Get the book",contents:"Contents",
   cta:"<b>Continue your journey with the full book.</b> <span class=\"x\"> Choose an amount from $5 to $21.</span>",
   hint:"Move over the page to read closer · scroll to change zoom · arrows turn pages",
-  legend:n=>`<b>Free to read.</b> Pages 1–${n} are open. Pages with a lock are shown as a faded preview. To download the complete book, choose an amount between $5 and $21 that feels right for you.`,
+  legend:(n,f,t)=>`<b>Free to read.</b> Pages 1–${n} and ${f}–${t} are open. Pages with a lock are shown as a faded preview. To download the complete book, choose an amount between $5 and $21 that feels right for you.`,
   one:(a,t)=>`Page ${a} of ${t}`,two:(l,r,t)=>`Pages ${l}–${r} of ${t}`,
   lockT:"Continue your journey with the full book",lockB:"The first 50 pages of Serenity World book is free to read. To download the complete book, choose an amount between $5 and $21 that feels right for you. It's available in English and Russian languages.",lockS:"Thank you for supporting my work. Much appreciated.",page:"Page",locked:"Preview page (locked)"},
  ru:{pd:{t:"Спасибо за покупку!",s:"Ваш экземпляр Serenity World готов.",dl:"Скачать книгу (PDF)",en:"Английская версия",ru:"Русская версия",em:"Отправить PDF на мой email",ckEn:"Английская",ckRu:"Русская",send:"Отправить на email",sending:"Отправляем…",sent:e=>`Отправлено на ${e}. Проверьте почту (и папку «Спам»).`,pick:"Выберите хотя бы один язык.",wait:"Готовим скачивание…",getBook:"Скачать книгу",notPaid:"Пока не удалось подтвердить оплату. Обновите страницу через минуту или напишите на mila@milabrown.pro.",missing:"Файл книги готовится. Напишите на mila@milabrown.pro, и Мила пришлёт его вам.",err:"Что-то пошло не так. Попробуйте ещё раз или напишите на mila@milabrown.pro.",many:"Слишком много попыток. Попробуйте позже.",close:"Закрыть"},
   title:"Serenity World: Путешествие к себе · Читать онлайн · Мила Браун",mag:"Лупа",buy:"Получить полную книгу",buyNow:"Получить книгу",contents:"Оглавление",
   cta:"<b>Продолжите путь с полной книгой.</b> <span class=\"x\"> Выберите сумму от $5 до $21.</span>",
   hint:"Наведите на страницу, чтобы рассмотреть ближе · колесо мыши меняет увеличение · стрелки листают",
-  legend:n=>`<b>Бесплатно для чтения.</b> Страницы 1–${n} открыты. Страницы с замком показаны в блёклом виде. Чтобы скачать полную книгу, выберите сумму от $5 до $21, которая кажется вам правильной.`,
+  legend:(n,f,t)=>`<b>Бесплатно для чтения.</b> Страницы 1–${n} и ${f}–${t} открыты. Страницы с замком показаны в блёклом виде. Чтобы скачать полную книгу, выберите сумму от $5 до $21, которая кажется вам правильной.`,
   one:(a,t)=>`Страница ${a} из ${t}`,two:(l,r,t)=>`Страницы ${l}–${r} из ${t}`,
   lockT:"Продолжите путь с полной книгой",lockB:"Первые 50 страниц книги Serenity World доступны для бесплатного чтения. Чтобы скачать полную книгу, выберите сумму от $5 до $21, которая кажется вам правильной. Книга доступна на английском и русском языках.",lockS:"Спасибо, что поддерживаете мою работу. Очень ценю.",page:"Страница",locked:"Страница ознакомительной части (закрыта)"}
 };
 let LANG=(new URLSearchParams(location.search).get('lang')||(()=>{try{return localStorage.getItem('swLang')}catch(e){return null}})()||'en');if(!I18N[LANG])LANG='en';
 const L=()=>I18N[LANG];
 const $=s=>document.querySelector(s);
-const src=n=>`pages/${LANG==='ru'?'ru/':''}${n<=OPEN_UNTIL?'p':'L'}-${String(n).padStart(3,'0')}.jpg`;
+const src=n=>`pages/${LANG==='ru'?'ru/':''}${isLocked(n)?'L':'p'}-${String(n).padStart(3,'0')}.jpg`;
 $('#buyTop').href=BUY_URL;$('#buyCta').href=BUY_URL;
 
 /* pages */
 const book=$('#book');
 for(let n=1;n<=TOTAL;n++){
   const d=document.createElement('div');d.className='page';d.dataset.n=n;
-  const locked=n>OPEN_UNTIL;
+  const locked=isLocked(n);
   d.innerHTML=`<img class="pg" src="${src(n)}" alt="" draggable="false" ${n>8?'loading="lazy"':''}>`+(locked?`<div class="lock"><div><h4 class="lt"></h4><p class="lb"></p><small class="ls"></small></div></div>`:'');
   if(n===1||n===TOTAL)d.dataset.density='hard';
   book.appendChild(d);
@@ -239,12 +241,12 @@ flip.loadFromHTML(document.querySelectorAll('#book .page'));
 /* menu */
 const nav=$('#nav');
 function buildNav(){const SEC=LANG==='ru'?RU_SECTIONS:SECTIONS;let html=`<h2>${L().contents}</h2>`;
-SEC.forEach((s,i)=>{html+=`<div class="sec" data-i="${i}"><button><span class="t"><small>${s.k}</small>${s.t}</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button><ul>`+s.items.map(([t,p])=>`<li><a data-p="${p}" class="${p>OPEN_UNTIL?'lk':''}"><span>${t}</span><span class="n">${p}</span></a></li>`).join('')+`</ul></div>`});
-html+=`<div class="legend">${L().legend(OPEN_UNTIL)}</div>`;nav.innerHTML=html}
+SEC.forEach((s,i)=>{html+=`<div class="sec" data-i="${i}"><button><span class="t"><small>${s.k}</small>${s.t}</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button><ul>`+s.items.map(([t,p])=>`<li><a data-p="${p}" class="${isLocked(p)?'lk':''}"><span>${t}</span><span class="n">${p}</span></a></li>`).join('')+`</ul></div>`});
+html+=`<div class="legend">${L().legend(OPEN_UNTIL,OPEN_FROM,TOTAL)}</div>`;nav.innerHTML=html}
 buildNav();
 function applyLang(){document.documentElement.lang=LANG;document.title=L().title;
  $('#magL').textContent=L().mag;$('#buyL').textContent=L().buy;$('#buyCta').textContent=L().buyNow;$('#ctaTxt').innerHTML=L().cta;
- document.querySelectorAll('#book .page').forEach(d=>{const n=+d.dataset.n;const im=d.querySelector('img.pg');im.src=src(n);im.alt=n>OPEN_UNTIL?L().locked:L().page+' '+n;const lt=d.querySelector('.lt');if(lt){lt.textContent=L().lockT;d.querySelector('.lb').textContent=L().lockB;d.querySelector('.ls').textContent=L().lockS}});
+ document.querySelectorAll('#book .page').forEach(d=>{const n=+d.dataset.n;const im=d.querySelector('img.pg');im.src=src(n);im.alt=isLocked(n)?L().locked:L().page+' '+n;const lt=d.querySelector('.lt');if(lt){lt.textContent=L().lockT;d.querySelector('.lb').textContent=L().lockB;d.querySelector('.ls').textContent=L().lockS}});
  document.querySelectorAll('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.l===LANG));paidText();
  buildNav();update()}
 document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>{LANG=b.dataset.l;try{localStorage.setItem('swLang',LANG)}catch(e){}applyLang()});
@@ -263,9 +265,11 @@ function update(){setTimeout(placeGutter,0);
   else{const l=(i%2===1)?a:a-1, r=l+1; label=r>TOTAL?L().one(l,TOTAL):L().two(l,r,TOTAL)}
   $('#pgInfo').textContent=label;
   const seen=Math.min(TOTAL,(portrait||i%2===0)?a:a+1);
-  $('#barI').style.width=(Math.min(seen,OPEN_UNTIL)/TOTAL*100)+'%';
-  $('#barU').style.width=((TOTAL-OPEN_UNTIL)/TOTAL*100)+'%';
-  const lockedNow=(portrait?a:a+(i%2===1?1:0))>OPEN_UNTIL || a>OPEN_UNTIL;
+  const prog=seen<=OPEN_UNTIL?seen:(seen<OPEN_FROM?OPEN_UNTIL:seen);
+  $('#barI').style.width=(prog/TOTAL*100)+'%';
+  const bu=$('#barU');bu.style.left=(OPEN_UNTIL/TOTAL*100)+'%';bu.style.right=((TOTAL-OPEN_FROM+1)/TOTAL*100)+'%';bu.style.width='auto';
+  let shown=[a];if(!portrait&&a!==1&&a!==TOTAL){const l=(i%2===1)?a:a-1;shown=[l,l+1]}
+  const lockedNow=shown.some(isLocked);
   $('#cta').classList.toggle('show',lockedNow);
   // highlight current in menu
   let best=null;nav.querySelectorAll('a[data-p]').forEach(x=>{x.classList.remove('cur');if(+x.dataset.p<=a)best=x});
