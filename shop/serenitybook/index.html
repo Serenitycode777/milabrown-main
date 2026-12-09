@@ -52,8 +52,10 @@ main{position:relative;display:flex;align-items:center;justify-content:center;mi
 #book .page{background:var(--cream);overflow:hidden;container-type:inline-size;position:relative}
 #book .page img.pg{width:100%;height:100%;display:block;object-fit:fill;user-select:none;-webkit-user-drag:none}
 .lock{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;pointer-events:none;background:rgba(250,246,238,.18)}
-.lock div{transform:rotate(-30deg);width:112%;text-align:center;padding:3.2cqw 4cqw;background:rgba(74,58,119,.9);color:#fff;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:6.6cqw;line-height:1.15;box-shadow:0 .6cqw 3cqw rgba(46,40,64,.25);border-block:.5cqw solid var(--gold)}
-.lock div small{display:block;margin-top:1.2cqw;font-family:'Jost',sans-serif;font-style:normal;font-size:2.5cqw;letter-spacing:.3em;text-transform:uppercase;color:#e7dfa9}
+.lock>div{transform:rotate(-24deg);width:118%;text-align:center;padding:3.4cqw 9cqw 3cqw;background:rgba(74,58,119,.92);color:#fff;box-shadow:0 .6cqw 3cqw rgba(46,40,64,.25);border-block:.5cqw solid var(--gold)}
+.lock h4{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:500;font-size:5.6cqw;line-height:1.1;margin-bottom:1.8cqw}
+.lock .lb{font-family:'Jost',sans-serif;font-size:2.9cqw;line-height:1.45;color:#eee9f7;font-weight:300}
+.lock .ls{display:block;margin-top:1.8cqw;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:2.5cqw;color:#e7dfa9}
 #book .page.hard{background:#3a2d63}
 /* magnifier */
 #catcher{position:absolute;inset:0;z-index:8;display:none;cursor:none;touch-action:none}
@@ -92,10 +94,10 @@ footer .arrow svg{width:18px;height:18px}
  body.menu #scrim{display:block}
  main{padding:10px}
  #book{aspect-ratio:420/595;width:min(100%,calc((100dvh - 150px)*420/595))}
- #cta{font-size:12px;gap:8px;padding:8px 8px 8px 12px}
+ #cta{font-size:12px;gap:8px;padding:8px 8px 8px 12px;white-space:nowrap}#cta .x{display:none}#cta b{font-size:15px}
  #bar{display:none}
 }
-@media (max-width:520px){header .brand h1{font-size:16px}.zoomctl{display:none!important}}
+@media (max-width:520px){header .brand h1{font-size:16px}.zoomctl{display:none!important}#fsBtn{display:none}.lang button{padding:7px 9px}.buy{padding:9px 12px}#cta{white-space:normal!important;width:calc(100% - 16px);justify-content:space-between}#cta b{font-size:14px;line-height:1.15}}
 #gutter{position:fixed;z-index:7;width:0;border-left:1.5px dotted rgba(74,58,119,.5);pointer-events:none;display:none}
 .lang{display:inline-flex;border:1px solid rgba(255,255,255,.35);border-radius:999px;overflow:hidden}
 .lang button{padding:7px 12px;font-size:12px;letter-spacing:.12em;color:#fff}
@@ -138,7 +140,7 @@ footer .arrow svg{width:18px;height:18px}
 /* ===== settings you may change ===== */
 const BUY_URL = "https://milabrown.pro/shop/";   // where the "Buy" buttons go
 const TOTAL = 146;          // pages in the book
-const OPEN_UNTIL = 76;      // pages 1–76 are readable; 77–146 are locked preview
+const OPEN_UNTIL = 61;      // pages 1–61 are readable; 62–146 are locked preview
 /* ==================================== */
 const SECTIONS=[
  {k:"Start",t:"Welcome",p:1,items:[["Cover",1],["Before you begin",3],["Contents",5],["A word from Mila",7],["How to use this book",8]]},
@@ -161,18 +163,18 @@ const RU_SECTIONS=[
  {k:"Часть V",t:"Ваш набор инструментов",p:124,items:[["Семь базовых практик",125],["Трекеры и вопросы для дневника",132],["Когда обратиться за помощью",135],["Рекомендуемое чтение",136],["Рисунки и заметки",138],["Глоссарий",140],["Об авторе",142],["Бесплатные ресурсы",143],["Продолжить путь",145]]}
 ];
 const I18N={
- en:{title:"Serenity World: Journey to yourself · Read online · Mila Brown",mag:"Magnifier",buy:"Buy the full book",buyNow:"Buy now",contents:"Contents",
-  cta:"<b>You are reading the preview.</b> The full version is available for purchase.",
+ en:{title:"Serenity World: Journey to yourself · Read online · Mila Brown",mag:"Magnifier",buy:"Get the full book",buyNow:"Get the book",contents:"Contents",
+  cta:"<b>Continue your journey with the full book.</b> <span class=\"x\"> Choose an amount from $5 to $21.</span>",
   hint:"Move over the page to read closer · scroll to change zoom · arrows turn pages",
-  legend:n=>`<b>Preview.</b> Pages 1–${n} are open to read. Pages with a lock are shown as a faded preview; the full version is available for purchase.`,
+  legend:n=>`<b>Free to read.</b> Pages 1–${n} are open. Pages with a lock are shown as a faded preview. To download the complete book, choose an amount between $5 and $21 that feels right for you.`,
   one:(a,t)=>`Page ${a} of ${t}`,two:(l,r,t)=>`Pages ${l}–${r} of ${t}`,
-  lock:"Full version is available<br>for purchase",page:"Page",locked:"Preview page (locked)"},
- ru:{title:"Serenity World: Путешествие к себе · Читать онлайн · Мила Браун",mag:"Лупа",buy:"Купить полную книгу",buyNow:"Купить",contents:"Оглавление",
-  cta:"<b>Вы читаете ознакомительную часть.</b> Полная версия доступна для покупки.",
+  lockT:"Continue your journey with the full book",lockB:"The first 50 pages of Serenity World book is free to read. To download the complete book, choose an amount between $5 and $21 that feels right for you. It's available in English and Russian languages.",lockS:"Thank you for supporting my work. Much appreciated.",page:"Page",locked:"Preview page (locked)"},
+ ru:{title:"Serenity World: Путешествие к себе · Читать онлайн · Мила Браун",mag:"Лупа",buy:"Получить полную книгу",buyNow:"Получить книгу",contents:"Оглавление",
+  cta:"<b>Продолжите путь с полной книгой.</b> <span class=\"x\"> Выберите сумму от $5 до $21.</span>",
   hint:"Наведите на страницу, чтобы рассмотреть ближе · колесо мыши меняет увеличение · стрелки листают",
-  legend:n=>`<b>Ознакомительная часть.</b> Страницы 1–${n} открыты для чтения. Страницы с замком показаны в блёклом виде; полная версия доступна для покупки.`,
+  legend:n=>`<b>Бесплатно для чтения.</b> Страницы 1–${n} открыты. Страницы с замком показаны в блёклом виде. Чтобы скачать полную книгу, выберите сумму от $5 до $21, которая кажется вам правильной.`,
   one:(a,t)=>`Страница ${a} из ${t}`,two:(l,r,t)=>`Страницы ${l}–${r} из ${t}`,
-  lock:"Полная версия доступна<br>для покупки",page:"Страница",locked:"Страница ознакомительной части (закрыта)"}
+  lockT:"Продолжите путь с полной книгой",lockB:"Первые 50 страниц книги Serenity World доступны для бесплатного чтения. Чтобы скачать полную книгу, выберите сумму от $5 до $21, которая кажется вам правильной. Книга доступна на английском и русском языках.",lockS:"Спасибо, что поддерживаете мою работу. Очень ценю.",page:"Страница",locked:"Страница ознакомительной части (закрыта)"}
 };
 let LANG=(new URLSearchParams(location.search).get('lang')||(()=>{try{return localStorage.getItem('swLang')}catch(e){return null}})()||'en');if(!I18N[LANG])LANG='en';
 const L=()=>I18N[LANG];
@@ -185,11 +187,11 @@ const book=$('#book');
 for(let n=1;n<=TOTAL;n++){
   const d=document.createElement('div');d.className='page';d.dataset.n=n;
   const locked=n>OPEN_UNTIL;
-  d.innerHTML=`<img class="pg" src="${src(n)}" alt="" draggable="false" ${n>8?'loading="lazy"':''}>`+(locked?`<div class="lock"><div><span class="lt"></span><small>Serenity World</small></div></div>`:'');
+  d.innerHTML=`<img class="pg" src="${src(n)}" alt="" draggable="false" ${n>8?'loading="lazy"':''}>`+(locked?`<div class="lock"><div><h4 class="lt"></h4><p class="lb"></p><small class="ls"></small></div></div>`:'');
   if(n===1||n===TOTAL)d.dataset.density='hard';
   book.appendChild(d);
 }
-const flip=new St.PageFlip(book,{width:420,height:595,size:'stretch',minWidth:200,maxWidth:900,minHeight:280,maxHeight:1270,showCover:true,maxShadowOpacity:.45,mobileScrollSupport:false,usePortrait:true,flippingTime:750,autoSize:false});
+const flip=new St.PageFlip(book,{width:420,height:595,size:'stretch',minWidth:300,maxWidth:900,minHeight:280,maxHeight:1270,showCover:true,maxShadowOpacity:.45,mobileScrollSupport:false,usePortrait:true,flippingTime:750,autoSize:false});
 flip.loadFromHTML(document.querySelectorAll('#book .page'));
 
 /* menu */
@@ -200,7 +202,7 @@ html+=`<div class="legend">${L().legend(OPEN_UNTIL)}</div>`;nav.innerHTML=html}
 buildNav();
 function applyLang(){document.documentElement.lang=LANG;document.title=L().title;
  $('#magL').textContent=L().mag;$('#buyL').textContent=L().buy;$('#buyCta').textContent=L().buyNow;$('#ctaTxt').innerHTML=L().cta;
- document.querySelectorAll('#book .page').forEach(d=>{const n=+d.dataset.n;const im=d.querySelector('img.pg');im.src=src(n);im.alt=n>OPEN_UNTIL?L().locked:L().page+' '+n;const lt=d.querySelector('.lt');if(lt)lt.innerHTML=L().lock});
+ document.querySelectorAll('#book .page').forEach(d=>{const n=+d.dataset.n;const im=d.querySelector('img.pg');im.src=src(n);im.alt=n>OPEN_UNTIL?L().locked:L().page+' '+n;const lt=d.querySelector('.lt');if(lt){lt.textContent=L().lockT;d.querySelector('.lb').textContent=L().lockB;d.querySelector('.ls').textContent=L().lockS}});
  document.querySelectorAll('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.l===LANG));
  buildNav();update()}
 document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>{LANG=b.dataset.l;try{localStorage.setItem('swLang',LANG)}catch(e){}applyLang()});
