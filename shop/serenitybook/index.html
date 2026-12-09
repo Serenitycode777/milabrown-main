@@ -96,6 +96,7 @@ footer .arrow svg{width:18px;height:18px}
  #bar{display:none}
 }
 @media (max-width:520px){header .brand h1{font-size:16px}.zoomctl{display:none!important}}
+#gutter{position:fixed;z-index:7;width:0;border-left:1.5px dotted rgba(74,58,119,.5);pointer-events:none;display:none}
 .hint{position:fixed;bottom:64px;left:50%;transform:translateX(-50%);font-size:12px;color:var(--soft);background:rgba(255,255,255,.85);padding:6px 14px;border-radius:999px;pointer-events:none;opacity:0;transition:.4s;z-index:9}
 .hint.show{opacity:1}
 </style>
@@ -116,6 +117,7 @@ footer .arrow svg{width:18px;height:18px}
   <div id="book"></div>
   <div id="catcher"></div>
   <div class="hint" id="hint"></div>
+  <div id="gutter"></div>
   <div id="cta"><span><b>You are reading the preview.</b> The full version is available for purchase.</span><a class="tb buy" id="buyCta" target="_blank" rel="noopener">Buy now</a></div>
  </main>
  <footer>
@@ -172,7 +174,8 @@ nav.addEventListener('click',e=>{
 function goTo(n){const cur=flip.getCurrentPageIndex();const t=n-1; if(Math.abs(cur-t)>8){flip.turnToPage(t)}else{flip.flip(t)} setTimeout(update,60)}
 
 /* state */
-function update(){
+function placeGutter(){const g=$('#gutter');const i=flip.getCurrentPageIndex();const r=book.getBoundingClientRect();const on=flip.getOrientation()!=='portrait'&&i>0&&i<TOTAL-1&&r.width>0;g.style.display=on?'block':'none';if(on){g.style.left=(r.left+r.width/2-1)+'px';g.style.top=(r.top+r.height*.015)+'px';g.style.height=(r.height*.97)+'px'}}
+function update(){setTimeout(placeGutter,0);
   const i=flip.getCurrentPageIndex();const portrait=flip.getOrientation()==='portrait';
   const a=i+1;let label;
   if(portrait||a===1||a===TOTAL||i%2===0&&false)label=`Page ${a} of ${TOTAL}`;
@@ -188,7 +191,7 @@ function update(){
   if(best){best.classList.add('cur');const sec=best.closest('.sec');if(!sec.classList.contains('open')){nav.querySelectorAll('.sec.open').forEach(s=>s.classList.remove('open'));sec.classList.add('open')}
     const r=best.getBoundingClientRect(),nr=nav.getBoundingClientRect();if(r.top<nr.top+40||r.bottom>nr.bottom-40)best.scrollIntoView({block:'center'})}
 }
-flip.on('flip',update);flip.on('init',update);flip.on('changeOrientation',update);
+addEventListener('resize',()=>setTimeout(placeGutter,150));flip.on('flip',update);flip.on('init',update);flip.on('changeOrientation',update);
 setTimeout(update,200);
 $('#prev').onclick=()=>flip.flipPrev();$('#next').onclick=()=>flip.flipNext();
 addEventListener('keydown',e=>{if(e.key==='ArrowRight')flip.flipNext();if(e.key==='ArrowLeft')flip.flipPrev();if(e.key==='Escape'&&document.body.classList.contains('mag'))setMag(false)});
