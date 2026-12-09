@@ -97,6 +97,9 @@ footer .arrow svg{width:18px;height:18px}
 }
 @media (max-width:520px){header .brand h1{font-size:16px}.zoomctl{display:none!important}}
 #gutter{position:fixed;z-index:7;width:0;border-left:1.5px dotted rgba(74,58,119,.5);pointer-events:none;display:none}
+.lang{display:inline-flex;border:1px solid rgba(255,255,255,.35);border-radius:999px;overflow:hidden}
+.lang button{padding:7px 12px;font-size:12px;letter-spacing:.12em;color:#fff}
+.lang button.on{background:var(--cream);color:var(--amethyst);font-weight:500}
 .hint{position:fixed;bottom:64px;left:50%;transform:translateX(-50%);font-size:12px;color:var(--soft);background:rgba(255,255,255,.85);padding:6px 14px;border-radius:999px;pointer-events:none;opacity:0;transition:.4s;z-index:9}
 .hint.show{opacity:1}
 </style>
@@ -107,10 +110,11 @@ footer .arrow svg{width:18px;height:18px}
   <button class="tb" id="menuBtn" aria-label="Contents"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
   <div class="brand"><h1>Serenity World</h1><span class="by">Mila Brown</span></div>
   <div class="sp"></div>
+  <div class="lang" role="group" aria-label="Language"><button data-l="en" class="on">EN</button><button data-l="ru">RU</button></div>
   <span class="zoomctl"><button id="zm" aria-label="Zoom out">−</button><span id="zv">2.5×</span><button id="zp" aria-label="Zoom in">+</button></span>
-  <button class="tb" id="magBtn" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M8 10.5h5M10.5 8v5"/></svg><span class="l">Magnifier</span></button>
+  <button class="tb" id="magBtn" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M8 10.5h5M10.5 8v5"/></svg><span class="l" id="magL">Magnifier</span></button>
   <button class="tb" id="fsBtn" aria-label="Full screen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
-  <a class="tb buy" id="buyTop" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7h12l-1 13H7L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg><span class="l2">Buy the full book</span></a>
+  <a class="tb buy" id="buyTop" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7h12l-1 13H7L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg><span class="l2" id="buyL">Buy the full book</span></a>
  </header>
  <nav id="nav" aria-label="Contents"></nav>
  <main>
@@ -118,7 +122,7 @@ footer .arrow svg{width:18px;height:18px}
   <div id="catcher"></div>
   <div class="hint" id="hint"></div>
   <div id="gutter"></div>
-  <div id="cta"><span><b>You are reading the preview.</b> The full version is available for purchase.</span><a class="tb buy" id="buyCta" target="_blank" rel="noopener">Buy now</a></div>
+  <div id="cta"><span id="ctaTxt"></span><a class="tb buy" id="buyCta" target="_blank" rel="noopener">Buy now</a></div>
  </main>
  <footer>
   <button class="arrow" id="prev" aria-label="Previous page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
@@ -146,8 +150,34 @@ const SECTIONS=[
  {k:"Your practice",t:"Where to begin",p:121,items:[["Where to begin",121],["My modality map",122],["Weekly rhythm",123]]},
  {k:"Part V",t:"Your Toolkit",p:124,items:[["Seven basic practices",125],["Trackers & journal prompts",132],["When to seek support",135],["Recommended reading",136],["Sketch & notes",138],["Glossary",140],["About the author",142],["Free resources",143],["Continue the journey",145]]}
 ];
+const RU_SECTIONS=[
+ {k:"Начало",t:"Добро пожаловать",p:1,items:[["Обложка",1],["Прежде чем начать",3],["Оглавление",5],["Слово от Милы",7],["Как пользоваться книгой",8]]},
+ {k:"Основы",t:"Почва под ногами",p:9,items:[["Что такое сознание?",9],["Восемь ступеней йоги",11],["Главное в ведической традиции",13]]},
+ {k:"Часть I",t:"Тело и дыхание",p:15,items:[["01 Йога",16],["02 Кундалини-йога",18],["03 Пранаяма и дыхание",20],["04 Доска садху",22],["05 Аюрведа",24],["06 Функциональная медицина",26],["07 Здоровье кишечника",28],["08 Биохакинг",30],["09 Абхьянга: самомассаж",32],["10 Панчакарма и детокс",34],["11 Травы и адаптогены",36],["12 Цигун и тайцзи",38],["13 Холод и тепло",40],["14 Осознанное питание",42],["15 Соматическое движение",44],["16 Рефлексология",46],["17 Марма-терапия",48],["18 Акупунктура и ТКМ",50]]},
+ {k:"Часть II",t:"Звук и энергия",p:52,items:[["19 Звуковое исцеление",53],["20 Гонги и поющие чаши",55],["21 Мантра и киртан",57],["22 Рэйки",59],["23 Ароматерапия",61],["24 Мудры",63],["25 Работа с кристаллами",65],["26 Васту и очищение пространства",67],["27 Церемония какао",69],["28 Камертоны и бинауральные ритмы",71],["29 Бидж-мантры и звук чакр",73]]},
+ {k:"Часть III",t:"Ум и душа",p:77,items:[["30 Джйотиш",78],["31 Сакральная геометрия",80],["32 Арт-терапия",82],["33 Медитация",84],["34 Дневник и работа с тенью",86],["35 Коучинг и наставничество",88],["36 Йога-нидра",90],["37 Ведическая нумерология",92],["38 Визуализация и намерение",94],["39 Дизайн человека",96],["40 Таро и оракулы",98],["41 Гипнотерапия и НЛП",100],["42 Семейные расстановки",102],["43 Благодарность и аффирмации",104]]},
+ {k:"Часть IV",t:"Ритм и принадлежность",p:106,items:[["44 Лунные циклы и женские круги",107],["45 Единение с природой",109],["46 Цифровой детокс",111],["47 Ретриты",113],["48 Регуляция нервной системы",115],["49 EFT-тэппинг",117],["50 Экстатический голос и пение",119]]},
+ {k:"Ваша практика",t:"С чего начать",p:121,items:[["С чего начать",121],["Моя карта практик",122],["Недельный ритм",123]]},
+ {k:"Часть V",t:"Ваш набор инструментов",p:124,items:[["Семь базовых практик",125],["Трекеры и вопросы для дневника",132],["Когда обратиться за помощью",135],["Рекомендуемое чтение",136],["Рисунки и заметки",138],["Глоссарий",140],["Об авторе",142],["Бесплатные ресурсы",143],["Продолжить путь",145]]}
+];
+const I18N={
+ en:{title:"Serenity World: Journey to yourself · Read online · Mila Brown",mag:"Magnifier",buy:"Buy the full book",buyNow:"Buy now",contents:"Contents",
+  cta:"<b>You are reading the preview.</b> The full version is available for purchase.",
+  hint:"Move over the page to read closer · scroll to change zoom · arrows turn pages",
+  legend:n=>`<b>Preview.</b> Pages 1–${n} are open to read. Pages with a lock are shown as a faded preview; the full version is available for purchase.`,
+  one:(a,t)=>`Page ${a} of ${t}`,two:(l,r,t)=>`Pages ${l}–${r} of ${t}`,
+  lock:"Full version is available<br>for purchase",page:"Page",locked:"Preview page (locked)"},
+ ru:{title:"Serenity World: Путешествие к себе · Читать онлайн · Мила Браун",mag:"Лупа",buy:"Купить полную книгу",buyNow:"Купить",contents:"Оглавление",
+  cta:"<b>Вы читаете ознакомительную часть.</b> Полная версия доступна для покупки.",
+  hint:"Наведите на страницу, чтобы рассмотреть ближе · колесо мыши меняет увеличение · стрелки листают",
+  legend:n=>`<b>Ознакомительная часть.</b> Страницы 1–${n} открыты для чтения. Страницы с замком показаны в блёклом виде; полная версия доступна для покупки.`,
+  one:(a,t)=>`Страница ${a} из ${t}`,two:(l,r,t)=>`Страницы ${l}–${r} из ${t}`,
+  lock:"Полная версия доступна<br>для покупки",page:"Страница",locked:"Страница ознакомительной части (закрыта)"}
+};
+let LANG=(new URLSearchParams(location.search).get('lang')||(()=>{try{return localStorage.getItem('swLang')}catch(e){return null}})()||'en');if(!I18N[LANG])LANG='en';
+const L=()=>I18N[LANG];
 const $=s=>document.querySelector(s);
-const src=n=>n<=OPEN_UNTIL?`pages/p-${String(n).padStart(3,'0')}.jpg`:`pages/L-${String(n).padStart(3,'0')}.jpg`;
+const src=n=>`pages/${LANG==='ru'?'ru/':''}${n<=OPEN_UNTIL?'p':'L'}-${String(n).padStart(3,'0')}.jpg`;
 $('#buyTop').href=BUY_URL;$('#buyCta').href=BUY_URL;
 
 /* pages */
@@ -155,7 +185,7 @@ const book=$('#book');
 for(let n=1;n<=TOTAL;n++){
   const d=document.createElement('div');d.className='page';d.dataset.n=n;
   const locked=n>OPEN_UNTIL;
-  d.innerHTML=`<img class="pg" src="${src(n)}" alt="${locked?'Preview page (locked)':'Page '+n}" draggable="false" ${n>8?'loading="lazy"':''}>`+(locked?`<div class="lock"><div>Full version is available<br>for purchase<small>Serenity World</small></div></div>`:'');
+  d.innerHTML=`<img class="pg" src="${src(n)}" alt="" draggable="false" ${n>8?'loading="lazy"':''}>`+(locked?`<div class="lock"><div><span class="lt"></span><small>Serenity World</small></div></div>`:'');
   if(n===1||n===TOTAL)d.dataset.density='hard';
   book.appendChild(d);
 }
@@ -163,10 +193,17 @@ const flip=new St.PageFlip(book,{width:420,height:595,size:'stretch',minWidth:20
 flip.loadFromHTML(document.querySelectorAll('#book .page'));
 
 /* menu */
-const nav=$('#nav');let html='<h2>Contents</h2>';
-SECTIONS.forEach((s,i)=>{html+=`<div class="sec" data-i="${i}"><button><span class="t"><small>${s.k}</small>${s.t}</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button><ul>`+s.items.map(([t,p])=>`<li><a data-p="${p}" class="${p>OPEN_UNTIL?'lk':''}"><span>${t}</span><span class="n">${p}</span></a></li>`).join('')+`</ul></div>`});
-html+=`<div class="legend"><b>Preview.</b> Pages 1–${OPEN_UNTIL} are open to read. Pages with a lock are shown as a faded preview; the full version is available for purchase.</div>`;
-nav.innerHTML=html;
+const nav=$('#nav');
+function buildNav(){const SEC=LANG==='ru'?RU_SECTIONS:SECTIONS;let html=`<h2>${L().contents}</h2>`;
+SEC.forEach((s,i)=>{html+=`<div class="sec" data-i="${i}"><button><span class="t"><small>${s.k}</small>${s.t}</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button><ul>`+s.items.map(([t,p])=>`<li><a data-p="${p}" class="${p>OPEN_UNTIL?'lk':''}"><span>${t}</span><span class="n">${p}</span></a></li>`).join('')+`</ul></div>`});
+html+=`<div class="legend">${L().legend(OPEN_UNTIL)}</div>`;nav.innerHTML=html}
+buildNav();
+function applyLang(){document.documentElement.lang=LANG;document.title=L().title;
+ $('#magL').textContent=L().mag;$('#buyL').textContent=L().buy;$('#buyCta').textContent=L().buyNow;$('#ctaTxt').innerHTML=L().cta;
+ document.querySelectorAll('#book .page').forEach(d=>{const n=+d.dataset.n;const im=d.querySelector('img.pg');im.src=src(n);im.alt=n>OPEN_UNTIL?L().locked:L().page+' '+n;const lt=d.querySelector('.lt');if(lt)lt.innerHTML=L().lock});
+ document.querySelectorAll('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.l===LANG));
+ buildNav();update()}
+document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>{LANG=b.dataset.l;try{localStorage.setItem('swLang',LANG)}catch(e){}applyLang()});
 nav.addEventListener('click',e=>{
   const b=e.target.closest('.sec>button');if(b){b.parentElement.classList.toggle('open');return}
   const a=e.target.closest('a[data-p]');if(a){goTo(+a.dataset.p);document.body.classList.remove('menu')}
@@ -178,8 +215,8 @@ function placeGutter(){const g=$('#gutter');const i=flip.getCurrentPageIndex();c
 function update(){setTimeout(placeGutter,0);
   const i=flip.getCurrentPageIndex();const portrait=flip.getOrientation()==='portrait';
   const a=i+1;let label;
-  if(portrait||a===1||a===TOTAL||i%2===0&&false)label=`Page ${a} of ${TOTAL}`;
-  else{const l=(i%2===1)?a:a-1, r=l+1; label=r>TOTAL?`Page ${l} of ${TOTAL}`:`Pages ${l}–${r} of ${TOTAL}`}
+  if(portrait||a===1||a===TOTAL)label=L().one(a,TOTAL);
+  else{const l=(i%2===1)?a:a-1, r=l+1; label=r>TOTAL?L().one(l,TOTAL):L().two(l,r,TOTAL)}
   $('#pgInfo').textContent=label;
   const seen=Math.min(TOTAL,(portrait||i%2===0)?a:a+1);
   $('#barI').style.width=(Math.min(seen,OPEN_UNTIL)/TOTAL*100)+'%';
@@ -192,7 +229,7 @@ function update(){setTimeout(placeGutter,0);
     const r=best.getBoundingClientRect(),nr=nav.getBoundingClientRect();if(r.top<nr.top+40||r.bottom>nr.bottom-40)best.scrollIntoView({block:'center'})}
 }
 addEventListener('resize',()=>setTimeout(placeGutter,150));flip.on('flip',update);flip.on('init',update);flip.on('changeOrientation',update);
-setTimeout(update,200);
+setTimeout(applyLang,200);
 $('#prev').onclick=()=>flip.flipPrev();$('#next').onclick=()=>flip.flipNext();
 addEventListener('keydown',e=>{if(e.key==='ArrowRight')flip.flipNext();if(e.key==='ArrowLeft')flip.flipPrev();if(e.key==='Escape'&&document.body.classList.contains('mag'))setMag(false)});
 $('#menuBtn').onclick=()=>document.body.classList.toggle('menu');$('#scrim').onclick=()=>document.body.classList.remove('menu');
@@ -201,7 +238,7 @@ $('#fsBtn').onclick=()=>{document.fullscreenElement?document.exitFullscreen():do
 /* magnifier */
 let Z=2.5;const lens=$('#lens'),catcher=$('#catcher');
 function setMag(on){document.body.classList.toggle('mag',on);$('#magBtn').classList.toggle('on',on);$('#magBtn').setAttribute('aria-pressed',on);lens.style.display='none';
-  const h=$('#hint');if(on){h.textContent='Move over the page to read closer · scroll to change zoom · arrows turn pages';h.classList.add('show');setTimeout(()=>h.classList.remove('show'),3500)}}
+  const h=$('#hint');if(on){h.textContent=L().hint;h.classList.add('show');setTimeout(()=>h.classList.remove('show'),3500)}}
 $('#magBtn').onclick=()=>setMag(!document.body.classList.contains('mag'));
 function setZ(z){Z=Math.max(1.6,Math.min(4,Math.round(z*10)/10));$('#zv').textContent=Z+'×'}
 $('#zp').onclick=()=>setZ(Z+.5);$('#zm').onclick=()=>setZ(Z-.5);
