@@ -607,13 +607,13 @@
   // ---------- houses chart: hover a house (or its text) to highlight both in mint ----------
   var curH = null; // selected house stays highlighted, its description shows in the green window
   function shrink(poly, k) { var p = poly.trim().split(/[\s]+/).map(function (q) { return q.split(",").map(Number); }), cx = 0, cy = 0; p.forEach(function (q) { cx += q[0]; cy += q[1]; }); cx /= p.length; cy /= p.length; return p.map(function (q) { return (cx + (q[0] - cx) * k).toFixed(1) + "," + (cy + (q[1] - cy) * k).toFixed(1); }).join(" "); }
-  var HK = [[1, 4, 7, 10], [1, 5, 9], [6, 8, 12], [3]]; // kendra, trikona, dusthana, upachaya (house numbers)
+  var HK = [[1, 4, 7, 10], [1, 5, 9], [6, 8, 12], [3, 6, 10, 11]]; // kendra, trikona, dusthana, upachaya (house numbers)
   var HP = { dharma: [1, 5, 9], artha: [2, 6, 10], kama: [3, 7, 11], moksha: [4, 8, 12] };
   var HCAT = {
     kendra: ["Kendra", "Кендра", "Angular house: a pillar of the chart. Planets here act strongly and visibly.", "Угловой дом: опора карты. Планеты здесь действуют сильно и заметно."],
     trikona: ["Trikona", "Трикона", "Trine house: luck, grace and purpose. The most supportive houses of the chart.", "Дом-трин: удача, благодать и предназначение. Самые поддерживающие дома карты."],
     dusthana: ["Dusthana", "Душтхана", "Difficult house (illness, debts, conflict, loss). Hard lessons live here, and with awareness they build resilience.", "Сложный дом (болезни, долги, конфликты, потери). Здесь трудные уроки, которые при осознанности дают стойкость."],
-    upachaya: ["Upachaya", "Упачая", "Growth house: results improve with time and effort. Some traditions also count it among the harder houses.", "Дом роста: результаты улучшаются со временем и усилиями. В некоторых школах его также относят к непростым домам."]
+    upachaya: ["Upachaya", "Упачая", "Growth house (3, 6, 10, 11): results improve with time and effort. Planets here, even challenging ones, tend to get stronger as the years pass.", "Дом роста (3, 6, 10, 11): результаты улучшаются со временем и усилиями. Планеты здесь, даже непростые, с годами становятся сильнее."]
   };
   var HPUR = {
     dharma: ["Dharma", "Дхарма", "purpose and right action", "предназначение и правильные действия"],
@@ -642,7 +642,7 @@
   function hLegend() {
     var el = $("hLeg"); if (!el) return;
     var ru = lang === "ru";
-    el.innerHTML = '<span><i class="lg kd"></i>' + (ru ? "Кендра (1, 4, 7, 10)" : "Kendra (1, 4, 7, 10)") + '</span><span><i class="lg tk"></i>' + (ru ? "Трикона (1, 5, 9)" : "Trikona (1, 5, 9)") + '</span><span><i class="lg du"></i>' + (ru ? "Душтхана (6, 8, 12)" : "Dusthana (6, 8, 12)") + '</span><span><i class="lg up"></i>' + (ru ? "Упачая (3)" : "Upachaya (3)") + "</span>";
+    el.innerHTML = '<span><i class="lg kd"></i>' + (ru ? "Кендра (1, 4, 7, 10)" : "Kendra (1, 4, 7, 10)") + '</span><span><i class="lg tk"></i>' + (ru ? "Трикона (1, 5, 9)" : "Trikona (1, 5, 9)") + '</span><span><i class="lg du"></i>' + (ru ? "Душтхана (6, 8, 12)" : "Dusthana (6, 8, 12)") + '</span><span><i class="lg up"></i>' + (ru ? "Упачая (3, 6, 10, 11)" : "Upachaya (3, 6, 10, 11)") + "</span>";
   }
   function hiHouse(i) {
     curH = i === null || i === undefined ? null : String(i);
