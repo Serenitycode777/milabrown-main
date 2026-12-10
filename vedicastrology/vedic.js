@@ -65,7 +65,7 @@
       en: "The south lunar node: detachment, intuition, past skills and spiritual release.", ru: "Южный лунный узел: отрешённость, интуиция, прошлые навыки и духовное освобождение." },
   ];
   // element tones for the sign belt on the wheel
-  var EL_COL = { fire: "#e0734f", earth: "#7dbb5c", air: "#b9c6ec", water: "#4f8fc4" };
+  var EL_COL = { fire: "#e8b878", earth: "#c4b9c0", air: "#bdb3df", water: "#86c3c6" };
   var EL_ORDER = ["fire", "earth", "air", "water"];
   var EL_TEXT = {
     en: { fire: "🔥 Fire: action, leadership, transformation, ambition", earth: "🌿 Earth: stability, practicality, structure, grounding", air: "🌬️ Air: communication, intellect, movement, flexibility", water: "💧 Water: emotions, intuition, sensitivity, nourishment" },
@@ -358,7 +358,7 @@
     });
   })();
   // ---------- key transits of the year (timeline) ----------
-  var KEY_COL = { fire: "#e8b878", earth: "#c4b9c0", air: "#bdb3df", water: "#86c3c6" };
+  var KEY_COL = EL_COL;
   var KEY_YEAR = 2027, keyCache = null, DAYMS = 864e5;
   function keyData() {
     if (keyCache) return keyCache;
