@@ -62,8 +62,10 @@ a{color:inherit}
 /* controls */
 .controls{display:flex; flex-wrap:wrap; gap:.8rem 1rem; align-items:end; margin:0 0 1.6rem}
 .controls label{display:grid; gap:.3rem; font:500 .74rem var(--sans); letter-spacing:.12em; text-transform:uppercase; color:var(--muted)}
-.controls input,.controls select{font:400 1rem var(--sans); letter-spacing:0; text-transform:none; color:var(--ink); background:var(--card); border:1px solid var(--rule); border-radius:12px; padding:.6rem .8rem; min-width:0}
-.dark .controls input,.dark .controls select{background:rgba(255,255,255,.06); color:#f4e8c8; border-color:rgba(220,185,122,.35); color-scheme:dark}
+.controls input,.controls select{font:400 1rem var(--sans); letter-spacing:0; text-transform:none; color:var(--ink); background:#f3effa; border:1.5px solid #9d8fc4; border-radius:12px; padding:.6rem .8rem; min-width:0; box-shadow:0 1px 0 rgba(255,255,255,.8) inset,0 2px 6px -3px rgba(70,50,120,.25)}
+.controls input:hover,.controls select:hover{border-color:#6d55a8}
+.controls input:focus,.controls select:focus{outline:none; border-color:#5b4b88; background:#fff; box-shadow:0 0 0 3px rgba(91,75,136,.18)}
+.dark .controls input,.dark .controls select{background:rgba(255,255,255,.1); color:#f4e8c8; border:1.5px solid rgba(220,185,122,.6); color-scheme:dark}
 .toggle{display:inline-flex; gap:.4rem}
 .toggle button{font:inherit; font-size:.95rem; color:var(--ink); background:transparent; cursor:pointer; border:1px solid var(--line); border-radius:999px; padding:.45rem 1.1rem}
 .toggle button[aria-pressed="true"]{background:var(--btn-bg); color:var(--btn-ink); border-color:var(--btn-bg)}
@@ -441,7 +443,7 @@ footer{padding:1.5rem 0 2.5rem; text-align:center; color:var(--muted); font-size
 <script src="https://cdn.jsdelivr.net/npm/astronomy-engine@2.1.19/astronomy.browser.min.js"></script>
 <script src="planets.js"></script>
 <script src="nakdeity.js"></script>
-<script src="vedic.js?v=20261210b"></script>
+<script src="vedic.js?v=20261210c"></script>
 <script src="padas.js"></script>
 </body>
 </html>
