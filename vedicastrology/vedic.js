@@ -168,7 +168,7 @@
       nkTitle: "27 nakshatras", nkWheelCap: "The wheel of the 27 nakshatras and their 108 padas. Tap to open it full size.", nkIntro: "The lunar mansions: the zodiac divided into 27 parts of 13°20′, one for each day of the Moon's monthly journey. Each has a ruling planet (which starts the dasha sequence), a deity and a symbol, and four quarters (padas) of 3°20′.",
       nkRuler: "Ruler", nkDeity: "Deity", nkSymbol: "Symbol", moonToday: "Moon today",
       perTitle: "Mahadasha lengths", perIntro: "The nine periods always follow the same order, starting from the ruler of the Moon's nakshatra at birth, and add up to 120 years, the traditional full human life.", total: "Total",
-      hTitle: "Twelve houses · bhava", hIntro: "Houses show where in life things happen. The 1st house is the sign rising on the eastern horizon at birth (the lagna); the rest follow in order of the signs.",
+      hTitle: "Twelve houses · bhava", hHint: "Tap or hover over a house in the chart to see what it means.", hIntro: "Houses show where in life things happen. The 1st house is the sign rising on the eastern horizon at birth (the lagna); the rest follow in order of the signs.",
       gTitle: "How to read a North Indian chart",
       guide: ["The top diamond is always the 1st house, the lagna.", "Houses run counter-clockwise: 2 top-left, 3 left, 4 the left diamond, down to 7 the bottom diamond and 10 the right diamond.", "The places of the houses never change. The small number in each house is the sign sitting there (1 Aries … 12 Pisces).", "Planets are written in the house they occupy, with their degree in the sign."],
       ssTitle: "Sade Sati", ssIntro: "Sade Sati, “seven and a half”, is the roughly 7½ years when Saturn passes through the sign before your Moon sign, your Moon sign itself and the sign after it. It is a time of maturing, responsibility and slow, real results, not a curse.",
@@ -216,7 +216,7 @@
       nkTitle: "27 накшатр", nkWheelCap: "Колесо 27 накшатр и 108 пад. Нажмите, чтобы открыть крупно.", nkIntro: "Лунные стоянки: зодиак, разделённый на 27 частей по 13°20′, по одной на каждый день месячного пути Луны. У каждой есть управитель (с него начинается порядок даш), божество, символ и четыре четверти (пады) по 3°20′.",
       nkRuler: "Управитель", nkDeity: "Божество", nkSymbol: "Символ", moonToday: "Луна сегодня",
       perTitle: "Длительность махадаш", perIntro: "Девять периодов всегда идут в одном порядке, начиная с управителя накшатры Луны при рождении, и в сумме дают 120 лет — традиционную полную жизнь человека.", total: "Всего",
-      hTitle: "Двенадцать домов · бхава", hIntro: "Дома показывают, в какой сфере жизни что происходит. 1-й дом — знак, восходящий на востоке в момент рождения (лагна); остальные идут по порядку знаков.",
+      hTitle: "Двенадцать домов · бхава", hHint: "Нажмите или наведите на дом в карте, чтобы увидеть его значение.", hIntro: "Дома показывают, в какой сфере жизни что происходит. 1-й дом — знак, восходящий на востоке в момент рождения (лагна); остальные идут по порядку знаков.",
       gTitle: "Как читать северную (ромбовую) карту",
       guide: ["Верхний ромб — всегда 1-й дом, лагна.", "Дома идут против часовой стрелки: 2 — вверху слева, 3 — слева, 4 — левый ромб, далее до 7 — нижнего ромба и 10 — правого ромба.", "Места домов никогда не меняются. Маленькая цифра в доме — знак, который в нём стоит (1 Овен … 12 Рыбы).", "Планеты пишутся в том доме, где они находятся, с градусом в знаке."],
       ssTitle: "Саде Сати", ssIntro: "Саде Сати, «семь с половиной», — около 7½ лет, когда Сатурн проходит знак перед вашим знаком Луны, сам знак Луны и знак после него. Это время взросления, ответственности и медленных, но настоящих результатов, а не проклятие.",
@@ -569,10 +569,9 @@
     s += '<text x="200" y="196" text-anchor="middle" font-family="Cormorant Garamond, serif" font-size="46" fill="#f0d9a0">120</text><text x="200" y="222" text-anchor="middle" font-size="12" letter-spacing="2" fill="#bfaedb">' + esc(t("yrs").toUpperCase()) + "</text>";
     $("ring").innerHTML = s; $("ring").setAttribute("aria-label", t("perTitle"));
     // houses
-    $("hList").innerHTML = HOUSES.map(function (h, i) { return '<div data-h="' + i + '"><b><span>' + (i + 1) + "</span>" + esc(h[0]) + "</b><p>" + esc(h[lang === "ru" ? 2 : 1]) + "</p></div>"; }).join("");
     var g = '<polygon class="lag" points="' + NI[0].poly + '"/>' + NI.map(function (n, i) { return '<polygon class="hp" data-h="' + i + '" tabindex="0" points="' + n.poly + '"><title>' + (i + 1) + " " + esc(HOUSES[i][0]) + "</title></polygon>"; }).join("") + '<rect class="ln" x="0" y="0" width="400" height="400"/><path class="ln" d="M0,0L400,400M400,0L0,400M200,0L400,200L200,400L0,200Z"/>';
     NI.forEach(function (n, i) { var x = n.txt[0], y = n.txt[1]; g += '<text class="hn" data-h="' + i + '" x="' + x + '" y="' + (y + 4) + '">' + (i + 1) + '</text><text class="hs" data-h="' + i + '" x="' + x + '" y="' + (y + 18) + '">' + esc(HOUSES[i][0]) + "</text>"; });
-    $("gChart").innerHTML = g; $("gChart").setAttribute("aria-label", t("gTitle"));
+    $("gChart").innerHTML = g; $("gChart").setAttribute("aria-label", t("gTitle")); hiHouse(curH);
     $("gList").innerHTML = t("guide").map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("");
     // vedic vs western
     if (A) {
@@ -606,16 +605,21 @@
   $(id).addEventListener("keydown", function (e) { if ((e.key === "Enter" || e.key === " ") && (e.target.classList.contains("nak") || e.target.classList.contains("flipc"))) { e.preventDefault(); e.target.click(); } }); });
 
   // ---------- houses chart: hover a house (or its text) to highlight both in mint ----------
+  var curH = null; // selected house stays highlighted, its description shows in the green window
   function hiHouse(i) {
-    document.querySelectorAll("#gChart [data-h], #hList > div").forEach(function (el) { el.classList.toggle("on", i !== null && el.getAttribute("data-h") === String(i)); });
+    curH = i === null || i === undefined ? null : String(i);
+    document.querySelectorAll("#gChart [data-h]").forEach(function (el) { el.classList.toggle("on", curH !== null && el.getAttribute("data-h") === curH); });
+    var box = $("hInfo"); if (!box) return;
+    if (curH === null) { box.innerHTML = "<p class=\"hint\">" + esc(t("hHint")) + "</p>"; return; }
+    var h = HOUSES[+curH];
+    box.innerHTML = "<b><span>" + (+curH + 1) + "</span>" + esc(h[0]) + "</b><p>" + esc(h[lang === "ru" ? 2 : 1]) + "</p>";
   }
-  ["gChart", "hList"].forEach(function (id) {
-    var box = $(id);
-    box.addEventListener("pointerover", function (e) { var el = e.target.closest("[data-h]"); hiHouse(el ? el.getAttribute("data-h") : null); });
-    box.addEventListener("pointerleave", function () { hiHouse(null); });
+  (function () {
+    var box = $("gChart");
+    box.addEventListener("pointerover", function (e) { var el = e.target.closest("[data-h]"); if (el) hiHouse(el.getAttribute("data-h")); });
+    box.addEventListener("click", function (e) { var el = e.target.closest("[data-h]"); if (el) hiHouse(el.getAttribute("data-h")); });
     box.addEventListener("focusin", function (e) { var el = e.target.closest("[data-h]"); if (el) hiHouse(el.getAttribute("data-h")); });
-    box.addEventListener("focusout", function () { hiHouse(null); });
-  });
+  })();
 
   // ---------- events ----------
   document.querySelectorAll(".lang button").forEach(function (b) {
