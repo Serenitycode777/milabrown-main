@@ -420,13 +420,13 @@
         return '<span class="rxs" style="left:' + a + "%;width:" + (b - a) + '%" title="' + esc((ru ? "Ретроградность: " : "Retrograde: ") + rng(g)) + '"></span>';
       }).join("");
     }
-    var rows = [["Ju", "Ju"], ["Sa", "Sa"], ["Ma", "Ma"], ["Ra", "Ra"]], h = "<h3>" + (ru ? "Главные транзиты " + KEY_YEAR + " года" : "Key transits of " + KEY_YEAR) + "</h3>";
+    var rows = [["Ju"], ["Sa"], ["Ma"], ["Ra"], ["Ke"]], h = "<h3>" + (ru ? "Главные транзиты " + KEY_YEAR + " года" : "Key transits of " + KEY_YEAR) + "</h3>";
     h += '<p class="sub">' + esc(ru ? "Где каждая планета в течение года. Цветная полоса: знак, в котором планета находится. Полосатая линия: период ретроградности (планета идёт назад)." : "Where each planet is through the year. The colored bar is the sign the planet is in. The striped line is a retrograde period (the planet moves backward).") + "</p>";
     h += '<p class="kfast">' + esc(ru ? "Солнце и Луна не показаны: они двигаются слишком быстро. Солнце проводит в одном знаке (доме) около месяца и за год проходит весь зодиак. Луна проводит в знаке около 2,5 суток (примерно 13° в день), в одной накшатре около суток, и обходит весь зодиак за 27 дней." : "The Sun and Moon are not shown because they move too fast. The Sun stays in one sign (house) for about a month and crosses the whole zodiac in a year. The Moon stays in a sign for about 2.5 days (roughly 13° a day), in one nakshatra for about a day, and circles the whole zodiac in 27 days.") + "</p><hr>";
     h += '<div class="kg"><div class="kr kax"><span class="kl"></span><div class="kb">' + axis + "</div></div>";
     rows.forEach(function (r) {
-      var k = r[0], lbl = k === "Ra" ? pname("Ra") + " · " + pname("Ke") : pname(k);
-      h += '<div class="kr"><span class="kl">' + esc(lbl) + '</span><div class="kb">' + grid + '<div class="bars">' + segs(d.sign[k]) + "</div>" + (k === "Ra" ? '<div class="bars bars2">' + segs(d.sign[k], 6) + "</div>" : '<div class="rxrow">' + rx(d.retro[k]) + "</div>") + "</div></div>";
+      var k = r[0], ke = k === "Ke", src = ke ? "Ra" : k;
+      h += '<div class="kr"><span class="kl">' + esc(pname(k)) + '</span><div class="kb">' + grid + '<div class="bars">' + segs(d.sign[src], ke ? 6 : 0) + "</div>" + (k === "Ra" || ke ? '<div class="rxrow rxn">' + rx([{ from: null, to: null }]) + "</div>" : '<div class="rxrow">' + rx(d.retro[k]) + "</div>") + "</div></div>";
     });
     h += '<div class="kr"><span class="kl">' + esc(pname("Me")) + " ℞</span><div class=\"kb\">" + grid + '<div class="rxrow big">' + rx(d.retro.Me) + "</div></div></div>";
     h += '<div class="kr"><span class="kl">' + esc(ru ? "Затмения" : "Eclipses") + '</span><div class="kb ecl">' + grid + d.ecl.map(function (e, ei) {
@@ -436,12 +436,14 @@
     h += '<p class="klg"><span><i class="rxs"></i>' + esc(ru ? "ретроградность" : "retrograde") + '</span><span><i class="so"></i>' + esc(ru ? "солнечное затмение" : "solar eclipse") + '</span><span><i class="lu pen"></i>' + esc(ru ? "лунное затмение (полутеневое)" : "lunar eclipse (penumbral)") + "</span></p>";
     // dates, planet by planet
     h += '<div class="kdates">';
-    ["Ju", "Sa", "Ma", "Ra"].forEach(function (k) {
-      h += "<div><h4>" + esc(k === "Ra" ? pname("Ra") + " · " + pname("Ke") : pname(k)) + "</h4><ul>";
-      d.sign[k].forEach(function (g) {
-        h += "<li><b>" + glyph(SIGNS[g.sign].g) + " " + esc(sname(g.sign)) + (k === "Ra" ? " · " + esc(sname((g.sign + 6) % 12)) : "") + "</b> " + esc(rng(g)) + "</li>";
+    ["Ju", "Sa", "Ma", "Ra", "Ke"].forEach(function (k) {
+      var ke = k === "Ke", src = ke ? "Ra" : k, sh = ke ? 6 : 0;
+      h += "<div><h4>" + esc(pname(k)) + "</h4><ul>";
+      d.sign[src].forEach(function (g) {
+        var sg = (g.sign + sh) % 12;
+        h += "<li><b>" + glyph(SIGNS[sg].g) + " " + esc(sname(sg)) + "</b> " + esc(rng(g)) + "</li>";
       });
-      if (k !== "Ra" && d.retro[k].length) d.retro[k].forEach(function (g) { h += '<li class="rl"><b>℞ ' + esc(ru ? "ретроградность" : "retrograde") + "</b> " + esc(rng(g)) + "</li>"; });
+      if (k !== "Ra" && !ke && d.retro[k].length) d.retro[k].forEach(function (g) { h += '<li class="rl"><b>℞ ' + esc(ru ? "ретроградность" : "retrograde") + "</b> " + esc(rng(g)) + "</li>"; });
       h += "</ul></div>";
     });
     h += "<div><h4>" + esc(pname("Me") + " ℞") + "</h4><ul>" + d.retro.Me.map(function (g) { return '<li class="rl"><b>℞</b> ' + esc(rng(g)) + "</li>"; }).join("") + "</ul></div>";
