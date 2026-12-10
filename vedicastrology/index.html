@@ -171,7 +171,7 @@ html[lang="ru"] .nakwheel .wl-en.wl-inline,html:not([lang="ru"]) .nakwheel .wl-r
   background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.02' numOctaves='4' seed='5' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 .95 0 0 0 0 1 0 0 0 .14 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E") center/cover,
     radial-gradient(ellipse 70% 60% at 15% 15%,rgba(109,85,168,.95),transparent 70%),radial-gradient(ellipse 70% 60% at 90% 30%,rgba(42,154,152,.85),transparent 70%),
     radial-gradient(ellipse 80% 70% at 40% 95%,rgba(63,111,184,.9),transparent 70%),radial-gradient(circle at 50% 30%,rgba(220,185,122,.2),transparent 55%),#3b3466}
-.nk-b svg{width:64px; height:64px; fill:none; stroke:#e8cf8e; stroke-width:1.6; stroke-linecap:round; stroke-linejoin:round; filter:drop-shadow(0 0 6px rgba(232,207,142,.35))}
+.nk-b svg{display:none;width:64px; height:64px; fill:none; stroke:#e8cf8e; stroke-width:1.6; stroke-linecap:round; stroke-linejoin:round; filter:drop-shadow(0 0 6px rgba(232,207,142,.35))}
 .nk-b h4{font-family:var(--serif); font-weight:500; font-size:1.25rem; margin:.1rem 0 0; color:#f4e8c8}
 .nk-b p{margin:0; font-size:.84rem; line-height:1.45; color:#f1ecfa; text-shadow:0 1px 6px rgba(30,20,60,.45)}
 .nk-b small{font-size:.66rem; letter-spacing:.2em; text-transform:uppercase; color:#e8cf8e; margin-top:.2rem}
@@ -184,6 +184,19 @@ html[lang="ru"] .nakwheel .wl-en.wl-inline,html:not([lang="ru"]) .nakwheel .wl-r
 .sb-r span{white-space:normal}
 .sb-r i{font-style:normal; color:#e8cf8e; margin-right:.35rem}
 .sb-r em{font-style:normal; color:#c9bfe0; font-size:.8rem}
+.nakgrid{grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); gap:.5rem}
+#nakshatras .nk-f,#nakshatras .nk-b{padding:.55rem .8rem; border-radius:12px}
+#nakshatras .nak h3{font-size:1.15rem}
+#nakshatras .nak .span{margin:0 0 .25rem; font-size:.8rem}
+#nakshatras .nak p{font-size:.84rem; line-height:1.35}
+#nakshatras .nk-f{padding-right:1.8rem}
+#nakshatras .nk-b{gap:.15rem; padding:.55rem .8rem}
+#nakshatras .nk-b h4{font-size:1.1rem; margin:0}
+#nakshatras .nk-b p{font-size:.78rem; line-height:1.35}
+#nakshatras .nk-turn{right:.5rem; bottom:.35rem; font-size:1rem; width:1.6rem; height:1.6rem; display:grid; place-items:center; border-radius:50%; opacity:.85}
+#nakshatras .nk-turn:hover{background:rgba(180,140,60,.15)}
+.nk-turn[data-tip]::after{content:attr(data-tip); position:absolute; right:0; bottom:calc(100% + 6px); white-space:nowrap; background:#2e2840; color:#faf2dd; font:500 .72rem var(--sans); padding:.3rem .55rem; border-radius:8px; opacity:0; pointer-events:none; transform:translateY(3px); transition:opacity .18s,transform .18s; z-index:5}
+.nk-turn[data-tip]:hover::after{opacity:1; transform:none}
 @media (prefers-reduced-motion:reduce){.nak .nk-in,.flipc .nk-in{transition:none}}
 
 /* periods */
@@ -428,7 +441,7 @@ footer{padding:1.5rem 0 2.5rem; text-align:center; color:var(--muted); font-size
 <script src="https://cdn.jsdelivr.net/npm/astronomy-engine@2.1.19/astronomy.browser.min.js"></script>
 <script src="planets.js"></script>
 <script src="nakdeity.js"></script>
-<script src="vedic.js?v=20261210"></script>
+<script src="vedic.js?v=20261210b"></script>
 <script src="padas.js"></script>
 </body>
 </html>

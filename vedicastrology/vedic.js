@@ -166,7 +166,7 @@
       sTitle: "Twelve signs · rashi", sIntro: "The same twelve signs as in Western astrology, measured from the fixed stars. Each has a ruling planet, an element and a quality.",
       ruler: "Ruler", element: "Element", quality: "Quality", el: { fire: "fire", earth: "earth", air: "air", water: "water" }, q: { mov: "movable (chara)", fix: "fixed (sthira)", dual: "dual (dvisvabhava)" },
       nkTitle: "27 nakshatras", nkWheelCap: "The wheel of the 27 nakshatras and their 108 padas. Tap to open it full size.", nkIntro: "The lunar mansions: the zodiac divided into 27 parts of 13°20′, one for each day of the Moon's monthly journey. Each has a ruling planet (which starts the dasha sequence), a deity and a symbol, and four quarters (padas) of 3°20′.",
-      nkRuler: "Ruler", nkDeity: "Deity", nkSymbol: "Symbol", moonToday: "Moon today",
+      turnTip: "Turn the card", nkRuler: "Ruler", nkDeity: "Deity", nkSymbol: "Symbol", moonToday: "Moon today",
       perTitle: "Mahadasha lengths", perIntro: "The nine periods always follow the same order, starting from the ruler of the Moon's nakshatra at birth, and add up to 120 years, the traditional full human life.", total: "Total",
       hTitle: "Twelve houses · bhava", hHint: "Tap or hover over a house in the chart to see what it means.", hIntro: "Houses show where in life things happen. The 1st house is the sign rising on the eastern horizon at birth (the lagna); the rest follow in order of the signs.",
       gTitle: "How to read a North Indian chart",
@@ -214,7 +214,7 @@
       sTitle: "Двенадцать знаков · раши", sIntro: "Те же двенадцать знаков, что и в западной астрологии, но отсчитанные от неподвижных звёзд. У каждого есть управитель, стихия и качество.",
       ruler: "Управитель", element: "Стихия", quality: "Качество", el: { fire: "огонь", earth: "земля", air: "воздух", water: "вода" }, q: { mov: "подвижный (чара)", fix: "фиксированный (стхира)", dual: "двойственный (двисвабхава)" },
       nkTitle: "27 накшатр", nkWheelCap: "Колесо 27 накшатр и 108 пад. Нажмите, чтобы открыть крупно.", nkIntro: "Лунные стоянки: зодиак, разделённый на 27 частей по 13°20′, по одной на каждый день месячного пути Луны. У каждой есть управитель (с него начинается порядок даш), божество, символ и четыре четверти (пады) по 3°20′.",
-      nkRuler: "Управитель", nkDeity: "Божество", nkSymbol: "Символ", moonToday: "Луна сегодня",
+      turnTip: "Перевернуть карточку", nkRuler: "Управитель", nkDeity: "Божество", nkSymbol: "Символ", moonToday: "Луна сегодня",
       perTitle: "Длительность махадаш", perIntro: "Девять периодов всегда идут в одном порядке, начиная с управителя накшатры Луны при рождении, и в сумме дают 120 лет — традиционную полную жизнь человека.", total: "Всего",
       hTitle: "Двенадцать домов · бхава", hHint: "Нажмите или наведите на дом в карте, чтобы увидеть его значение.", hIntro: "Дома показывают, в какой сфере жизни что происходит. 1-й дом — знак, восходящий на востоке в момент рождения (лагна); остальные идут по порядку знаков.",
       gTitle: "Как читать северную (ромбовую) карту",
@@ -552,8 +552,8 @@
       var span = sname(sa) + " " + dms(a - sa * 30) + " – " + (sb !== sa ? sname(sb) + " " : "") + dms(b - sb * 30);
       var today = tmo && tmo.nak === i;
       var D = (window.NAK_DEITY || [])[i] || {};
-      return '<article class="nak' + (today ? " today" : "") + '" data-n="' + i + '" tabindex="0" role="button" aria-pressed="false"><div class="nk-in"><div class="nk-f"><h3><small>' + (i + 1) + "</small>" + esc(n[lang === "ru" ? 1 : 0]) + (today ? '<span class="tag">' + esc(t("moonToday")) + "</span>" : "") + '</h3><p class="span">' + esc(span) + "</p><p><b>" + esc(t("nkRuler")) + ":</b> " + esc(pname(DORDER[i % 9])) + " · <b>" + esc(t("nkDeity")) + ":</b> " + esc(n[lang === "ru" ? 3 : 2]) + "</p><p><b>" + esc(t("nkSymbol")) + ":</b> " + esc(n[lang === "ru" ? 5 : 4]) + '</p><span class="nk-turn" aria-hidden="true">↻</span></div>' +
-        '<div class="nk-b"><svg viewBox="0 0 64 64" aria-hidden="true">' + (D.d || "") + '</svg><h4>' + esc(n[lang === "ru" ? 3 : 2]) + '</h4><p>' + esc(D[lang === "ru" ? "ru" : "en"] || "") + '</p><small>' + esc(n[lang === "ru" ? 1 : 0]) + '</small></div></div></article>';
+      return '<article class="nak' + (today ? " today" : "") + '" data-n="' + i + '" tabindex="0" role="button" aria-pressed="false"><div class="nk-in"><div class="nk-f"><h3><small>' + (i + 1) + "</small>" + esc(n[lang === "ru" ? 1 : 0]) + (today ? '<span class="tag">' + esc(t("moonToday")) + "</span>" : "") + '</h3><p class="span">' + esc(span) + "</p><p><b>" + esc(t("nkRuler")) + ":</b> " + esc(pname(DORDER[i % 9])) + " · <b>" + esc(t("nkDeity")) + ":</b> " + esc(n[lang === "ru" ? 3 : 2]) + "</p><p><b>" + esc(t("nkSymbol")) + ":</b> " + esc(n[lang === "ru" ? 5 : 4]) + '</p><span class="nk-turn" data-tip="' + esc(t("turnTip")) + '" title="' + esc(t("turnTip")) + '" aria-hidden="true">↻</span></div>' +
+        '<div class="nk-b"><h4>' + esc(n[lang === "ru" ? 3 : 2]) + '</h4><p>' + esc(D[lang === "ru" ? "ru" : "en"] || "") + '</p><small>' + esc(n[lang === "ru" ? 1 : 0]) + '</small></div></div></article>';
     }).join("");
     $("pTable").innerHTML = DORDER.map(function (k) { return '<tr><td aria-hidden="true">' + glyph(PK[k].g) + "</td><td>" + esc(pname(k)) + '</td><td class="y">' + DYRS[k] + " " + esc(t("yrs")) + "</td></tr>"; }).join("") + '<tr class="tot"><td></td><td>' + esc(t("total")) + '</td><td class="y">120 ' + esc(t("yrs")) + "</td></tr>";
     // ring of the 120 years
