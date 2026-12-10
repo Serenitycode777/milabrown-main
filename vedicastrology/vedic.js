@@ -65,7 +65,7 @@
       en: "The south lunar node: detachment, intuition, past skills and spiritual release.", ru: "Южный лунный узел: отрешённость, интуиция, прошлые навыки и духовное освобождение." },
   ];
   // element tones for the sign belt on the wheel
-  var EL_COL = { fire: "#e8b878", earth: "#c4b9c0", air: "#bdb3df", water: "#86c3c6" };
+  var EL_COL = { fire: "#e0a763", earth: "#c2b693", air: "#a99fd0", water: "#57a7ac" };
   var EL_ORDER = ["fire", "earth", "air", "water"];
   var EL_TEXT = {
     en: { fire: "🔥 Fire: action, leadership, transformation, ambition", earth: "🌿 Earth: stability, practicality, structure, grounding", air: "🌬️ Air: communication, intellect, movement, flexibility", water: "💧 Water: emotions, intuition, sensitivity, nourishment" },
@@ -535,12 +535,12 @@
       // sign segment of the belt, tinted by its element
       var o1 = pt(190, i * 30), o2 = pt(190, i * 30 + 30), i2 = pt(150, i * 30 + 30), i1 = pt(150, i * 30), el = SIGNS[i].el;
       var sl = sname(i) + " · " + EL_TEXT[lang][el];
-      s += '<path class="ws" tabindex="0" role="img" aria-label="' + esc(sl) + '" data-l="' + esc(sl) + '" d="M' + o1 + "A190,190 0 0 0 " + o2 + "L" + i2 + "A150,150 0 0 1 " + i1 + 'Z" fill="' + EL_COL[el] + '" fill-opacity=".36"/>';
+      s += '<path class="ws" tabindex="0" role="img" aria-label="' + esc(sl) + '" data-l="' + esc(sl) + '" d="M' + o1 + "A190,190 0 0 0 " + o2 + "L" + i2 + "A150,150 0 0 1 " + i1 + 'Z" fill="' + EL_COL[el] + '" fill-opacity=".9"/>';
     }
     for (i = 0; i < 12; i++) {
       var a = pt(150, i * 30), b = pt(190, i * 30), c = pt(170, i * 30 + 15);
       s += '<line x1="' + a[0] + '" y1="' + a[1] + '" x2="' + b[0] + '" y2="' + b[1] + '" stroke="#dcb97a" stroke-width=".8" pointer-events="none"/>';
-      s += '<text x="' + c[0] + '" y="' + (c[1] + 6) + '" text-anchor="middle" font-size="17" fill="#f4e8c8" pointer-events="none">' + glyph(SIGNS[i].g) + "</text>";
+      s += '<text x="' + c[0] + '" y="' + (c[1] + 6) + '" text-anchor="middle" font-size="19" font-weight="600" fill="#170b29" pointer-events="none">' + glyph(SIGNS[i].g) + "</text>";
     }
     for (var n = 0; n < 27; n++) { var p1 = pt(132, n * NAKW), p2 = pt(150, n * NAKW); s += '<line x1="' + p1[0] + '" y1="' + p1[1] + '" x2="' + p2[0] + '" y2="' + p2[1] + '" stroke="rgba(220,185,122,.55)" stroke-width=".6"/>'; }
     if (A) {
