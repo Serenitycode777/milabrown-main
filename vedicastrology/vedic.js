@@ -358,6 +358,7 @@
     });
   })();
   // ---------- key transits of the year (timeline) ----------
+  var KEY_COL = { fire: "#e8b878", earth: "#c4b9c0", air: "#bdb3df", water: "#86c3c6" };
   var KEY_YEAR = 2027, keyCache = null, DAYMS = 864e5;
   function keyData() {
     if (keyCache) return keyCache;
@@ -411,7 +412,7 @@
     function segs(list, shift) {
       return list.map(function (g) {
         var a = g.from ? pc(g.from.getTime()) : 0, b = g.to ? pc(g.to.getTime()) : 100, w = b - a, sg = (g.sign + (shift || 0)) % 12, nm = sname(sg);
-        return '<span class="seg" style="left:' + a + "%;width:" + w + "%;background:" + EL_COL[SIGNS[sg].el] + '" title="' + esc(nm + ": " + rng(g)) + '"><b>' + glyph(SIGNS[sg].g) + "</b>" + esc(abbr(nm, w)) + "</span>";
+        return '<span class="seg" style="left:' + a + "%;width:" + w + "%;background:" + KEY_COL[SIGNS[sg].el] + '" title="' + esc(nm + ": " + rng(g)) + '"><b>' + glyph(SIGNS[sg].g) + "</b>" + esc(abbr(nm, w)) + "</span>";
       }).join("");
     }
     function rx(list) {
@@ -433,6 +434,7 @@
       var p = pc(e.at.getTime()), nm = (e.lunar ? (ru ? "Лунное" : "Lunar") : (ru ? "Солнечное" : "Solar"));
       return '<span class="em' + (ei % 2 ? " lo" : "") + '" style="left:' + p + '%" title="' + esc(nm + " · " + dstr(e.at)) + '"><i class="' + (e.lunar ? "lu" + (e.kind === "penumbral" ? " pen" : "") : "so") + '"></i><small>' + esc(dstr(e.at)) + "</small></span>";
     }).join("") + "</div></div></div>";
+    h += '<p class="klg">' + ["fire", "earth", "air", "water"].map(function (el) { return '<span><i class="ec" style="background:' + KEY_COL[el] + '"></i>' + esc(({ fire: ["Fire signs", "Огонь"], earth: ["Earth signs", "Земля"], air: ["Air signs", "Воздух"], water: ["Water signs", "Вода"] })[el][lang === "ru" ? 1 : 0]) + "</span>"; }).join("") + '</p>';
     h += '<p class="klg"><span><i class="rxs"></i>' + esc(ru ? "ретроградность" : "retrograde") + '</span><span><i class="so"></i>' + esc(ru ? "солнечное затмение" : "solar eclipse") + '</span><span><i class="lu pen"></i>' + esc(ru ? "лунное затмение (полутеневое)" : "lunar eclipse (penumbral)") + "</span></p>";
     // dates, planet by planet
     h += '<div class="kdates">';
