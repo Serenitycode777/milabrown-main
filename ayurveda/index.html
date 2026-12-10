@@ -1,0 +1,814 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Ayurveda is the art of living. Learn the basics: the five elements, the three doshas (Vata, Pitta, Kapha), the main principles, and how VedaPulse pulse diagnostics shows your balance. Mila Brown, Raleigh NC and Zoom.">
+<meta property="og:title" content="Ayurveda · The art of living · Mila Brown">
+<meta property="og:description" content="Elements, doshas and principles in plain words, plus VedaPulse diagnostics.">
+<meta property="og:image" content="https://milabrown.pro/mila.jpg">
+<meta property="og:url" content="https://milabrown.pro/ayurveda/">
+<meta name="theme-color" content="#5b4b88">
+<title>Ayurveda · The art of living · Mila Brown</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap">
+<style>
+:root{
+  --indigo:#5b4b88; --lagoon:#336575; --aqua:#57a7ac; --mauve:#ab9fa7; --mist:#f1eef0; --stone:#d8d7d9; --cream:#faf2dd;
+  --ink:#2e2840; --ink-soft:#5f5870;
+  --vata:#a99fd0; --pitta:#e0a763; --kapha:#6cb5b3;
+  --display:"Cormorant Garamond","Cormorant",Garamond,"Times New Roman",serif;
+  --body:"Jost","Futura","Avenir Next","Segoe UI",system-ui,sans-serif;
+  --step--1:.8125rem; --step-0:1rem; --step-1:1.25rem; --step-2:1.75rem; --step-3:2.5rem; --step-4:clamp(2.4rem,5.5vw,4rem); --step-5:clamp(3.6rem,11vw,8rem);
+  --wrap:1160px; color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{margin:0;background:var(--mist);color:var(--ink);font-family:var(--body);font-weight:300;font-size:var(--step-0);line-height:1.65;-webkit-font-smoothing:antialiased}
+.wrap{max-width:var(--wrap);margin-inline:auto;padding-inline:clamp(16px,4vw,40px)}
+section{padding-block:clamp(64px,10vw,112px);scroll-margin-top:68px}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.08;margin:0;text-wrap:balance;color:var(--indigo)}
+h2{font-size:var(--step-4)} h3{font-size:var(--step-2)}
+p{margin:0}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--aqua);outline-offset:3px}
+.eyebrow{font-size:var(--step--1);letter-spacing:.22em;text-transform:uppercase;font-weight:500;color:var(--mauve)}
+.lede{font-size:var(--step-1);color:var(--ink-soft);max-width:60ch}
+.sec-head{display:grid;gap:14px;margin-bottom:clamp(36px,5vw,56px);max-width:760px}
+.btn{display:inline-flex;align-items:center;gap:10px;font-family:var(--body);font-size:.8125rem;letter-spacing:.18em;text-transform:uppercase;font-weight:500;text-decoration:none;padding:16px 28px;border-radius:999px;border:1px solid var(--indigo);background:var(--indigo);color:var(--cream);cursor:pointer;transition:background .2s,border-color .2s,color .2s}
+.btn:hover{background:var(--lagoon);border-color:var(--lagoon)}
+.btn.ghost{background:transparent;color:var(--indigo)} .btn.ghost:hover{background:var(--indigo);color:var(--cream)}
+.btn.light{background:var(--cream);color:var(--indigo);border-color:var(--cream)} .btn.light:hover{background:var(--aqua);border-color:var(--aqua);color:var(--cream)}
+.btn.ghost-light{background:transparent;color:var(--cream);border-color:rgba(250,242,221,.5)} .btn.ghost-light:hover{background:var(--cream);color:var(--indigo)}
+.svgdefs{position:absolute;width:0;height:0;overflow:hidden}
+.ico{fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+
+/* nav */
+.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:rgba(241,238,240,.9);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--stone)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;height:68px}
+.mark{display:flex;align-items:center;gap:10px;font-family:var(--display);font-size:1.5rem;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;color:var(--indigo);white-space:nowrap}
+.mark img{height:34px;width:auto;display:block}
+.mark small{font-family:var(--body);font-size:.625rem;letter-spacing:.3em;color:var(--mauve)}
+.nav ul{display:flex;gap:20px;list-style:none;margin:0;padding:0}
+.nav ul a{text-decoration:none;font-size:.8125rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-soft)}
+.nav ul a:hover{color:var(--indigo)}
+.nav .btn{padding:11px 20px;white-space:nowrap}
+@media (max-width:1120px){.nav ul{display:none}}
+@media (max-width:480px){.nav .btn{padding:10px 14px;letter-spacing:.1em;font-size:.6875rem}.mark{font-size:1.15rem;letter-spacing:.1em}.mark small{display:none}}
+
+/* hero */
+.hero{padding-block:clamp(40px,7vw,88px) clamp(56px,8vw,96px);overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.2fr .9fr;gap:clamp(32px,6vw,72px);align-items:center}
+.hero-copy{display:grid;gap:24px;min-width:0}
+.hero h1{font-size:var(--step-5);font-weight:300;line-height:.9;letter-spacing:-.01em}
+.hero h1 em{font-style:italic;color:var(--aqua)}
+.hero .sub{font-family:var(--display);font-size:clamp(1.5rem,3vw,2.1rem);line-height:1.2;color:var(--lagoon);max-width:24ch}
+.hero .actions{display:flex;flex-wrap:wrap;gap:12px}
+.hero-art svg{width:100%;height:auto;display:block;max-width:480px;margin-inline:auto}
+.hero-art{position:relative}
+.elm{cursor:pointer;outline:none}
+.elm .elc{transition:fill .2s,stroke .2s}
+.elm:hover .elc,.elm:focus .elc,.elm.on .elc{fill:#fff;stroke:#57a7ac;stroke-width:2}
+.elm:focus-visible .elc{stroke:#5b4b88;stroke-width:2.5}
+.tip{position:absolute;z-index:5;pointer-events:none;opacity:0;transform:translate(-50%,-100%) translateY(-6px);transition:opacity .18s;background:var(--indigo);color:var(--cream);border-radius:14px;padding:10px 14px;width:max-content;max-width:210px;font-size:.8125rem;line-height:1.4;box-shadow:0 14px 34px -14px rgba(46,40,64,.6)}
+.tip b{display:block;font-family:var(--display);font-weight:400;font-size:1.25rem;line-height:1.1;margin-bottom:2px}
+.tip b i{font-size:.8125rem;color:var(--aqua);font-family:var(--body);font-style:normal;letter-spacing:.14em;text-transform:uppercase;margin-left:6px}
+.tip::after{content:"";position:absolute;left:50%;bottom:-6px;width:12px;height:12px;background:var(--indigo);transform:translateX(-50%) rotate(45deg)}
+.tip.below{transform:translate(-50%,0) translateY(6px)}
+.tip.below::after{bottom:auto;top:-6px}
+.tip.show{opacity:1}
+.spin{transform-origin:200px 200px;animation:turn 140s linear infinite}
+.spin.rev{animation-direction:reverse;animation-duration:200s}
+@keyframes turn{to{transform:rotate(360deg)}}
+@media (max-width:860px){.hero-grid{grid-template-columns:1fr}.hero-art{max-width:380px;margin-inline:auto}}
+
+/* strip */
+.strip{background:var(--indigo);color:var(--cream);padding-block:clamp(36px,5vw,56px)}
+.strip .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.strip div{display:grid;gap:4px;border-left:1px solid rgba(250,242,221,.25);padding-left:20px}
+.strip b{font-family:var(--display);font-weight:300;font-size:clamp(2rem,4vw,2.9rem);line-height:1}
+.strip span{font-size:.875rem;color:rgba(250,242,221,.78)}
+@media (max-width:760px){.strip .wrap{grid-template-columns:repeat(2,1fr);row-gap:28px}}
+
+/* what */
+.what-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,80px);align-items:center}
+.what-copy{display:grid;gap:18px}
+.etym{display:flex;flex-wrap:wrap;gap:12px;align-items:center;font-family:var(--display);font-size:1.6rem;color:var(--indigo)}
+.etym span{background:#fff;border:1px solid var(--stone);border-radius:999px;padding:6px 20px}
+.etym i{color:var(--mauve);font-style:normal}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--stone);border:1px solid var(--stone);margin-top:clamp(36px,5vw,56px)}
+.three div{background:var(--mist);padding:28px 24px;display:grid;gap:12px;align-content:start}
+.three svg{width:44px;height:44px;color:var(--aqua)}
+.three p{font-family:var(--display);font-size:1.35rem;line-height:1.25;color:var(--indigo)}
+.three small{font-size:.9rem;color:var(--ink-soft)}
+@media (max-width:820px){.what-grid{grid-template-columns:1fr}.three{grid-template-columns:1fr}}
+
+/* elements */
+.elements{background:var(--cream)}
+.el-row{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.el{background:#fff;border:1px solid var(--stone);border-radius:18px;padding:22px 18px;display:grid;gap:8px;text-align:center;justify-items:center;align-content:start}
+.el svg{width:56px;height:56px;color:var(--indigo)}
+.el .tag{font-size:.6875rem;letter-spacing:.2em;text-transform:uppercase;color:var(--aqua);font-weight:500}
+.el h3{font-size:1.5rem}
+.el p{font-size:.875rem;color:var(--ink-soft)}
+.el .body{font-size:.8125rem;color:var(--mauve);letter-spacing:.04em}
+@media (max-width:980px){.el-row{grid-template-columns:repeat(2,1fr)}.el:last-child{grid-column:1/-1}}
+.diagram{margin-top:clamp(36px,5vw,56px);background:#fff;border:1px solid var(--stone);border-radius:22px;padding:clamp(16px,3vw,32px)}
+.diagram{overflow-x:auto}
+.diagram svg{width:100%;min-width:600px;height:auto;display:block}
+.diagram figcaption{margin-top:10px;text-align:center;font-size:.875rem;color:var(--ink-soft)}
+figure{margin:0}
+
+/* doshas */
+.doshas{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.dosha{--c:var(--vata);background:#fff;border:1px solid var(--stone);border-top:6px solid var(--c);border-radius:22px;padding:0 0 26px;display:grid;gap:14px;align-content:start;overflow:hidden}
+.dosha.pitta{--c:var(--pitta)} .dosha.kapha{--c:var(--kapha)}
+.dosha .art{background:color-mix(in srgb,var(--c) 18%,#fff);padding:18px 0 4px}
+.dosha .art svg{width:100%;height:150px;display:block}
+.dosha .in{padding:6px 26px 0;display:grid;gap:12px}
+.dosha .tag{font-size:.6875rem;letter-spacing:.2em;text-transform:uppercase;color:var(--ink-soft);font-weight:500}
+.dosha h3{font-size:2.3rem}
+.dosha .quals{display:flex;flex-wrap:wrap;gap:6px}
+.dosha .quals span{font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--c);border-radius:999px;padding:3px 11px;color:var(--ink)}
+.dosha dl{margin:0;display:grid;gap:10px;font-size:.9375rem}
+.dosha dt{font-size:.6875rem;letter-spacing:.18em;text-transform:uppercase;color:var(--mauve);font-weight:500}
+.dosha dd{margin:0;color:var(--ink-soft)}
+@media (max-width:960px){.doshas{grid-template-columns:1fr;max-width:560px;margin-inline:auto}}
+.note{margin-top:28px;background:var(--lagoon);color:var(--cream);border-radius:18px;padding:22px 26px;display:grid;gap:6px}
+.note b{font-family:var(--display);font-size:1.5rem;font-weight:400}
+.note p{color:rgba(250,242,221,.85);max-width:78ch}
+
+/* quiz */
+.quiz-band{background:var(--cream)}
+.quiz{background:#fff;border:1px solid var(--stone);border-radius:22px;padding:clamp(22px,4vw,40px);max-width:820px;display:grid;gap:22px}
+.q-prog{height:4px;background:var(--stone);border-radius:4px;overflow:hidden}
+.q-prog i{display:block;height:100%;width:0;background:var(--aqua);transition:width .3s}
+.q-title{font-family:var(--display);font-size:1.9rem;color:var(--indigo);line-height:1.15}
+.q-opts{display:grid;gap:10px}
+.q-opt{font:inherit;text-align:left;background:var(--mist);border:1px solid var(--stone);border-radius:14px;padding:14px 18px;color:var(--ink);cursor:pointer;transition:border-color .2s,background .2s}
+.q-opt:hover{border-color:var(--aqua);background:#fff}
+.q-back{justify-self:start;font:inherit;font-size:.8125rem;letter-spacing:.14em;text-transform:uppercase;background:none;border:0;color:var(--mauve);cursor:pointer;padding:4px 0}
+.q-back:hover{color:var(--indigo)}
+.q-count{font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;color:var(--mauve)}
+.q-res{display:grid;gap:16px}
+.bars{display:grid;gap:10px}
+.bar{display:grid;grid-template-columns:70px 1fr 40px;gap:12px;align-items:center;font-size:.9rem}
+.bar div{height:12px;border-radius:12px;background:var(--stone);overflow:hidden}
+.bar div i{display:block;height:100%;border-radius:12px}
+.q-res .actions{display:flex;flex-wrap:wrap;gap:12px}
+.small{font-size:.8125rem;color:var(--ink-soft)}
+
+/* principles */
+.princ{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+.pr{background:#fff;border:1px solid var(--stone);border-radius:18px;padding:26px;display:grid;gap:10px;align-content:start}
+.pr .n{font-family:var(--display);font-style:italic;font-size:2.6rem;line-height:1;color:var(--aqua)}
+.pr h3{font-size:1.65rem}
+.pr p{font-size:.9688rem;color:var(--ink-soft)}
+.pr svg{width:100%;height:auto;max-height:90px}
+.clock-grid{display:grid;grid-template-columns:minmax(260px,430px) 1fr;gap:clamp(28px,5vw,64px);align-items:center;margin-top:clamp(40px,6vw,72px)}
+.clock-grid svg{width:100%;height:auto;display:block}
+.clock-list{list-style:none;margin:0;padding:0;display:grid}
+.clock-list li{display:grid;grid-template-columns:118px 1fr;gap:14px;padding:13px 0;border-bottom:1px solid rgba(171,159,167,.45);font-size:.9688rem}
+.clock-list b{font-weight:500;letter-spacing:.08em;font-size:.8125rem;text-transform:uppercase;display:flex;gap:8px;align-items:center}
+.clock-list b::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--c)}
+@media (max-width:820px){.clock-grid{grid-template-columns:1fr}.clock-grid svg{max-width:420px;margin-inline:auto}}
+.tastes{margin-top:clamp(40px,6vw,72px)}
+.tastes h3{margin-bottom:6px}
+.t-row{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin-top:22px}
+.t{display:grid;gap:8px;justify-items:center;text-align:center;font-size:.8125rem;color:var(--ink-soft)}
+.t svg{width:64px;height:64px}
+.t b{font-family:var(--display);font-weight:400;font-size:1.3rem;color:var(--indigo)}
+@media (max-width:720px){.t-row{grid-template-columns:repeat(3,1fr)}}
+.gunas{margin-top:clamp(40px,6vw,72px);display:grid;gap:14px}
+.g-row{display:flex;flex-wrap:wrap;gap:10px}
+.g{display:inline-flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--stone);border-radius:999px;padding:7px 18px;font-size:.9rem}
+.g i{color:var(--mauve);font-style:normal}
+
+/* glossary */
+.gloss{background:var(--cream)}
+.gl-tools{display:flex;flex-wrap:wrap;gap:14px 20px;align-items:center;margin-bottom:28px}
+#gl-q{font:inherit;font-size:.9375rem;padding:12px 20px;border-radius:999px;border:1px solid var(--stone);background:#fff;color:var(--ink);min-width:min(100%,280px)}
+#gl-q:focus{outline:2px solid var(--aqua);outline-offset:2px}
+.chip{font:500 .75rem var(--body);letter-spacing:.14em;text-transform:uppercase;padding:9px 16px;border-radius:999px;border:1px solid var(--stone);background:#fff;color:var(--ink-soft);cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--lagoon);border-color:var(--lagoon);color:var(--cream)}
+.filters{display:flex;flex-wrap:wrap;gap:8px}
+.gl-grid{margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:14px}
+.gl{background:#fff;border:1px solid var(--stone);border-radius:16px;padding:18px 20px;display:grid;gap:6px;align-content:start}
+.gl[hidden]{display:none}
+.gl dt{font-family:var(--display);font-size:1.55rem;color:var(--indigo);line-height:1.1;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px}
+.gl dt small{font-family:var(--body);font-size:.75rem;letter-spacing:.1em;color:var(--aqua);text-transform:uppercase}
+.gl dd{margin:0;font-size:.9375rem;color:var(--ink-soft)}
+
+/* vedapulse */
+.vp{background:var(--lagoon);color:var(--cream)}
+.vp h2,.vp h3{color:var(--cream)} .vp .eyebrow{color:var(--aqua)} .vp .lede{color:rgba(250,242,221,.82)}
+.vp-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(32px,6vw,72px);align-items:center}
+.vp-copy{display:grid;gap:20px}
+.vp-art{background:rgba(250,242,221,.07);border:1px solid rgba(250,242,221,.22);border-radius:24px;padding:22px}
+.vp-art svg{width:100%;height:auto;display:block}
+.vp-art figcaption{font-size:.8125rem;color:rgba(250,242,221,.65);text-align:center;margin-top:8px}
+.pulse{stroke-dasharray:900;stroke-dashoffset:0}
+@media (prefers-reduced-motion:no-preference){.pulse{animation:draw 5s ease-in-out infinite}}
+@keyframes draw{0%{stroke-dashoffset:900}60%,100%{stroke-dashoffset:0}}
+.vp-list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.vp-list li{display:flex;gap:14px;align-items:baseline;color:rgba(250,242,221,.9)}
+.vp-list li::before{content:"";flex:none;width:9px;height:9px;border-radius:50%;border:1px solid var(--aqua);transform:translateY(-2px)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(24px,4vw,48px);list-style:none;margin:clamp(48px,6vw,72px) 0 0;padding:0}
+.steps li{display:grid;gap:12px;align-content:start;border-top:1px solid rgba(250,242,221,.3);padding-top:22px}
+.steps .n{font-family:var(--display);font-style:italic;font-size:3.2rem;line-height:1;color:var(--aqua)}
+.steps h3{font-size:1.6rem}
+.steps p{color:rgba(250,242,221,.82)}
+.tiers{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:clamp(40px,5vw,56px)}
+.tier{background:var(--cream);color:var(--ink);border-radius:20px;padding:26px;display:grid;gap:8px;align-content:start}
+.tier .tag{font-size:.6875rem;letter-spacing:.2em;text-transform:uppercase;color:var(--aqua);font-weight:500}
+.tier h3{color:var(--indigo);font-size:1.9rem}
+.tier .price{font-family:var(--display);font-size:2.4rem;color:var(--indigo);line-height:1}
+.tier .price small{font-family:var(--body);font-size:.8125rem;color:var(--ink-soft);margin-left:6px}
+.tier p{color:var(--ink-soft);font-size:.9375rem}
+.tier .btn{margin-top:8px;justify-self:start}
+@media (max-width:900px){.vp-grid,.steps,.tiers{grid-template-columns:1fr}}
+
+/* book */
+.book{background:var(--mist)}
+.book-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.bk{background:#fff;border:1px solid var(--stone);border-radius:20px;padding:28px;display:grid;gap:10px;align-content:start}
+.bk.main{border-color:var(--aqua);box-shadow:0 0 0 1px var(--aqua) inset}
+.bk .tag{font-size:.6875rem;letter-spacing:.2em;text-transform:uppercase;color:var(--aqua);font-weight:500}
+.bk h3{font-size:1.8rem}
+.bk p{font-size:.9375rem;color:var(--ink-soft)}
+.bk .price{font-family:var(--display);font-size:1.6rem;color:var(--indigo)}
+.bk .btn{margin-top:8px;justify-self:start}
+@media (max-width:960px){.book-grid{grid-template-columns:1fr;max-width:560px;margin-inline:auto}}
+.policy{margin-top:26px;display:flex;flex-wrap:wrap;gap:10px 28px;color:var(--ink-soft);font-size:.9rem}
+.policy span::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;border:1px solid var(--aqua);margin-right:10px}
+
+/* footer */
+footer{background:var(--ink);color:rgba(250,242,221,.75);padding-block:48px 56px;font-size:.875rem}
+footer .wrap{display:grid;gap:22px}
+footer .links{display:flex;flex-wrap:wrap;gap:10px 26px}
+footer a{text-decoration:none;color:var(--cream)} footer a:hover{color:var(--aqua)}
+footer .disc{max-width:90ch;font-size:.8125rem;color:rgba(250,242,221,.6)}
+</style>
+</head>
+<body id="top">
+
+<!-- reusable icons -->
+<svg class="svgdefs" aria-hidden="true" focusable="false">
+  <symbol id="i-space" viewBox="0 0 64 64"><g class="ico"><circle cx="32" cy="32" r="23"/><circle cx="32" cy="32" r="12"/><circle cx="32" cy="32" r="2.4" fill="currentColor"/><circle cx="55" cy="32" r="2.4" fill="currentColor"/><circle cx="9" cy="32" r="2.4" fill="currentColor"/></g></symbol>
+  <symbol id="i-air" viewBox="0 0 64 64"><g class="ico"><path d="M6 22h34a7 7 0 1 0-7-7"/><path d="M6 34h46a8 8 0 1 1-8 8"/><path d="M6 46h22"/></g></symbol>
+  <symbol id="i-fire" viewBox="0 0 64 64"><g class="ico"><path d="M32 5c3 10 15 15 15 29a15 15 0 0 1-30 0c0-6 3-10 6-13 0 5 2 7 4 8-1-8 1-16 5-24z"/><path d="M32 55a7 7 0 0 1-7-7c0-4 4-7 7-11 3 4 7 7 7 11a7 7 0 0 1-7 7z"/></g></symbol>
+  <symbol id="i-water" viewBox="0 0 64 64"><g class="ico"><path d="M32 5C22 19 13 29 13 39a19 19 0 0 0 38 0C51 29 42 19 32 5z"/><path d="M22 41a10 10 0 0 0 8 10"/></g></symbol>
+  <symbol id="i-earth" viewBox="0 0 64 64"><g class="ico"><path d="M5 50l17-27 10 14 8-10 19 23z"/><path d="M5 57h54"/><path d="M40 27l4 5"/></g></symbol>
+  <symbol id="i-person" viewBox="0 0 64 64"><g class="ico"><circle cx="32" cy="14" r="7"/><path d="M32 22v18M18 30c8 3 20 3 28 0M32 40l-9 16M32 40l9 16"/><circle cx="32" cy="32" r="26" stroke-dasharray="2 5"/></g></symbol>
+  <symbol id="i-scale" viewBox="0 0 64 64"><g class="ico"><path d="M32 8v46M20 54h24M10 22h44"/><path d="M10 22l-6 14a8 8 0 0 0 12 0zM54 22l-6 14a8 8 0 0 0 12 0z"/></g></symbol>
+  <symbol id="i-sun" viewBox="0 0 64 64"><g class="ico"><circle cx="32" cy="32" r="11"/><path d="M32 6v8M32 50v8M6 32h8M50 32h8M13.6 13.6l5.7 5.7M44.7 44.7l5.7 5.7M13.6 50.4l5.7-5.7M44.7 19.3l5.7-5.7"/></g></symbol>
+  <symbol id="i-lotus" viewBox="0 0 64 64"><g class="ico"><path d="M32 10c-8 8-8 24 0 32 8-8 8-24 0-32z"/><path d="M32 42C22 40 12 32 10 20c10 0 18 6 22 14M32 42c10-2 20-10 22-22-10 0-18 6-22 14"/><path d="M10 50c10 6 34 6 44 0"/></g></symbol>
+</svg>
+
+<nav class="nav" aria-label="Main">
+  <div class="wrap">
+    <a class="mark" href="https://milabrown.pro"><img src="https://milabrown.pro/mila-logo.svg" alt="" onerror="this.style.display='none'">Mila Brown<small>.PRO</small></a>
+    <ul>
+      <li><a href="#what">What it is</a></li>
+      <li><a href="#elements">Elements</a></li>
+      <li><a href="#doshas">Doshas</a></li>
+      <li><a href="#principles">Principles</a></li>
+      <li><a href="#vedapulse">VedaPulse</a></li>
+      <li><a href="#glossary">Glossary</a></li>
+      <li><a href="#book">Book</a></li>
+    </ul>
+    <a class="btn" href="https://milabrown.pro/?service=13#book">Book VedaPulse</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow">Ayurveda · A guide for my clients</p>
+      <h1>The art of <em>living</em></h1>
+      <p class="sub">Ancient wisdom for a balanced body, a calm mind and a rhythm that is yours.</p>
+      <p class="lede">Ayurveda does not give everyone the same plan. It begins with you: your nature, your season of life, your day. This page explains the basics in plain words, so our work together feels clear and familiar.</p>
+      <div class="actions">
+        <a class="btn" href="#doshas">Meet the doshas</a>
+        <a class="btn ghost" href="#vedapulse">VedaPulse diagnostics</a>
+      </div>
+    </div>
+    <div class="hero-art" id="hero-art">
+      <div class="tip" id="tip" role="status" aria-live="polite"></div>
+      <svg viewBox="0 0 400 400" role="img" aria-label="Lotus mandala surrounded by the five elements: space, air, fire, water, earth">
+        <g class="spin" fill="none" stroke="#5b4b88">
+          <circle cx="200" cy="200" r="192" stroke-width=".8" stroke-dasharray="2 7" stroke="#ab9fa7"/>
+          <circle cx="200" cy="200" r="150" stroke-width=".8" stroke="#ab9fa7"/>
+        </g>
+        <g class="spin rev" transform-origin="200 200" fill="#57a7ac" fill-opacity=".14" stroke="#5b4b88" stroke-width="1">
+          <g transform="translate(200 200)">
+            <g id="p12">
+              <ellipse rx="15" ry="52" cy="-76"/><ellipse rx="15" ry="52" cy="-76" transform="rotate(30)"/><ellipse rx="15" ry="52" cy="-76" transform="rotate(60)"/>
+              <ellipse rx="15" ry="52" cy="-76" transform="rotate(90)"/><ellipse rx="15" ry="52" cy="-76" transform="rotate(120)"/><ellipse rx="15" ry="52" cy="-76" transform="rotate(150)"/>
+              <ellipse rx="15" ry="52" cy="-76" transform="rotate(180)"/><ellipse rx="15" ry="52" cy="-76" transform="rotate(210)"/><ellipse rx="15" ry="52" cy="-76" transform="rotate(240)"/>
+              <ellipse rx="15" ry="52" cy="-76" transform="rotate(270)"/><ellipse rx="15" ry="52" cy="-76" transform="rotate(300)"/><ellipse rx="15" ry="52" cy="-76" transform="rotate(330)"/>
+            </g>
+          </g>
+        </g>
+        <g transform="translate(200 200)" fill="#5b4b88" fill-opacity=".1" stroke="#5b4b88" stroke-width="1">
+          <ellipse rx="12" ry="38" cy="-42"/><ellipse rx="12" ry="38" cy="-42" transform="rotate(45)"/><ellipse rx="12" ry="38" cy="-42" transform="rotate(90)"/><ellipse rx="12" ry="38" cy="-42" transform="rotate(135)"/>
+          <ellipse rx="12" ry="38" cy="-42" transform="rotate(180)"/><ellipse rx="12" ry="38" cy="-42" transform="rotate(225)"/><ellipse rx="12" ry="38" cy="-42" transform="rotate(270)"/><ellipse rx="12" ry="38" cy="-42" transform="rotate(315)"/>
+        </g>
+        <circle cx="200" cy="200" r="36" fill="#faf2dd" stroke="#5b4b88" stroke-width="1"/>
+        <text x="200" y="207" text-anchor="middle" font-family="Cormorant Garamond,serif" font-size="22" fill="#5b4b88" font-style="italic">Ayu</text>
+        <g class="elm" tabindex="0" role="button" data-name="Space" data-sk="Akasha" data-desc="Openness and room to move. The emptiness that holds everything." aria-label="Space (Akasha): Openness and room to move. The emptiness that holds everything.">
+          <circle class="elc" cx="200" cy="50" r="28" fill="#faf2dd" stroke="#ab9fa7" stroke-width="1"/>
+          <use href="#i-space" x="182" y="32" width="36" height="36" color="#5b4b88"/>
+        </g>
+        <g class="elm" tabindex="0" role="button" data-name="Air" data-sk="Vayu" data-desc="Movement, breath and change. Light, dry and quick." aria-label="Air (Vayu): Movement, breath and change. Light, dry and quick.">
+          <circle class="elc" cx="342.7" cy="153.6" r="28" fill="#faf2dd" stroke="#ab9fa7" stroke-width="1"/>
+          <use href="#i-air" x="324.7" y="135.6" width="36" height="36" color="#336575"/>
+        </g>
+        <g class="elm" tabindex="0" role="button" data-name="Fire" data-sk="Tejas" data-desc="Transformation and heat. Turns food and ideas into energy." aria-label="Fire (Tejas): Transformation and heat. Turns food and ideas into energy.">
+          <circle class="elc" cx="288.2" cy="321.4" r="28" fill="#faf2dd" stroke="#ab9fa7" stroke-width="1"/>
+          <use href="#i-fire" x="270.2" y="303.4" width="36" height="36" color="#c07a2c"/>
+        </g>
+        <g class="elm" tabindex="0" role="button" data-name="Water" data-sk="Jala" data-desc="Flow and cohesion. Cool, soft and nourishing." aria-label="Water (Jala): Flow and cohesion. Cool, soft and nourishing.">
+          <circle class="elc" cx="111.8" cy="321.4" r="28" fill="#faf2dd" stroke="#ab9fa7" stroke-width="1"/>
+          <use href="#i-water" x="93.8" y="303.4" width="36" height="36" color="#336575"/>
+        </g>
+        <g class="elm" tabindex="0" role="button" data-name="Earth" data-sk="Prithvi" data-desc="Structure and stability. Solid, steady and grounding." aria-label="Earth (Prithvi): Structure and stability. Solid, steady and grounding.">
+          <circle class="elc" cx="57.3" cy="153.6" r="28" fill="#faf2dd" stroke="#ab9fa7" stroke-width="1"/>
+          <use href="#i-earth" x="39.3" y="135.6" width="36" height="36" color="#5b4b88"/>
+        </g>
+        
+      </svg>
+    </div>
+  </div>
+</header>
+
+<div class="strip">
+  <div class="wrap">
+    <div><b>5</b><span>elements that make up everything</span></div>
+    <div><b>3</b><span>doshas: your inner energies</span></div>
+    <div><b>1</b><span>unique constitution: yours</span></div>
+    <div><b>5,000</b><span>years of living tradition</span></div>
+  </div>
+</div>
+
+<section id="what">
+  <div class="wrap">
+    <div class="what-grid">
+      <div class="what-copy">
+        <p class="eyebrow">What it is</p>
+        <h2>Ayurveda is the art of living</h2>
+        <div class="etym" aria-label="Ayu means life, Veda means knowledge"><span>Ayu</span><i>+</i><span>Veda</span><i>=</i><span>knowledge of life</span></div>
+        <p class="lede">Ayurveda is a traditional system of wellbeing from India. Rather than waiting for illness, it asks how you can live in a way that keeps body, mind and spirit in balance, every day.</p>
+        <p>It sees each person as a unique blend of natural forces. What nourishes one person can unsettle another, so food, movement, sleep, work and rest are tuned to your nature. Ayurveda sits beside yoga and meditation as one of the great sister sciences of the Vedic tradition.</p>
+      </div>
+      <figure>
+        <svg viewBox="0 0 440 360" role="img" aria-label="Body, mind and spirit in balance, with nature around them" style="width:100%;height:auto;display:block">
+          <circle cx="220" cy="180" r="160" fill="#faf2dd"/>
+          <circle cx="220" cy="180" r="160" fill="none" stroke="#ab9fa7" stroke-dasharray="2 6"/>
+          <g fill="none" stroke-width="1.4">
+            <circle cx="220" cy="130" r="74" fill="#57a7ac" fill-opacity=".2" stroke="#336575"/>
+            <circle cx="170" cy="215" r="74" fill="#5b4b88" fill-opacity=".16" stroke="#5b4b88"/>
+            <circle cx="270" cy="215" r="74" fill="#e0a763" fill-opacity=".26" stroke="#c07a2c"/>
+          </g>
+          <g font-family="Cormorant Garamond,serif" fill="#2e2840" text-anchor="middle">
+            <text x="220" y="100" font-size="26">Mind</text><text x="140" y="240" font-size="26">Body</text><text x="300" y="240" font-size="26">Spirit</text>
+            <text x="220" y="196" font-size="22" font-style="italic" fill="#5b4b88">balance</text>
+          </g>
+          <g fill="#ab9fa7"><circle cx="64" cy="78" r="3"/><circle cx="388" cy="96" r="3"/><circle cx="52" cy="256" r="3"/><circle cx="394" cy="262" r="3"/><circle cx="220" cy="14" r="3"/></g>
+        </svg>
+      </figure>
+    </div>
+    <div class="three">
+      <div><svg viewBox="0 0 64 64"><use href="#i-person"/></svg><p>You are one of a kind</p><small>Your constitution is set at birth. Your plan is built around it, not around a trend.</small></div>
+      <div><svg viewBox="0 0 64 64"><use href="#i-scale"/></svg><p>Balance is health</p><small>When your energies are in harmony you feel steady. When they drift, small signs appear early.</small></div>
+      <div><svg viewBox="0 0 64 64"><use href="#i-sun"/></svg><p>Daily rhythm heals</p><small>Simple habits, repeated, shift how you sleep, digest, think and feel.</small></div>
+    </div>
+  </div>
+</section>
+
+<section id="elements" class="elements">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">The five elements</p>
+      <h2>Everything is made of five</h2>
+      <p class="lede">Ayurveda sees nature and the human body as the same five elements, called the <i>mahabhutas</i>, in different proportions.</p>
+    </div>
+    <div class="el-row">
+      <div class="el"><svg viewBox="0 0 64 64"><use href="#i-space"/></svg><span class="tag">Akasha</span><h3>Space</h3><p>Openness, room to move, the emptiness that holds everything.</p><span class="body">In the body: cavities, channels, ears</span></div>
+      <div class="el"><svg viewBox="0 0 64 64" style="color:var(--lagoon)"><use href="#i-air"/></svg><span class="tag">Vayu</span><h3>Air</h3><p>Movement, breath, change. Light, dry and quick.</p><span class="body">In the body: breath, nerves, circulation</span></div>
+      <div class="el"><svg viewBox="0 0 64 64" style="color:#c07a2c"><use href="#i-fire"/></svg><span class="tag">Tejas</span><h3>Fire</h3><p>Transformation, heat, clarity. Turns food and ideas into energy.</p><span class="body">In the body: digestion, metabolism, eyes</span></div>
+      <div class="el"><svg viewBox="0 0 64 64" style="color:var(--lagoon)"><use href="#i-water"/></svg><span class="tag">Jala</span><h3>Water</h3><p>Flow, cohesion, softness. Cool, fluid and nourishing.</p><span class="body">In the body: blood, saliva, plasma</span></div>
+      <div class="el"><svg viewBox="0 0 64 64"><use href="#i-earth"/></svg><span class="tag">Prithvi</span><h3>Earth</h3><p>Structure, weight, stability. Solid, steady and grounding.</p><span class="body">In the body: bones, muscles, tissues</span></div>
+    </div>
+
+    <figure class="diagram">
+      <svg viewBox="0 0 840 250" role="img" aria-label="Elements combine into doshas: Vata is space and air, Pitta is fire and water, Kapha is water and earth">
+        <g font-family="Cormorant Garamond,serif" font-size="22" text-anchor="middle" fill="#2e2840">
+          <g transform="translate(84 20)"><circle cx="36" cy="36" r="34" fill="#faf2dd" stroke="#ab9fa7"/><svg x="14" y="14" width="44" height="44" viewBox="0 0 64 64" color="#5b4b88"><use href="#i-space"/></svg><text x="36" y="94">Space</text></g>
+          <g transform="translate(234 20)"><circle cx="36" cy="36" r="34" fill="#faf2dd" stroke="#ab9fa7"/><svg x="14" y="14" width="44" height="44" viewBox="0 0 64 64" color="#336575"><use href="#i-air"/></svg><text x="36" y="94">Air</text></g>
+          <g transform="translate(384 20)"><circle cx="36" cy="36" r="34" fill="#faf2dd" stroke="#ab9fa7"/><svg x="14" y="14" width="44" height="44" viewBox="0 0 64 64" color="#c07a2c"><use href="#i-fire"/></svg><text x="36" y="94">Fire</text></g>
+          <g transform="translate(534 20)"><circle cx="36" cy="36" r="34" fill="#faf2dd" stroke="#ab9fa7"/><svg x="14" y="14" width="44" height="44" viewBox="0 0 64 64" color="#336575"><use href="#i-water"/></svg><text x="36" y="94">Water</text></g>
+          <g transform="translate(684 20)"><circle cx="36" cy="36" r="34" fill="#faf2dd" stroke="#ab9fa7"/><svg x="14" y="14" width="44" height="44" viewBox="0 0 64 64" color="#5b4b88"><use href="#i-earth"/></svg><text x="36" y="94">Earth</text></g>
+        </g>
+        <g fill="none" stroke-width="3" stroke-linecap="round">
+          <path d="M120 150H270" stroke="#a99fd0"/><path d="M420 150H570" stroke="#e0a763"/><path d="M570 172H720" stroke="#6cb5b3"/>
+        </g>
+        <g font-family="Cormorant Garamond,serif" text-anchor="middle">
+          <text x="195" y="190" font-size="30" fill="#5b4b88">Vata</text><text x="195" y="212" font-size="14" font-family="Jost,sans-serif" letter-spacing="2" fill="#5f5870">SPACE + AIR</text>
+          <text x="495" y="190" font-size="30" fill="#5b4b88">Pitta</text><text x="495" y="212" font-size="14" font-family="Jost,sans-serif" letter-spacing="2" fill="#5f5870">FIRE + WATER</text>
+          <text x="645" y="214" font-size="30" fill="#5b4b88">Kapha</text><text x="645" y="236" font-size="14" font-family="Jost,sans-serif" letter-spacing="2" fill="#5f5870">WATER + EARTH</text>
+        </g>
+      </svg>
+      <figcaption>Pairs of elements form the three doshas. Water appears in both Pitta and Kapha.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="doshas">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">The three doshas</p>
+      <h2>Vata, Pitta, Kapha</h2>
+      <p class="lede">Doshas are the three functional energies that govern how you move, transform and build. Everyone has all three, in a personal ratio.</p>
+    </div>
+    <div class="doshas">
+
+      <article class="dosha vata">
+        <div class="art"><svg viewBox="0 0 220 150" aria-hidden="true"><g fill="none" stroke="#5b4b88" stroke-width="1.8" stroke-linecap="round">
+          <path d="M20 50h110a20 20 0 1 0-20-20"/><path d="M20 78h150a24 24 0 1 1-24 24"/><path d="M20 106h70"/>
+          </g><g fill="#a99fd0" stroke="#5b4b88" stroke-width="1.2"><path d="M168 38c10-12 26-12 30-2-8 8-22 10-30 2z"/><path d="M180 124c8-10 22-10 26-2-7 7-19 9-26 2z"/></g></svg></div>
+        <div class="in">
+          <span class="tag">Space + Air · the energy of movement</span>
+          <h3>Vata</h3>
+          <div class="quals"><span>Light</span><span>Dry</span><span>Cold</span><span>Mobile</span></div>
+          <dl>
+            <div><dt>In balance</dt><dd>Creative, quick, enthusiastic, flexible. Good circulation and easy elimination.</dd></div>
+            <div><dt>Out of balance</dt><dd>Worry, scattered focus, restless sleep, dry skin, gas, tiredness.</dd></div>
+            <div><dt>Time and season</dt><dd>2–6, morning and afternoon. Autumn and early winter.</dd></div>
+            <div><dt>What helps</dt><dd>Warm, cooked, oily food. Regular meals and bedtime. Gentle yoga, oil massage, quiet.</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <article class="dosha pitta">
+        <div class="art"><svg viewBox="0 0 220 150" aria-hidden="true"><g fill="none" stroke="#5b4b88" stroke-width="1.8" stroke-linecap="round">
+          <circle cx="110" cy="78" r="46" stroke-dasharray="3 6" stroke-width="1.2"/>
+          <path d="M110 24v-12M110 144v-12M56 78H44M176 78h-12M72 40l-8-8M156 116l-8-8M148 40l8-8M72 116l-8 8"/>
+          <path d="M110 40c4 14 22 20 22 40a22 22 0 0 1-44 0c0-9 4-14 9-19 0 7 3 10 6 11-2-11 1-22 7-32z" fill="#e0a763" fill-opacity=".7"/>
+          <path d="M110 112a10 10 0 0 1-10-10c0-6 5-10 10-15 5 5 10 9 10 15a10 10 0 0 1-10 10z" fill="#faf2dd"/></g></svg></div>
+        <div class="in">
+          <span class="tag">Fire + Water · the energy of transformation</span>
+          <h3>Pitta</h3>
+          <div class="quals"><span>Hot</span><span>Sharp</span><span>Oily</span><span>Intense</span></div>
+          <dl>
+            <div><dt>In balance</dt><dd>Focused, confident, courageous, a strong appetite and a clear mind.</dd></div>
+            <div><dt>Out of balance</dt><dd>Irritability, perfectionism, overheating, heartburn, skin redness, burnout.</dd></div>
+            <div><dt>Time and season</dt><dd>10–2, midday and midnight. Summer.</dd></div>
+            <div><dt>What helps</dt><dd>Cooling, fresh food. Moderation, time in nature, rest without a goal. Less spice and screens.</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <article class="dosha kapha">
+        <div class="art"><svg viewBox="0 0 220 150" aria-hidden="true"><g fill="none" stroke="#5b4b88" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M10 112c20-14 40-14 60 0s40 14 60 0 40-14 60 0 20 6 20 6"/><path d="M10 130c20-14 40-14 60 0s40 14 60 0 40-14 60 0" stroke-opacity=".55"/>
+          <path d="M60 104l32-52 20 28 16-20 36 44z" fill="#6cb5b3" fill-opacity=".55"/><circle cx="170" cy="36" r="12" fill="#faf2dd"/></g></svg></div>
+        <div class="in">
+          <span class="tag">Water + Earth · the energy of structure</span>
+          <h3>Kapha</h3>
+          <div class="quals"><span>Heavy</span><span>Slow</span><span>Cool</span><span>Steady</span></div>
+          <dl>
+            <div><dt>In balance</dt><dd>Calm, loyal, caring, strong stamina, smooth skin, deep sleep.</dd></div>
+            <div><dt>Out of balance</dt><dd>Sluggishness, weight gain, congestion, attachment, low motivation.</dd></div>
+            <div><dt>Time and season</dt><dd>6–10, morning and evening. Late winter and spring.</dd></div>
+            <div><dt>What helps</dt><dd>Light, warm, spiced food. Early rising, vigorous movement, new experiences.</dd></div>
+          </dl>
+        </div>
+      </article>
+    </div>
+    <div class="note">
+      <b>Most of us are a blend</b>
+      <p>You may be mostly one dosha, or two together (Vata-Pitta, Pitta-Kapha) and occasionally all three. Your birth constitution is called <i>prakriti</i>. How you feel today is <i>vikriti</i>. Ayurveda works with the difference between them.</p>
+    </div>
+  </div>
+</section>
+
+<section id="quiz" class="quiz-band">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">A gentle self-check</p>
+      <h2>Discover your dosha</h2>
+      <p class="lede">Twenty questions in two parts. Part one is about your lifelong nature (prakriti). Part two is about how you have felt lately (vikriti). Comparing the two shows what is out of balance. A guide, not a diagnosis.</p>
+    </div>
+    <div class="quiz" id="quiz-box" aria-live="polite"></div>
+  </div>
+</section>
+
+<section id="principles">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Main principles</p>
+      <h2>Six ideas that explain the rest</h2>
+    </div>
+    <div class="princ">
+      <div class="pr"><span class="n">1</span><h3>Like increases like</h3><p>Hot weather, hot food and hot work add heat. Opposites bring balance: cool what is too hot, warm what is too cold, ground what is too restless.</p>
+        <svg viewBox="0 0 240 70" aria-hidden="true"><g fill="none" stroke="#5b4b88" stroke-width="1.5" stroke-linecap="round"><circle cx="40" cy="35" r="18" fill="#e0a763" fill-opacity=".5"/><circle cx="200" cy="35" r="18" fill="#6cb5b3" fill-opacity=".5"/><path d="M68 35h104M162 27l10 8-10 8"/></g><text x="40" y="64" font-size="11" text-anchor="middle" font-family="Jost" fill="#5f5870" letter-spacing="1.5">TOO HOT</text><text x="200" y="64" font-size="11" text-anchor="middle" font-family="Jost" fill="#5f5870" letter-spacing="1.5">COOL</text></svg></div>
+      <div class="pr"><span class="n">2</span><h3>Know your nature</h3><p>Prakriti is your constitution from birth. Vikriti is the present state, shaped by stress, food, season and age. We treat the gap, not a label.</p>
+        <svg viewBox="0 0 240 70" aria-hidden="true"><g fill="none" stroke-width="2" stroke-linecap="round"><path d="M10 40h220" stroke="#6cb5b3" stroke-dasharray="1 7"/><path d="M10 40c30-30 50 30 80 0s50 20 80-6 40 8 60-4" stroke="#5b4b88"/></g><text x="10" y="64" font-size="11" font-family="Jost" fill="#5f5870" letter-spacing="1.5">BASELINE</text><text x="230" y="64" font-size="11" text-anchor="end" font-family="Jost" fill="#5f5870" letter-spacing="1.5">TODAY</text></svg></div>
+      <div class="pr"><span class="n">3</span><h3>Agni, the digestive fire</h3><p>Good health starts with how well you digest food, emotions and experience. A steady agni gives energy and clarity.</p>
+        <svg viewBox="0 0 240 70" aria-hidden="true"><g fill="none" stroke="#5b4b88" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M120 6c3 8 13 12 13 24a13 13 0 0 1-26 0c0-5 3-8 5-10 0 4 2 6 4 7-1-7 1-14 4-21z" fill="#e0a763" fill-opacity=".6"/><path d="M60 62c20-8 40-8 60-8s40 0 60 8" /></g></svg></div>
+      <div class="pr"><span class="n">4</span><h3>Ama, what is not digested</h3><p>When digestion is weak, heavy residue called ama can build up: coating on the tongue, fog, fatigue. Light food, warm water and spices help clear it.</p>
+        <svg viewBox="0 0 240 70" aria-hidden="true"><g fill="#ab9fa7" fill-opacity=".5" stroke="#5b4b88" stroke-width="1.3"><circle cx="70" cy="40" r="14"/><circle cx="102" cy="30" r="9"/><circle cx="126" cy="44" r="12"/><circle cx="154" cy="28" r="7"/><circle cx="172" cy="46" r="9"/></g></svg></div>
+      <div class="pr"><span class="n">5</span><h3>Rhythm of day and season</h3><p>Dinacharya is a daily routine and ritucharya a seasonal one. Rising, eating and sleeping in tune with nature steadies all three doshas.</p>
+        <svg viewBox="0 0 240 70" aria-hidden="true"><g fill="none" stroke="#5b4b88" stroke-width="1.5" stroke-linecap="round"><path d="M20 58a100 100 0 0 1 200 0"/><circle cx="120" cy="14" r="9" fill="#e0a763" fill-opacity=".7"/><path d="M10 58h220"/></g></svg></div>
+      <div class="pr"><span class="n">6</span><h3>Food as medicine</h3><p>Six tastes in every meal, eaten fresh and warm, in calm surroundings. What you eat matters, and so do how and when.</p>
+        <svg viewBox="0 0 240 70" aria-hidden="true"><g stroke="#5b4b88" stroke-width="1.3"><circle cx="30" cy="35" r="14" fill="#e0a763" fill-opacity=".6"/><circle cx="66" cy="35" r="14" fill="#c9d98a" fill-opacity=".7"/><circle cx="102" cy="35" r="14" fill="#a8d4e6" fill-opacity=".7"/><circle cx="138" cy="35" r="14" fill="#e08a6b" fill-opacity=".7"/><circle cx="174" cy="35" r="14" fill="#8fbf8a" fill-opacity=".7"/><circle cx="210" cy="35" r="14" fill="#c8b6dc" fill-opacity=".8"/></g></svg></div>
+    </div>
+
+    <div class="clock-grid">
+      <svg viewBox="0 0 400 400" role="img" aria-label="The Ayurvedic daily clock: Kapha 6 to 10, Pitta 10 to 2, Vata 2 to 6, twice a day">
+<path d="M204.5 30.1A170 170 0 0 1 344.9 111.2L285.3 147.8A100 100 0 0 0 202.6 100.0Z" fill="var(--kapha)" fill-opacity="0.9"/>
+<text x="267.5" y="80.1" text-anchor="middle" font-family="Cormorant Garamond,serif" font-size="21" fill="#2e2840">Kapha</text>
+<text x="267.5" y="97.1" text-anchor="middle" font-family="Jost,sans-serif" font-size="11.5" letter-spacing="1" fill="#2e2840">6–10 am</text>
+<path d="M349.4 118.9A170 170 0 0 1 349.4 281.1L287.9 247.7A100 100 0 0 0 287.9 152.3Z" fill="var(--pitta)" fill-opacity="0.9"/>
+<text x="335.0" y="197.0" text-anchor="middle" font-family="Cormorant Garamond,serif" font-size="21" fill="#2e2840">Pitta</text>
+<text x="335.0" y="214.0" text-anchor="middle" font-family="Jost,sans-serif" font-size="11.5" letter-spacing="1" fill="#2e2840">10–2 pm</text>
+<path d="M344.9 288.8A170 170 0 0 1 204.5 369.9L202.6 300.0A100 100 0 0 0 285.3 252.2Z" fill="var(--vata)" fill-opacity="0.9"/>
+<text x="267.5" y="313.9" text-anchor="middle" font-family="Cormorant Garamond,serif" font-size="21" fill="#2e2840">Vata</text>
+<text x="267.5" y="330.9" text-anchor="middle" font-family="Jost,sans-serif" font-size="11.5" letter-spacing="1" fill="#2e2840">2–6 pm</text>
+<path d="M195.5 369.9A170 170 0 0 1 55.1 288.8L114.7 252.2A100 100 0 0 0 197.4 300.0Z" fill="var(--kapha)" fill-opacity="0.55"/>
+<text x="132.5" y="313.9" text-anchor="middle" font-family="Cormorant Garamond,serif" font-size="21" fill="#2e2840">Kapha</text>
+<text x="132.5" y="330.9" text-anchor="middle" font-family="Jost,sans-serif" font-size="11.5" letter-spacing="1" fill="#2e2840">6–10 pm</text>
+<path d="M50.6 281.1A170 170 0 0 1 50.6 118.9L112.1 152.3A100 100 0 0 0 112.1 247.7Z" fill="var(--pitta)" fill-opacity="0.55"/>
+<text x="65.0" y="197.0" text-anchor="middle" font-family="Cormorant Garamond,serif" font-size="21" fill="#2e2840">Pitta</text>
+<text x="65.0" y="214.0" text-anchor="middle" font-family="Jost,sans-serif" font-size="11.5" letter-spacing="1" fill="#2e2840">10–2 am</text>
+<path d="M55.1 111.2A170 170 0 0 1 195.5 30.1L197.4 100.0A100 100 0 0 0 114.7 147.8Z" fill="var(--vata)" fill-opacity="0.55"/>
+<text x="132.5" y="80.1" text-anchor="middle" font-family="Cormorant Garamond,serif" font-size="21" fill="#2e2840">Vata</text>
+<text x="132.5" y="97.1" text-anchor="middle" font-family="Jost,sans-serif" font-size="11.5" letter-spacing="1" fill="#2e2840">2–6 am</text>
+<circle cx="200" cy="200" r="86" fill="#faf2dd" stroke="#ab9fa7" stroke-width=".8"/>
+<text x="200" y="196" text-anchor="middle" font-family="Cormorant Garamond,serif" font-size="22" fill="#5b4b88" font-style="italic">Dinacharya</text>
+<text x="200" y="216" text-anchor="middle" font-family="Jost,sans-serif" font-size="11" letter-spacing="2" fill="#ab9fa7">DAILY RHYTHM</text>
+<text x="200" y="22" text-anchor="middle" font-family="Jost,sans-serif" font-size="11" letter-spacing="2" fill="#5b4b88">SUNRISE</text>
+      </svg>
+      <div>
+        <h3 style="margin-bottom:10px">The daily clock</h3>
+        <p class="small" style="margin-bottom:12px">Each day moves through the three doshas twice. Working with the clock is the simplest Ayurvedic habit.</p>
+        <ul class="clock-list">
+          <li style="--c:var(--vata)"><b>2–6 am</b><span>Vata. Light and clear. A good time to wake, meditate and move the body gently.</span></li>
+          <li style="--c:var(--kapha)"><b>6–10 am</b><span>Kapha. Steady and heavy. Get moving, eat a light breakfast.</span></li>
+          <li style="--c:var(--pitta)"><b>10 am–2 pm</b><span>Pitta. Digestion peaks. Make lunch your largest meal. Do focused work.</span></li>
+          <li style="--c:var(--vata)"><b>2–6 pm</b><span>Vata. Creative and communicative. Walk, plan, wind down.</span></li>
+          <li style="--c:var(--kapha)"><b>6–10 pm</b><span>Kapha. Slow down. Light dinner, screens off, bed by 10.</span></li>
+          <li style="--c:var(--pitta)"><b>10 pm–2 am</b><span>Pitta. The body repairs and cleans while you sleep.</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="tastes">
+      <h3>Six tastes</h3>
+      <p class="small">Each taste has its own effect. Meals with all six leave you satisfied and keep cravings quiet.</p>
+      <div class="t-row">
+        <div class="t"><svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="26" fill="#e0a763" fill-opacity=".55" stroke="#5b4b88"/><path d="M20 38c8 8 16 8 24 0" fill="none" stroke="#5b4b88" stroke-linecap="round"/><circle cx="24" cy="26" r="2" fill="#5b4b88"/><circle cx="40" cy="26" r="2" fill="#5b4b88"/></svg><b>Sweet</b>grounds, nourishes</div>
+        <div class="t"><svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="26" fill="#c9d98a" fill-opacity=".7" stroke="#5b4b88"/><path d="M32 12v14M18 40c8-6 20-6 28 0" fill="none" stroke="#5b4b88" stroke-linecap="round"/></svg><b>Sour</b>awakens, warms</div>
+        <div class="t"><svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="26" fill="#a8d4e6" fill-opacity=".75" stroke="#5b4b88"/><path d="M22 24l6 6-6 6M36 24l6 6-6 6" fill="none" stroke="#5b4b88" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Salty</b>moistens, flavours</div>
+        <div class="t"><svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="26" fill="#e08a6b" fill-opacity=".7" stroke="#5b4b88"/><path d="M32 14c2 6 10 8 10 16a10 10 0 0 1-20 0c0-4 2-6 4-7 0 3 1 4 3 5-1-6 0-10 3-14z" fill="none" stroke="#5b4b88" stroke-linejoin="round"/></svg><b>Pungent</b>heats, clears</div>
+        <div class="t"><svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="26" fill="#8fbf8a" fill-opacity=".7" stroke="#5b4b88"/><path d="M20 40c8-14 16-18 26-18-2 10-10 20-26 18z" fill="none" stroke="#5b4b88" stroke-linejoin="round"/></svg><b>Bitter</b>cleanses, cools</div>
+        <div class="t"><svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="26" fill="#c8b6dc" fill-opacity=".85" stroke="#5b4b88"/><path d="M22 44V24M32 44V20M42 44V24" fill="none" stroke="#5b4b88" stroke-linecap="round"/></svg><b>Astringent</b>dries, tones</div>
+      </div>
+    </div>
+
+    <div class="gunas">
+      <div><h3 style="margin-bottom:6px">Twenty qualities, ten pairs of opposites</h3><p class="small">Called <i>gunas</i>. Every food, season, mood and habit carries them. To rebalance, choose the opposite.</p></div>
+      <div class="g-row">
+        <span class="g">Hot<i>↔</i>Cold</span><span class="g">Heavy<i>↔</i>Light</span><span class="g">Oily<i>↔</i>Dry</span><span class="g">Slow<i>↔</i>Sharp</span><span class="g">Stable<i>↔</i>Mobile</span>
+        <span class="g">Soft<i>↔</i>Hard</span><span class="g">Smooth<i>↔</i>Rough</span><span class="g">Dense<i>↔</i>Liquid</span><span class="g">Gross<i>↔</i>Subtle</span><span class="g">Cloudy<i>↔</i>Clear</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="glossary" class="gloss">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Glossary</p>
+      <h2>Ayurvedic words, explained</h2>
+      <p class="lede">The main terms you will hear in our sessions, with a simple pronunciation and meaning.</p>
+    </div>
+    <div class="gl-tools">
+      <input type="search" id="gl-q" placeholder="Search a word, e.g. agni" aria-label="Search the glossary">
+      <div class="filters" id="gl-f" role="group" aria-label="Filter glossary">
+        <button class="chip" type="button" aria-pressed="true" data-f="all">All</button>
+        <button class="chip" type="button" aria-pressed="false" data-f="Basics">Basics</button>
+        <button class="chip" type="button" aria-pressed="false" data-f="Body">Body</button>
+        <button class="chip" type="button" aria-pressed="false" data-f="Daily life">Daily life</button>
+        <button class="chip" type="button" aria-pressed="false" data-f="Mind">Mind</button>
+      </div>
+    </div>
+    <dl class="gl-grid" id="gl-grid">
+<div class="gl" data-cat="Basics"><dt>Ayurveda<small>AH-yur-VAY-dah</small></dt><dd>“Knowledge of life”. A traditional system of health and daily living from India that works with your personal nature.</dd></div>
+<div class="gl" data-cat="Basics"><dt>Dosha<small>DOH-shah</small></dt><dd>One of three functional energies in body and mind: Vata, Pitta and Kapha. Everyone has all three in a personal ratio.</dd></div>
+<div class="gl" data-cat="Basics"><dt>Vata<small>VAH-tah</small></dt><dd>The dosha of movement, made of space and air. Governs breath, circulation, nerves and thoughts.</dd></div>
+<div class="gl" data-cat="Basics"><dt>Pitta<small>PIT-tah</small></dt><dd>The dosha of transformation, made of fire and water. Governs digestion, metabolism and sharp thinking.</dd></div>
+<div class="gl" data-cat="Basics"><dt>Kapha<small>KUP-hah</small></dt><dd>The dosha of structure, made of water and earth. Governs stability, lubrication, immunity and calm.</dd></div>
+<div class="gl" data-cat="Basics"><dt>Tridosha<small>tree-DOH-shah</small></dt><dd>The theory of the three doshas working together. Health means keeping them in a balance that is right for you.</dd></div>
+<div class="gl" data-cat="Basics"><dt>Prakriti<small>PRAH-kri-tee</small></dt><dd>Your constitution from birth: your natural ratio of the three doshas. It stays the same through life.</dd></div>
+<div class="gl" data-cat="Basics"><dt>Vikriti<small>vi-KRI-tee</small></dt><dd>Your current state of balance, shaped by stress, food, season and age. Ayurveda works with the gap between vikriti and prakriti.</dd></div>
+<div class="gl" data-cat="Basics"><dt>Mahabhutas<small>mah-hah-BHOO-tahs</small></dt><dd>The five great elements: space, air, fire, water and earth. They make up everything in nature and in the body.</dd></div>
+<div class="gl" data-cat="Basics"><dt>Akasha<small>ah-KAH-shah</small></dt><dd>Space or ether. The element of openness and emptiness.</dd></div>
+<div class="gl" data-cat="Basics"><dt>Vayu<small>VAH-yoo</small></dt><dd>Air. The element of movement.</dd></div>
+<div class="gl" data-cat="Basics"><dt>Tejas<small>TAY-jus</small></dt><dd>Fire. The element of heat and transformation. Also the radiance of a healthy mind and body.</dd></div>
+<div class="gl" data-cat="Basics"><dt>Jala<small>JAH-lah</small></dt><dd>Water. The element of flow and cohesion.</dd></div>
+<div class="gl" data-cat="Basics"><dt>Prithvi<small>PRITH-vee</small></dt><dd>Earth. The element of solidity and structure.</dd></div>
+<div class="gl" data-cat="Basics"><dt>Guna<small>GOO-nah</small></dt><dd>A quality. There are twenty, in ten pairs of opposites (hot and cold, heavy and light). Like increases like, opposites balance.</dd></div>
+<div class="gl" data-cat="Body"><dt>Agni<small>UG-nee</small></dt><dd>The digestive fire: your power to digest food, emotions and experience. A steady agni means energy and clarity.</dd></div>
+<div class="gl" data-cat="Body"><dt>Ama<small>AH-mah</small></dt><dd>Undigested residue from weak digestion. It feels like heaviness, fog and tiredness and can show as a coated tongue.</dd></div>
+<div class="gl" data-cat="Body"><dt>Ojas<small>OH-jus</small></dt><dd>The refined essence of good digestion. Linked with immunity, resilience, glowing skin and calm contentment.</dd></div>
+<div class="gl" data-cat="Body"><dt>Prana<small>PRAH-nah</small></dt><dd>Life force, carried by breath and food. It moves through the body and keeps everything alive.</dd></div>
+<div class="gl" data-cat="Body"><dt>Dhatus<small>DAH-tooz</small></dt><dd>The seven tissues of the body: plasma, blood, muscle, fat, bone, marrow and reproductive tissue.</dd></div>
+<div class="gl" data-cat="Body"><dt>Srotas<small>SRO-tus</small></dt><dd>The channels in the body, such as for breath, food, water and blood. Healthy flow means healthy function.</dd></div>
+<div class="gl" data-cat="Body"><dt>Mala<small>MAH-lah</small></dt><dd>Waste products of the body: stool, urine and sweat. Regular, comfortable elimination is a sign of health.</dd></div>
+<div class="gl" data-cat="Body"><dt>Rasa<small>RAH-sah</small></dt><dd>Has two meanings: taste (the six tastes) and the first body tissue, plasma, which is fed by food.</dd></div>
+<div class="gl" data-cat="Body"><dt>Nadi Pariksha<small>NAH-dee pah-RIK-shah</small></dt><dd>Pulse diagnosis. Reading the pulse at the wrist to understand the doshas. VedaPulse brings this idea together with a modern device.</dd></div>
+<div class="gl" data-cat="Daily life"><dt>Dinacharya<small>DIN-ah-char-yah</small></dt><dd>Daily routine in tune with nature’s rhythm: rising early, regular meals, rest and sleep at set times.</dd></div>
+<div class="gl" data-cat="Daily life"><dt>Ritucharya<small>RI-too-char-yah</small></dt><dd>Seasonal routine. Adjusting food and habits to the season, for example lighter food in spring, cooling in summer.</dd></div>
+<div class="gl" data-cat="Daily life"><dt>Abhyanga<small>ub-HYUNG-ah</small></dt><dd>Self-massage with warm oil. Calms the nervous system and nourishes the skin, especially helpful for Vata.</dd></div>
+<div class="gl" data-cat="Daily life"><dt>Pranayama<small>prah-nah-YAH-mah</small></dt><dd>Breathing practices that guide prana and steady the mind.</dd></div>
+<div class="gl" data-cat="Daily life"><dt>Ghee<small>GEE</small></dt><dd>Clarified butter, a traditional Ayurvedic food. Used in cooking and as a carrier for nourishment.</dd></div>
+<div class="gl" data-cat="Daily life"><dt>Panchakarma<small>PUN-cha-kar-mah</small></dt><dd>“Five actions”. A traditional programme of deep cleansing, guided by a qualified practitioner.</dd></div>
+<div class="gl" data-cat="Daily life"><dt>Rasayana<small>rah-SAH-yah-nah</small></dt><dd>Rejuvenation. Foods, herbs and habits that support long-term vitality and resilience.</dd></div>
+<div class="gl" data-cat="Mind"><dt>Sattva<small>SAT-vah</small></dt><dd>The quality of clarity, calm and balance in the mind.</dd></div>
+<div class="gl" data-cat="Mind"><dt>Rajas<small>RAH-jus</small></dt><dd>The quality of activity, drive and restlessness in the mind.</dd></div>
+<div class="gl" data-cat="Mind"><dt>Tamas<small>TAH-mus</small></dt><dd>The quality of heaviness, dullness and inertia in the mind.</dd></div>
+    </dl>
+    <p class="small" id="gl-none" hidden>No matching word. Try another spelling.</p>
+  </div>
+</section>
+
+<section id="vedapulse" class="vp">
+  <div class="wrap">
+    <div class="vp-grid">
+      <div class="vp-copy">
+        <p class="eyebrow">Ayurveda · Diagnostics</p>
+        <h2>VedaPulse diagnostics</h2>
+        <p class="lede">Traditional Ayurveda reads the pulse at the wrist to understand your doshas. VedaPulse brings this idea together with a modern device, so you can see your balance and stress levels clearly, in one visit.</p>
+        <ul class="vp-list">
+          <li>A pulse reading with the VedaPulse device: your dosha balance and your stress levels</li>
+          <li>A conversation about your sleep, digestion, energy and daily rhythm</li>
+          <li>Personal Ayurveda recommendations for food, routine and rest</li>
+        </ul>
+        <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:6px">
+          <a class="btn light" href="https://milabrown.pro/?service=13#book">Book VedaPulse</a>
+          <a class="btn ghost-light" href="https://milabrown.pro/?service=8#book">Free discovery call</a>
+        </div>
+      </div>
+      <figure class="vp-art">
+        <svg viewBox="0 0 400 330" role="img" aria-label="Illustration of a pulse wave and a dosha balance reading">
+          <rect x="0" y="0" width="400" height="330" rx="16" fill="none"/>
+          <g stroke="#faf2dd" stroke-opacity=".12"><path d="M0 60h400M0 100h400M0 140h400M40 20v140M120 20v140M200 20v140M280 20v140M360 20v140"/></g>
+          <path class="pulse" d="M10 90h60l10-16 12 40 12-80 12 72 8-16h40l10-14 12 36 12-72 12 66 8-14h60l10-14 12 34 12-66 12 60 8-12h40" fill="none" stroke="#6cb5b3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          <g font-family="Jost,sans-serif" font-size="12" letter-spacing="2" fill="#faf2dd" fill-opacity=".75"><text x="14" y="188">YOUR DOSHA BALANCE</text></g>
+          <g font-family="Cormorant Garamond,serif" font-size="22" fill="#faf2dd">
+            <text x="14" y="226">Vata</text><text x="14" y="264">Pitta</text><text x="14" y="302">Kapha</text>
+          </g>
+          <g><rect x="90" y="210" width="280" height="14" rx="7" fill="#faf2dd" fill-opacity=".14"/><rect x="90" y="210" width="190" height="14" rx="7" fill="#a99fd0"/>
+             <rect x="90" y="248" width="280" height="14" rx="7" fill="#faf2dd" fill-opacity=".14"/><rect x="90" y="248" width="130" height="14" rx="7" fill="#e0a763"/>
+             <rect x="90" y="286" width="280" height="14" rx="7" fill="#faf2dd" fill-opacity=".14"/><rect x="90" y="286" width="90" height="14" rx="7" fill="#6cb5b3"/></g>
+        </svg>
+        <figcaption>Illustration only, not a real reading</figcaption>
+      </figure>
+    </div>
+
+    <ol class="steps">
+      <li><span class="n">1</span><h3>Arrive and settle</h3><p>We talk briefly about how you feel and what you would like support with. Come relaxed, avoid a heavy meal or strong coffee right before.</p></li>
+      <li><span class="n">2</span><h3>The pulse reading</h3><p>A short, comfortable measurement with the VedaPulse device. You see your dosha balance and stress levels as we go.</p></li>
+      <li><span class="n">3</span><h3>Your plan</h3><p>We turn the results into simple, personal steps for food, daily routine and rest that you can start right away.</p></li>
+    </ol>
+
+    <div class="tiers">
+      <div class="tier"><span class="tag">45 minutes</span><h3>VedaPulse Express</h3><div class="price">$100</div><p>A focused reading with your key results and first recommendations. Ideal for a first look at your balance.</p><a class="btn" href="https://milabrown.pro/?service=13#book">Book Express</a></div>
+      <div class="tier"><span class="tag">90 minutes</span><h3>VedaPulse Full</h3><div class="price">$150</div><p>More time for a deeper conversation, a fuller reading of your results and a more complete plan.</p><a class="btn" href="https://milabrown.pro/?service=15#book">Book Full</a></div>
+    </div>
+  </div>
+</section>
+
+<section id="book" class="book">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Begin your path</p>
+      <h2>Book a session</h2>
+      <p class="lede">Choose a session and a time that suits you. You will get a confirmation and a reminder by email. North Raleigh or Zoom.</p>
+    </div>
+    <div class="book-grid">
+      <div class="bk"><span class="tag">Start here</span><h3>Discovery call</h3><div class="price">Free</div><p>A short, friendly chat to share what you need and find the best first step.</p><a class="btn ghost" href="https://milabrown.pro/?service=8#book">Choose a time</a></div>
+      <div class="bk main"><span class="tag">Ayurveda · Diagnostics</span><h3>VedaPulse</h3><div class="price">from $100</div><p>Express 45 min, $100. Full 90 min, $150. Your dosha balance, stress levels and a personal plan.</p><a class="btn" href="https://milabrown.pro/?service=13#book">Book VedaPulse</a></div>
+      <div class="bk"><span class="tag">Ayurveda</span><h3>Ayurveda consultation</h3><div class="price">Personal</div><p>A personal consultation on your constitution, digestion, routine and goals.</p><a class="btn ghost" href="https://milabrown.pro/?service=11#book">Book consultation</a></div>
+    </div>
+    <div class="policy"><span>Book at least 72 hours ahead</span><span>Free cancellation up to 24 hours before</span><span>No payment at booking</span></div>
+    <p style="margin-top:28px"><a class="btn ghost" href="https://milabrown.pro/#book">See all sessions</a></p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="links">
+      <a href="https://milabrown.pro">Mila Brown.pro</a><a href="https://milabrown.pro/#offerings">Offerings</a><a href="https://milabrown.pro/vedicastrology/">Vedic astrology</a>
+      <a href="https://milabrown.pro/sacredgeometry/">Sacred geometry</a><a href="https://retreat.milabrown.pro">I AM Retreat</a><a href="https://portal.milabrown.pro">Serene Portal</a><a href="https://instagram.com/milabrown.pro">Instagram</a><a href="#top">Back to top ↑</a>
+    </div>
+    <p class="disc">Ayurveda is a traditional wellness system. This page is for education and does not diagnose, treat or replace care from your doctor. Please keep your medical team informed about any changes to diet or routine.</p>
+    <p>© 2026 Mila Brown · Serenity World. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var NAT=[["Your body frame, for most of your life?", "Slim, thin or narrow, hard to gain weight", "Medium, athletic, well proportioned", "Broad, sturdy or rounded, gains weight easily"], ["Your skin by nature?", "Dry, thin, rough, cool to touch", "Warm, soft, sensitive, freckles or redness", "Thick, smooth, moist, cool"], ["Your hair by nature?", "Dry, fine, frizzy or curly", "Fine, straight, early greying or thinning", "Thick, wavy, glossy, lots of it"], ["Your natural appetite?", "Variable. Sometimes hungry, sometimes forget to eat", "Strong and regular. I get irritable if I wait", "Steady but modest. I can easily skip meals"], ["Your body temperature?", "Cold hands and feet, I feel the cold", "Run warm, sweat easily, like cool drinks", "Neither, but I do not like damp cold"], ["Your sleep, by nature?", "Light and easily broken, vivid dreams", "Moderate, 6–7 hours is enough, I wake alert", "Deep and long, hard to get up in the morning"], ["How you learn and remember?", "Learn fast, forget fast", "Sharp and focused, good memory", "Slow to learn, never forget"], ["How you speak and move?", "Fast, talkative, always moving", "Precise, direct, purposeful", "Slow, calm, measured"], ["Under stress you tend to…", "Worry, feel anxious, overthink", "Get irritated, critical or angry", "Withdraw, go quiet, hold on"], ["How do you make plans and use money?", "Many ideas, change my mind, spend quickly", "Organised, goal-driven, spend on quality", "Careful and steady, I save and keep things"], ["Which weather bothers you most?", "Cold, dry and windy", "Hot and humid", "Cold, damp and grey"], ["Your energy and stamina by nature?", "Bursts of energy, then I tire quickly", "Strong and determined, but I can burn out", "Slow to start, but enduring"]], CUR=[["Lately, your energy through the day?", "Up and down, easily exhausted", "Intense, pushing hard, then overheated", "Heavy and slow, hard to get going"], ["Lately, your digestion?", "Gas, bloating, irregular hunger", "Heartburn, acid, sharp hunger", "Slow, heavy after meals, low appetite"], ["Lately, your elimination?", "Dry or hard stools, constipation", "Loose, urgent or frequent stools", "Sluggish, heavy, sticky"], ["Lately, your sleep?", "Hard to fall asleep or wake at night", "Wake hot or with a racing, planning mind", "Oversleeping and still tired"], ["Lately, your mood?", "Anxious, scattered, restless", "Frustrated, impatient, competitive", "Low, flat, unmotivated or clingy"], ["Lately, your skin and body?", "Dry, cracking, cold, stiff joints", "Red, hot, rashes, inflamed or sweaty", "Oily, puffy, congested or retaining fluid"], ["Lately, your mind?", "Hard to focus, thoughts jump", "Critical, perfectionist, overworking", "Foggy, slow, attached to routines"], ["Lately, your weight and appetite?", "Losing weight or forgetting to eat", "Stable but hungry and irritable", "Gaining weight, eating for comfort"]];
+  var names=["Vata","Pitta","Kapha"], cols=["#a99fd0","#e0a763","#6cb5b3"];
+  var texts=[
+    "Light, quick and creative. Warmth, routine and grounding help: cooked food, regular meals and sleep, gentle movement.",
+    "Focused, driven and warm. Cooling and moderation help: fresh food, rest without a goal, time in nature.",
+    "Calm, steady and nurturing. Lightness and movement help: warm spiced food, early rising, something new each week."
+  ];
+  // each question: [text, vata, pitta, kapha]; options are shown in random order
+  var all=[],k;
+  for(k=0;k<NAT.length;k++) all.push({p:0,q:NAT[k]});
+  for(k=0;k<CUR.length;k++) all.push({p:1,q:CUR[k]});
+  var box=document.getElementById("quiz-box"), i=0, hist=[], s=[[0,0,0],[0,0,0]], order=[];
+  function esc(t){return t.replace(/&/g,"&amp;").replace(/</g,"&lt;")}
+  function shuffle(a){for(var j=a.length-1;j>0;j--){var r=Math.floor(Math.random()*(j+1)),t=a[j];a[j]=a[r];a[r]=t}return a}
+  function ask(){
+    var it=all[i], q=it.q;
+    if(!order[i]) order[i]=shuffle([0,1,2]);
+    var part=it.p?"Part 2 · How you feel lately":"Part 1 · Your lifelong nature";
+    box.innerHTML='<div class="q-prog"><i style="width:'+(i/all.length*100)+'%"></i></div><div class="q-count">'+part+' · Question '+(i+1)+' of '+all.length+'</div><div class="q-title">'+esc(q[0])+'</div><div class="q-opts">'+order[i].map(function(d){return '<button class="q-opt" data-k="'+d+'" type="button">'+esc(q[d+1])+'</button>'}).join("")+'</div>'+(i?'<button class="q-back" id="q-back" type="button">← Back</button>':'');
+    var b=document.getElementById("q-back"); if(b) b.onclick=function(){i--;var d=hist.pop();s[all[i].p][d]--;ask()};
+  }
+  function pct(a){var t=a[0]+a[1]+a[2];return a.map(function(v){return Math.round(v/t*100)})}
+  function label(p){
+    var o=[0,1,2].sort(function(a,b){return p[b]-p[a]});
+    if(p[o[0]]-p[o[2]]<=12) return {t:"Tridoshic: all three in balance",d:[0,1,2]};
+    if(p[o[0]]-p[o[1]]<=10) return {t:names[o[0]]+"–"+names[o[1]]+" type",d:[o[0],o[1]]};
+    return {t:names[o[0]]+" type",d:[o[0]]};
+  }
+  function bars(p){return '<div class="bars">'+[0,1,2].map(function(k){return '<div class="bar"><span>'+names[k]+'</span><div><i style="width:'+p[k]+'%;background:'+cols[k]+'"></i></div><span>'+p[k]+'%</span></div>'}).join("")+'</div>'}
+  function done(){
+    var pn=pct(s[0]), pc=pct(s[1]), ln=label(pn), lc=label(pc);
+    var up=-1,mx=9; for(var k=0;k<3;k++){var df=pc[k]-pn[k]; if(df>mx){mx=df;up=k}}
+    var msg= up<0 ? "Your current state is close to your natural balance. Keep doing what works for you." : names[up]+" looks raised compared with your nature. This is the first place we would look when planning support.";
+    box.innerHTML='<div class="q-res"><div class="q-count">Your result</div><div class="q-title">'+ln.t+'</div>'+
+      '<p>'+ln.d.map(function(d){return texts[d]}).join(" ")+'</p>'+
+      '<div><div class="q-count" style="margin-bottom:8px">Your nature (prakriti)</div>'+bars(pn)+'</div>'+
+      '<div><div class="q-count" style="margin-bottom:8px">How you feel lately (vikriti)</div>'+bars(pc)+'</div>'+
+      '<p><b style="font-weight:500">'+msg+'</b></p>'+
+      '<p class="small">This is a playful guide based on your own answers. A VedaPulse reading shows your actual balance, and a consultation turns it into a plan.</p>'+
+      '<div class="actions"><a class="btn" href="https://milabrown.pro/?service=13#book">Book VedaPulse</a><a class="btn ghost" href="#glossary">See the glossary</a><button class="btn ghost" id="q-again" type="button">Start again</button></div></div>';
+    document.getElementById("q-again").onclick=function(){i=0;hist=[];order=[];s=[[0,0,0],[0,0,0]];ask();box.scrollIntoView({block:"center",behavior:"smooth"})};
+  }
+  box.addEventListener("click",function(e){
+    var b=e.target.closest(".q-opt"); if(!b) return;
+    var d=+b.dataset.k; s[all[i].p][d]++; hist.push(d); i++; if(i<all.length) ask(); else done();
+  });
+  ask();
+
+  // glossary filter
+  var gq=document.getElementById("gl-q"), gf=document.getElementById("gl-f"), cat="all";
+  function gfilter(){
+    var q=gq.value.trim().toLowerCase(), n=0;
+    document.querySelectorAll("#gl-grid .gl").forEach(function(el){
+      var ok=(cat==="all"||el.dataset.cat===cat)&&(!q||el.textContent.toLowerCase().indexOf(q)>-1);
+      el.hidden=!ok; if(ok) n++;
+    });
+    document.getElementById("gl-none").hidden=n>0;
+  }
+  gq.addEventListener("input",gfilter);
+  gf.addEventListener("click",function(e){
+    var b=e.target.closest(".chip"); if(!b) return;
+    cat=b.dataset.f; gf.querySelectorAll(".chip").forEach(function(c){c.setAttribute("aria-pressed",c===b)}); gfilter();
+  });
+
+  // hero element pop-ups
+  var art=document.getElementById("hero-art"), tip=document.getElementById("tip"), cur=null;
+  function show(g){
+    cur=g; document.querySelectorAll(".elm.on").forEach(function(x){x.classList.remove("on")}); g.classList.add("on");
+    tip.innerHTML="<b>"+g.dataset.name+"<i>"+g.dataset.sk+"</i></b>"+g.dataset.desc;
+    var a=art.getBoundingClientRect(), r=g.getBoundingClientRect();
+    var x=r.left-a.left+r.width/2, below=(r.top-a.top)<130, y=below?(r.bottom-a.top):(r.top-a.top);
+    tip.classList.toggle("below",below);
+    var half=105; x=Math.max(half,Math.min(a.width-half,x));
+    tip.style.left=x+"px"; tip.style.top=y+"px"; tip.classList.add("show");
+  }
+  function hide(){tip.classList.remove("show"); document.querySelectorAll(".elm.on").forEach(function(x){x.classList.remove("on")}); cur=null}
+  document.querySelectorAll(".elm").forEach(function(g){
+    g.addEventListener("mouseenter",function(){show(g)});
+    g.addEventListener("mouseleave",hide);
+    g.addEventListener("focus",function(){show(g)});
+    g.addEventListener("blur",hide);
+    g.addEventListener("click",function(e){e.stopPropagation(); show(g)});
+    g.addEventListener("keydown",function(e){if(e.key==="Escape")hide()});
+  });
+  document.addEventListener("click",function(e){if(!e.target.closest(".elm"))hide()});
+})();
+</script>
+</body>
+</html>
