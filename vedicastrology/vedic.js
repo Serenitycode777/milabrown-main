@@ -341,6 +341,22 @@
     });
     return parts.length ? parts.join(" · ") : t("noNext");
   }
+  function xl(kind, idx, label) {
+    var tip = lang === "ru" ? "Нажмите, чтобы узнать больше" : "Click to learn more";
+    return '<a class="xl" href="#' + (kind === "s" ? "signs" : kind === "n" ? "nakshatras" : "houses") + '" data-go="' + kind + idx + '" data-tip="' + tip + '">' + label + "</a>";
+  }
+  (function () {
+    var b = $("board"); if (!b) return;
+    b.addEventListener("click", function (e) {
+      var a = e.target.closest("a.xl"); if (!a) return; e.preventDefault();
+      var kind = a.getAttribute("data-go").charAt(0), i = +a.getAttribute("data-go").slice(1), el;
+      if (kind === "h") { hiHouse(i); el = $("gChart"); }
+      else { el = (kind === "s" ? $("sGrid") : $("nkGrid")).children[i]; if (el && !el.classList.contains("flip")) { el.classList.add("flip"); el.setAttribute("aria-pressed", "true"); } }
+      if (!el) return;
+      el.scrollIntoView({ behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "center" });
+      el.classList.add("ping"); setTimeout(function () { el.classList.remove("ping"); }, 2200);
+    });
+  })();
   function renderTransits() {
     var b = $("board"); if (!A) { b.innerHTML = '<p class="err">' + esc(t("loadErr")) + "</p>"; return; }
     var tr = trDate(); if (isNaN(tr.date)) return;
@@ -351,8 +367,8 @@
       h += '<p class="sub">' + esc(fill(t("subTable"), { t: tr.time, z: zoneLabel(tr.tz), m: moonDay(tr) })) + "</p><hr>";
       h += '<table class="ttable"><thead><tr><th></th><th>' + esc(t("cPlanet")) + "</th><th>" + esc(t("cSign")) + "</th><th>" + esc(t("cDeg")) + '</th><th class="nkcol">' + esc(t("cNak")) + "</th><th>" + esc(t("cHouse")) + "</th></tr></thead><tbody>";
       rows.forEach(function (r) {
-        h += '<tr><td class="g" aria-hidden="true">' + glyph(PK[r.k].g) + '</td><td class="pl">' + esc(pname(r.k)) + '</td><td class="sg"><span aria-hidden="true">' + glyph(SIGNS[r.sign].g) + "</span>" + esc(sname(r.sign)) +
-          '</td><td class="dg">' + dms(r.deg) + (r.retro ? '<span class="rpill" title="retrograde">R</span>' : "") + '</td><td class="nk nkcol">' + esc(NAK[r.nak][lang === "ru" ? 1 : 0]) + '</td><td class="hs">' + (((r.sign - L + 12) % 12) + 1) + "</td></tr>";
+        h += '<tr><td class="g" aria-hidden="true">' + glyph(PK[r.k].g) + '</td><td class="pl">' + esc(pname(r.k)) + '</td><td class="sg"><span aria-hidden="true">' + glyph(SIGNS[r.sign].g) + "</span>" + xl("s", r.sign, esc(sname(r.sign))) +
+          '</td><td class="dg">' + dms(r.deg) + (r.retro ? '<span class="rpill" title="retrograde">R</span>' : "") + '</td><td class="nk nkcol">' + xl("n", r.nak, esc(NAK[r.nak][lang === "ru" ? 1 : 0])) + '</td><td class="hs">' + xl("h", (r.sign - L + 12) % 12, String(((r.sign - L + 12) % 12) + 1)) + "</td></tr>";
       });
       h += "</tbody></table>";
       h += '<p class="foot">' + esc(fill(t("footHouse"), { l: sname(L) })) + "<br><b>" + esc(t("next")) + "</b> " + esc(nextChanges(tr)) + "</p>";
