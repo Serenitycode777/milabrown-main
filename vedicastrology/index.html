@@ -225,6 +225,21 @@ html[lang="ru"] .nakwheel .wl-en.wl-inline,html:not([lang="ru"]) .nakwheel .wl-r
 .gchart .lag{fill:rgba(220,185,122,.14)}
 .gchart .hp{fill:transparent; cursor:pointer; transition:fill .25s; outline:none}
 .gchart .hp.on,.gchart .hp:focus-visible{fill:#cdeee0}
+.gchart .hp.dus{fill:rgba(60,45,100,.2)} .gchart .hp.upa{fill:rgba(60,45,100,.09)}
+.gchart .hp.on{fill:#cdeee0}
+.gchart .ring{fill:none; pointer-events:none; stroke-linejoin:round}
+.gchart .ring.kd{stroke:#f2a900; stroke-width:4}
+.gchart .ring.tk{stroke:#14b894; stroke-width:4}
+.hleg{display:flex; flex-wrap:wrap; justify-content:center; gap:.4rem 1.1rem; margin:.6rem 0 .2rem; font-size:.82rem; color:var(--muted,#5a4f78)}
+.hleg span{display:inline-flex; align-items:center; gap:.4rem}
+.hleg .lg{display:inline-block; width:16px; height:16px; border-radius:4px; box-sizing:border-box}
+.hleg .kd{border:3px solid #f2a900} .hleg .tk{border:3px solid #14b894} .hleg .du{background:rgba(60,45,100,.3)} .hleg .up{background:rgba(60,45,100,.12)}
+.hinfo .chips{display:flex; flex-wrap:wrap; justify-content:center; gap:.4rem; margin:.5rem 0 .2rem}
+.hinfo .chip{font-size:.78rem; padding:.18rem .65rem; border-radius:999px; background:#fff; border:1.5px solid #9fd3c0; color:#1f6f5c; font-weight:500}
+.hinfo .chip.kendra{border-color:#f2a900} .hinfo .chip.trikona{border-color:#14b894} .hinfo .chip.dusthana{border-color:#6d55a8; color:#4a3a80} .hinfo .chip.upachaya{border-color:#b9acd6; color:#4a3a80} .hinfo .chip.pur{background:#fff9e3; border-color:#e6d28f; color:#7a5d12}
+.hinfo .hx{font-size:.92rem; margin:.4rem 0 0; text-align:left}
+.hinfo .hx b{font:600 .92rem var(--sans); color:#1f6f5c; display:inline}
+
 .gchart text{pointer-events:none; transition:font-size .2s, fill .2s}
 .gchart .hn.on{font-size:36px; font-weight:600; fill:#1f6f5c}
 .gchart .hs.on{font-size:18px; font-weight:600; fill:#1f6f5c}
@@ -384,7 +399,8 @@ footer{padding:1.5rem 0 2.5rem; text-align:center; color:var(--muted); font-size
       <div class="houses">
         <div>
           <svg class="gchart" id="gChart" viewBox="0 0 400 400" role="img"></svg>
-          <div class="hinfo" id="hInfo" aria-live="polite"></div>
+          <div class="hleg" id="hLeg"></div>
+    <div class="hinfo" id="hInfo" aria-live="polite"></div>
           <h3 style="font-family:var(--serif);font-weight:500;font-size:1.6rem;margin:1.2rem 0 0" data-t="gTitle"></h3>
           <ul class="guide" id="gList"></ul>
         </div>
@@ -443,7 +459,7 @@ footer{padding:1.5rem 0 2.5rem; text-align:center; color:var(--muted); font-size
 <script src="https://cdn.jsdelivr.net/npm/astronomy-engine@2.1.19/astronomy.browser.min.js"></script>
 <script src="planets.js"></script>
 <script src="nakdeity.js"></script>
-<script src="vedic.js?v=20261210e"></script>
+<script src="vedic.js?v=20261210f"></script>
 <script src="padas.js"></script>
 </body>
 </html>

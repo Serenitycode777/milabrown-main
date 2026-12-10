@@ -569,9 +569,9 @@
     s += '<text x="200" y="196" text-anchor="middle" font-family="Cormorant Garamond, serif" font-size="46" fill="#f0d9a0">120</text><text x="200" y="222" text-anchor="middle" font-size="12" letter-spacing="2" fill="#bfaedb">' + esc(t("yrs").toUpperCase()) + "</text>";
     $("ring").innerHTML = s; $("ring").setAttribute("aria-label", t("perTitle"));
     // houses
-    var g = '<polygon class="lag" points="' + NI[0].poly + '"/>' + NI.map(function (n, i) { return '<polygon class="hp" data-h="' + i + '" tabindex="0" points="' + n.poly + '"><title>' + (i + 1) + " " + esc(HOUSES[i][0]) + "</title></polygon>"; }).join("") + '<rect class="ln" x="0" y="0" width="400" height="400"/><path class="ln" d="M0,0L400,400M400,0L0,400M200,0L400,200L200,400L0,200Z"/>';
+    var g = '<polygon class="lag" points="' + NI[0].poly + '"/>' + NI.map(function (n, i) { return '<polygon class="hp' + (HK[2].indexOf(i + 1) > -1 ? " dus" : HK[3].indexOf(i + 1) > -1 ? " upa" : "") + '" data-h="' + i + '" tabindex="0" points="' + n.poly + '"><title>' + (i + 1) + " " + esc(HOUSES[i][0]) + "</title></polygon>"; }).join("") + '<rect class="ln" x="0" y="0" width="400" height="400"/>' + NI.map(function (n, i) { var h = i + 1, o = ""; if (HK[0].indexOf(h) > -1) o += '<polygon class="ring kd" points="' + shrink(n.poly, h === 1 ? 0.97 : 0.97) + '"/>'; if (HK[1].indexOf(h) > -1) o += '<polygon class="ring tk" points="' + shrink(n.poly, h === 1 ? 0.88 : 0.97) + '"/>'; return o; }).join("") + '<path class="ln" d="M0,0L400,400M400,0L0,400M200,0L400,200L200,400L0,200Z"/>';
     NI.forEach(function (n, i) { var x = n.txt[0], y = n.txt[1]; g += '<text class="hn" data-h="' + i + '" x="' + x + '" y="' + (y - 6) + '">' + (i + 1) + '</text><text class="hs" data-h="' + i + '" x="' + x + '" y="' + (y + 18) + '">' + esc(HOUSES[i][0]) + "</text>"; });
-    $("gChart").innerHTML = g; $("gChart").setAttribute("aria-label", t("gTitle")); hiHouse(curH);
+    hLegend();     $("gChart").innerHTML = g; $("gChart").setAttribute("aria-label", t("gTitle")); hiHouse(curH);
     $("gList").innerHTML = t("guide").map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("");
     // vedic vs western
     if (A) {
@@ -606,13 +606,51 @@
 
   // ---------- houses chart: hover a house (or its text) to highlight both in mint ----------
   var curH = null; // selected house stays highlighted, its description shows in the green window
+  function shrink(poly, k) { var p = poly.trim().split(/[\s]+/).map(function (q) { return q.split(",").map(Number); }), cx = 0, cy = 0; p.forEach(function (q) { cx += q[0]; cy += q[1]; }); cx /= p.length; cy /= p.length; return p.map(function (q) { return (cx + (q[0] - cx) * k).toFixed(1) + "," + (cy + (q[1] - cy) * k).toFixed(1); }).join(" "); }
+  var HK = [[1, 4, 7, 10], [1, 5, 9], [6, 8, 12], [3]]; // kendra, trikona, dusthana, upachaya (house numbers)
+  var HP = { dharma: [1, 5, 9], artha: [2, 6, 10], kama: [3, 7, 11], moksha: [4, 8, 12] };
+  var HCAT = {
+    kendra: ["Kendra", "Кендра", "Angular house: a pillar of the chart. Planets here act strongly and visibly.", "Угловой дом: опора карты. Планеты здесь действуют сильно и заметно."],
+    trikona: ["Trikona", "Трикона", "Trine house: luck, grace and purpose. The most supportive houses of the chart.", "Дом-трин: удача, благодать и предназначение. Самые поддерживающие дома карты."],
+    dusthana: ["Dusthana", "Душтхана", "Difficult house (illness, debts, conflict, loss). Hard lessons live here, and with awareness they build resilience.", "Сложный дом (болезни, долги, конфликты, потери). Здесь трудные уроки, которые при осознанности дают стойкость."],
+    upachaya: ["Upachaya", "Упачая", "Growth house: results improve with time and effort. Some traditions also count it among the harder houses.", "Дом роста: результаты улучшаются со временем и усилиями. В некоторых школах его также относят к непростым домам."]
+  };
+  var HPUR = {
+    dharma: ["Dharma", "Дхарма", "purpose and right action", "предназначение и правильные действия"],
+    artha: ["Artha", "Артха", "resources, work and security", "ресурсы, работа и безопасность"],
+    kama: ["Kama", "Кама", "desire, relationships and enjoyment", "желания, отношения и радость жизни"],
+    moksha: ["Moksha", "Мокша", "release, rest and spiritual freedom", "освобождение, покой и духовная свобода"]
+  };
+  function hCats(n) {
+    var c = [];
+    if (HK[0].indexOf(n) > -1) c.push("kendra");
+    if (HK[1].indexOf(n) > -1) c.push("trikona");
+    if (HK[2].indexOf(n) > -1) c.push("dusthana");
+    if (HK[3].indexOf(n) > -1) c.push("upachaya");
+    return c;
+  }
+  function hPur(n) { for (var k in HP) if (HP[k].indexOf(n) > -1) return k; return ""; }
+  function hExtra(n) {
+    var li = lang === "ru" ? 1 : 0, ds = lang === "ru" ? 3 : 2, out = "";
+    var chips = hCats(n).map(function (c) { return '<span class="chip ' + c + '">' + esc(HCAT[c][li]) + "</span>"; });
+    var pk = hPur(n); if (pk) chips.push('<span class="chip pur">' + esc(HPUR[pk][li]) + "</span>");
+    out += '<div class="chips">' + chips.join("") + "</div>";
+    hCats(n).forEach(function (c) { out += "<p class=\"hx\"><b>" + esc(HCAT[c][li]) + ".</b> " + esc(HCAT[c][ds]) + "</p>"; });
+    if (pk) out += "<p class=\"hx\"><b>" + esc(HPUR[pk][li]) + ".</b> " + esc(HPUR[pk][ds]) + "</p>";
+    return out;
+  }
+  function hLegend() {
+    var el = $("hLeg"); if (!el) return;
+    var ru = lang === "ru";
+    el.innerHTML = '<span><i class="lg kd"></i>' + (ru ? "Кендра (1, 4, 7, 10)" : "Kendra (1, 4, 7, 10)") + '</span><span><i class="lg tk"></i>' + (ru ? "Трикона (1, 5, 9)" : "Trikona (1, 5, 9)") + '</span><span><i class="lg du"></i>' + (ru ? "Душтхана (6, 8, 12)" : "Dusthana (6, 8, 12)") + '</span><span><i class="lg up"></i>' + (ru ? "Упачая (3)" : "Upachaya (3)") + "</span>";
+  }
   function hiHouse(i) {
     curH = i === null || i === undefined ? null : String(i);
     document.querySelectorAll("#gChart [data-h]").forEach(function (el) { el.classList.toggle("on", curH !== null && el.getAttribute("data-h") === curH); });
     var box = $("hInfo"); if (!box) return;
     if (curH === null) { box.innerHTML = "<p class=\"hint\">" + esc(t("hHint")) + "</p>"; return; }
     var h = HOUSES[+curH];
-    box.innerHTML = "<b><span>" + (+curH + 1) + "</span>" + esc(h[0]) + "</b><p>" + esc(h[lang === "ru" ? 2 : 1]) + "</p>";
+    box.innerHTML = "<b><span>" + (+curH + 1) + "</span>" + esc(h[0]) + "</b><p>" + esc(h[lang === "ru" ? 2 : 1]) + "</p>" + hExtra(+curH + 1);
   }
   (function () {
     var box = $("gChart");
