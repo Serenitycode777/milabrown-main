@@ -357,75 +357,97 @@
       el.classList.add("ping"); setTimeout(function () { el.classList.remove("ping"); }, 2200);
     });
   })();
-  // ---------- key transits of the year ----------
-  var KEY_YEAR = 2027, keyCache = null;
-  function keyEvents() {
+  // ---------- key transits of the year (timeline) ----------
+  var KEY_YEAR = 2027, keyCache = null, DAYMS = 864e5;
+  function keyData() {
     if (keyCache) return keyCache;
-    var ev = [], t0 = Date.UTC(KEY_YEAR, 0, 1), t1 = Date.UTC(KEY_YEAR + 1, 0, 1), step = 12 * 36e5;
-    // sign changes of the slow planets and Mars
-    ["Ju", "Sa", "Ra", "Ma"].forEach(function (k) {
-      var a = new Date(t0), sa = Math.floor(sid(k, a) / 30);
-      for (var ms = t0 + step; ms <= t1; ms += step) {
+    var t0 = Date.UTC(KEY_YEAR, 0, 1), t1 = Date.UTC(KEY_YEAR + 1, 0, 1), step = 12 * 36e5, d = { t0: t0, t1: t1, sign: {}, retro: {}, ecl: [] };
+    function walkSigns(k, from, to) {
+      var out = [], a = new Date(from), sa = Math.floor(sid(k, a) / 30), cur = { sign: sa, from: null, to: null };
+      for (var ms = from + step; ms <= to; ms += step) {
         var b = new Date(ms), sb = Math.floor(sid(k, b) / 30);
-        if (sb !== sa) { var x = crossing(k, a, b); ev.push({ at: x, type: "in", k: k, to: Math.floor(sid(k, new Date(x.getTime() + 6e4)) / 30), big: k !== "Ma", back: k !== "Ra" && info(k, new Date(x.getTime() + 6e4)).retro }); }
+        if (sb !== sa) { var x = crossing(k, a, b); cur.to = x; out.push(cur); cur = { sign: Math.floor(sid(k, new Date(x.getTime() + 6e4)) / 30), from: x, to: null }; }
         a = b; sa = sb;
       }
-    });
-    // stations (turning retrograde / direct)
-    ["Ju", "Sa", "Ma", "Me", "Ve"].forEach(function (k) {
-      var a = new Date(t0), ra = info(k, a).retro;
-      for (var ms = t0 + step; ms <= t1; ms += step) {
+      out.push(cur);
+      return out.filter(function (g) { return (g.to === null || g.to.getTime() > t0) && (g.from === null || g.from.getTime() < t1); });
+    }
+    function walkRetro(k, from, to) {
+      var out = [], a = new Date(from), ra = info(k, a).retro, cur = ra ? { from: null, to: null } : null;
+      for (var ms = from + step; ms <= to; ms += step) {
         var b = new Date(ms), rb = info(k, b).retro;
         if (rb !== ra) {
           var lo = a, hi = b;
           for (var i = 0; i < 22; i++) { var m = new Date((lo.getTime() + hi.getTime()) / 2); if (info(k, m).retro === ra) lo = m; else hi = m; }
-          ev.push({ at: hi, type: rb ? "rx" : "dir", k: k, sign: Math.floor(sid(k, hi) / 30), big: k === "Ju" || k === "Sa" });
+          if (rb) cur = { from: hi, to: null }; else { cur.to = hi; out.push(cur); cur = null; }
         }
         a = b; ra = rb;
       }
-    });
-    // eclipses
+      if (cur) out.push(cur);
+      return out.filter(function (g) { return (g.to === null || g.to.getTime() > t0) && (g.from === null || g.from.getTime() < t1); });
+    }
+    ["Ju", "Sa", "Ma", "Ra"].forEach(function (k) { d.sign[k] = walkSigns(k, t0 - (k === "Ma" ? 1 : 2.6) * 365 * DAYMS, t1 + (k === "Ra" ? 3 : 1.5) * 365 * DAYMS); });
+    ["Ju", "Sa", "Ma", "Me"].forEach(function (k) { d.retro[k] = walkRetro(k, t0 - 400 * DAYMS, t1 + 400 * DAYMS); });
     try {
       var le = A.SearchLunarEclipse(new Date(t0));
-      while (le.peak.date.getTime() < t1) { if (le.kind !== "penumbral") ev.push({ at: le.peak.date, type: "le", sign: Math.floor(sid("Mo", le.peak.date) / 30), kind: le.kind, big: true }); le = A.NextLunarEclipse(le.peak); }
+      while (le.peak.date.getTime() < t1) { if (le.kind !== "penumbral") d.ecl.push({ at: le.peak.date, kind: le.kind, lunar: true, sign: Math.floor(sid("Mo", le.peak.date) / 30) }); le = A.NextLunarEclipse(le.peak); }
       var se = A.SearchGlobalSolarEclipse(new Date(t0));
-      while (se.peak.date.getTime() < t1) { ev.push({ at: se.peak.date, type: "se", sign: Math.floor(sid("Su", se.peak.date) / 30), kind: se.kind, big: true }); se = A.NextGlobalSolarEclipse(se.peak); }
+      while (se.peak.date.getTime() < t1) { d.ecl.push({ at: se.peak.date, kind: se.kind, lunar: false, sign: Math.floor(sid("Su", se.peak.date) / 30) }); se = A.NextGlobalSolarEclipse(se.peak); }
     } catch (e) {}
-    ev.sort(function (x, y) { return x.at - y.at; });
-    return (keyCache = ev);
-  }
-  var rahuCache;
-  function rahuNext() {
-    if (rahuCache !== undefined) return rahuCache;
-    var a = new Date(Date.UTC(KEY_YEAR + 1, 0, 1)), sa = Math.floor(sid("Ra", a) / 30); rahuCache = null;
-    for (var i = 1; i <= 365 * 3 * 2; i++) { var b = new Date(a.getTime() + 12 * 36e5), sb = Math.floor(sid("Ra", b) / 30); if (sb !== sa) { var x = crossing("Ra", a, b); rahuCache = { at: x, to: Math.floor(sid("Ra", new Date(x.getTime() + 6e4)) / 30) }; break; } a = b; sa = sb; }
-    return rahuCache;
-  }
-  function keyText(e) {
-    var ru = lang === "ru";
-    if (e.type === "in") {
-      if (e.k === "Ra") return ru ? pname("Ra") + " → " + sname(e.to) + ", " + pname("Ke") + " → " + sname((e.to + 6) % 12) : pname("Ra") + " enters " + sname(e.to) + ", " + pname("Ke") + " enters " + sname((e.to + 6) % 12);
-      if (e.back) return ru ? pname(e.k) + " возвращается в знак " + sname(e.to) + " (ретро)" : pname(e.k) + " re-enters " + sname(e.to) + " (retrograde)";
-      return ru ? pname(e.k) + " входит в знак " + sname(e.to) : pname(e.k) + " enters " + sname(e.to);
-    }
-    if (e.type === "rx") return ru ? pname(e.k) + " становится ретроградным (" + sname(e.sign) + ")" : pname(e.k) + " turns retrograde (" + sname(e.sign) + ")";
-    if (e.type === "dir") return ru ? pname(e.k) + " становится директным (" + sname(e.sign) + ")" : pname(e.k) + " turns direct (" + sname(e.sign) + ")";
-    var kind = { total: ["total", "полное"], annular: ["annular", "кольцеобразное"], partial: ["partial", "частное"], hybrid: ["hybrid", "гибридное"] }[e.kind] || ["", ""];
-    if (e.type === "le") return ru ? "Лунное затмение, " + kind[1] + " (" + sname(e.sign) + ")" : "Lunar eclipse, " + kind[0] + " (" + sname(e.sign) + ")";
-    return ru ? "Солнечное затмение, " + kind[1] + " (" + sname(e.sign) + ")" : "Solar eclipse, " + kind[0] + " (" + sname(e.sign) + ")";
+    d.ecl.sort(function (x, y) { return x.at - y.at; });
+    return (keyCache = d);
   }
   function renderKey(tz) {
     var box = $("key27"); if (!box) return;
     if (!A) { box.innerHTML = ""; return; }
-    var ru = lang === "ru", ev = keyEvents(), h = "<h3>" + (ru ? "Главные транзиты " + KEY_YEAR + " года" : "Key transits of " + KEY_YEAR) + "</h3>";
-    h += '<p class="sub">' + (ru ? "Смены знаков медленных планет, развороты, затмения. Сидерический зодиак (Лахири), время: " : "Sign changes of the slow planets, stations and eclipses. Sidereal zodiac (Lahiri), times in ") + esc(zoneLabel(tz)) + "</p><hr>";
-    h += '<table class="ttable ktable"><tbody>';
-    ev.forEach(function (e) {
-      var d = e.at.toLocaleDateString(ru ? "ru-RU" : "en-US", { timeZone: tz, day: "numeric", month: "short" });
-      h += '<tr class="' + (e.big ? "hi" : "") + '"><td class="kd">' + esc(d) + '</td><td class="kt">' + esc(fmtHM(e.at, tz)) + '</td><td class="ke">' + esc(keyText(e)) + "</td></tr>";
+    var ru = lang === "ru", d = keyData(), span = d.t1 - d.t0;
+    var dstr = function (x, fallback) { if (!x) return fallback; return x.toLocaleDateString(ru ? "ru-RU" : "en-US", { timeZone: tz, day: "numeric", month: "short", year: x.getUTCFullYear() !== KEY_YEAR ? "numeric" : undefined }).replace(/ г\.$/, ""); };
+    var pc = function (x) { return Math.max(0, Math.min(100, (x - d.t0) / span * 100)); };
+    var rng = function (g) { return dstr(g.from, ru ? "ранее" : "earlier") + " – " + dstr(g.to, ru ? "позже" : "later"); };
+    var abbr = function (n, w) { return w < 8 ? "" : w < 17 ? n.slice(0, 3) : n; };
+    var MON = ru ? ["Я", "Ф", "М", "А", "М", "И", "И", "А", "С", "О", "Н", "Д"] : ["J", "F", "M", "A", "M", "J", "J", "A", "S", "O", "N", "D"];
+    var grid = "", axis = "";
+    for (var m = 0; m < 12; m++) { var mp = pc(Date.UTC(KEY_YEAR, m, 1)); grid += '<i class="gl" style="left:' + mp + '%"></i>'; axis += '<span style="left:' + mp + '%">' + MON[m] + "</span>"; }
+    function segs(list, shift) {
+      return list.map(function (g) {
+        var a = g.from ? pc(g.from.getTime()) : 0, b = g.to ? pc(g.to.getTime()) : 100, w = b - a, sg = (g.sign + (shift || 0)) % 12, nm = sname(sg);
+        return '<span class="seg" style="left:' + a + "%;width:" + w + "%;background:" + EL_COL[SIGNS[sg].el] + '" title="' + esc(nm + ": " + rng(g)) + '"><b>' + glyph(SIGNS[sg].g) + "</b>" + esc(abbr(nm, w)) + "</span>";
+      }).join("");
+    }
+    function rx(list) {
+      return list.map(function (g) {
+        var a = g.from ? pc(g.from.getTime()) : 0, b = g.to ? pc(g.to.getTime()) : 100;
+        return '<span class="rxs" style="left:' + a + "%;width:" + (b - a) + '%" title="' + esc((ru ? "Ретроградность: " : "Retrograde: ") + rng(g)) + '"></span>';
+      }).join("");
+    }
+    var rows = [["Ju", "Ju"], ["Sa", "Sa"], ["Ma", "Ma"], ["Ra", "Ra"]], h = "<h3>" + (ru ? "Главные транзиты " + KEY_YEAR + " года" : "Key transits of " + KEY_YEAR) + "</h3>";
+    h += '<p class="sub">' + esc(ru ? "Где каждая планета в течение года. Цветная полоса: знак, в котором планета находится. Полосатая линия: период ретроградности (планета идёт назад)." : "Where each planet is through the year. The colored bar is the sign the planet is in. The striped line is a retrograde period (the planet moves backward).") + "</p><hr>";
+    h += '<div class="kg"><div class="kr kax"><span class="kl"></span><div class="kb">' + axis + "</div></div>";
+    rows.forEach(function (r) {
+      var k = r[0], lbl = k === "Ra" ? pname("Ra") + " · " + pname("Ke") : pname(k);
+      h += '<div class="kr"><span class="kl">' + esc(lbl) + '</span><div class="kb">' + grid + '<div class="bars">' + segs(d.sign[k]) + "</div>" + (k === "Ra" ? '<div class="bars bars2">' + segs(d.sign[k], 6) + "</div>" : '<div class="rxrow">' + rx(d.retro[k]) + "</div>") + "</div></div>";
     });
-    h += "</tbody></table>";
-    var rn = rahuNext(); if (rn) h += '<p class="foot">' + esc(ru ? pname("Ra") + " и " + pname("Ke") + " не меняют знак в " + KEY_YEAR + " году. Следующая смена: " + rn.at.toLocaleDateString("ru-RU", { timeZone: tz, day: "numeric", month: "long", year: "numeric" }) + ", " + pname("Ra") + " → " + sname(rn.to) + ", " + pname("Ke") + " → " + sname((rn.to + 6) % 12) + "." : pname("Ra") + " and " + pname("Ke") + " stay in their signs through " + KEY_YEAR + ". Next change: " + rn.at.toLocaleDateString("en-US", { timeZone: tz, day: "numeric", month: "long", year: "numeric" }) + ", " + pname("Ra") + " enters " + sname(rn.to) + ", " + pname("Ke") + " enters " + sname((rn.to + 6) % 12) + ".") + "</p>";
+    h += '<div class="kr"><span class="kl">' + esc(pname("Me")) + " ℞</span><div class=\"kb\">" + grid + '<div class="rxrow big">' + rx(d.retro.Me) + "</div></div></div>";
+    h += '<div class="kr"><span class="kl">' + esc(ru ? "Затмения" : "Eclipses") + '</span><div class="kb ecl">' + grid + d.ecl.map(function (e) {
+      var p = pc(e.at.getTime()), nm = (e.lunar ? (ru ? "Лунное" : "Lunar") : (ru ? "Солнечное" : "Solar"));
+      return '<span class="em" style="left:' + p + '%" title="' + esc(nm + " · " + dstr(e.at)) + '"><i class="' + (e.lunar ? "lu" : "so") + '"></i><small>' + esc(dstr(e.at)) + "</small></span>";
+    }).join("") + "</div></div></div>";
+    h += '<p class="klg"><span><i class="rxs"></i>' + esc(ru ? "ретроградность" : "retrograde") + '</span><span><i class="so"></i>' + esc(ru ? "солнечное затмение" : "solar eclipse") + '</span><span><i class="lu"></i>' + esc(ru ? "лунное затмение" : "lunar eclipse") + "</span></p>";
+    // dates, planet by planet
+    h += '<div class="kdates">';
+    ["Ju", "Sa", "Ma", "Ra"].forEach(function (k) {
+      h += "<div><h4>" + esc(k === "Ra" ? pname("Ra") + " · " + pname("Ke") : pname(k)) + "</h4><ul>";
+      d.sign[k].forEach(function (g) {
+        h += "<li><b>" + glyph(SIGNS[g.sign].g) + " " + esc(sname(g.sign)) + (k === "Ra" ? " · " + esc(sname((g.sign + 6) % 12)) : "") + "</b> " + esc(rng(g)) + "</li>";
+      });
+      if (k !== "Ra" && d.retro[k].length) d.retro[k].forEach(function (g) { h += '<li class="rl"><b>℞ ' + esc(ru ? "ретроградность" : "retrograde") + "</b> " + esc(rng(g)) + "</li>"; });
+      h += "</ul></div>";
+    });
+    h += "<div><h4>" + esc(pname("Me") + " ℞") + "</h4><ul>" + d.retro.Me.map(function (g) { return '<li class="rl"><b>℞</b> ' + esc(rng(g)) + "</li>"; }).join("") + "</ul></div>";
+    h += "<div><h4>" + esc(ru ? "Затмения" : "Eclipses") + "</h4><ul>" + d.ecl.map(function (e) {
+      var kd = { total: ["total", "полное"], annular: ["annular", "кольцеобразное"], partial: ["partial", "частное"], hybrid: ["hybrid", "гибридное"] }[e.kind] || ["", ""];
+      return "<li><b>" + esc(dstr(e.at)) + "</b> " + esc(e.lunar ? (ru ? "лунное, " + kd[1] : "lunar, " + kd[0]) : (ru ? "солнечное, " + kd[1] : "solar, " + kd[0])) + " · " + glyph(SIGNS[e.sign].g) + " " + esc(sname(e.sign)) + "</li>";
+    }).join("") + "</ul></div></div>";
     box.innerHTML = h;
   }
   function renderTransits() {

@@ -92,12 +92,36 @@ a{color:inherit}
 @keyframes ping{0%{box-shadow:0 0 0 0 rgba(46,201,214,.8)}100%{box-shadow:0 0 0 22px rgba(46,201,214,0)}}
 .ping{animation:ping 1.1s ease-out 2; border-radius:16px}
 .key27{margin-top:1.4rem}
-.ktable td{font-size:clamp(.88rem,2.1vw,1.02rem)}
-.ktable td.kd{color:#f0d9a0; font-weight:500; white-space:nowrap; width:5.5rem}
-.ktable td.kt{color:#a99cbc; white-space:nowrap; width:4rem; font-variant-numeric:tabular-nums}
-.ktable td.ke{color:#e6dcf0}
-.ktable tr.hi td.ke{color:#fff; font-weight:500}
-.ktable tr.hi td.kd{color:#2ec9d6}
+.kg{display:grid; gap:.55rem; margin-top:.6rem}
+.kr{display:grid; grid-template-columns:4.6rem minmax(0,1fr); gap:.6rem; align-items:center}
+.kl{font-size:.82rem; color:#f0d9a0; font-weight:500; line-height:1.2}
+.kb{position:relative; min-height:2.3rem; min-width:0}
+.kg{overflow:hidden}
+.kb .gl{position:absolute; top:0; bottom:0; width:1px; background:rgba(255,255,255,.09); pointer-events:none}
+.kax .kb{min-height:1.2rem}
+.kax .kb span{position:absolute; top:0; font-size:.72rem; color:#a99cbc; transform:translateX(3px)}
+.bars{position:relative; height:2rem; margin-bottom:.3rem}
+.bars2{margin-top:-.1rem}
+.seg{position:absolute; top:0; height:100%; box-sizing:border-box; border:1px solid rgba(23,11,41,.55); border-radius:7px; display:flex; align-items:center; gap:.25rem; padding:0 .3rem; font-size:.72rem; font-weight:600; color:#170b29; overflow:hidden; white-space:nowrap; opacity:.94}
+.seg b{font-weight:500; font-size:.95rem}
+.rxrow{position:relative; height:.6rem}
+.rxrow.big{height:1.5rem}
+.rxs{position:absolute; top:0; height:100%; border-radius:4px; background:repeating-linear-gradient(135deg,#f0a08a 0 4px,rgba(240,160,138,.25) 4px 8px); border:1px solid #f0a08a; box-sizing:border-box}
+.ecl{min-height:2.7rem}
+.em{position:absolute; top:0; transform:translateX(-50%); display:grid; justify-items:center; gap:.15rem}
+.em small{font-size:.68rem; color:#e6dcf0; white-space:nowrap}
+.so,.lu{display:inline-block; width:14px; height:14px; border-radius:50%}
+.so{background:#f2a900; box-shadow:0 0 0 3px rgba(242,169,0,.25)} .lu{background:#e8e4f4; box-shadow:0 0 0 3px rgba(232,228,244,.22)}
+.klg{display:flex; flex-wrap:wrap; gap:.4rem 1.2rem; font-size:.78rem; color:#a99cbc; margin:.9rem 0 0}
+.klg span{display:inline-flex; align-items:center; gap:.4rem}
+.klg .rxs{position:static; width:22px; height:10px}
+.kdates{display:grid; grid-template-columns:repeat(auto-fit,minmax(15rem,1fr)); gap:1.1rem 1.6rem; margin-top:1.4rem; padding-top:1.2rem; border-top:1px solid rgba(255,255,255,.1)}
+.kdates h4{font:500 .98rem var(--sans); color:#f0d9a0; margin:0 0 .4rem}
+.kdates ul{list-style:none; margin:0; padding:0; display:grid; gap:.3rem}
+.kdates li{font-size:.9rem; color:#e6dcf0; line-height:1.35}
+.kdates li b{color:#fff; font-weight:500; margin-right:.35rem}
+.kdates li.rl b{color:#f0a08a}
+@media (max-width:600px){.kr{grid-template-columns:3.4rem minmax(0,1fr); gap:.4rem}.kl{font-size:.72rem}.seg{padding:0 .2rem;font-size:.66rem}}
 .ttable td.hs{color:#8fc4b8; font-weight:500; text-align:center; font-size:1.2em}
 .ttable th:last-child{text-align:center}
 .rpill{display:inline-block; font-size:.62em; font-weight:600; color:#e6a08c; border:1px solid #e6a08c; border-radius:5px; padding:0 .32em; margin-left:.45em; vertical-align:.2em}
@@ -474,7 +498,7 @@ footer{padding:1.5rem 0 2.5rem; text-align:center; color:var(--muted); font-size
 <script src="https://cdn.jsdelivr.net/npm/astronomy-engine@2.1.19/astronomy.browser.min.js"></script>
 <script src="planets.js"></script>
 <script src="nakdeity.js"></script>
-<script src="vedic.js?v=20261210l"></script>
+<script src="vedic.js?v=20261210m"></script>
 <script src="padas.js"></script>
 </body>
 </html>
