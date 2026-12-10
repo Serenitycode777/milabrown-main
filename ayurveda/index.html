@@ -159,6 +159,18 @@ figure{margin:0}
 .bar div i{display:block;height:100%;border-radius:12px}
 .q-res .actions{display:flex;flex-wrap:wrap;gap:12px}
 .small{font-size:.8125rem;color:var(--ink-soft)}
+.keep{display:grid;gap:12px;background:var(--mist);border:1px solid var(--stone);border-radius:18px;padding:20px 22px}
+.keep-row{display:grid;grid-template-columns:1fr 1.3fr;gap:10px}
+@media (max-width:560px){.keep-row{grid-template-columns:1fr}}
+.keep input[type=text],.keep input[type=email]{font:inherit;font-size:.9375rem;padding:12px 16px;border-radius:12px;border:1px solid var(--stone);background:#fff;color:var(--ink);width:100%}
+.keep input:focus{outline:2px solid var(--aqua);outline-offset:1px}
+.keep .ck{display:flex;gap:10px;align-items:flex-start;font-size:.875rem;color:var(--ink-soft);cursor:pointer}
+.keep .ck input{width:18px;height:18px;margin-top:2px;accent-color:var(--indigo);flex:none}
+.keep .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.keep .actions{display:flex;flex-wrap:wrap;gap:10px}
+.keep .btn[disabled]{opacity:.55;cursor:wait}
+#k-msg{min-height:1.2em}#k-msg.ok{color:#2f7a5b}#k-msg.err{color:#a1423b}
+#pdf-sheet{position:fixed;left:-10000px;top:0;width:794px;background:#fff;color:#2e2840;font-family:var(--body);font-weight:300}
 
 /* principles */
 .princ{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
@@ -752,18 +764,87 @@ footer .disc{max-width:90ch;font-size:.8125rem;color:rgba(250,242,221,.6)}
     return {t:names[o[0]]+" type",d:[o[0]]};
   }
   function bars(p){return '<div class="bars">'+[0,1,2].map(function(k){return '<div class="bar"><span>'+names[k]+'</span><div><i style="width:'+p[k]+'%;background:'+cols[k]+'"></i></div><span>'+p[k]+'%</span></div>'}).join("")+'</div>'}
+  var TIPS=[
+    ["Eat warm, cooked, slightly oily meals at regular times.","Keep a steady daily routine and be in bed before 10 pm.","Try a warm-oil self-massage (abhyanga) and gentle, grounding yoga.","Go easy on cold, dry or raw food and on too much screen time."],
+    ["Choose cooling, fresh foods and go easy on chili, coffee and alcohol.","Do not skip meals. Make midday your main meal.","Schedule rest and time in nature. Avoid working late into the night.","Try slow, long exhales when you feel pressure rising."],
+    ["Choose light, warm, spiced food. Go easy on heavy, sweet and cold dairy foods.","Rise early and move every day: brisk walks or dynamic yoga.","Try something new each week to keep your energy fresh.","Start the day with warm water or ginger tea."]];
+  var FN="https://sldavkemqnsruvgghnbm.supabase.co/functions/v1/ayurveda-email", SBK="sb_publishable_CqLtNh6mFW-VVRP0P23_jA_D-UUrkVr";
+  var last=null;
+  function tipsFor(ln,up){
+    var ds=(up>=0&&ln.d.indexOf(up)<0)?ln.d.concat([up]):ln.d, per=ds.length>1?2:4, out=[];
+    ds.forEach(function(d){TIPS[d].slice(0,per).forEach(function(t){if(out.indexOf(t)<0)out.push(t)})});
+    return out;
+  }
   function done(){
-    var pn=pct(s[0]), pc=pct(s[1]), ln=label(pn), lc=label(pc);
+    var pn=pct(s[0]), pc=pct(s[1]), ln=label(pn);
     var up=-1,mx=9; for(var k=0;k<3;k++){var df=pc[k]-pn[k]; if(df>mx){mx=df;up=k}}
     var msg= up<0 ? "Your current state is close to your natural balance. Keep doing what works for you." : names[up]+" looks raised compared with your nature. This is the first place we would look when planning support.";
+    last={pn:pn,pc:pc,ln:ln,up:up,msg:msg,tips:tipsFor(ln,up)};
     box.innerHTML='<div class="q-res"><div class="q-count">Your result</div><div class="q-title">'+ln.t+'</div>'+
       '<p>'+ln.d.map(function(d){return texts[d]}).join(" ")+'</p>'+
       '<div><div class="q-count" style="margin-bottom:8px">Your nature (prakriti)</div>'+bars(pn)+'</div>'+
       '<div><div class="q-count" style="margin-bottom:8px">How you feel lately (vikriti)</div>'+bars(pc)+'</div>'+
       '<p><b style="font-weight:500">'+msg+'</b></p>'+
+      '<div class="keep"><div class="q-count">Keep your result</div>'+
+        '<div class="keep-row"><input type="text" id="k-name" placeholder="Your name (optional)" autocomplete="given-name" maxlength="60" aria-label="Your name"><input type="email" id="k-mail" placeholder="Your email" autocomplete="email" maxlength="120" aria-label="Your email"></div>'+
+        '<input class="hp" type="text" id="k-hp" tabindex="-1" autocomplete="off" aria-hidden="true">'+
+        '<label class="ck"><input type="checkbox" id="k-news"><span>Also send me news and offers from Mila (optional)</span></label>'+
+        '<div class="actions"><button class="btn" id="k-send" type="button">✉ Email me my result</button><button class="btn ghost" id="k-pdf" type="button">⬇ Save as PDF</button></div>'+
+        '<p class="small" id="k-msg" role="status"></p>'+
+        '<p class="small">Your email is used to send your result. Mila will see it in her requests and may reply personally. The PDF is made on your device and needs no email.</p></div>'+
       '<p class="small">This is a playful guide based on your own answers. A VedaPulse reading shows your actual balance, and a consultation turns it into a plan.</p>'+
       '<div class="actions"><a class="btn" href="https://milabrown.pro/?service=13#book">Book VedaPulse</a><a class="btn ghost" href="#glossary">See the glossary</a><button class="btn ghost" id="q-again" type="button">Start again</button></div></div>';
-    document.getElementById("q-again").onclick=function(){i=0;hist=[];order=[];s=[[0,0,0],[0,0,0]];ask();box.scrollIntoView({block:"center",behavior:"smooth"})};
+    document.getElementById("q-again").onclick=function(){i=0;hist=[];order=[];last=null;s=[[0,0,0],[0,0,0]];ask();box.scrollIntoView({block:"center",behavior:"smooth"})};
+    document.getElementById("k-send").onclick=sendMail;
+    document.getElementById("k-pdf").onclick=savePdf;
+  }
+  function say(t,c){var m=document.getElementById("k-msg"); if(m){m.textContent=t;m.className="small "+(c||"")}}
+  function sendMail(){
+    var em=document.getElementById("k-mail").value.trim(), b=document.getElementById("k-send");
+    if(!/^\S+@\S+\.\S+$/.test(em)){say("Please add a valid email address.","err");return}
+    b.disabled=true; b.textContent="Sending…"; say("");
+    fetch(FN,{method:"POST",headers:{"Content-Type":"application/json",apikey:SBK,Authorization:"Bearer "+SBK},body:JSON.stringify({
+      email:em,name:document.getElementById("k-name").value.trim(),news:document.getElementById("k-news").checked,hp:document.getElementById("k-hp").value,
+      nature:last.pn,lately:last.pc})})
+    .then(function(r){return r.json().catch(function(){return{}}).then(function(j){if(!r.ok||!j.ok)throw new Error(j.error||"send")})})
+    .then(function(){say("Sent! Please check your inbox, and your spam folder just in case.","ok");b.textContent="✉ Sent"})
+    .catch(function(e){
+      say(e.message==="too_many"?"Too many tries. Please wait a little and try again.":e.message==="bad_email"?"Please check your email address.":"Sorry, the email could not be sent. You can still save your result as a PDF.","err");
+      b.disabled=false;b.textContent="✉ Email me my result"});
+  }
+  function loadJs(src){return new Promise(function(res,rej){var x=document.createElement("script");x.src=src;x.onload=res;x.onerror=function(){rej(new Error("load"))};document.head.appendChild(x)})}
+  function sheetBars(p){return names.map(function(n,k){return '<div style="display:grid;grid-template-columns:70px 1fr 44px;gap:12px;align-items:center;font-size:15px;margin:7px 0"><span>'+n+'</span><div style="height:12px;border-radius:12px;background:#e4e2e6;overflow:hidden"><div style="height:100%;width:'+Math.max(p[k],1)+'%;background:'+cols[k]+';border-radius:12px"></div></div><span style="text-align:right">'+p[k]+'%</span></div>'}).join("")}
+  function savePdf(){
+    var b=document.getElementById("k-pdf"); b.disabled=true; b.textContent="Preparing…"; say("");
+    var nm=document.getElementById("k-name").value.trim().replace(/[<>&"]/g,"");
+    var d=new Date().toLocaleDateString("en-US",{year:"numeric",month:"long",day:"numeric"});
+    var old=document.getElementById("pdf-sheet"); if(old) old.remove();
+    var sh=document.createElement("div"); sh.id="pdf-sheet";
+    sh.innerHTML='<div style="background:#2e2552;color:#faf2dd;padding:30px 48px"><div style="font-family:\'Cormorant Garamond\',serif;font-size:30px;letter-spacing:5px;text-transform:uppercase">Mila Brown</div><div style="font-size:12px;letter-spacing:4px;text-transform:uppercase;color:#a99fd0;margin-top:4px">Ayurveda · The art of living</div></div>'+
+      '<div style="padding:34px 48px 30px"><div style="font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#ab9fa7">Dosha self-check'+(nm?' · '+nm:'')+' · '+d+'</div>'+
+      '<div style="font-family:\'Cormorant Garamond\',serif;font-size:46px;line-height:1.05;color:#5b4b88;margin:10px 0 12px">'+last.ln.t+'</div>'+
+      '<p style="margin:0 0 18px;font-size:16px;line-height:1.6">'+last.ln.d.map(function(x){return texts[x]}).join(" ")+'</p>'+
+      '<div style="font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#ab9fa7;margin:14px 0 4px">Your nature (prakriti)</div>'+sheetBars(last.pn)+
+      '<div style="font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#ab9fa7;margin:18px 0 4px">How you feel lately (vikriti)</div>'+sheetBars(last.pc)+
+      '<p style="margin:18px 0 0;font-size:16px;line-height:1.6;font-weight:500">'+last.msg+'</p>'+
+      '<div style="font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#ab9fa7;margin:24px 0 6px">A few gentle ideas to start with</div>'+
+      '<ul style="margin:0;padding-left:20px;font-size:15px;line-height:1.6">'+last.tips.map(function(t){return '<li style="margin:0 0 5px">'+t+'</li>'}).join("")+'</ul>'+
+      '<div style="margin-top:26px;background:#faf2dd;border-radius:14px;padding:18px 22px;font-size:15px;line-height:1.6"><b style="font-weight:500">Your next step: VedaPulse diagnostics</b><br>Your dosha balance and stress levels, and a personal plan for food, routine and rest.<br><span style="color:#5b4b88">milabrown.pro/?service=13#book</span></div>'+
+      '<p style="margin:22px 0 0;font-size:11.5px;line-height:1.6;color:#8a8296">This self-check is a playful guide based on your own answers. It is not a medical diagnosis and does not replace care from your doctor. © Mila Brown · Serenity World · milabrown.pro/ayurveda</p></div>';
+    document.body.appendChild(sh);
+    Promise.all([window.html2canvas?0:loadJs("https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"),window.jspdf?0:loadJs("https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js")])
+    .then(function(){return (document.fonts&&document.fonts.ready)||0})
+    .then(function(){return window.html2canvas(sh,{scale:2,backgroundColor:"#ffffff",logging:false})})
+    .then(function(cv){
+      var pdf=new window.jspdf.jsPDF({unit:"pt",format:"a4"}), W=pdf.internal.pageSize.getWidth(), H=pdf.internal.pageSize.getHeight();
+      var w=W, h=cv.height*W/cv.width; if(h>H){w=W*H/h;h=H}
+      pdf.addImage(cv.toDataURL("image/jpeg",.92),"JPEG",(W-w)/2,0,w,h);
+      pdf.link(0,h*0.78,W,h*0.1,{url:"https://milabrown.pro/?service=13#book"});
+      pdf.save("Ayurveda-dosha-result-Mila-Brown.pdf");
+      say("Your PDF is saved to your downloads.","ok");
+    })
+    .catch(function(){say("Sorry, the PDF could not be made here. Try the email option instead.","err")})
+    .then(function(){sh.remove();b.disabled=false;b.textContent="⬇ Save as PDF"});
   }
   box.addEventListener("click",function(e){
     var b=e.target.closest(".q-opt"); if(!b) return;
