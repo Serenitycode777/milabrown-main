@@ -421,7 +421,8 @@
       }).join("");
     }
     var rows = [["Ju", "Ju"], ["Sa", "Sa"], ["Ma", "Ma"], ["Ra", "Ra"]], h = "<h3>" + (ru ? "Главные транзиты " + KEY_YEAR + " года" : "Key transits of " + KEY_YEAR) + "</h3>";
-    h += '<p class="sub">' + esc(ru ? "Где каждая планета в течение года. Цветная полоса: знак, в котором планета находится. Полосатая линия: период ретроградности (планета идёт назад)." : "Where each planet is through the year. The colored bar is the sign the planet is in. The striped line is a retrograde period (the planet moves backward).") + "</p><hr>";
+    h += '<p class="sub">' + esc(ru ? "Где каждая планета в течение года. Цветная полоса: знак, в котором планета находится. Полосатая линия: период ретроградности (планета идёт назад)." : "Where each planet is through the year. The colored bar is the sign the planet is in. The striped line is a retrograde period (the planet moves backward).") + "</p>";
+    h += '<p class="kfast">' + esc(ru ? "Солнце и Луна не показаны: они двигаются слишком быстро. Солнце проводит в одном знаке (доме) около месяца и за год проходит весь зодиак. Луна проводит в знаке около 2,5 суток (примерно 13° в день), в одной накшатре около суток, и обходит весь зодиак за 27 дней." : "The Sun and Moon are not shown because they move too fast. The Sun stays in one sign (house) for about a month and crosses the whole zodiac in a year. The Moon stays in a sign for about 2.5 days (roughly 13° a day), in one nakshatra for about a day, and circles the whole zodiac in 27 days.") + "</p><hr>";
     h += '<div class="kg"><div class="kr kax"><span class="kl"></span><div class="kb">' + axis + "</div></div>";
     rows.forEach(function (r) {
       var k = r[0], lbl = k === "Ra" ? pname("Ra") + " · " + pname("Ke") : pname(k);
