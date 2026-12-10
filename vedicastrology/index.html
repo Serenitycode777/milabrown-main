@@ -322,6 +322,12 @@ html[lang="ru"] .nakwheel .wl-en.wl-inline,html:not([lang="ru"]) .nakwheel .wl-r
 .compare span{font-family:var(--serif); font-size:1.4rem}
 
 .cpgrid{display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:1rem; margin:0 0 2.2rem}
+.cpgrid .cpc{--c:#9d8fc4; position:relative; background:#fff; border:1px solid #e3deea; border-top:6px solid var(--c); border-radius:18px; padding:1.3rem 1.2rem 1.3rem; box-shadow:0 14px 30px -22px rgba(46,40,64,.5); transition:transform .2s, box-shadow .2s}
+.cpgrid .cpc:hover{transform:translateY(-3px); box-shadow:0 18px 34px -20px rgba(46,40,64,.55)}
+.cpgrid .cpc.c1{--c:#9d8fc4} .cpgrid .cpc.c2{--c:#e0a763} .cpgrid .cpc.c3{--c:#57a7ac} .cpgrid .cpc.c4{--c:#e6a08c}
+.cpgrid .cpn{display:grid; place-items:center; width:2rem; height:2rem; border-radius:50%; background:color-mix(in srgb,var(--c) 22%,#fff); color:#3d2f6b; font:600 .95rem var(--sans); margin-bottom:.7rem}
+.cpgrid .cpc p{color:#4a4160; line-height:1.55}
+.cpact{background:linear-gradient(135deg,#f3effa,#fff9e3); border:1px solid #e3deea; border-radius:18px; padding:1.2rem 1.4rem}
 .cpgrid .card h3{font-size:1.3rem; margin-bottom:.4rem}
 .cpgrid .card p{margin:0}
 .cpact{display:flex; flex-wrap:wrap; gap:.8rem; align-items:center}
@@ -522,7 +528,7 @@ footer{padding:1.5rem 0 2.5rem; text-align:center; color:var(--muted); font-size
 <script src="https://cdn.jsdelivr.net/npm/astronomy-engine@2.1.19/astronomy.browser.min.js"></script>
 <script src="planets.js"></script>
 <script src="nakdeity.js"></script>
-<script src="vedic.js?v=20261210r"></script>
+<script src="vedic.js?v=20261210s"></script>
 <script src="padas.js"></script>
 </body>
 </html>

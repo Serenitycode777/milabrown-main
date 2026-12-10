@@ -704,7 +704,7 @@
     lagSel.innerHTML = SIGNS.map(function (s, i) { return '<option value="' + i + '">' + esc(s[lang]) + "</option>"; }).join(""); lagSel.value = lv;
     var ms = $("ssMoon"), mv = ms.value;
     ms.innerHTML = '<option value="">' + esc(t("choose")) + "</option>" + SIGNS.map(function (s, i) { return '<option value="' + i + '">' + esc(s[lang]) + "</option>"; }).join(""); ms.value = mv;
-    $("cpGrid").innerHTML = t("cpPoints").map(function (p) { return '<div class="card"><h3>' + esc(p[0]) + "</h3><p>" + esc(p[1]) + "</p></div>"; }).join("");
+    $("cpGrid").innerHTML = t("cpPoints").map(function (p, i) { return '<div class="card cpc c' + (i + 1) + '"><span class="cpn">' + (i + 1) + "</span><h3>" + esc(p[0]) + "</h3><p>" + esc(p[1]) + "</p></div>"; }).join("");
     $("cpBtn").setAttribute("href", "/vedicastrology/compatibilitytool/?lang=" + lang);
     renderAll();
   }
