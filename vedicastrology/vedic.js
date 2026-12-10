@@ -570,7 +570,7 @@
     $("ring").innerHTML = s; $("ring").setAttribute("aria-label", t("perTitle"));
     // houses
     var g = '<polygon class="lag" points="' + NI[0].poly + '"/>' + NI.map(function (n, i) { return '<polygon class="hp" data-h="' + i + '" tabindex="0" points="' + n.poly + '"><title>' + (i + 1) + " " + esc(HOUSES[i][0]) + "</title></polygon>"; }).join("") + '<rect class="ln" x="0" y="0" width="400" height="400"/><path class="ln" d="M0,0L400,400M400,0L0,400M200,0L400,200L200,400L0,200Z"/>';
-    NI.forEach(function (n, i) { var x = n.txt[0], y = n.txt[1]; g += '<text class="hn" data-h="' + i + '" x="' + x + '" y="' + (y + 4) + '">' + (i + 1) + '</text><text class="hs" data-h="' + i + '" x="' + x + '" y="' + (y + 18) + '">' + esc(HOUSES[i][0]) + "</text>"; });
+    NI.forEach(function (n, i) { var x = n.txt[0], y = n.txt[1]; g += '<text class="hn" data-h="' + i + '" x="' + x + '" y="' + (y - 6) + '">' + (i + 1) + '</text><text class="hs" data-h="' + i + '" x="' + x + '" y="' + (y + 18) + '">' + esc(HOUSES[i][0]) + "</text>"; });
     $("gChart").innerHTML = g; $("gChart").setAttribute("aria-label", t("gTitle")); hiHouse(curH);
     $("gList").innerHTML = t("guide").map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("");
     // vedic vs western
