@@ -390,7 +390,7 @@
     ["Ju", "Sa", "Ma", "Me"].forEach(function (k) { d.retro[k] = walkRetro(k, t0 - 400 * DAYMS, t1 + 400 * DAYMS); });
     try {
       var le = A.SearchLunarEclipse(new Date(t0));
-      while (le.peak.date.getTime() < t1) { if (le.kind !== "penumbral") d.ecl.push({ at: le.peak.date, kind: le.kind, lunar: true, sign: Math.floor(sid("Mo", le.peak.date) / 30) }); le = A.NextLunarEclipse(le.peak); }
+      while (le.peak.date.getTime() < t1) { d.ecl.push({ at: le.peak.date, kind: le.kind, lunar: true, sign: Math.floor(sid("Mo", le.peak.date) / 30) }); le = A.NextLunarEclipse(le.peak); }
       var se = A.SearchGlobalSolarEclipse(new Date(t0));
       while (se.peak.date.getTime() < t1) { d.ecl.push({ at: se.peak.date, kind: se.kind, lunar: false, sign: Math.floor(sid("Su", se.peak.date) / 30) }); se = A.NextGlobalSolarEclipse(se.peak); }
     } catch (e) {}
@@ -429,11 +429,11 @@
       h += '<div class="kr"><span class="kl">' + esc(lbl) + '</span><div class="kb">' + grid + '<div class="bars">' + segs(d.sign[k]) + "</div>" + (k === "Ra" ? '<div class="bars bars2">' + segs(d.sign[k], 6) + "</div>" : '<div class="rxrow">' + rx(d.retro[k]) + "</div>") + "</div></div>";
     });
     h += '<div class="kr"><span class="kl">' + esc(pname("Me")) + " ℞</span><div class=\"kb\">" + grid + '<div class="rxrow big">' + rx(d.retro.Me) + "</div></div></div>";
-    h += '<div class="kr"><span class="kl">' + esc(ru ? "Затмения" : "Eclipses") + '</span><div class="kb ecl">' + grid + d.ecl.map(function (e) {
+    h += '<div class="kr"><span class="kl">' + esc(ru ? "Затмения" : "Eclipses") + '</span><div class="kb ecl">' + grid + d.ecl.map(function (e, ei) {
       var p = pc(e.at.getTime()), nm = (e.lunar ? (ru ? "Лунное" : "Lunar") : (ru ? "Солнечное" : "Solar"));
-      return '<span class="em" style="left:' + p + '%" title="' + esc(nm + " · " + dstr(e.at)) + '"><i class="' + (e.lunar ? "lu" : "so") + '"></i><small>' + esc(dstr(e.at)) + "</small></span>";
+      return '<span class="em' + (ei % 2 ? " lo" : "") + '" style="left:' + p + '%" title="' + esc(nm + " · " + dstr(e.at)) + '"><i class="' + (e.lunar ? "lu" + (e.kind === "penumbral" ? " pen" : "") : "so") + '"></i><small>' + esc(dstr(e.at)) + "</small></span>";
     }).join("") + "</div></div></div>";
-    h += '<p class="klg"><span><i class="rxs"></i>' + esc(ru ? "ретроградность" : "retrograde") + '</span><span><i class="so"></i>' + esc(ru ? "солнечное затмение" : "solar eclipse") + '</span><span><i class="lu"></i>' + esc(ru ? "лунное затмение" : "lunar eclipse") + "</span></p>";
+    h += '<p class="klg"><span><i class="rxs"></i>' + esc(ru ? "ретроградность" : "retrograde") + '</span><span><i class="so"></i>' + esc(ru ? "солнечное затмение" : "solar eclipse") + '</span><span><i class="lu pen"></i>' + esc(ru ? "лунное затмение (полутеневое)" : "lunar eclipse (penumbral)") + "</span></p>";
     // dates, planet by planet
     h += '<div class="kdates">';
     ["Ju", "Sa", "Ma", "Ra"].forEach(function (k) {
@@ -446,9 +446,9 @@
     });
     h += "<div><h4>" + esc(pname("Me") + " ℞") + "</h4><ul>" + d.retro.Me.map(function (g) { return '<li class="rl"><b>℞</b> ' + esc(rng(g)) + "</li>"; }).join("") + "</ul></div>";
     h += "<div><h4>" + esc(ru ? "Затмения" : "Eclipses") + "</h4><ul>" + d.ecl.map(function (e) {
-      var kd = { total: ["total", "полное"], annular: ["annular", "кольцеобразное"], partial: ["partial", "частное"], hybrid: ["hybrid", "гибридное"] }[e.kind] || ["", ""];
+      var kd = { penumbral: ["penumbral", "полутеневое"], total: ["total", "полное"], annular: ["annular", "кольцеобразное"], partial: ["partial", "частное"], hybrid: ["hybrid", "гибридное"] }[e.kind] || ["", ""];
       return "<li><b>" + esc(dstr(e.at)) + "</b> " + esc(e.lunar ? (ru ? "лунное, " + kd[1] : "lunar, " + kd[0]) : (ru ? "солнечное, " + kd[1] : "solar, " + kd[0])) + " · " + glyph(SIGNS[e.sign].g) + " " + esc(sname(e.sign)) + "</li>";
-    }).join("") + "</ul></div></div>";
+    }).join("") + '</ul><p class="kn">' + esc(ru ? "Полутеневые лунные затмения очень слабые, и многие джйотиш-астрологи их не считают." : "Penumbral lunar eclipses are very subtle, and many Jyotish teachers do not count them.") + "</p></div></div>";
     box.innerHTML = h;
   }
   function renderTransits() {
