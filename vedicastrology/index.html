@@ -91,6 +91,13 @@ a{color:inherit}
 .ttable td.hs a.xl{text-underline-offset:6px}
 @keyframes ping{0%{box-shadow:0 0 0 0 rgba(46,201,214,.8)}100%{box-shadow:0 0 0 22px rgba(46,201,214,0)}}
 .ping{animation:ping 1.1s ease-out 2; border-radius:16px}
+.key27{margin-top:1.4rem}
+.ktable td{font-size:clamp(.88rem,2.1vw,1.02rem)}
+.ktable td.kd{color:#f0d9a0; font-weight:500; white-space:nowrap; width:5.5rem}
+.ktable td.kt{color:#a99cbc; white-space:nowrap; width:4rem; font-variant-numeric:tabular-nums}
+.ktable td.ke{color:#e6dcf0}
+.ktable tr.hi td.ke{color:#fff; font-weight:500}
+.ktable tr.hi td.kd{color:#2ec9d6}
 .ttable td.hs{color:#8fc4b8; font-weight:500; text-align:center; font-size:1.2em}
 .ttable th:last-child{text-align:center}
 .rpill{display:inline-block; font-size:.62em; font-weight:600; color:#e6a08c; border:1px solid #e6a08c; border-radius:5px; padding:0 .32em; margin-left:.45em; vertical-align:.2em}
@@ -342,6 +349,7 @@ footer{padding:1.5rem 0 2.5rem; text-align:center; color:var(--muted); font-size
         </div>
       </div>
       <div class="board" id="board" aria-live="polite"></div>
+      <div class="board key27" id="key27"></div>
     </div>
   </section>
 
@@ -466,7 +474,7 @@ footer{padding:1.5rem 0 2.5rem; text-align:center; color:var(--muted); font-size
 <script src="https://cdn.jsdelivr.net/npm/astronomy-engine@2.1.19/astronomy.browser.min.js"></script>
 <script src="planets.js"></script>
 <script src="nakdeity.js"></script>
-<script src="vedic.js?v=20261210i"></script>
+<script src="vedic.js?v=20261210l"></script>
 <script src="padas.js"></script>
 </body>
 </html>

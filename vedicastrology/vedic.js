@@ -357,6 +357,77 @@
       el.classList.add("ping"); setTimeout(function () { el.classList.remove("ping"); }, 2200);
     });
   })();
+  // ---------- key transits of the year ----------
+  var KEY_YEAR = 2027, keyCache = null;
+  function keyEvents() {
+    if (keyCache) return keyCache;
+    var ev = [], t0 = Date.UTC(KEY_YEAR, 0, 1), t1 = Date.UTC(KEY_YEAR + 1, 0, 1), step = 12 * 36e5;
+    // sign changes of the slow planets and Mars
+    ["Ju", "Sa", "Ra", "Ma"].forEach(function (k) {
+      var a = new Date(t0), sa = Math.floor(sid(k, a) / 30);
+      for (var ms = t0 + step; ms <= t1; ms += step) {
+        var b = new Date(ms), sb = Math.floor(sid(k, b) / 30);
+        if (sb !== sa) { var x = crossing(k, a, b); ev.push({ at: x, type: "in", k: k, to: Math.floor(sid(k, new Date(x.getTime() + 6e4)) / 30), big: k !== "Ma", back: k !== "Ra" && info(k, new Date(x.getTime() + 6e4)).retro }); }
+        a = b; sa = sb;
+      }
+    });
+    // stations (turning retrograde / direct)
+    ["Ju", "Sa", "Ma", "Me", "Ve"].forEach(function (k) {
+      var a = new Date(t0), ra = info(k, a).retro;
+      for (var ms = t0 + step; ms <= t1; ms += step) {
+        var b = new Date(ms), rb = info(k, b).retro;
+        if (rb !== ra) {
+          var lo = a, hi = b;
+          for (var i = 0; i < 22; i++) { var m = new Date((lo.getTime() + hi.getTime()) / 2); if (info(k, m).retro === ra) lo = m; else hi = m; }
+          ev.push({ at: hi, type: rb ? "rx" : "dir", k: k, sign: Math.floor(sid(k, hi) / 30), big: k === "Ju" || k === "Sa" });
+        }
+        a = b; ra = rb;
+      }
+    });
+    // eclipses
+    try {
+      var le = A.SearchLunarEclipse(new Date(t0));
+      while (le.peak.date.getTime() < t1) { if (le.kind !== "penumbral") ev.push({ at: le.peak.date, type: "le", sign: Math.floor(sid("Mo", le.peak.date) / 30), kind: le.kind, big: true }); le = A.NextLunarEclipse(le.peak); }
+      var se = A.SearchGlobalSolarEclipse(new Date(t0));
+      while (se.peak.date.getTime() < t1) { ev.push({ at: se.peak.date, type: "se", sign: Math.floor(sid("Su", se.peak.date) / 30), kind: se.kind, big: true }); se = A.NextGlobalSolarEclipse(se.peak); }
+    } catch (e) {}
+    ev.sort(function (x, y) { return x.at - y.at; });
+    return (keyCache = ev);
+  }
+  var rahuCache;
+  function rahuNext() {
+    if (rahuCache !== undefined) return rahuCache;
+    var a = new Date(Date.UTC(KEY_YEAR + 1, 0, 1)), sa = Math.floor(sid("Ra", a) / 30); rahuCache = null;
+    for (var i = 1; i <= 365 * 3 * 2; i++) { var b = new Date(a.getTime() + 12 * 36e5), sb = Math.floor(sid("Ra", b) / 30); if (sb !== sa) { var x = crossing("Ra", a, b); rahuCache = { at: x, to: Math.floor(sid("Ra", new Date(x.getTime() + 6e4)) / 30) }; break; } a = b; sa = sb; }
+    return rahuCache;
+  }
+  function keyText(e) {
+    var ru = lang === "ru";
+    if (e.type === "in") {
+      if (e.k === "Ra") return ru ? pname("Ra") + " → " + sname(e.to) + ", " + pname("Ke") + " → " + sname((e.to + 6) % 12) : pname("Ra") + " enters " + sname(e.to) + ", " + pname("Ke") + " enters " + sname((e.to + 6) % 12);
+      if (e.back) return ru ? pname(e.k) + " возвращается в знак " + sname(e.to) + " (ретро)" : pname(e.k) + " re-enters " + sname(e.to) + " (retrograde)";
+      return ru ? pname(e.k) + " входит в знак " + sname(e.to) : pname(e.k) + " enters " + sname(e.to);
+    }
+    if (e.type === "rx") return ru ? pname(e.k) + " становится ретроградным (" + sname(e.sign) + ")" : pname(e.k) + " turns retrograde (" + sname(e.sign) + ")";
+    if (e.type === "dir") return ru ? pname(e.k) + " становится директным (" + sname(e.sign) + ")" : pname(e.k) + " turns direct (" + sname(e.sign) + ")";
+    var kind = { total: ["total", "полное"], annular: ["annular", "кольцеобразное"], partial: ["partial", "частное"], hybrid: ["hybrid", "гибридное"] }[e.kind] || ["", ""];
+    if (e.type === "le") return ru ? "Лунное затмение, " + kind[1] + " (" + sname(e.sign) + ")" : "Lunar eclipse, " + kind[0] + " (" + sname(e.sign) + ")";
+    return ru ? "Солнечное затмение, " + kind[1] + " (" + sname(e.sign) + ")" : "Solar eclipse, " + kind[0] + " (" + sname(e.sign) + ")";
+  }
+  function renderKey(tz) {
+    var box = $("key27"); if (!box) return;
+    if (!A) { box.innerHTML = ""; return; }
+    var ru = lang === "ru", ev = keyEvents(), h = "<h3>" + (ru ? "Главные транзиты " + KEY_YEAR + " года" : "Key transits of " + KEY_YEAR) + "</h3>";
+    h += '<p class="sub">' + (ru ? "Смены знаков медленных планет, развороты, затмения. Сидерический зодиак (Лахири), время: " : "Sign changes of the slow planets, stations and eclipses. Sidereal zodiac (Lahiri), times in ") + esc(zoneLabel(tz)) + "</p><hr>";
+    h += '<table class="ttable ktable"><tbody>';
+    ev.forEach(function (e) {
+      var d = e.at.toLocaleDateString(ru ? "ru-RU" : "en-US", { timeZone: tz, day: "numeric", month: "short" });
+      h += '<tr class="' + (e.big ? "hi" : "") + '"><td class="kd">' + esc(d) + '</td><td class="kt">' + esc(fmtHM(e.at, tz)) + '</td><td class="ke">' + esc(keyText(e)) + "</td></tr>";
+    });
+    h += "</tbody></table>";
+    var rn = rahuNext(); if (rn) h += '<p class="foot">' + esc(ru ? pname("Ra") + " и " + pname("Ke") + " не меняют знак в " + KEY_YEAR + " году. Следующая смена: " + rn.at.toLocaleDateString("ru-RU", { timeZone: tz, day: "numeric", month: "long", year: "numeric" }) + ", " + pname("Ra") + " → " + sname(rn.to) + ", " + pname("Ke") + " → " + sname((rn.to + 6) % 12) + "." : pname("Ra") + " and " + pname("Ke") + " stay in their signs through " + KEY_YEAR + ". Next change: " + rn.at.toLocaleDateString("en-US", { timeZone: tz, day: "numeric", month: "long", year: "numeric" }) + ", " + pname("Ra") + " enters " + sname(rn.to) + ", " + pname("Ke") + " enters " + sname((rn.to + 6) % 12) + ".") + "</p>";
+    box.innerHTML = h;
+  }
   function renderTransits() {
     var b = $("board"); if (!A) { b.innerHTML = '<p class="err">' + esc(t("loadErr")) + "</p>"; return; }
     var tr = trDate(); if (isNaN(tr.date)) return;
@@ -378,7 +449,7 @@
       var list = []; for (var i = 0; i < 12; i++) list.push((i + 1) + " " + sname((L + i) % 12));
       h += '<p class="foot"><b>' + esc(t("signsByHouse")) + "</b> " + esc(list.join(" · ")) + "<br>" + esc(t("numsNote")) + "</p>";
     }
-    b.innerHTML = h;
+    b.innerHTML = h; renderKey(tr.tz);
   }
   // North Indian chart geometry (viewBox 0 0 400 400): house -> polygon, sign-number spot, planet-text spot
   var NI = [
