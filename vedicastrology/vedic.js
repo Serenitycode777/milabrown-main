@@ -404,6 +404,16 @@
     d.ecl.sort(function (x, y) { return x.at - y.at; });
     return (keyCache = d);
   }
+  (function () {
+    var box = $("key27"); if (!box) return;
+    function tog(h) {
+      var card = h.closest(".kc"), on = !card.classList.contains("open");
+      box.querySelectorAll(".kc.open").forEach(function (c) { c.classList.remove("open"); c.querySelector(".kh").setAttribute("aria-expanded", "false"); });
+      if (on) { card.classList.add("open"); h.setAttribute("aria-expanded", "true"); }
+    }
+    box.addEventListener("click", function (e) { var h = e.target.closest(".kh"); if (h) tog(h); });
+    box.addEventListener("keydown", function (e) { if ((e.key === "Enter" || e.key === " ") && e.target.classList && e.target.classList.contains("kh")) { e.preventDefault(); tog(e.target); } });
+  })();
   function renderKey(tz) {
     var box = $("key27"); if (!box) return;
     if (!A) { box.innerHTML = ""; return; }
@@ -446,7 +456,7 @@
     h += '<div class="kdates">';
     ["Ju", "Sa", "Ma", "Ra", "Ke"].forEach(function (k) {
       var ke = k === "Ke", src = ke ? "Ra" : k, sh = ke ? 6 : 0;
-      h += '<div class="kc"><h4><i>' + glyph(PK[k].g) + "</i>" + esc(pname(k)) + "</h4><ul>";
+      h += '<div class="kc"><h4 class="kh" role="button" tabindex="0" aria-expanded="false"><i>' + glyph(PK[k].g) + "</i>" + esc(pname(k)) + '<em class="kar" aria-hidden="true"></em></h4><ul>';
       d.sign[src].forEach(function (g) {
         var sg = (g.sign + sh) % 12;
         h += "<li><b>" + glyph(SIGNS[sg].g) + " " + esc(sname(sg)) + "</b><span>" + esc(rng(g)) + "</span></li>";
@@ -454,8 +464,8 @@
       if (k !== "Ra" && !ke && d.retro[k].length) d.retro[k].forEach(function (g) { h += '<li class="rl"><b>℞ ' + esc(ru ? "ретроградность" : "retrograde") + "</b><span>" + esc(rng(g)) + "</span></li>"; });
       h += "</ul></div>";
     });
-    h += '<div class="kc"><h4><i>' + glyph(PK.Me.g) + "</i>" + esc(pname("Me")) + " ℞</h4><ul>" + d.retro.Me.map(function (g) { return '<li class="rl"><b>℞</b><span>' + esc(rng(g)) + "</span></li>"; }).join("") + "</ul></div>";
-    h += '<div class="kc"><h4><i>☽</i>' + esc(ru ? "Затмения" : "Eclipses") + "</h4><ul>" + d.ecl.map(function (e) {
+    h += '<div class="kc"><h4 class="kh" role="button" tabindex="0" aria-expanded="false"><i>' + glyph(PK.Me.g) + "</i>" + esc(pname("Me")) + ' ℞<em class="kar" aria-hidden="true"></em></h4><ul>' + d.retro.Me.map(function (g) { return '<li class="rl"><b>℞</b><span>' + esc(rng(g)) + "</span></li>"; }).join("") + "</ul></div>";
+    h += '<div class="kc"><h4 class="kh" role="button" tabindex="0" aria-expanded="false"><i>☽</i>' + esc(ru ? "Затмения" : "Eclipses") + '<em class="kar" aria-hidden="true"></em></h4><ul>' + d.ecl.map(function (e) {
       var kd = { penumbral: ["penumbral", "полутеневое"], total: ["total", "полное"], annular: ["annular", "кольцеобразное"], partial: ["partial", "частное"], hybrid: ["hybrid", "гибридное"] }[e.kind] || ["", ""];
       return '<li class="ec2"><b>' + esc(dstr(e.at)) + "</b><span>" + esc(e.lunar ? (ru ? "лунное, " + kd[1] : "lunar, " + kd[0]) : (ru ? "солнечное, " + kd[1] : "solar, " + kd[0])) + " · " + glyph(SIGNS[e.sign].g) + " " + esc(sname(e.sign)) + "</span></li>";
     }).join("") + '</ul><p class="kn">' + esc(ru ? "Полутеневые лунные затмения очень слабые, и многие джйотиш-астрологи их не считают." : "Penumbral lunar eclipses are very subtle, and many Jyotish teachers do not count them.") + "</p></div></div>";

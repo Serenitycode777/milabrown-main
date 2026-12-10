@@ -138,9 +138,18 @@ a{color:inherit}
 .klg{display:flex; flex-wrap:wrap; gap:.4rem 1.2rem; font-size:.78rem; color:#a99cbc; margin:.9rem 0 0}
 .klg span{display:inline-flex; align-items:center; gap:.4rem}
 .klg .rxs{position:static; width:22px; height:10px}
-.kdates{display:grid; grid-template-columns:repeat(auto-fit,minmax(16rem,1fr)); gap:1rem; margin-top:1.4rem; padding-top:1.3rem; border-top:1px solid rgba(91,75,136,.15)}
-.kc{background:#f7f5fb; border:1px solid #e3deea; border-top:4px solid #57a7ac; border-radius:16px; padding:1rem 1.1rem 1.1rem}
-.kc h4{display:flex; align-items:center; gap:.55rem; font:600 1.15rem var(--sans); color:#2d8a93; margin:0 0 .7rem}
+.kdates{display:grid; grid-template-columns:repeat(auto-fit,minmax(13rem,1fr)); gap:.7rem; align-items:start; margin-top:1.4rem; padding-top:1.3rem; border-top:1px solid rgba(91,75,136,.15)}
+.kc{background:#f7f5fb; border:1px solid #e3deea; border-top:4px solid #57a7ac; border-radius:16px; padding:.7rem 1rem}
+.kc.open{grid-column:1/-1; background:#fff; box-shadow:0 12px 28px -20px rgba(46,40,64,.5)}
+.kh{cursor:pointer; user-select:none; outline:none}
+.kh:focus-visible{box-shadow:0 0 0 3px rgba(87,167,172,.35); border-radius:10px}
+.kar{margin-left:auto; width:.6rem; height:.6rem; border-right:2px solid #2d8a93; border-bottom:2px solid #2d8a93; transform:rotate(45deg) translateY(-2px); transition:transform .25s}
+.kc.open .kar{transform:rotate(-135deg) translateY(-2px)}
+.kdates .kc ul{display:none; margin-top:.7rem}
+.kdates .kc.open ul{display:grid}
+.kc .kn{display:none}
+.kc.open .kn{display:block}
+.kc h4{display:flex; align-items:center; gap:.55rem; font:600 1.1rem var(--sans); color:#2d8a93; margin:0}
 .kc h4 i{font-style:normal; display:grid; place-items:center; width:1.9rem; height:1.9rem; border-radius:50%; background:rgba(87,167,172,.18); color:#2d8a93; font-size:1.05rem}
 .kdates ul{list-style:none; margin:0; padding:0; display:grid; gap:0}
 .kdates li{display:grid; grid-template-columns:minmax(0,1fr) auto; gap:.8rem; align-items:baseline; padding:.42rem 0; border-top:1px solid rgba(91,75,136,.1); font-size:.9rem; color:#3b3350; line-height:1.35}
@@ -617,7 +626,7 @@ footer.site .foot-base{margin-top:36px; padding-top:18px; border-top:1px solid r
 <script src="https://cdn.jsdelivr.net/npm/astronomy-engine@2.1.19/astronomy.browser.min.js"></script>
 <script src="planets.js"></script>
 <script src="nakdeity.js"></script>
-<script src="vedic.js?v=20261210z"></script>
+<script src="vedic.js?v=20261211b"></script>
 <script src="padas.js"></script>
 </body>
 </html>
