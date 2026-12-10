@@ -41,6 +41,8 @@
     { k: "Pl", body: "Pluto", g: "♇", en: "Pluto", ru: "Плутон", ab: { en: "Pl", ru: "Пл" } },
   ];
   var PK = {}; PL.forEach(function (p) { PK[p.k] = p; });
+  // moolatrikona: [planet, sign index, from°, to°]
+  var MOOLA = [["Su", 4, 0, 20], ["Mo", 1, 4, 30], ["Ma", 0, 0, 12], ["Me", 5, 16, 20], ["Ju", 8, 0, 10], ["Ve", 6, 0, 15], ["Sa", 10, 0, 20]];
   // the nine grahas: reference
   var GRAHA = [
     { k: "Su", sk: "Surya", own: [4], ex: [0, 10], deb: [6, 10], day: 0, yrs: 6,
@@ -103,6 +105,7 @@
     ["Uttara Bhadrapada", "Уттара Бхадрапада", "Ahir Budhnya", "Ахир Будхнья", "back of a funeral cot, twins", "задняя часть погребального ложа, близнецы"],
     ["Revati", "Ревати", "Pushan", "Пушан", "fish, drum", "рыба, барабан"],
   ];
+  window.__NAK = NAK; // used by padas.js (interactive padas on the wheel)
   var HOUSES = [
     ["Tanu", "Self, body, appearance, vitality", "Личность, тело, внешность, жизненная сила"],
     ["Dhana", "Money, family, speech, food, values", "Деньги, семья, речь, питание, ценности"],
@@ -537,13 +540,20 @@
         (g.day != null ? "<dt>" + esc(t("dayW")) + "</dt><dd>" + esc(DAYS[lang][g.day]) + "</dd>" : "") + "<dt>" + esc(t("dasha")) + "</dt><dd>" + g.yrs + " " + esc(t("yrs")) + "</dd></dl></article>";
     }).join("");
     $("sGrid").innerHTML = SIGNS.map(function (s, i) {
-      return '<article class="card"><h3><span class="gl" aria-hidden="true">' + glyph(s.g) + "</span>" + esc(s[lang]) + '</h3><p class="sk">' + esc(s.sk) + " · " + (i * 30) + "°–" + (i * 30 + 30) + "°</p><p>" + esc(SIGN_TEXT[lang][i]) + "</p><dl><dt>" + esc(t("ruler")) + "</dt><dd>" + esc(pname(s.ruler)) + "</dd><dt>" + esc(t("element")) + "</dt><dd>" + esc(t("el")[s.el]) + "</dd><dt>" + esc(t("quality")) + "</dt><dd>" + esc(t("q")[s.q]) + "</dd></dl></article>";
+      var RU = lang === "ru", row = function (lab, arr) { return '<div class="sb-r"><b>' + esc(lab) + '</b><span>' + (arr.length ? arr.map(function (x) { return '<i aria-hidden="true">' + glyph(PK[x[0]].g) + '</i>' + esc(pname(x[0])) + (x[1] ? ' <em>' + esc(x[1]) + '</em>' : ''); }).join('<br>') : '—') + '</span></div>'; };
+      var own = [], ex = [], de = [], mt = [];
+      GRAHA.forEach(function (g) { if (g.own.indexOf(i) >= 0) own.push([g.k]); if (g.ex[0] === i) ex.push([g.k, g.ex[1] != null ? (RU ? 'пик ' : 'deepest ') + g.ex[1] + '°' : '']); if (g.deb[0] === i) de.push([g.k, g.deb[1] != null ? (RU ? 'глубже всего ' : 'deepest ') + g.deb[1] + '°' : '']); });
+      MOOLA.forEach(function (m) { if (m[1] === i) mt.push([m[0], m[2] + '°–' + m[3] + '°']); });
+      return '<article class="card flipc" tabindex="0" role="button" aria-pressed="false"><div class="nk-in"><div class="nk-f"><h3><span class="gl" aria-hidden="true">' + glyph(s.g) + "</span>" + esc(s[lang]) + '</h3><p class="sk">' + esc(s.sk) + " · " + (i * 30) + "°–" + (i * 30 + 30) + "°</p><p>" + esc(SIGN_TEXT[lang][i]) + "</p><dl><dt>" + esc(t("ruler")) + "</dt><dd>" + esc(pname(s.ruler)) + "</dd><dt>" + esc(t("element")) + "</dt><dd>" + esc(t("el")[s.el]) + "</dd><dt>" + esc(t("quality")) + "</dt><dd>" + esc(t("q")[s.q]) + "</dd></dl>" + '<span class="nk-turn" aria-hidden="true">↻</span></div>' +
+        '<div class="nk-b sb"><span class="sb-gl" aria-hidden="true">' + glyph(s.g) + '</span><h4>' + esc(s[lang]) + '</h4>' + row(RU ? 'Собственный знак' : 'Own sign', own) + row(t('exalted'), ex) + row(t('debil'), de) + row(RU ? 'Мулатрикона' : 'Moolatrikona', mt) + '</div></div></article>';
     }).join("");
     $("nkGrid").innerHTML = NAK.map(function (n, i) {
       var a = i * NAKW, b = a + NAKW, sa = Math.floor(a / 30), sb = Math.floor((b - 1e-6) / 30);
       var span = sname(sa) + " " + dms(a - sa * 30) + " – " + (sb !== sa ? sname(sb) + " " : "") + dms(b - sb * 30);
       var today = tmo && tmo.nak === i;
-      return '<article class="nak' + (today ? " today" : "") + '"><h3><small>' + (i + 1) + "</small>" + esc(n[lang === "ru" ? 1 : 0]) + (today ? '<span class="tag">' + esc(t("moonToday")) + "</span>" : "") + '</h3><p class="span">' + esc(span) + "</p><p><b>" + esc(t("nkRuler")) + ":</b> " + esc(pname(DORDER[i % 9])) + " · <b>" + esc(t("nkDeity")) + ":</b> " + esc(n[lang === "ru" ? 3 : 2]) + "</p><p><b>" + esc(t("nkSymbol")) + ":</b> " + esc(n[lang === "ru" ? 5 : 4]) + "</p></article>";
+      var D = (window.NAK_DEITY || [])[i] || {};
+      return '<article class="nak' + (today ? " today" : "") + '" data-n="' + i + '" tabindex="0" role="button" aria-pressed="false"><div class="nk-in"><div class="nk-f"><h3><small>' + (i + 1) + "</small>" + esc(n[lang === "ru" ? 1 : 0]) + (today ? '<span class="tag">' + esc(t("moonToday")) + "</span>" : "") + '</h3><p class="span">' + esc(span) + "</p><p><b>" + esc(t("nkRuler")) + ":</b> " + esc(pname(DORDER[i % 9])) + " · <b>" + esc(t("nkDeity")) + ":</b> " + esc(n[lang === "ru" ? 3 : 2]) + "</p><p><b>" + esc(t("nkSymbol")) + ":</b> " + esc(n[lang === "ru" ? 5 : 4]) + '</p><span class="nk-turn" aria-hidden="true">↻</span></div>' +
+        '<div class="nk-b"><svg viewBox="0 0 64 64" aria-hidden="true">' + (D.d || "") + '</svg><h4>' + esc(n[lang === "ru" ? 3 : 2]) + '</h4><p>' + esc(D[lang === "ru" ? "ru" : "en"] || "") + '</p><small>' + esc(n[lang === "ru" ? 1 : 0]) + '</small></div></div></article>';
     }).join("");
     $("pTable").innerHTML = DORDER.map(function (k) { return '<tr><td aria-hidden="true">' + glyph(PK[k].g) + "</td><td>" + esc(pname(k)) + '</td><td class="y">' + DYRS[k] + " " + esc(t("yrs")) + "</td></tr>"; }).join("") + '<tr class="tot"><td></td><td>' + esc(t("total")) + '</td><td class="y">120 ' + esc(t("yrs")) + "</td></tr>";
     // ring of the 120 years
@@ -559,9 +569,9 @@
     s += '<text x="200" y="196" text-anchor="middle" font-family="Cormorant Garamond, serif" font-size="46" fill="#f0d9a0">120</text><text x="200" y="222" text-anchor="middle" font-size="12" letter-spacing="2" fill="#bfaedb">' + esc(t("yrs").toUpperCase()) + "</text>";
     $("ring").innerHTML = s; $("ring").setAttribute("aria-label", t("perTitle"));
     // houses
-    $("hList").innerHTML = HOUSES.map(function (h, i) { return "<div><b><span>" + (i + 1) + "</span>" + esc(h[0]) + "</b><p>" + esc(h[lang === "ru" ? 2 : 1]) + "</p></div>"; }).join("");
-    var g = '<polygon class="lag" points="' + NI[0].poly + '"/><rect class="ln" x="0" y="0" width="400" height="400"/><path class="ln" d="M0,0L400,400M400,0L0,400M200,0L400,200L200,400L0,200Z"/>';
-    NI.forEach(function (n, i) { var x = n.txt[0], y = n.txt[1]; g += '<text class="hn" x="' + x + '" y="' + (y + 4) + '">' + (i + 1) + '</text><text class="hs" x="' + x + '" y="' + (y + 18) + '">' + esc(HOUSES[i][0]) + "</text>"; });
+    $("hList").innerHTML = HOUSES.map(function (h, i) { return '<div data-h="' + i + '"><b><span>' + (i + 1) + "</span>" + esc(h[0]) + "</b><p>" + esc(h[lang === "ru" ? 2 : 1]) + "</p></div>"; }).join("");
+    var g = '<polygon class="lag" points="' + NI[0].poly + '"/>' + NI.map(function (n, i) { return '<polygon class="hp" data-h="' + i + '" tabindex="0" points="' + n.poly + '"><title>' + (i + 1) + " " + esc(HOUSES[i][0]) + "</title></polygon>"; }).join("") + '<rect class="ln" x="0" y="0" width="400" height="400"/><path class="ln" d="M0,0L400,400M400,0L0,400M200,0L400,200L200,400L0,200Z"/>';
+    NI.forEach(function (n, i) { var x = n.txt[0], y = n.txt[1]; g += '<text class="hn" data-h="' + i + '" x="' + x + '" y="' + (y + 4) + '">' + (i + 1) + '</text><text class="hs" data-h="' + i + '" x="' + x + '" y="' + (y + 18) + '">' + esc(HOUSES[i][0]) + "</text>"; });
     $("gChart").innerHTML = g; $("gChart").setAttribute("aria-label", t("gTitle"));
     $("gList").innerHTML = t("guide").map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("");
     // vedic vs western
@@ -590,6 +600,22 @@
     renderAll();
   }
   function renderAll() { renderWheel(); renderTransits(); renderRef(); renderDasha(); renderSade(); }
+
+  // ---------- nakshatra cards: tap / Enter turns the card to show the ruling deity ----------
+  ["nkGrid", "sGrid"].forEach(function (id) { $(id).addEventListener("click", function (e) { var c = e.target.closest(".nak, .flipc"); if (!c) return; var on = !c.classList.contains("flip"); c.classList.toggle("flip", on); c.setAttribute("aria-pressed", String(on)); });
+  $(id).addEventListener("keydown", function (e) { if ((e.key === "Enter" || e.key === " ") && (e.target.classList.contains("nak") || e.target.classList.contains("flipc"))) { e.preventDefault(); e.target.click(); } }); });
+
+  // ---------- houses chart: hover a house (or its text) to highlight both in mint ----------
+  function hiHouse(i) {
+    document.querySelectorAll("#gChart [data-h], #hList > div").forEach(function (el) { el.classList.toggle("on", i !== null && el.getAttribute("data-h") === String(i)); });
+  }
+  ["gChart", "hList"].forEach(function (id) {
+    var box = $(id);
+    box.addEventListener("pointerover", function (e) { var el = e.target.closest("[data-h]"); hiHouse(el ? el.getAttribute("data-h") : null); });
+    box.addEventListener("pointerleave", function () { hiHouse(null); });
+    box.addEventListener("focusin", function (e) { var el = e.target.closest("[data-h]"); if (el) hiHouse(el.getAttribute("data-h")); });
+    box.addEventListener("focusout", function () { hiHouse(null); });
+  });
 
   // ---------- events ----------
   document.querySelectorAll(".lang button").forEach(function (b) {
