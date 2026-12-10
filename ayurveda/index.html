@@ -125,11 +125,13 @@ figure{margin:0}
 .doshas{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 .dosha{--c:var(--vata);background:#fff;border:1px solid var(--stone);border-top:6px solid var(--c);border-radius:22px;padding:0 0 26px;display:grid;gap:14px;align-content:start;overflow:hidden}
 .dosha.pitta{--c:var(--pitta)} .dosha.kapha{--c:var(--kapha)}
-.dosha .art{background:color-mix(in srgb,var(--c) 18%,#fff);padding:18px 0 4px}
-.dosha .art svg{width:100%;height:150px;display:block}
-.dosha .in{padding:6px 26px 0;display:grid;gap:12px}
+.dosha .art{background:color-mix(in srgb,var(--c) 18%,#fff);padding:18px 26px 18px;display:grid;gap:12px}
+.dosha .art{gap:8px}.dosha .tag{line-height:1.4}
+.dosha .hd{display:flex;align-items:center;justify-content:space-between;gap:14px}
+.dosha .art svg{width:92px;height:63px;flex:none;display:block}
+.dosha .in{padding:2px 26px 0;display:grid;gap:12px}
 .dosha .tag{font-size:.6875rem;letter-spacing:.2em;text-transform:uppercase;color:var(--ink-soft);font-weight:500}
-.dosha h3{font-size:2.3rem}
+.dosha h3{font-size:2.3rem;line-height:1.05;margin-top:4px}
 .dosha .quals{display:flex;flex-wrap:wrap;gap:6px}
 .dosha .quals span{font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--c);border-radius:999px;padding:3px 11px;color:var(--ink)}
 .dosha dl{margin:0;display:grid;gap:10px;font-size:.9375rem}
@@ -470,13 +472,10 @@ footer .disc{max-width:90ch;font-size:.8125rem;color:rgba(250,242,221,.6)}
     <div class="doshas">
 
       <article class="dosha vata">
-        <div class="art"><svg viewBox="0 0 220 150" aria-hidden="true"><g fill="none" stroke="#5b4b88" stroke-width="1.8" stroke-linecap="round">
+        <div class="art"><span class="tag">Space + Air · the energy of movement</span><div class="hd"><h3>Vata</h3><svg viewBox="0 0 220 150" aria-hidden="true"><g fill="none" stroke="#5b4b88" stroke-width="1.8" stroke-linecap="round">
           <path d="M20 50h110a20 20 0 1 0-20-20"/><path d="M20 78h150a24 24 0 1 1-24 24"/><path d="M20 106h70"/>
-          </g><g fill="#a99fd0" stroke="#5b4b88" stroke-width="1.2"><path d="M168 38c10-12 26-12 30-2-8 8-22 10-30 2z"/><path d="M180 124c8-10 22-10 26-2-7 7-19 9-26 2z"/></g></svg></div>
+          </g><g fill="#a99fd0" stroke="#5b4b88" stroke-width="1.2"><path d="M168 38c10-12 26-12 30-2-8 8-22 10-30 2z"/><path d="M180 124c8-10 22-10 26-2-7 7-19 9-26 2z"/></g></svg></div><div class="quals"><span>Light</span><span>Dry</span><span>Cold</span><span>Mobile</span></div></div>
         <div class="in">
-          <span class="tag">Space + Air · the energy of movement</span>
-          <h3>Vata</h3>
-          <div class="quals"><span>Light</span><span>Dry</span><span>Cold</span><span>Mobile</span></div>
           <dl>
             <div><dt>In balance</dt><dd>Creative, quick, enthusiastic, flexible. Good circulation and easy elimination.</dd></div>
             <div><dt>Out of balance</dt><dd>Worry, scattered focus, restless sleep, dry skin, gas, tiredness.</dd></div>
@@ -487,15 +486,12 @@ footer .disc{max-width:90ch;font-size:.8125rem;color:rgba(250,242,221,.6)}
       </article>
 
       <article class="dosha pitta">
-        <div class="art"><svg viewBox="0 0 220 150" aria-hidden="true"><g fill="none" stroke="#5b4b88" stroke-width="1.8" stroke-linecap="round">
+        <div class="art"><span class="tag">Fire + Water · the energy of transformation</span><div class="hd"><h3>Pitta</h3><svg viewBox="0 0 220 150" aria-hidden="true"><g fill="none" stroke="#5b4b88" stroke-width="1.8" stroke-linecap="round">
           <circle cx="110" cy="78" r="46" stroke-dasharray="3 6" stroke-width="1.2"/>
           <path d="M110 24v-12M110 144v-12M56 78H44M176 78h-12M72 40l-8-8M156 116l-8-8M148 40l8-8M72 116l-8 8"/>
           <path d="M110 40c4 14 22 20 22 40a22 22 0 0 1-44 0c0-9 4-14 9-19 0 7 3 10 6 11-2-11 1-22 7-32z" fill="#e0a763" fill-opacity=".7"/>
-          <path d="M110 112a10 10 0 0 1-10-10c0-6 5-10 10-15 5 5 10 9 10 15a10 10 0 0 1-10 10z" fill="#faf2dd"/></g></svg></div>
+          <path d="M110 112a10 10 0 0 1-10-10c0-6 5-10 10-15 5 5 10 9 10 15a10 10 0 0 1-10 10z" fill="#faf2dd"/></g></svg></div><div class="quals"><span>Hot</span><span>Sharp</span><span>Oily</span><span>Intense</span></div></div>
         <div class="in">
-          <span class="tag">Fire + Water · the energy of transformation</span>
-          <h3>Pitta</h3>
-          <div class="quals"><span>Hot</span><span>Sharp</span><span>Oily</span><span>Intense</span></div>
           <dl>
             <div><dt>In balance</dt><dd>Focused, confident, courageous, a strong appetite and a clear mind.</dd></div>
             <div><dt>Out of balance</dt><dd>Irritability, perfectionism, overheating, heartburn, skin redness, burnout.</dd></div>
@@ -506,13 +502,10 @@ footer .disc{max-width:90ch;font-size:.8125rem;color:rgba(250,242,221,.6)}
       </article>
 
       <article class="dosha kapha">
-        <div class="art"><svg viewBox="0 0 220 150" aria-hidden="true"><g fill="none" stroke="#5b4b88" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <div class="art"><span class="tag">Water + Earth · the energy of structure</span><div class="hd"><h3>Kapha</h3><svg viewBox="0 0 220 150" aria-hidden="true"><g fill="none" stroke="#5b4b88" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
           <path d="M10 112c20-14 40-14 60 0s40 14 60 0 40-14 60 0 20 6 20 6"/><path d="M10 130c20-14 40-14 60 0s40 14 60 0 40-14 60 0" stroke-opacity=".55"/>
-          <path d="M60 104l32-52 20 28 16-20 36 44z" fill="#6cb5b3" fill-opacity=".55"/><circle cx="170" cy="36" r="12" fill="#faf2dd"/></g></svg></div>
+          <path d="M60 104l32-52 20 28 16-20 36 44z" fill="#6cb5b3" fill-opacity=".55"/><circle cx="170" cy="36" r="12" fill="#faf2dd"/></g></svg></div><div class="quals"><span>Heavy</span><span>Slow</span><span>Cool</span><span>Steady</span></div></div>
         <div class="in">
-          <span class="tag">Water + Earth · the energy of structure</span>
-          <h3>Kapha</h3>
-          <div class="quals"><span>Heavy</span><span>Slow</span><span>Cool</span><span>Steady</span></div>
           <dl>
             <div><dt>In balance</dt><dd>Calm, loyal, caring, strong stamina, smooth skin, deep sleep.</dd></div>
             <div><dt>Out of balance</dt><dd>Sluggishness, weight gain, congestion, attachment, low motivation.</dd></div>
