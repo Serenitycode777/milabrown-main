@@ -674,15 +674,25 @@
   }
   function renderSade() {
     var r = $("ssRes"), v = $("ssMoon").value; if (!A) return;
-    var nowSat = info("Sa", new Date()), h = '<p class="label">' + esc(fill(t("ssSat"), { s: sname(nowSat.sign) + " " + dms(nowSat.deg) })) + "</p>";
+    var ru = lang === "ru", SC = "#7aa6c9", nowSat = info("Sa", new Date()), h = '<p class="label">' + esc(fill(t("ssSat"), { s: sname(nowSat.sign) + " " + dms(nowSat.deg) })) + "</p>";
     if (v === "") { r.innerHTML = h; return; }
     var moon = +v, wins = sadeWindows(moon), now = Date.now(), cur = wins.filter(function (w) { return w.a <= now && now < w.b; })[0], next = wins.filter(function (w) { return w.a > now; })[0];
-    if (cur) { var rel = (nowSat.sign - moon + 12) % 12, ph = rel === 11 ? 0 : rel === 0 ? 1 : 2; h += '<p class="status">' + esc(fill(t("ssNow"), { p: t("ssPhase")[ph] })) + "</p>"; }
-    else h += '<p class="status">' + esc(t("ssNot")) + (next ? " " + esc(fill(t("ssNext"), { a: fmtShort(new Date(next.a)), b: fmtShort(new Date(next.b)) })) : "") + "</p>";
+    var rel = (nowSat.sign - moon + 12) % 12, ph = rel === 11 ? 0 : rel === 0 ? 1 : rel === 1 ? 2 : -1;
+    h += '<div class="ssc' + (cur ? " on" : "") + '">';
+    if (cur) {
+      var pct = Math.round((now - cur.a) / (cur.b - cur.a) * 100);
+      h += '<p class="status">' + esc(fill(t("ssNow"), { p: t("ssPhase")[ph < 0 ? 2 : ph] })) + "</p>";
+      h += '<div class="ssbar" title="' + pct + '%"><i style="width:' + pct + '%"></i></div><div class="ssbd"><span>' + fmtShort(new Date(cur.a)) + "</span><b>" + esc(ru ? "осталось " : "") + dur(cur.b - now) + esc(ru ? "" : " left") + "</b><span>" + fmtShort(new Date(cur.b)) + "</span></div>";
+    } else h += '<p class="status">' + esc(t("ssNot")) + (next ? " " + esc(fill(t("ssNext"), { a: fmtShort(new Date(next.a)), b: fmtShort(new Date(next.b)) })) : "") + "</p>";
+    var lab = ru ? ["12-й от Луны", "знак Луны", "2-й от Луны"] : ["12th from Moon", "Moon sign", "2nd from Moon"];
+    h += '<div class="ssteps">' + [0, 1, 2].map(function (n) {
+      var sg = (moon + 11 + n) % 12, here = ph === n;
+      return '<div class="sst' + (here ? " here" : "") + '"><span class="ssg" aria-hidden="true">' + glyph(SIGNS[sg].g) + "</span><b>" + esc(sname(sg)) + "</b><small>" + esc(lab[n]) + "</small>" + (here ? '<em>' + glyph(PK.Sa.g) + " " + esc(ru ? "Сатурн здесь" : "Saturn is here") + "</em>" : "") + "</div>";
+    }).join('<span class="ssar" aria-hidden="true">→</span>') + "</div></div>";
     var from = Date.UTC(1950, 0, 1);
     h += '<p class="label">' + esc(t("ssList")) + '</p><ul class="wins">' + wins.filter(function (w) { return w.b > from; }).map(function (w) {
-      var n = w.a <= now && now < w.b;
-      return '<li class="' + (n ? "now" : "") + '"><span>' + fmtShort(new Date(w.a)) + " – " + fmtShort(new Date(w.b)) + "</span><small>" + dur(w.b - w.a) + "</small></li>";
+      var n = w.a <= now && now < w.b, past = w.b <= now, nx = next && w === next;
+      return '<li class="' + (n ? "now" : past ? "past" : "") + '"><span class="wd">' + fmtShort(new Date(w.a)) + " – " + fmtShort(new Date(w.b)) + (n ? '<em class="wt">' + esc(t("nowTag")) + "</em>" : nx ? '<em class="wt nx">' + esc(ru ? "следующая" : "next") + "</em>" : "") + "</span><small>" + dur(w.b - w.a) + "</small></li>";
     }).join("") + "</ul>";
     r.innerHTML = h;
   }

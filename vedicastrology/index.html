@@ -504,6 +504,30 @@ html[lang="ru"] .nakwheel .wl-en.wl-inline,html:not([lang="ru"]) .nakwheel .wl-r
 .wins li{border:1px solid var(--rule); border-radius:12px; padding:.5rem .8rem; display:flex; justify-content:space-between; gap:.6rem; flex-wrap:wrap; background:var(--card)}
 .wins li.now{border-color:var(--line); box-shadow:0 0 0 1px var(--line) inset}
 .wins small{color:var(--muted)}
+.ssc{border:1px solid var(--rule); border-radius:18px; padding:1rem 1.1rem 1.1rem; margin:.4rem 0 1.1rem; background:var(--card); border-left:5px solid #9b9ab0}
+.ssc.on{border-color:#7aa6c9; border-left-color:#7aa6c9; background:linear-gradient(160deg,rgba(122,166,201,.16),rgba(122,166,201,.04)); box-shadow:0 12px 28px -20px #7aa6c9}
+.ssc .status{margin:.1rem 0 .8rem}
+.ssbar{height:8px; border-radius:6px; background:rgba(46,40,64,.12); overflow:hidden}
+.ssbar i{display:block; height:100%; background:linear-gradient(90deg,#7aa6c9,#336575); border-radius:6px}
+.ssbd{display:flex; justify-content:space-between; gap:.6rem; margin:.35rem 0 .9rem; font-size:.82rem; color:var(--muted)}
+.ssbd b{color:#336575; font-weight:600}
+.ssteps{display:flex; align-items:stretch; gap:.4rem; flex-wrap:wrap}
+.sst{flex:1 1 7rem; display:flex; flex-direction:column; align-items:center; gap:.1rem; text-align:center; padding:.6rem .4rem; border:1.5px solid var(--rule); border-radius:14px; background:#fff}
+.sst .ssg{font-size:1.5rem; color:var(--line)}
+.sst b{font:500 1.02rem var(--serif)}
+.sst small{font-size:.72rem; color:var(--muted)}
+.sst.here{border-color:#7aa6c9; background:#eaf2f9; box-shadow:0 6px 16px -10px #336575}
+.sst em{font-style:normal; font:600 .68rem var(--sans); color:#fff; background:#336575; border-radius:999px; padding:.12rem .55rem; margin-top:.3rem}
+.ssar{align-self:center; color:var(--muted)}
+.wins li{align-items:center; border-left:4px solid #9b9ab0; transition:transform .15s}
+.wins li:hover{transform:translateX(2px)}
+.wins li.now{border-left-color:#7aa6c9; background:#eaf2f9}
+.wins li.past{opacity:.62}
+.wins li small{border:1px solid var(--rule); border-radius:999px; padding:.1rem .55rem; background:#fff; font-size:.76rem}
+.wins .wt{font-style:normal; margin-left:.55rem; font:600 .64rem var(--sans); letter-spacing:.12em; text-transform:uppercase; background:#336575; color:#fff; border-radius:999px; padding:.15rem .55rem; vertical-align:.12em}
+.wins .wt.nx{background:#e8cf8e; color:#2e2840}
+@media (max-width:600px){.ssar{display:none}}
+
 .big{font-family:var(--serif); font-size:clamp(2.6rem,6vw,4rem); line-height:1; color:var(--line); margin:.2rem 0 .6rem}
 .compare{display:grid; grid-template-columns:1fr 1fr; gap:.6rem; margin:1rem 0}
 .compare div{border:1px solid var(--rule); border-radius:14px; padding:.8rem 1rem}
@@ -823,7 +847,7 @@ footer.site .foot-base{margin-top:36px; padding-top:18px; border-top:1px solid r
 <script src="https://cdn.jsdelivr.net/npm/astronomy-engine@2.1.19/astronomy.browser.min.js"></script>
 <script src="planets.js"></script>
 <script src="nakdeity.js"></script>
-<script src="vedic.js?v=20261211t"></script>
+<script src="vedic.js?v=20261211u"></script>
 <script src="padas.js"></script>
 </body>
 </html>
