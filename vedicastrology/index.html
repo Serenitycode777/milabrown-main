@@ -63,8 +63,8 @@ a{color:inherit}
 @keyframes shoot3{0%{opacity:0;transform:translate(300px,610px) rotate(-24deg)}2%{opacity:1}12%{opacity:1}16%,100%{opacity:0;transform:translate(560px,520px) rotate(-24deg)}}
 @media (prefers-reduced-motion:reduce){.sky .tw,.sky .sirglow,.sky .pglow,.sky .polglow,.wheelbox::before{animation:none}.sky .sh{display:none}}
 
-.wheel .spin{transform-origin:200px 200px; animation:spin 240s linear infinite}
-@keyframes spin{to{transform:rotate(360deg)}}
+.wheel .spin{transform-box:view-box; transform-origin:50% 50%; animation:spin 240s linear infinite; will-change:transform}
+@keyframes spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
 .wheel-cap{text-align:center; color:var(--muted); font-size:.9rem; margin:.4rem 0 0}
 .wheel .wp{cursor:pointer; outline:none}
 .wheel .wp:hover circle,.wheel .wp:focus-visible circle{stroke:#f0d9a0; stroke-width:1.6}
