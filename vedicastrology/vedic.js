@@ -363,6 +363,14 @@
       el.classList.add("ping"); setTimeout(function () { el.classList.remove("ping"); }, 2200);
     });
   })();
+  document.addEventListener("click", function (e) {
+    var c = e.target.closest && e.target.closest("a.sn-chip"); if (!c) return;
+    e.preventDefault(); e.stopPropagation();
+    var el = $("nkGrid").children[+c.getAttribute("data-nk")]; if (!el) return;
+    if (!el.classList.contains("flip")) { el.classList.add("flip"); el.setAttribute("aria-pressed", "true"); }
+    el.scrollIntoView({ behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "center" });
+    el.classList.add("ping"); setTimeout(function () { el.classList.remove("ping"); }, 2200);
+  }, true);
   // ---------- key transits of the year (timeline) ----------
   var KEY_COL = EL_COL;
   var KEY_YEAR = 2027, keyCache = null, DAYMS = 864e5;
@@ -669,12 +677,21 @@
         "<dt>" + esc(t("rules")) + "</dt><dd>" + esc(own) + "</dd><dt>" + esc(t("exalted")) + "</dt><dd>" + esc(ex) + "</dd><dt>" + esc(t("debil")) + "</dt><dd>" + esc(de) + "</dd>" +
         (g.day != null ? "<dt>" + esc(t("dayW")) + "</dt><dd>" + esc(DAYS[lang][g.day]) + "</dd>" : "") + "<dt>" + esc(t("dasha")) + "</dt><dd>" + g.yrs + " " + esc(t("yrs")) + "</dd></dl></article>";
     }).join("");
+    var nkIn = function (i, RU) {
+      var n0 = Math.floor(i * 30 / NAKW), n1 = Math.floor((i * 30 + 30 - 1e-6) / NAKW), c = "";
+      for (var n = n0; n <= n1; n++) {
+        var lo = Math.max(n * NAKW, i * 30), hi = Math.min((n + 1) * NAKW, i * 30 + 30), pa = "", full = hi - lo > NAKW - 1e-6;
+        if (!full) { var p0 = Math.round((lo - n * NAKW) / (NAKW / 4)) + 1, p1 = Math.round((hi - n * NAKW) / (NAKW / 4)); pa = ' <em>' + (RU ? "пада " : "pada ") + (p0 === p1 ? p0 : p0 + "–" + p1) + '</em>'; }
+        c += '<a class="sn-chip" href="#nakshatras" data-nk="' + n + '" title="' + esc(RU ? "Нажмите, чтобы узнать больше" : "Click to learn more") + '">' + esc(NAK[n][RU ? 1 : 0]) + pa + '</a>';
+      }
+      return '<div class="sn-nk"><b>' + esc(RU ? "Накшатры в знаке" : "Nakshatras in this sign") + '</b>' + c + '</div>';
+    };
     $("sGrid").innerHTML = SIGNS.map(function (s, i) {
       var RU = lang === "ru", row = function (lab, arr) { return '<div class="sb-r"><b>' + esc(lab) + '</b><span>' + (arr.length ? arr.map(function (x) { return '<i aria-hidden="true">' + glyph(PK[x[0]].g) + '</i>' + esc(pname(x[0])) + (x[1] ? ' <em>' + esc(x[1]) + '</em>' : ''); }).join('<br>') : '—') + '</span></div>'; };
       var own = [], ex = [], de = [], mt = [];
       GRAHA.forEach(function (g) { if (g.own.indexOf(i) >= 0) own.push([g.k]); if (g.ex[0] === i) ex.push([g.k, g.ex[1] != null ? (RU ? 'пик ' : 'deepest ') + g.ex[1] + '°' : '']); if (g.deb[0] === i) de.push([g.k, g.deb[1] != null ? (RU ? 'глубже всего ' : 'deepest ') + g.deb[1] + '°' : '']); });
       MOOLA.forEach(function (m) { if (m[1] === i) mt.push([m[0], m[2] + '°–' + m[3] + '°']); });
-      return '<article class="card flipc" tabindex="0" role="button" aria-pressed="false"><div class="nk-in"><div class="nk-f"><h3><span class="gl" aria-hidden="true">' + glyph(s.g) + "</span>" + esc(s[lang]) + '</h3><p class="sk">' + esc(s.sk) + " · " + (i * 30) + "°–" + (i * 30 + 30) + "°</p><p>" + esc(SIGN_TEXT[lang][i]) + "</p><dl><dt>" + esc(t("ruler")) + "</dt><dd>" + esc(pname(s.ruler)) + "</dd><dt>" + esc(t("element")) + "</dt><dd>" + esc(t("el")[s.el]) + "</dd><dt>" + esc(t("quality")) + "</dt><dd>" + esc(t("q")[s.q]) + "</dd></dl>" + '<span class="nk-turn" aria-hidden="true">↻</span></div>' +
+      return '<article class="card flipc" tabindex="0" role="button" aria-pressed="false"><div class="nk-in"><div class="nk-f"><h3><span class="gl" aria-hidden="true">' + glyph(s.g) + "</span>" + esc(s[lang]) + '<span class="sno" title="' + esc(RU ? "Номер знака" : "Sign number") + '">' + (i + 1) + '</span></h3><p class="sk">' + esc(s.sk) + " · " + (i * 30) + "°–" + (i * 30 + 30) + "°</p><p>" + esc(SIGN_TEXT[lang][i]) + "</p><dl><dt>" + esc(t("ruler")) + "</dt><dd>" + esc(pname(s.ruler)) + "</dd><dt>" + esc(t("element")) + "</dt><dd>" + esc(t("el")[s.el]) + "</dd><dt>" + esc(t("quality")) + "</dt><dd>" + esc(t("q")[s.q]) + "</dd></dl>" + nkIn(i, RU) + '<span class="nk-turn" aria-hidden="true">↻</span></div>' +
         '<div class="nk-b sb"><span class="sb-gl" aria-hidden="true">' + glyph(s.g) + '</span><h4>' + esc(s[lang]) + '</h4>' + row(RU ? 'Собственный знак' : 'Own sign', own) + row(t('exalted'), ex) + row(t('debil'), de) + row(RU ? 'Мулатрикона' : 'Moolatrikona', mt) + '</div></div></article>';
     }).join("");
     $("nkGrid").innerHTML = NAK.map(function (n, i) {
