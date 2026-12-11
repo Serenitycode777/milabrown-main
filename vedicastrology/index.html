@@ -315,6 +315,9 @@ html[lang="ru"] .nakwheel .wl-en.wl-inline,html:not([lang="ru"]) .nakwheel .wl-r
 @keyframes nkpulse{0%{transform:scale(.9); opacity:.9}100%{transform:scale(1.35); opacity:0}}
 .nak:hover .nk-turn,.flipc:hover .nk-turn,#nakshatras .nk-turn:hover{background:#336575; transform:rotate(90deg)}
 @media (prefers-reduced-motion:reduce){.nk-turn::before{animation:none}}
+.nk-b .nk-turn.nk-back,#nakshatras .nk-b .nk-turn.nk-back{background:rgba(255,255,255,.16); color:#fff; border:1.5px solid rgba(255,255,255,.85); box-shadow:none}
+.nk-b .nk-turn.nk-back::before{border-color:rgba(255,255,255,.5)}
+.nak:hover .nk-b .nk-back,.flipc:hover .nk-b .nk-back{background:rgba(255,255,255,.3); transform:rotate(-90deg)}
 .nk-turn[data-tip]::after{content:attr(data-tip); position:absolute; right:0; bottom:calc(100% + 6px); white-space:nowrap; background:#2e2840; color:#faf2dd; font:500 .72rem var(--sans); padding:.3rem .55rem; border-radius:8px; opacity:0; pointer-events:none; transform:translateY(3px); transition:opacity .18s,transform .18s; z-index:5}
 .nk-turn[data-tip]:hover::after{opacity:1; transform:none}
 @media (prefers-reduced-motion:reduce){.nak .nk-in,.flipc .nk-in{transition:none}}
@@ -690,7 +693,7 @@ footer.site .foot-base{margin-top:36px; padding-top:18px; border-top:1px solid r
 <script src="https://cdn.jsdelivr.net/npm/astronomy-engine@2.1.19/astronomy.browser.min.js"></script>
 <script src="planets.js"></script>
 <script src="nakdeity.js"></script>
-<script src="vedic.js?v=20261211g"></script>
+<script src="vedic.js?v=20261211h"></script>
 <script src="padas.js"></script>
 </body>
 </html>
