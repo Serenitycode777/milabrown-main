@@ -511,18 +511,18 @@
   }
   // North Indian chart geometry (viewBox 0 0 400 400): house -> polygon, sign-number spot, planet-text spot
   var NI = [
-    { poly: "200,0 300,100 200,200 100,100", num: [200, 182], txt: [200, 92] },
-    { poly: "0,0 200,0 100,100", num: [100, 82], txt: [100, 34] },
-    { poly: "0,0 100,100 0,200", num: [90, 104], txt: [38, 100] },
-    { poly: "0,200 100,100 200,200 100,300", num: [178, 204], txt: [100, 196] },
-    { poly: "0,200 100,300 0,400", num: [90, 304], txt: [38, 300] },
-    { poly: "0,400 100,300 200,400", num: [100, 326], txt: [100, 368] },
-    { poly: "200,400 100,300 200,200 300,300", num: [200, 226], txt: [200, 300] },
-    { poly: "200,400 300,300 400,400", num: [300, 326], txt: [300, 368] },
-    { poly: "400,400 300,300 400,200", num: [310, 304], txt: [362, 300] },
-    { poly: "400,200 300,300 200,200 300,100", num: [222, 204], txt: [300, 196] },
-    { poly: "400,200 300,100 400,0", num: [310, 104], txt: [362, 100] },
-    { poly: "400,0 300,100 200,0", num: [300, 82], txt: [300, 34] },
+    { poly: "200,0 300,100 200,200 100,100", num: [200, 166], txt: [200, 96] },
+    { poly: "0,0 200,0 100,100", num: [100, 80], txt: [100, 30] },
+    { poly: "0,0 100,100 0,200", num: [40, 70], txt: [38, 104] },
+    { poly: "0,200 100,100 200,200 100,300", num: [172, 204], txt: [96, 196] },
+    { poly: "0,200 100,300 0,400", num: [40, 338], txt: [38, 296] },
+    { poly: "0,400 100,300 200,400", num: [100, 334], txt: [100, 368] },
+    { poly: "200,400 100,300 200,200 300,300", num: [200, 232], txt: [200, 304] },
+    { poly: "200,400 300,300 400,400", num: [300, 334], txt: [300, 368] },
+    { poly: "400,400 300,300 400,200", num: [360, 338], txt: [362, 296] },
+    { poly: "400,200 300,300 200,200 300,100", num: [228, 204], txt: [304, 196] },
+    { poly: "400,200 300,100 400,0", num: [360, 70], txt: [362, 104] },
+    { poly: "400,0 300,100 200,0", num: [300, 80], txt: [300, 30] },
   ];
   function chartSvg(L, rows) {
     var s = '<svg class="nchart" viewBox="-8 -8 416 416" role="img" aria-label="North Indian chart">';
@@ -532,7 +532,7 @@
       var cc = hCats(q + 1), cl = cc.indexOf("kendra") > -1 ? " kd" : cc.indexOf("dusthana") > -1 ? " ds" : cc.indexOf("trikona") > -1 ? " tk" : "";
       s += '<polygon class="nh' + cl + '" tabindex="0" role="button" data-h="' + q + '" aria-label="' + esc((lang === "ru" ? "Дом " : "House ") + (q + 1) + " · " + sname((L + q) % 12)) + '" points="' + NI[q].poly + '"/>';
     }
-    s += '<text class="lg" x="200" y="22" text-anchor="middle">' + esc(t("lagnaWord")) + "</text>";
+    s += '<text class="lg" x="200" y="46" text-anchor="middle">' + esc(t("lagnaWord")) + "</text>";
     for (var h = 0; h < 12; h++) {
       var sign = (L + h) % 12, g = NI[h];
       s += '<text class="num" x="' + g.num[0] + '" y="' + g.num[1] + '" text-anchor="middle">' + (sign + 1) + " " + glyph(SIGNS[sign].g) + "</text>";
