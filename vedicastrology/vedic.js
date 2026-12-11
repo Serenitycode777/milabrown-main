@@ -752,7 +752,7 @@
     $("ring").innerHTML = s; $("ring").setAttribute("aria-label", t("perTitle"));
     // houses
     var g = '<polygon class="lag" points="' + NI[0].poly + '"/>' + NI.map(function (n, i) { return '<polygon class="hp' + (HK[2].indexOf(i + 1) > -1 ? " dus" : HK[3].indexOf(i + 1) > -1 ? " upa" : "") + '" data-h="' + i + '" tabindex="0" points="' + n.poly + '"><title>' + (i + 1) + " " + esc(HOUSES[i][0]) + "</title></polygon>"; }).join("") + '<rect class="ln" x="0" y="0" width="400" height="400"/>' + NI.map(function (n, i) { var h = i + 1, o = ""; if (HK[0].indexOf(h) > -1) o += '<polygon class="ring kd" points="' + shrink(n.poly, h === 1 ? 0.97 : 0.97) + '"/>'; if (HK[1].indexOf(h) > -1) o += '<polygon class="ring tk" points="' + shrink(n.poly, h === 1 ? 0.88 : 0.97) + '"/>'; return o; }).join("") + '<path class="ln" d="M0,0L400,400M400,0L0,400M200,0L400,200L200,400L0,200Z"/>';
-    NI.forEach(function (n, i) { var x = n.txt[0], y = n.txt[1]; g += '<text class="hn" data-h="' + i + '" x="' + x + '" y="' + (y - 6) + '">' + (i + 1) + '</text><text class="hs" data-h="' + i + '" x="' + x + '" y="' + (y + 18) + '">' + esc(HOUSES[i][0]) + "</text>"; });
+    NI.forEach(function (n, i) { var x = n.txt[0], y = n.txt[1]; g += '<circle class="hb" data-h="' + i + '" cx="' + x + '" cy="' + (y - 12) + '" r="15"/><text class="hn" data-h="' + i + '" x="' + x + '" y="' + (y - 5.5) + '">' + (i + 1) + '</text><text class="hs" data-h="' + i + '" x="' + x + '" y="' + (y + 15) + '">' + esc(HOUSES[i][0]).toUpperCase() + "</text>"; });
     hLegend();     $("gChart").innerHTML = g; $("gChart").setAttribute("aria-label", t("gTitle")); hiHouse(curH);
     $("gList").innerHTML = t("guide").map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("");
     // vedic vs western
@@ -823,8 +823,11 @@
   }
   function hLegend() {
     var el = $("hLeg"); if (!el) return;
-    var ru = lang === "ru";
-    el.innerHTML = '<span><i class="lg kd"></i>' + (ru ? "Кендра (1, 4, 7, 10)" : "Kendra (1, 4, 7, 10)") + '</span><span><i class="lg tk"></i>' + (ru ? "Трикона (1, 5, 9)" : "Trikona (1, 5, 9)") + '</span><span><i class="lg du"></i>' + (ru ? "Душтхана (6, 8, 12)" : "Dusthana (6, 8, 12)") + '</span><span><i class="lg up"></i>' + (ru ? "Упачая (3, 6, 10, 11)" : "Upachaya (3, 6, 10, 11)") + "</span>";
+    var ru = lang === "ru", li = ru ? 1 : 0, ds = ru ? 3 : 2;
+    var rows = [["kd", "kendra", "1 · 4 · 7 · 10"], ["tk", "trikona", "1 · 5 · 9"], ["du", "dusthana", "6 · 8 · 12"], ["up", "upachaya", "3 · 6 · 10 · 11"]];
+    el.innerHTML = '<p class="hl-t">' + esc(ru ? "Типы домов" : "House types") + "</p>" + rows.map(function (r) {
+      return '<div class="hl-r"><i class="lg ' + r[0] + '"></i><div><b>' + esc(HCAT[r[1]][li]) + " <span>" + r[2] + "</span></b><small>" + esc(HCAT[r[1]][ds]) + "</small></div></div>";
+    }).join("");
   }
   function hiHouse(i) {
     curH = i === null || i === undefined ? null : String(i);

@@ -462,16 +462,27 @@ html[lang="ru"] .nakwheel .wl-en.wl-inline,html:not([lang="ru"]) .nakwheel .wl-r
 
 
 /* houses */
-.houses{display:block; max-width:620px; margin:0 auto}
-.guide{list-style:none; padding:0; margin:1rem 0 0; display:grid; gap:.5rem}
-.guide li{padding-left:1.4rem; position:relative; color:var(--muted)}
-.guide li::before{content:"✦"; position:absolute; left:0; color:var(--line)}
+.houses{display:grid; grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr); gap:1.6rem; align-items:start; max-width:none; margin:1.4rem 0 0}
+.hc-card{background:#fff; border:1px solid var(--rule); border-radius:22px; padding:1.3rem 1.3rem 1rem; box-shadow:0 18px 44px -28px rgba(46,40,64,.45)}
+.hside{position:sticky; top:1.2rem}
+.hinfo{margin-top:0; background:linear-gradient(165deg,#e6f5f0,#f7f3ff); border:1px solid #b9e3d1; border-left:6px solid #57a7ac; border-radius:22px; padding:1.4rem 1.5rem; min-height:12rem; display:block; text-align:left; box-shadow:0 18px 44px -30px rgba(51,101,117,.55)}
+.hinfo .hint{display:grid; place-items:center; min-height:9rem; text-align:center; color:#336575; font-size:1.05rem}
+.hinfo .hint::before{content:"◇"; display:grid; place-items:center; width:3rem; height:3rem; margin-bottom:.6rem; border-radius:50%; background:#57a7ac; color:#fff; font-size:1.3rem}
+.hinfo b{display:flex; align-items:center; gap:.8rem; font-family:var(--serif); font-size:2rem; font-weight:500; color:#2e2840; line-height:1.1}
+.hinfo b span{display:grid; place-items:center; flex:0 0 auto; width:3rem; height:3rem; margin:0; border-radius:50%; background:#57a7ac; color:#fff; font:600 1.4rem var(--serif)}
+.hinfo p{margin:.8rem 0 0; color:#35465a; font-size:1.05rem; line-height:1.55}
+.hinfo .chips{justify-content:flex-start; margin:.9rem 0 .3rem}
+.hinfo .hx{margin:.7rem 0 0; padding:.65rem .85rem; background:rgba(255,255,255,.7); border-radius:12px; border:1px solid rgba(87,167,172,.25); font-size:.92rem; line-height:1.5}
+.hinfo .hx b{display:inline; font:600 .92rem var(--sans); color:#336575}
+.hg-t{font-family:var(--serif); font-weight:500; font-size:1.6rem; margin:2rem 0 .3rem}
+.guide{counter-reset:g; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:.8rem; margin:.8rem 0 0}
+.guide li{counter-increment:g; padding:1rem 1.1rem 1rem 3.6rem; background:#fff; border:1px solid var(--rule); border-radius:16px; color:#4a4260; line-height:1.5; box-shadow:0 10px 26px -22px rgba(46,40,64,.5)}
+.guide li::before{content:counter(g); left:1rem; top:1rem; display:grid; place-items:center; width:1.9rem; height:1.9rem; border-radius:50%; background:#e0a763; color:#2e2840; font:600 .95rem var(--sans)}
+@media (max-width:900px){.houses{grid-template-columns:1fr}.hside{position:static}}
+.guide{list-style:none; padding:0; display:grid}
+.guide li{position:relative}
+.guide li::before{position:absolute}
 .gchart{width:100%; max-width:600px; display:block; margin:0 auto}
-.hinfo{margin-top:1rem; background:#d9f2e7; border:1px solid #b9e3d1; border-radius:16px; padding:1rem 1.3rem; min-height:5.6rem; display:grid; align-content:center; gap:.2rem; text-align:center}
-.hinfo b{font-family:var(--serif); font-size:1.8rem; font-weight:500; color:#1f6f5c; line-height:1.1}
-.hinfo b span{margin-right:.5rem; font-weight:600}
-.hinfo p{margin:0; color:#35564c; font-size:1.05rem}
-.hinfo .hint{color:#4d7a6b}
 .gchart .ln{fill:none; stroke:var(--line); stroke-width:1.3}
 .gchart .lag{fill:rgba(220,185,122,.14)}
 .gchart .hp{fill:transparent; cursor:pointer; transition:fill .25s; outline:none}
@@ -481,21 +492,28 @@ html[lang="ru"] .nakwheel .wl-en.wl-inline,html:not([lang="ru"]) .nakwheel .wl-r
 .gchart .ring{fill:none; pointer-events:none; stroke-linejoin:round}
 .gchart .ring.kd{stroke:#f2a900; stroke-width:4}
 .gchart .ring.tk{stroke:#2ec9d6; stroke-width:4}
-.hleg{display:flex; flex-wrap:wrap; justify-content:center; gap:.4rem 1.1rem; margin:.6rem 0 .2rem; font-size:.82rem; color:var(--muted,#5a4f78)}
-.hleg span{display:inline-flex; align-items:center; gap:.4rem}
+.hleg{display:block; margin:1rem 0 0; padding:1rem 1.2rem; background:#fff; border:1px solid var(--rule); border-radius:18px; box-shadow:0 14px 34px -26px rgba(46,40,64,.5)}
+.hleg .hl-t{margin:0 0 .5rem; font:500 .72rem var(--sans); letter-spacing:.14em; text-transform:uppercase; color:var(--muted)}
+.hleg .hl-r{display:flex; gap:.8rem; align-items:flex-start; padding:.5rem 0; border-top:1px dashed var(--rule)}
+.hleg .hl-r:first-of-type{border-top:0}
+.hleg .hl-r .lg{flex:0 0 auto; margin-top:.2rem; width:20px; height:20px}
+.hleg .hl-r b{display:block; font:600 .92rem var(--sans); color:#2e2840}
+.hleg .hl-r b span{font-weight:400; color:var(--muted); margin-left:.3rem}
+.hleg .hl-r small{display:block; margin-top:.1rem; font-size:.82rem; line-height:1.45; color:var(--muted)}
 .hleg .lg{display:inline-block; width:16px; height:16px; border-radius:4px; box-sizing:border-box}
 .hleg .kd{border:3px solid #f2a900} .hleg .tk{border:3px solid #2ec9d6} .hleg .du{background:rgba(60,45,100,.3)} .hleg .up{background:rgba(60,45,100,.12)}
-.hinfo .chips{display:flex; flex-wrap:wrap; justify-content:center; gap:.4rem; margin:.5rem 0 .2rem}
+.hinfo .chips{display:flex; flex-wrap:wrap; gap:.4rem}
 .hinfo .chip{font-size:.78rem; padding:.18rem .65rem; border-radius:999px; background:#fff; border:1.5px solid #9fd3c0; color:#1f6f5c; font-weight:500}
 .hinfo .chip.kendra{border-color:#f2a900} .hinfo .chip.trikona{border-color:#2ec9d6} .hinfo .chip.dusthana{border-color:#6d55a8; color:#4a3a80} .hinfo .chip.upachaya{border-color:#b9acd6; color:#4a3a80} .hinfo .chip.pur{background:#fff9e3; border-color:#e6d28f; color:#7a5d12}
-.hinfo .hx{font-size:.92rem; margin:.4rem 0 0; text-align:left}
-.hinfo .hx b{font:600 .92rem var(--sans); color:#1f6f5c; display:inline}
 
 .gchart text{pointer-events:none; transition:font-size .2s, fill .2s}
-.gchart .hn.on{font-size:36px; font-weight:600; fill:#1f6f5c}
-.gchart .hs.on{font-size:18px; font-weight:600; fill:#1f6f5c}
-.gchart .hn{font:500 26px var(--serif); fill:var(--ink); text-anchor:middle}
-.gchart .hs{font:500 15px var(--sans); fill:var(--ink); text-anchor:middle}
+.gchart .hb{fill:#f7f3ff; stroke:#5b4b88; stroke-width:1.6; transition:fill .2s,stroke .2s}
+.gchart .hb.on{fill:#57a7ac; stroke:#336575; stroke-width:2}
+.gchart .hn{font:600 19px var(--serif); fill:#2e2840; text-anchor:middle}
+.gchart .hn.on{fill:#fff}
+.gchart .hs{font:600 11.5px var(--sans); letter-spacing:.14em; fill:#5b4b88; text-anchor:middle}
+.gchart .hs.on{fill:#1f6f5c; font-weight:700}
+.gchart .hp.dus ~ .hs{fill:#4a3a80}
 
 /* sade sati + vedic vs western */
 .two{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:clamp(1.5rem,5vw,4rem); align-items:start}
@@ -728,14 +746,16 @@ footer.site .foot-base{margin-top:36px; padding-top:18px; border-top:1px solid r
       <h2 data-t="hTitle"></h2>
       <p class="intro" data-t="hIntro"></p>
       <div class="houses">
-        <div>
+        <div class="hc-card">
           <svg class="gchart" id="gChart" viewBox="0 0 400 400" role="img"></svg>
+        </div>
+        <div class="hside">
+          <div class="hinfo" id="hInfo" aria-live="polite"></div>
           <div class="hleg" id="hLeg"></div>
-    <div class="hinfo" id="hInfo" aria-live="polite"></div>
-          <h3 style="font-family:var(--serif);font-weight:500;font-size:1.6rem;margin:1.2rem 0 0" data-t="gTitle"></h3>
-          <ul class="guide" id="gList"></ul>
         </div>
       </div>
+      <h3 class="hg-t" data-t="gTitle"></h3>
+      <ul class="guide" id="gList"></ul>
     </div>
   </section>
 
@@ -847,7 +867,7 @@ footer.site .foot-base{margin-top:36px; padding-top:18px; border-top:1px solid r
 <script src="https://cdn.jsdelivr.net/npm/astronomy-engine@2.1.19/astronomy.browser.min.js"></script>
 <script src="planets.js"></script>
 <script src="nakdeity.js"></script>
-<script src="vedic.js?v=20261211u"></script>
+<script src="vedic.js?v=20261211x"></script>
 <script src="padas.js"></script>
 </body>
 </html>
