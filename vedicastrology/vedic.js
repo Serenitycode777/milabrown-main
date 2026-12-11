@@ -624,17 +624,26 @@
     var r = $("dRes"); if (!lastDasha) { r.innerHTML = ""; return; }
     var D = lastDasha, now = Date.now(), sign = Math.floor(D.lon / 30);
     var cur = D.list.filter(function (m) { return m.s <= now && now < m.e; })[0], curA = cur ? cur.ads.filter(function (a) { return a.s <= now && now < a.e; })[0] : null;
-    var h = '<div class="facts">';
+    var ru = lang === "ru", h = '<div class="facts">';
     h += '<div class="fact"><b>' + esc(t("moonAtBirth")) + "</b><span>" + glyph(SIGNS[sign].g) + " " + esc(sname(sign)) + " " + dms(D.lon - sign * 30) + "</span></div>";
     h += '<div class="fact"><b>' + esc(t("nakAtBirth")) + "</b><span>" + esc(NAK[D.nak][lang === "ru" ? 1 : 0]) + ", " + esc(t("pada")) + " " + D.pada + "</span></div>";
     h += '<div class="fact"><b>' + esc(t("bornIn")) + "</b><span>" + esc(fill(t("remaining"), { p: pname(D.list[0].k), y: dur(D.balance) })) + "</span></div>";
-    if (cur) h += '<div class="fact"><b>' + esc(t("nowRun")) + "</b><span>" + esc(fill(t("nowLine"), { m: pname(cur.k), a: curA ? pname(curA.k) : "—" })) + (curA ? "<br><small>" + esc(fill(t("until"), { d: fmtShort(curA.e) })) + "</small>" : "") + "</span></div>";
-    h += "</div><h3 style=\"font-family:var(--serif);font-weight:500;font-size:1.6rem;margin:.6rem 0 0\">" + esc(t("mdTitle")) + '</h3><p class="note" style="margin:0 0 .4rem">' + esc(t("mdHint")) + '</p><div class="mdlist">';
+    if (cur) h += '<div class="fact nowf" style="--pc:' + (PCOL[cur.k] || "#e0a763") + '"><b>' + esc(t("nowRun")) + "</b><span>" + esc(fill(t("nowLine"), { m: pname(cur.k), a: curA ? pname(curA.k) : "—" })) + (curA ? "<br><small>" + esc(fill(t("until"), { d: fmtShort(curA.e) })) + "</small>" : "") + "</span></div>";
+    h += "</div>";
+    // life timeline: nine mahadashas in proportion to their length
+    var t0 = D.birth, t1 = D.list[D.list.length - 1].e, span = t1 - t0, nowPct = Math.min(100, Math.max(0, (now - t0) / span * 100));
+    h += '<div class="lifebar"><p class="lb-t">' + esc(ru ? "Вся жизнь по периодам" : "Your life in periods") + '</p><div class="lb-track">';
+    D.list.forEach(function (m, i) {
+      var a = Math.max(m.s, t0), w = (m.e - a) / span * 100;
+      h += '<button type="button" class="lb-seg' + (m === cur ? " cur" : "") + (m.e < now ? " past" : "") + '" data-md="' + i + '" style="width:' + w.toFixed(3) + '%;--pc:' + (PCOL[m.k] || "#ccc") + '" title="' + esc(pname(m.k) + " · " + fmtShort(new Date(a)) + " – " + fmtShort(m.e)) + '"><i aria-hidden="true">' + glyph(PK[m.k].g) + "</i>" + (w > 7 ? "<span>" + esc(PK[m.k].ab[lang]) + "</span>" : "") + "</button>";
+    });
+    h += '<span class="lb-now" style="left:' + nowPct.toFixed(2) + '%"><em>' + esc(ru ? "сейчас" : "now") + "</em></span></div>" + '<div class="lb-ax"><span>' + fmtShort(t0) + "</span><span>" + fmtShort(t1) + "</span></div></div>";
+    h += "<h3 class=\"mdh\">" + esc(t("mdTitle")) + '</h3><p class="note" style="margin:0 0 .5rem">' + esc(t("mdHint")) + '</p><div class="mdlist">';
     if (openMd === null && cur) openMd = D.list.indexOf(cur);
     D.list.forEach(function (m, i) {
-      var isNow = m === cur, open = i === openMd;
-      h += '<div class="md' + (isNow ? " now" : "") + '"><button type="button" data-md="' + i + '" aria-expanded="' + open + '"><span class="gl" aria-hidden="true">' + glyph(PK[m.k].g) + '</span><span class="nm">' + esc(pname(m.k)) + (isNow ? '<span class="now-tag">' + esc(t("nowTag")) + "</span>" : "") + '</span><span class="dt">' + fmtShort(i === 0 ? D.birth : m.s) + " – " + fmtShort(m.e) + "</span></button>";
-      if (open) h += '<div class="ads">' + m.ads.map(function (a) { var n = a.s <= now && now < a.e; return '<div class="' + (n ? "now" : "") + '"><span>' + esc(pname(a.k)) + "</span><span>" + fmtShort(a.s) + " – " + fmtShort(a.e) + "</span></div>"; }).join("") + "</div>";
+      var isNow = m === cur, open = i === openMd, st = i === 0 ? D.birth : m.s, pr = isNow ? Math.round((now - st) / (m.e - st) * 100) : 0, past = m.e < now;
+      h += '<div class="md' + (isNow ? " now" : "") + (past ? " past" : "") + '" style="--pc:' + (PCOL[m.k] || "#ccc") + '"><button type="button" data-md="' + i + '" aria-expanded="' + open + '"><span class="gl" aria-hidden="true">' + glyph(PK[m.k].g) + '</span><span class="nm">' + esc(pname(m.k)) + (isNow ? '<span class="now-tag">' + esc(t("nowTag")) + "</span>" : "") + '<small class="yrs">' + DYRS[m.k] + " " + esc(t("yrs")) + '</small></span><span class="dt">' + fmtShort(st) + " – " + fmtShort(m.e) + '</span><span class="chev" aria-hidden="true">' + (open ? "–" : "+") + "</span></button>" + (isNow ? '<div class="mdprog" title="' + pr + '%"><i style="width:' + pr + '%"></i></div>' : "");
+      if (open) h += '<div class="ads">' + m.ads.map(function (a) { var n = a.s <= now && now < a.e; return '<div class="' + (n ? "now" : a.e < now ? "past" : "") + '" style="--ac:' + (PCOL[a.k] || "#ccc") + '"><span><i class="ad" aria-hidden="true"></i>' + esc(pname(a.k)) + (n ? '<em class="now-tag">' + esc(t("nowTag")) + "</em>" : "") + "</span><span>" + fmtShort(a.s) + " – " + fmtShort(a.e) + "</span></div>"; }).join("") + "</div>";
       h += "</div>";
     });
     r.innerHTML = h + "</div>";
@@ -714,18 +723,22 @@
       return '<article class="nak' + (today ? " today" : "") + '" data-n="' + i + '" tabindex="0" role="button" aria-pressed="false"><div class="nk-in"><div class="nk-f"><h3><small>' + (i + 1) + "</small>" + esc(n[lang === "ru" ? 1 : 0]) + (today ? '<span class="tag">' + esc(t("moonToday")) + "</span>" : "") + '</h3><p class="span">' + esc(span) + "</p><p><b>" + esc(t("nkRuler")) + ":</b> " + esc(pname(DORDER[i % 9])) + " · <b>" + esc(t("nkDeity")) + ":</b> " + esc(n[lang === "ru" ? 3 : 2]) + "</p><p><b>" + esc(t("nkSymbol")) + ":</b> " + esc(n[lang === "ru" ? 5 : 4]) + '</p><span class="nk-turn" data-tip="' + esc(t("turnTip")) + '" title="' + esc(t("turnTip")) + '" aria-hidden="true">↻</span></div>' +
         '<div class="nk-b"><h4>' + esc(n[lang === "ru" ? 3 : 2]) + '</h4><p>' + esc(D[lang === "ru" ? "ru" : "en"] || "") + '</p><small>' + esc(n[lang === "ru" ? 1 : 0]) + '</small>' + '<span class="nk-turn nk-back" title="' + esc(lang === "ru" ? "Повернуть обратно" : "Turn back") + '" aria-hidden="true">↺</span>' + '</div></div></article>';
     }).join("");
-    $("pTable").innerHTML = DORDER.map(function (k) { return '<tr><td aria-hidden="true">' + glyph(PK[k].g) + "</td><td>" + esc(pname(k)) + '</td><td class="y">' + DYRS[k] + " " + esc(t("yrs")) + "</td></tr>"; }).join("") + '<tr class="tot"><td></td><td>' + esc(t("total")) + '</td><td class="y">120 ' + esc(t("yrs")) + "</td></tr>";
+    var cum = 0;
+    $("pTable").innerHTML = DORDER.map(function (k, n) {
+      var y = DYRS[k], from = cum; cum += y;
+      return '<tr class="pr" data-k="' + k + '" style="--pc:' + PCOL[k] + '"><td class="pn"><span class="pb" aria-hidden="true">' + glyph(PK[k].g) + '</span></td><td class="pm"><b>' + esc(pname(k)) + '</b><span class="pbar"><i style="margin-left:' + (from / 120 * 100).toFixed(2) + '%;width:' + (y / 120 * 100).toFixed(2) + '%"></i></span></td><td class="y"><b>' + y + '</b> <small>' + esc(t("yrs")) + '</small><em>' + Math.round(y / 120 * 100) + '%</em></td></tr>';
+    }).join("") + '<tr class="tot"><td></td><td>' + esc(t("total")) + '</td><td class="y"><b>120</b> <small>' + esc(t("yrs")) + "</small></td></tr>";
     // ring of the 120 years
-    var s = "", a0 = -90, cols = ["#dcb97a", "#8fc4b8", "#c9b2f0", "#f0d9a0", "#e6a08c", "#7aa6c9", "#e8c66b", "#9b8fb8", "#a7d3a0"];
+    var s = "", a0 = -90;
     DORDER.forEach(function (k, i) {
       var a1 = a0 + DYRS[k] * 3, r = 150, R = 190, f = function (rad, ang) { var x = ang * Math.PI / 180; return [200 + rad * Math.cos(x), 200 + rad * Math.sin(x)]; };
       var p1 = f(R, a0), p2 = f(R, a1), p3 = f(r, a1), p4 = f(r, a0), big = a1 - a0 > 180 ? 1 : 0, mid = f(170, (a0 + a1) / 2), lab = f(122, (a0 + a1) / 2);
-      s += '<path d="M' + p1 + "A" + R + "," + R + " 0 " + big + " 1 " + p2 + "L" + p3 + "A" + r + "," + r + " 0 " + big + " 0 " + p4 + 'Z" fill="' + cols[i] + '" fill-opacity=".85" stroke="#170b29" stroke-width="2"/>';
-      s += '<text x="' + mid[0] + '" y="' + (mid[1] + 5) + '" text-anchor="middle" font-size="14" fill="#170b29">' + glyph(PK[k].g) + "</text>";
-      s += '<text x="' + lab[0] + '" y="' + (lab[1] + 4) + '" text-anchor="middle" font-size="11" fill="#f4e8c8">' + DYRS[k] + "</text>";
+      s += '<g class="rs" data-k="' + k + '" tabindex="0"><title>' + esc(pname(k) + " · " + DYRS[k] + " " + t("yrs")) + '</title><path d="M' + p1 + "A" + R + "," + R + " 0 " + big + " 1 " + p2 + "L" + p3 + "A" + r + "," + r + " 0 " + big + " 0 " + p4 + 'Z" fill="' + PCOL[k] + '" stroke="#170b29" stroke-width="2"/>';
+      s += '<text x="' + mid[0] + '" y="' + (mid[1] + 5) + '" text-anchor="middle" font-size="15" font-weight="600" fill="#170b29">' + glyph(PK[k].g) + "</text>";
+      s += '<text x="' + lab[0] + '" y="' + (lab[1] + 4) + '" text-anchor="middle" font-size="12" font-weight="600" fill="#f4e8c8">' + DYRS[k] + "</text></g>";
       a0 = a1;
     });
-    s += '<text x="200" y="196" text-anchor="middle" font-family="Cormorant Garamond, serif" font-size="46" fill="#f0d9a0">120</text><text x="200" y="222" text-anchor="middle" font-size="12" letter-spacing="2" fill="#bfaedb">' + esc(t("yrs").toUpperCase()) + "</text>";
+    s += '<circle cx="200" cy="200" r="108" fill="rgba(255,255,255,.03)" stroke="rgba(220,185,122,.25)" stroke-dasharray="2 4"/><text id="ringBig" x="200" y="196" text-anchor="middle" font-family="Cormorant Garamond, serif" font-size="46" fill="#f0d9a0">120</text><text id="ringSub" x="200" y="222" text-anchor="middle" font-size="12" letter-spacing="2" fill="#bfaedb">' + esc(t("yrs").toUpperCase()) + "</text>";
     $("ring").innerHTML = s; $("ring").setAttribute("aria-label", t("perTitle"));
     // houses
     var g = '<polygon class="lag" points="' + NI[0].poly + '"/>' + NI.map(function (n, i) { return '<polygon class="hp' + (HK[2].indexOf(i + 1) > -1 ? " dus" : HK[3].indexOf(i + 1) > -1 ? " upa" : "") + '" data-h="' + i + '" tabindex="0" points="' + n.poly + '"><title>' + (i + 1) + " " + esc(HOUSES[i][0]) + "</title></polygon>"; }).join("") + '<rect class="ln" x="0" y="0" width="400" height="400"/>' + NI.map(function (n, i) { var h = i + 1, o = ""; if (HK[0].indexOf(h) > -1) o += '<polygon class="ring kd" points="' + shrink(n.poly, h === 1 ? 0.97 : 0.97) + '"/>'; if (HK[1].indexOf(h) > -1) o += '<polygon class="ring tk" points="' + shrink(n.poly, h === 1 ? 0.88 : 0.97) + '"/>'; return o; }).join("") + '<path class="ln" d="M0,0L400,400M400,0L0,400M200,0L400,200L200,400L0,200Z"/>';
@@ -879,6 +892,19 @@
     renderDasha();
     $("ssMoon").value = String(Math.floor(lastDasha.lon / 30)); renderSade();
   });
+  (function () {
+    var sec = $("periods"); if (!sec) return;
+    function on(k) {
+      sec.querySelectorAll(".rs,.pr").forEach(function (e) { e.classList.toggle("on", !!k && e.getAttribute("data-k") === k); });
+      var big = $("ringBig"), sub = $("ringSub"); if (!big) return;
+      if (k) { big.textContent = DYRS[k]; big.setAttribute("font-size", "46"); sub.textContent = pname(k).toUpperCase(); }
+      else { big.textContent = "120"; sub.textContent = t("yrs").toUpperCase(); }
+    }
+    sec.addEventListener("mouseover", function (e) { var x = e.target.closest && e.target.closest("[data-k]"); on(x ? x.getAttribute("data-k") : null); });
+    sec.addEventListener("mouseleave", function () { on(null); });
+    sec.addEventListener("focusin", function (e) { var x = e.target.closest && e.target.closest("[data-k]"); if (x) on(x.getAttribute("data-k")); });
+    sec.addEventListener("focusout", function () { on(null); });
+  })();
   $("dRes").addEventListener("click", function (e) { var b = e.target.closest("[data-md]"); if (!b) return; var i = +b.getAttribute("data-md"); openMd = openMd === i ? -1 : i; renderDasha(); });
   $("ssMoon").addEventListener("change", renderSade);
 
