@@ -65,6 +65,7 @@
       en: "The south lunar node: detachment, intuition, past skills and spiritual release.", ru: "Южный лунный узел: отрешённость, интуиция, прошлые навыки и духовное освобождение." },
   ];
   // element tones for the sign belt on the wheel
+  var PCOL = { Su: "#e0a763", Mo: "#a99fd0", Ma: "#d98c6a", Me: "#7fc4b4", Ju: "#e8cf8e", Ve: "#d8a7b8", Sa: "#7aa6c9", Ra: "#9b8fb8", Ke: "#c2b693", Ur: "#8fc4d8", Ne: "#7f9fe0", Pl: "#b79fc9" };
   var EL_COL = { fire: "#e0a763", earth: "#c2b693", air: "#a99fd0", water: "#57a7ac" };
   var EL_ORDER = ["fire", "earth", "air", "water"];
   var EL_TEXT = {
@@ -345,6 +346,7 @@
       if (c.k === "Ra") parts.push(fmtDM(c.at, tr.tz) + " " + pname("Ra") + " → " + sname(c.to) + ", " + pname("Ke") + " → " + sname((c.to + 6) % 12));
       else parts.push(fmtDM(c.at, tr.tz) + " " + pname(c.k) + " → " + sname(c.to));
     });
+    nextChanges.parts = parts;
     return parts.length ? parts.join(" · ") : t("noNext");
   }
   function xl(kind, idx, label) {
@@ -490,11 +492,12 @@
       h += '<p class="sub">' + esc(fill(t("subTable"), { t: tr.time, z: zoneLabel(tr.tz), m: moonDay(tr) })) + "</p><hr>";
       h += '<table class="ttable"><thead><tr><th></th><th>' + esc(t("cPlanet")) + "</th><th>" + esc(t("cSign")) + "</th><th>" + esc(t("cDeg")) + '</th><th class="nkcol">' + esc(t("cNak")) + "</th><th>" + esc(t("cHouse")) + "</th></tr></thead><tbody>";
       rows.forEach(function (r) {
-        h += '<tr><td class="g" aria-hidden="true">' + glyph(PK[r.k].g) + '</td><td class="pl">' + esc(pname(r.k)) + '</td><td class="sg"><span aria-hidden="true">' + glyph(SIGNS[r.sign].g) + "</span>" + xl("s", r.sign, esc(sname(r.sign))) +
-          '</td><td class="dg">' + dms(r.deg) + (r.retro ? '<span class="rpill" title="retrograde">R</span>' : "") + '</td><td class="nk nkcol">' + xl("n", r.nak, esc(NAK[r.nak][lang === "ru" ? 1 : 0])) + '</td><td class="hs">' + xl("h", (r.sign - L + 12) % 12, String(((r.sign - L + 12) % 12) + 1)) + "</td></tr>";
+        var pc = PCOL[r.k] || "#dcb97a", ec = EL_COL[SIGNS[r.sign].el], hn = ((r.sign - L + 12) % 12) + 1, hc = ([1, 4, 7, 10].indexOf(hn) >= 0 ? " kd" : [6, 8, 12].indexOf(hn) >= 0 ? " ds" : [1, 5, 9].indexOf(hn) >= 0 ? " tk" : "");
+        h += '<tr style="--pc:' + pc + '"><td class="g" aria-hidden="true"><span class="pgl">' + glyph(PK[r.k].g) + '</span></td><td class="pl">' + esc(pname(r.k)) + '</td><td class="sg"><span aria-hidden="true" style="color:' + ec + '">' + glyph(SIGNS[r.sign].g) + "</span>" + xl("s", r.sign, esc(sname(r.sign))) +
+          '</td><td class="dg"><span class="dgv">' + dms(r.deg) + (r.retro ? '<span class="rpill" title="retrograde">R</span>' : "") + '</span><span class="dbar" title="' + Math.round(r.deg / 30 * 100) + '% of the sign"><i style="width:' + (r.deg / 30 * 100).toFixed(1) + '%;background:' + ec + '"></i></span></td><td class="nk nkcol">' + xl("n", r.nak, esc(NAK[r.nak][lang === "ru" ? 1 : 0])) + '</td><td class="hs"><span class="hb' + hc + '">' + xl("h", hn - 1, String(hn)) + "</span></td></tr>";
       });
       h += "</tbody></table>";
-      h += '<p class="foot">' + esc(fill(t("footHouse"), { l: sname(L) })) + "<br><b>" + esc(t("next")) + "</b> " + esc(nextChanges(tr)) + "</p>";
+      h += '<p class="foot">' + esc(fill(t("footHouse"), { l: sname(L) })) + "</p>" + '<p class="hleg2"><span class="kd"></span>' + esc(lang === "ru" ? "кендра 1·4·7·10" : "kendra 1·4·7·10") + '<span class="tk"></span>' + esc(lang === "ru" ? "тригона 5·9" : "trikona 5·9") + '<span class="ds"></span>' + esc(lang === "ru" ? "дустхана 6·8·12" : "dusthana 6·8·12") + "</p>" + (function () { var txt = nextChanges(tr), ps = nextChanges.parts || []; return '<div class="nextrow"><b>' + esc(t("next")) + "</b>" + (ps.length ? ps.map(function (x) { return "<span>" + esc(x) + "</span>"; }).join("") : "<span>" + esc(txt) + "</span>") + "</div>"; })();
     } else {
       h += '<p class="sub">' + esc(fill(t("subChart"), { l: sname(L), t: tr.time, z: zoneLabel(tr.tz) })) + "</p>";
       h += chartSvg(L, rows);
@@ -671,7 +674,6 @@
   // ---------- reference sections ----------
   function renderRef() {
     var tmo = A ? info("Mo", new Date()) : null;
-    var PCOL = { Su: "#e0a763", Mo: "#a99fd0", Ma: "#d98c6a", Me: "#7fc4b4", Ju: "#e8cf8e", Ve: "#d8a7b8", Sa: "#7aa6c9", Ra: "#9b8fb8", Ke: "#c2b693" };
     $("pGrid").innerHTML = GRAHA.map(function (g) {
       var p = PK[g.k], own = g.own.length ? g.own.map(sname).join(", ") : t("noneSigns"), col = PCOL[g.k] || "#e0a763";
       var ex = sname(g.ex[0]) + (g.ex[1] != null ? " " + g.ex[1] + "°" : ""), de = sname(g.deb[0]) + (g.deb[1] != null ? " " + g.deb[1] + "°" : "");

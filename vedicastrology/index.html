@@ -191,6 +191,28 @@ a{color:inherit}
 .key27 .kdates li.rl b{color:#5b4b88}
 .kn{font-size:.8rem; color:#6d6288; margin:.6rem 0 0; line-height:1.4}
 @media (max-width:600px){.em small{display:none}.ecl{min-height:2rem}.kr{grid-template-columns:3.4rem minmax(0,1fr); gap:.4rem}.kl{font-size:.72rem}.seg{padding:0 .2rem;font-size:.66rem}}
+.ttable tbody tr{transition:background .2s}
+.ttable tbody tr:hover{background:rgba(255,255,255,.045)}
+.ttable td.g{width:3.2em}
+.ttable .pgl{display:inline-grid; place-items:center; width:2rem; height:2rem; border-radius:50%; color:var(--pc); background:rgba(255,255,255,.05); border:1.5px solid var(--pc); font-size:.95rem; box-shadow:0 0 12px -4px var(--pc)}
+.ttable td.pl{color:#f4e8c8}
+.ttable td.dg{min-width:8.5rem}
+.ttable .dgv{display:block}
+.ttable .dbar{display:block; height:4px; width:100%; max-width:7rem; margin-top:.35rem; border-radius:3px; background:rgba(255,255,255,.1); overflow:hidden}
+.ttable .dbar i{display:block; height:100%; border-radius:3px}
+.ttable td.hs{text-align:center}
+.ttable .hb{display:inline-grid; place-items:center; min-width:2rem; height:2rem; border-radius:50%; background:rgba(143,196,184,.14); border:1.5px solid rgba(143,196,184,.5); font-size:.95rem}
+.ttable .hb.kd{border-color:#f2a900; background:rgba(242,169,0,.14)}
+.ttable .hb.tk{border-color:#2ec9d6; background:rgba(46,201,214,.14)}
+.ttable .hb.ds{border-color:#e49aa8; background:rgba(228,154,168,.14)}
+.ttable td.hs a.xl{text-decoration:none; color:#f4e8c8}
+.board .hleg2{display:flex; flex-wrap:wrap; align-items:center; gap:.3rem .5rem; margin:.5rem 0 0; font-size:.8rem; color:#a99cbc}
+.board .hleg2 span{width:.8rem; height:.8rem; border-radius:50%; border:1.5px solid; margin-left:.6rem}
+.board .hleg2 span:first-child{margin-left:0}
+.board .hleg2 .kd{border-color:#f2a900} .board .hleg2 .tk{border-color:#2ec9d6} .board .hleg2 .ds{border-color:#e49aa8}
+.board .nextrow{display:flex; flex-wrap:wrap; gap:.4rem .5rem; align-items:center; margin:1rem 0 0}
+.board .nextrow b{color:#f0d9a0; font-weight:500; margin-right:.2rem}
+.board .nextrow span{font-size:.82rem; padding:.28rem .7rem; border-radius:999px; background:rgba(240,217,160,.1); border:1px solid rgba(240,217,160,.4); color:#e9dfc4}
 .ttable td.hs{color:#8fc4b8; font-weight:500; text-align:center; font-size:1.2em}
 .ttable th:last-child{text-align:center}
 .rpill{display:inline-block; font-size:.62em; font-weight:600; color:#e6a08c; border:1px solid #e6a08c; border-radius:5px; padding:0 .32em; margin-left:.45em; vertical-align:.2em}
@@ -210,7 +232,8 @@ a{color:inherit}
   .ttable td,.ttable th{padding-left:.2rem; padding-right:.2rem}
   .ttable td{font-size:.88rem}
   .ttable th{font-size:.62rem; letter-spacing:.08em}
-  .ttable td.g{width:1.5em}
+  .ttable td.g{width:2.4em}
+  .ttable td.dg{min-width:0}.ttable .dbar{max-width:4.2rem}.ttable .pgl{width:1.7rem; height:1.7rem; font-size:.8rem}.ttable .hb{min-width:1.7rem; height:1.7rem; font-size:.85rem}.ttable td.pl{font-size:.82rem}.ttable td.sg{font-size:.82rem}
   .ttable td.sg span{margin-right:.25em}
 }
 
@@ -717,7 +740,7 @@ footer.site .foot-base{margin-top:36px; padding-top:18px; border-top:1px solid r
 <script src="https://cdn.jsdelivr.net/npm/astronomy-engine@2.1.19/astronomy.browser.min.js"></script>
 <script src="planets.js"></script>
 <script src="nakdeity.js"></script>
-<script src="vedic.js?v=20261211j"></script>
+<script src="vedic.js?v=20261211m"></script>
 <script src="padas.js"></script>
 </body>
 </html>
