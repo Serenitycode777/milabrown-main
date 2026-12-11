@@ -487,7 +487,8 @@
     var tr = trDate(); if (isNaN(tr.date)) return;
     var L = +$("trLagna").value, rows = PL.map(function (p) { return info(p.k, tr.date); });
     var title = fill(t("trTitle"), { d: fmtDay(tr.date, tr.tz).replace(/ г\.$/, "") });
-    var h = "<h3>" + esc(title) + "</h3>";
+    var ru = lang === "ru", h = "<h3>" + esc(title) + "</h3>" +
+      '<button type="button" class="viewhint" data-switch="' + (view === "table" ? "chart" : "table") + '"><span class="vh-ic" aria-hidden="true">' + (view === "table" ? "◇" : "☰") + '</span><span><b>' + esc(view === "table" ? (ru ? "Есть вид карты" : "Chart view available") : (ru ? "Вернуться к таблице" : "Back to the table")) + "</b> " + esc(view === "table" ? (ru ? "Переключитесь на карту, чтобы увидеть планеты в северно-индийской карте." : "Switch to Chart view to see the planets placed in a North Indian chart.") : (ru ? "Таблица со знаком, градусом, накшатрой и домом каждой планеты." : "See each planet's sign, degree, nakshatra and house in a table.")) + '</span><em aria-hidden="true">' + (view === "table" ? (ru ? "Показать карту →" : "Show chart →") : (ru ? "← Таблица" : "← Table")) + "</em></button>";
     if (view === "table") {
       h += '<p class="sub">' + esc(fill(t("subTable"), { t: tr.time, z: zoneLabel(tr.tz), m: moonDay(tr) })) + "</p><hr>";
       h += '<table class="ttable"><thead><tr><th></th><th>' + esc(t("cPlanet")) + "</th><th>" + esc(t("cSign")) + "</th><th>" + esc(t("cDeg")) + '</th><th class="nkcol">' + esc(t("cNak")) + "</th><th>" + esc(t("cHouse")) + "</th></tr></thead><tbody>";
@@ -817,6 +818,10 @@
   });
   ["trDate", "trTime", "trTz"].forEach(function (id) { $(id).addEventListener("change", renderTransits); });
   $("trLagna").addEventListener("change", function () { try { localStorage.setItem("va-lagna", this.value); } catch (e) {} renderTransits(); });
+  $("board").addEventListener("click", function (e) {
+    var sw = e.target.closest && e.target.closest(".viewhint"); if (!sw) return;
+    var tb = document.querySelector('[data-view="' + sw.getAttribute("data-switch") + '"]'); if (tb) tb.click();
+  });
   document.querySelectorAll("[data-view]").forEach(function (b) {
     b.addEventListener("click", function () { view = b.getAttribute("data-view"); document.querySelectorAll("[data-view]").forEach(function (x) { x.setAttribute("aria-pressed", String(x === b)); }); renderTransits(); });
   });

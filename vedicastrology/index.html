@@ -191,6 +191,14 @@ a{color:inherit}
 .key27 .kdates li.rl b{color:#5b4b88}
 .kn{font-size:.8rem; color:#6d6288; margin:.6rem 0 0; line-height:1.4}
 @media (max-width:600px){.em small{display:none}.ecl{min-height:2rem}.kr{grid-template-columns:3.4rem minmax(0,1fr); gap:.4rem}.kl{font-size:.72rem}.seg{padding:0 .2rem;font-size:.66rem}}
+.viewhint{display:flex; align-items:center; gap:.8rem; width:100%; margin:.2rem 0 1.1rem; padding:.7rem 1rem; text-align:left; font:400 .92rem/1.45 var(--sans); color:#e9dfc4; background:linear-gradient(90deg,rgba(87,167,172,.22),rgba(87,167,172,.06)); border:1.5px solid rgba(87,167,172,.7); border-radius:14px; cursor:pointer; transition:background .2s,transform .2s}
+.viewhint:hover,.viewhint:focus-visible{background:rgba(87,167,172,.3); transform:translateY(-1px); outline:none}
+.viewhint b{color:#f0d9a0; font-weight:600}
+.viewhint .vh-ic{flex:0 0 auto; display:grid; place-items:center; width:2.1rem; height:2.1rem; border-radius:50%; background:#57a7ac; color:#fff; font-size:1.05rem}
+.viewhint span:nth-child(2){flex:1 1 auto}
+.viewhint em{flex:0 0 auto; font-style:normal; font-weight:600; color:#1c1233; background:#e8cf8e; padding:.35rem .8rem; border-radius:999px; font-size:.82rem; white-space:nowrap}
+@media (max-width:600px){.viewhint{flex-wrap:wrap; gap:.5rem .7rem}.viewhint em{margin-left:2.8rem}}
+.toggle button[aria-pressed="false"]{box-shadow:inset 0 0 0 1.5px rgba(232,207,142,.65)}
 .ttable tbody tr{transition:background .2s}
 .ttable tbody tr:hover{background:rgba(255,255,255,.045)}
 .ttable td.g{width:3.2em}
@@ -740,7 +748,7 @@ footer.site .foot-base{margin-top:36px; padding-top:18px; border-top:1px solid r
 <script src="https://cdn.jsdelivr.net/npm/astronomy-engine@2.1.19/astronomy.browser.min.js"></script>
 <script src="planets.js"></script>
 <script src="nakdeity.js"></script>
-<script src="vedic.js?v=20261211m"></script>
+<script src="vedic.js?v=20261211n"></script>
 <script src="padas.js"></script>
 </body>
 </html>
