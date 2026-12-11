@@ -211,8 +211,21 @@ figure{margin:0}
 @media (max-width:720px){.t-row{grid-template-columns:repeat(3,1fr)}}
 .gunas{margin-top:clamp(40px,6vw,72px);display:grid;gap:14px}
 .g-row{display:flex;flex-wrap:wrap;gap:10px}
-.g{display:inline-flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--stone);border-radius:999px;padding:7px 18px;font-size:.9rem}
-.g i{color:var(--mauve);font-style:normal}
+.g{display:inline-flex;align-items:stretch;gap:0;padding:0;overflow:hidden;background:#fff;border:1px solid rgba(91,75,136,.18);border-radius:999px;font-size:.92rem;color:var(--ink);box-shadow:0 2px 8px rgba(75,61,120,.08);transition:transform .2s,box-shadow .2s}
+.g:hover{transform:translateY(-2px);box-shadow:0 6px 14px rgba(75,61,120,.16)}
+.g em{font-style:normal;padding:9px 18px;background:var(--a)}
+.g em:last-child{background:var(--b)}
+.g i{display:grid;place-items:center;width:30px;margin:0 -1px;background:#fff;color:var(--indigo);font-size:.95rem;position:relative;z-index:1;box-shadow:0 0 0 1px rgba(91,75,136,.12)}
+.g-row .g:nth-child(1){--a:#f7dcbc;--b:#cfe6ee}
+.g-row .g:nth-child(2){--a:#dcd2ec;--b:#eef0f7}
+.g-row .g:nth-child(3){--a:#f5e5ac;--b:#ece6d8}
+.g-row .g:nth-child(4){--a:#d1e5d6;--b:#f5d0c4}
+.g-row .g:nth-child(5){--a:#d9d4ec;--b:#cdebeb}
+.g-row .g:nth-child(6){--a:#f5d7e0;--b:#d5d2da}
+.g-row .g:nth-child(7){--a:#d8edf1;--b:#e8dac7}
+.g-row .g:nth-child(8){--a:#dbd0c2;--b:#cbe5f3}
+.g-row .g:nth-child(9){--a:#dfd4c6;--b:#f0e8f7}
+.g-row .g:nth-child(10){--a:#d8d5db;--b:#e5f5fc}
 
 /* glossary */
 .gloss{background:var(--cream)}
@@ -611,9 +624,9 @@ footer .disc{max-width:90ch;font-size:.8125rem;color:rgba(250,242,221,.6)}
 </div>
 <div class="gunas">
 <div><h3 data-ru="Двадцать качеств, десять пар противоположностей" style="margin-bottom:6px">Twenty qualities, ten pairs of opposites</h3><p class="small" data-ru="Их называют &lt;i&gt;гунами&lt;/i&gt;. Ими обладают любая пища, сезон, настроение и привычка. Чтобы вернуть баланс, выбирайте противоположное.">Called <i>gunas</i>. Every food, season, mood and habit carries them. To rebalance, choose the opposite.</p></div>
-<div class="g-row" data-ru='&lt;span class="g"&gt;Горячее&lt;i&gt;↔&lt;/i&gt;Холодное&lt;/span&gt;&lt;span class="g"&gt;Тяжёлое&lt;i&gt;↔&lt;/i&gt;Лёгкое&lt;/span&gt;&lt;span class="g"&gt;Маслянистое&lt;i&gt;↔&lt;/i&gt;Сухое&lt;/span&gt;&lt;span class="g"&gt;Медленное&lt;i&gt;↔&lt;/i&gt;Острое&lt;/span&gt;&lt;span class="g"&gt;Устойчивое&lt;i&gt;↔&lt;/i&gt;Подвижное&lt;/span&gt; &lt;span class="g"&gt;Мягкое&lt;i&gt;↔&lt;/i&gt;Твёрдое&lt;/span&gt;&lt;span class="g"&gt;Гладкое&lt;i&gt;↔&lt;/i&gt;Шероховатое&lt;/span&gt;&lt;span class="g"&gt;Плотное&lt;i&gt;↔&lt;/i&gt;Жидкое&lt;/span&gt;&lt;span class="g"&gt;Грубое&lt;i&gt;↔&lt;/i&gt;Тонкое&lt;/span&gt;&lt;span class="g"&gt;Мутное&lt;i&gt;↔&lt;/i&gt;Прозрачное&lt;/span&gt;'>
-<span class="g">Hot<i>↔</i>Cold</span><span class="g">Heavy<i>↔</i>Light</span><span class="g">Oily<i>↔</i>Dry</span><span class="g">Slow<i>↔</i>Sharp</span><span class="g">Stable<i>↔</i>Mobile</span>
-<span class="g">Soft<i>↔</i>Hard</span><span class="g">Smooth<i>↔</i>Rough</span><span class="g">Dense<i>↔</i>Liquid</span><span class="g">Gross<i>↔</i>Subtle</span><span class="g">Cloudy<i>↔</i>Clear</span>
+<div class="g-row" data-ru='&lt;span class="g"&gt;&lt;em&gt;Горячее&lt;/em&gt;&lt;i&gt;↔&lt;/i&gt;&lt;em&gt;Холодное&lt;/em&gt;&lt;/span&gt;&lt;span class="g"&gt;&lt;em&gt;Тяжёлое&lt;/em&gt;&lt;i&gt;↔&lt;/i&gt;&lt;em&gt;Лёгкое&lt;/em&gt;&lt;/span&gt;&lt;span class="g"&gt;&lt;em&gt;Маслянистое&lt;/em&gt;&lt;i&gt;↔&lt;/i&gt;&lt;em&gt;Сухое&lt;/em&gt;&lt;/span&gt;&lt;span class="g"&gt;&lt;em&gt;Медленное&lt;/em&gt;&lt;i&gt;↔&lt;/i&gt;&lt;em&gt;Острое&lt;/em&gt;&lt;/span&gt;&lt;span class="g"&gt;&lt;em&gt;Устойчивое&lt;/em&gt;&lt;i&gt;↔&lt;/i&gt;&lt;em&gt;Подвижное&lt;/em&gt;&lt;/span&gt; &lt;span class="g"&gt;&lt;em&gt;Мягкое&lt;/em&gt;&lt;i&gt;↔&lt;/i&gt;&lt;em&gt;Твёрдое&lt;/em&gt;&lt;/span&gt;&lt;span class="g"&gt;&lt;em&gt;Гладкое&lt;/em&gt;&lt;i&gt;↔&lt;/i&gt;&lt;em&gt;Шероховатое&lt;/em&gt;&lt;/span&gt;&lt;span class="g"&gt;&lt;em&gt;Плотное&lt;/em&gt;&lt;i&gt;↔&lt;/i&gt;&lt;em&gt;Жидкое&lt;/em&gt;&lt;/span&gt;&lt;span class="g"&gt;&lt;em&gt;Грубое&lt;/em&gt;&lt;i&gt;↔&lt;/i&gt;&lt;em&gt;Тонкое&lt;/em&gt;&lt;/span&gt;&lt;span class="g"&gt;&lt;em&gt;Мутное&lt;/em&gt;&lt;i&gt;↔&lt;/i&gt;&lt;em&gt;Прозрачное&lt;/em&gt;&lt;/span&gt;'>
+<span class="g"><em>Hot</em><i>↔</i><em>Cold</em></span><span class="g"><em>Heavy</em><i>↔</i><em>Light</em></span><span class="g"><em>Oily</em><i>↔</i><em>Dry</em></span><span class="g"><em>Slow</em><i>↔</i><em>Sharp</em></span><span class="g"><em>Stable</em><i>↔</i><em>Mobile</em></span>
+<span class="g"><em>Soft</em><i>↔</i><em>Hard</em></span><span class="g"><em>Smooth</em><i>↔</i><em>Rough</em></span><span class="g"><em>Dense</em><i>↔</i><em>Liquid</em></span><span class="g"><em>Gross</em><i>↔</i><em>Subtle</em></span><span class="g"><em>Cloudy</em><i>↔</i><em>Clear</em></span>
 </div>
 </div>
 </div>
