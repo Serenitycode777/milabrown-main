@@ -247,6 +247,30 @@ a{color:inherit}
 .sn-chip{font:500 .8rem var(--sans); padding:.2rem .6rem; border-radius:999px; background:rgba(87,167,172,.14); border:1px solid rgba(87,167,172,.55); color:#336575; text-decoration:none; cursor:pointer}
 .sn-chip em{font-style:normal; opacity:.75; font-size:.72rem}
 .sn-chip:hover,.sn-chip:focus-visible{background:#57a7ac; color:#fff; outline:none}
+#pGrid{grid-template-columns:repeat(3,minmax(0,1fr)); gap:1.1rem}
+@media (max-width:900px){#pGrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){#pGrid{grid-template-columns:1fr}}
+.pcard{position:relative; overflow:hidden; padding:1.2rem 1.25rem 1.1rem; background:linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,.02)); border:1px solid rgba(255,255,255,.1); transition:transform .25s,border-color .25s,box-shadow .25s}
+.pcard::before{content:""; position:absolute; left:0; right:0; top:0; height:4px; background:linear-gradient(90deg,var(--pc),transparent)}
+.pcard::after{content:""; position:absolute; right:-40px; top:-40px; width:150px; height:150px; border-radius:50%; background:radial-gradient(circle,var(--pc),transparent 68%); opacity:.16; pointer-events:none}
+.pcard:hover{transform:translateY(-3px); border-color:var(--pc); box-shadow:0 14px 30px -18px var(--pc)}
+.pcard .pc-top{display:flex; justify-content:space-between; align-items:center; gap:.8rem; margin-bottom:.7rem}
+.pcard h3{font-size:1.7rem; margin:0}
+.pcard h3 .gl{color:var(--pc); font-size:1.3rem}
+.pcard .sk{margin:.2rem 0 0; color:var(--pc); opacity:.9}
+.pc-disc{flex:0 0 auto; width:62px; height:62px; border-radius:50%; display:grid; place-items:center; overflow:hidden; background:#1c1233; border:2px solid var(--pc); box-shadow:0 0 0 4px rgba(255,255,255,.04),0 0 22px -4px var(--pc)}
+.pc-disc img{width:100%; height:100%; object-fit:cover; display:block}
+.pc-gl{font-size:1.9rem; color:var(--pc)}
+.pc-d{margin:0 0 .85rem; line-height:1.55; font-size:.95rem}
+.pc-pills{display:flex; flex-wrap:wrap; gap:.4rem; margin-bottom:.9rem}
+.pc-pills span{font:500 .76rem var(--sans); padding:.22rem .65rem; border-radius:999px; background:rgba(255,255,255,.07); border:1px solid var(--pc); color:var(--pc)}
+.pc-dg{list-style:none; margin:0; padding:.2rem 0 0; border-top:1px solid rgba(255,255,255,.12)}
+.pc-dg li{display:flex; justify-content:space-between; gap:.8rem; padding:.42rem 0; border-bottom:1px dashed rgba(255,255,255,.1); font-size:.9rem}
+.pc-dg li:last-child{border-bottom:0; padding-bottom:0}
+.pc-dg b{font:500 .68rem var(--sans); letter-spacing:.13em; text-transform:uppercase; color:#e8cf8e; white-space:nowrap; padding-top:.2rem}
+.pc-dg b i{font-style:normal; margin-right:.35rem; font-size:.62rem}
+.pc-dg .up b i{color:#7fd6b0} .pc-dg .dn b i{color:#e49aa8}
+.pc-dg span{text-align:right}
 .card .sk{color:var(--muted); font-style:italic; margin:0 0 .6rem; font-family:var(--serif); font-size:1.08rem}
 .card p{margin:0 0 .7rem; color:var(--muted); font-size:.97rem}
 .card dl{display:grid; grid-template-columns:auto 1fr; gap:.15rem .8rem; margin:0; font-size:.92rem}
@@ -693,7 +717,7 @@ footer.site .foot-base{margin-top:36px; padding-top:18px; border-top:1px solid r
 <script src="https://cdn.jsdelivr.net/npm/astronomy-engine@2.1.19/astronomy.browser.min.js"></script>
 <script src="planets.js"></script>
 <script src="nakdeity.js"></script>
-<script src="vedic.js?v=20261211i"></script>
+<script src="vedic.js?v=20261211j"></script>
 <script src="padas.js"></script>
 </body>
 </html>

@@ -671,12 +671,14 @@
   // ---------- reference sections ----------
   function renderRef() {
     var tmo = A ? info("Mo", new Date()) : null;
+    var PCOL = { Su: "#e0a763", Mo: "#a99fd0", Ma: "#d98c6a", Me: "#7fc4b4", Ju: "#e8cf8e", Ve: "#d8a7b8", Sa: "#7aa6c9", Ra: "#9b8fb8", Ke: "#c2b693" };
     $("pGrid").innerHTML = GRAHA.map(function (g) {
-      var p = PK[g.k], own = g.own.length ? g.own.map(sname).join(", ") : t("noneSigns");
+      var p = PK[g.k], own = g.own.length ? g.own.map(sname).join(", ") : t("noneSigns"), col = PCOL[g.k] || "#e0a763";
       var ex = sname(g.ex[0]) + (g.ex[1] != null ? " " + g.ex[1] + "°" : ""), de = sname(g.deb[0]) + (g.deb[1] != null ? " " + g.deb[1] + "°" : "");
-      return '<article class="card"><h3><span class="gl" aria-hidden="true">' + glyph(p.g) + "</span>" + esc(p[lang]) + '</h3><p class="sk">' + esc(g.sk) + (g.day == null ? " · " + esc(t("shadow")) : "") + "</p><p>" + esc(g[lang]) + "</p><dl>" +
-        "<dt>" + esc(t("rules")) + "</dt><dd>" + esc(own) + "</dd><dt>" + esc(t("exalted")) + "</dt><dd>" + esc(ex) + "</dd><dt>" + esc(t("debil")) + "</dt><dd>" + esc(de) + "</dd>" +
-        (g.day != null ? "<dt>" + esc(t("dayW")) + "</dt><dd>" + esc(DAYS[lang][g.day]) + "</dd>" : "") + "<dt>" + esc(t("dasha")) + "</dt><dd>" + g.yrs + " " + esc(t("yrs")) + "</dd></dl></article>";
+      var disc = IMG[g.k] ? '<span class="pc-disc"><img src="' + IMG[g.k] + '" alt=""></span>' : '<span class="pc-disc pc-gl" aria-hidden="true">' + glyph(p.g) + "</span>";
+      return '<article class="card pcard" style="--pc:' + col + '"><div class="pc-top"><div class="pc-id"><h3><span class="gl" aria-hidden="true">' + glyph(p.g) + "</span>" + esc(p[lang]) + '</h3><p class="sk">' + esc(g.sk) + (g.day == null ? " · " + esc(t("shadow")) : "") + "</p></div>" + disc + "</div><p class=\"pc-d\">" + esc(g[lang]) + "</p>" +
+        '<div class="pc-pills">' + (g.day != null ? '<span>' + esc(DAYS[lang][g.day]) + "</span>" : "") + "<span>" + g.yrs + " " + esc(t("yrs")) + " · " + esc(t("dasha")) + "</span></div>" +
+        '<ul class="pc-dg"><li><b>' + esc(t("rules")) + "</b><span>" + esc(own) + '</span></li><li class="up"><b><i aria-hidden="true">▲</i>' + esc(t("exalted")) + "</b><span>" + esc(ex) + '</span></li><li class="dn"><b><i aria-hidden="true">▼</i>' + esc(t("debil")) + "</b><span>" + esc(de) + "</span></li></ul></article>";
     }).join("");
     var nkIn = function (i, RU) {
       var n0 = Math.floor(i * 30 / NAKW), n1 = Math.floor((i * 30 + 30 - 1e-6) / NAKW), c = "";
