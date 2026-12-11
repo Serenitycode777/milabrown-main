@@ -48,6 +48,10 @@ a{color:inherit}
 .sky .cs.sir{fill:#fff; filter:drop-shadow(0 0 8px #bfe4ff) drop-shadow(0 0 16px #9fd0ff)}
 .sky .sirglow{fill:rgba(170,215,255,.28); animation:tw 3.5s ease-in-out infinite}
 .sky .spk{stroke:rgba(220,240,255,.8); stroke-width:1; fill:none; stroke-linecap:round}
+.sky .pglow{fill:rgba(190,210,255,.22); animation:tw 5s ease-in-out infinite}
+.sky .cs.pol{fill:#fff3c4; filter:drop-shadow(0 0 7px #ffe08a) drop-shadow(0 0 14px #f0c860)}
+.sky .polglow{fill:rgba(255,224,138,.28); animation:tw 4s ease-in-out infinite}
+.sky .spk.gold{stroke:rgba(255,232,160,.85)}
 .sky .clab{font:italic 500 17px var(--serif); fill:rgba(240,217,160,.8)}
 .sky .sh{opacity:0; transform-box:view-box}
 .sky .s1{animation:shoot1 9s linear infinite}
@@ -56,7 +60,7 @@ a{color:inherit}
 @keyframes shoot1{0%{opacity:0;transform:translate(430px,40px) rotate(28deg)}2%{opacity:1}12%{opacity:1}16%,100%{opacity:0;transform:translate(640px,170px) rotate(28deg)}}
 @keyframes shoot2{0%{opacity:0;transform:translate(60px,250px) rotate(20deg)}2%{opacity:1}10%{opacity:1}14%,100%{opacity:0;transform:translate(240px,330px) rotate(20deg)}}
 @keyframes shoot3{0%{opacity:0;transform:translate(300px,610px) rotate(-24deg)}2%{opacity:1}12%{opacity:1}16%,100%{opacity:0;transform:translate(560px,520px) rotate(-24deg)}}
-@media (prefers-reduced-motion:reduce){.sky .tw,.sky .sirglow,.wheelbox .wheel{animation:none}.sky .sh{display:none}}
+@media (prefers-reduced-motion:reduce){.sky .tw,.sky .sirglow,.sky .pglow,.sky .polglow,.wheelbox .wheel{animation:none}.sky .sh{display:none}}
 
 .wheel .spin{transform-origin:200px 200px; animation:spin 240s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
@@ -455,6 +459,14 @@ footer.site .foot-base{margin-top:36px; padding-top:18px; border-top:1px solid r
         <text class="clab" x="150" y="40">Orion</text>
         <g class="con cma"><line x1="62" y1="540" x2="34" y2="506"/><line x1="62" y1="540" x2="96" y2="584"/><line x1="96" y1="584" x2="112" y2="614"/><line x1="96" y1="584" x2="140" y2="626"/><line x1="62" y1="540" x2="52" y2="626"/><line x1="112" y1="614" x2="140" y2="626"/></g><circle class="cs blue" cx="34" cy="506" r="2.6"/><circle class="cs " cx="96" cy="584" r="3"/><circle class="cs blue" cx="112" cy="614" r="3.4"/><circle class="cs blue" cx="140" cy="626" r="2.6"/><circle class="cs " cx="52" cy="626" r="2.2"/><circle class="sirglow" cx="62" cy="540" r="16"/><circle class="cs sir" cx="62" cy="540" r="5.2"/><path class="spk" d="M62 522v36M44 540h36M49 527l26 26M75 527l-26 26"/>
         <text class="clab" x="84" y="548">Sirius</text>
+        <g transform="translate(-290 -30)">
+        <g class="con plei"><line x1="580" y1="70" x2="600" y2="58"/><line x1="580" y1="70" x2="604" y2="82"/><line x1="600" y1="58" x2="622" y2="66"/></g><circle class="pglow" cx="604" cy="82" r="30"/><circle class="cs blue" cx="580" cy="70" r="3.6"/><circle class="cs blue" cx="600" cy="58" r="2.8"/><circle class="cs blue" cx="622" cy="66" r="3"/><circle class="cs blue" cx="604" cy="82" r="3"/><circle class="cs blue" cx="628" cy="92" r="2.4"/><circle class="cs blue" cx="590" cy="98" r="2.2"/><circle class="cs blue" cx="612" cy="106" r="2"/>
+        <text class="clab" x="650" y="128" text-anchor="end">Pleiades</text>
+        </g>
+        <g transform="translate(-45 40)">
+        <g class="con umi"><line x1="650" y1="520" x2="632" y2="548"/><line x1="632" y1="548" x2="614" y2="572"/><line x1="614" y1="572" x2="594" y2="600"/><line x1="594" y1="600" x2="566" y2="606"/><line x1="566" y1="606" x2="552" y2="640"/><line x1="552" y1="640" x2="584" y2="648"/><line x1="584" y1="648" x2="594" y2="600"/></g><circle class="cs " cx="632" cy="548" r="2"/><circle class="cs " cx="614" cy="572" r="2"/><circle class="cs " cx="594" cy="600" r="2.4"/><circle class="cs " cx="566" cy="606" r="2"/><circle class="cs " cx="552" cy="640" r="2.6"/><circle class="cs " cx="584" cy="648" r="3.2"/><circle class="polglow" cx="650" cy="520" r="14"/><circle class="cs pol" cx="650" cy="520" r="4.2"/><path class="spk gold" d="M650 506v28M636 520h28"/>
+        <text class="clab" x="632" y="512" text-anchor="end">Polaris</text>
+        </g>
         <g class="shoot"><g class="sh s1"><line x1="0" y1="0" x2="120" y2="0" stroke="url(#trail)" stroke-width="2.4" stroke-linecap="round"/><circle cx="120" cy="0" r="2.6" fill="#fff7da"/></g>
         <g class="sh s2"><line x1="0" y1="0" x2="90" y2="0" stroke="url(#trail)" stroke-width="2" stroke-linecap="round"/><circle cx="90" cy="0" r="2.2" fill="#fff7da"/></g>
         <g class="sh s3"><line x1="0" y1="0" x2="140" y2="0" stroke="url(#trail)" stroke-width="2.6" stroke-linecap="round"/><circle cx="140" cy="0" r="2.8" fill="#fff7da"/></g></g>
