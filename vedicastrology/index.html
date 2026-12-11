@@ -37,8 +37,9 @@ a{color:inherit}
 .index a{text-decoration:none; border-bottom:1px solid var(--line); padding-bottom:1px}
 .wheel{width:100%; max-width:520px; justify-self:center; aspect-ratio:1/1; display:block}
 .wheelbox{position:relative; width:100%; max-width:520px; justify-self:center; margin:0 auto}
-.wheelbox .wheel{position:relative; z-index:1; filter:drop-shadow(0 0 10px rgba(240,217,160,.55)) drop-shadow(0 0 34px rgba(143,196,184,.35)); animation:glow 6s ease-in-out infinite}
-@keyframes glow{0%,100%{filter:drop-shadow(0 0 8px rgba(240,217,160,.45)) drop-shadow(0 0 28px rgba(143,196,184,.28))}50%{filter:drop-shadow(0 0 14px rgba(240,217,160,.75)) drop-shadow(0 0 44px rgba(143,196,184,.45))}}
+.wheelbox .wheel{position:relative; z-index:1}
+.wheelbox::before{content:""; position:absolute; inset:3%; border-radius:50%; box-shadow:0 0 14px rgba(240,217,160,.6),0 0 44px rgba(143,196,184,.4); animation:glow 6s ease-in-out infinite; pointer-events:none}
+@keyframes glow{0%,100%{opacity:.6}50%{opacity:1}}
 .sky{position:absolute; left:-20%; top:-20%; width:140%; height:140%; pointer-events:none; z-index:0; overflow:visible}
 .sky .tw{fill:#f4e8c8; opacity:.5; animation:tw 4.5s ease-in-out infinite}
 @keyframes tw{0%,100%{opacity:.25}50%{opacity:.95}}
@@ -60,7 +61,7 @@ a{color:inherit}
 @keyframes shoot1{0%{opacity:0;transform:translate(430px,40px) rotate(28deg)}2%{opacity:1}12%{opacity:1}16%,100%{opacity:0;transform:translate(640px,170px) rotate(28deg)}}
 @keyframes shoot2{0%{opacity:0;transform:translate(60px,250px) rotate(20deg)}2%{opacity:1}10%{opacity:1}14%,100%{opacity:0;transform:translate(240px,330px) rotate(20deg)}}
 @keyframes shoot3{0%{opacity:0;transform:translate(300px,610px) rotate(-24deg)}2%{opacity:1}12%{opacity:1}16%,100%{opacity:0;transform:translate(560px,520px) rotate(-24deg)}}
-@media (prefers-reduced-motion:reduce){.sky .tw,.sky .sirglow,.sky .pglow,.sky .polglow,.wheelbox .wheel{animation:none}.sky .sh{display:none}}
+@media (prefers-reduced-motion:reduce){.sky .tw,.sky .sirglow,.sky .pglow,.sky .polglow,.wheelbox::before{animation:none}.sky .sh{display:none}}
 
 .wheel .spin{transform-origin:200px 200px; animation:spin 240s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
