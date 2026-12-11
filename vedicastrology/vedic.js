@@ -482,6 +482,7 @@
     }).join("") + '</ul><p class="kn">' + esc(ru ? "Полутеневые лунные затмения очень слабые, и многие джйотиш-астрологи их не считают." : "Penumbral lunar eclipses are very subtle, and many Jyotish teachers do not count them.") + "</p></div></div>";
     box.innerHTML = h;
   }
+  var chartCtx = null;
   function renderTransits() {
     var b = $("board"); if (!A) { b.innerHTML = '<p class="err">' + esc(t("loadErr")) + "</p>"; return; }
     var tr = trDate(); if (isNaN(tr.date)) return;
@@ -501,7 +502,8 @@
       h += '<p class="foot">' + esc(fill(t("footHouse"), { l: sname(L) })) + "</p>" + '<p class="hleg2"><span class="kd"></span>' + esc(lang === "ru" ? "кендра 1·4·7·10" : "kendra 1·4·7·10") + '<span class="tk"></span>' + esc(lang === "ru" ? "тригона 5·9" : "trikona 5·9") + '<span class="ds"></span>' + esc(lang === "ru" ? "дустхана 6·8·12" : "dusthana 6·8·12") + "</p>" + (function () { var txt = nextChanges(tr), ps = nextChanges.parts || []; return '<div class="nextrow"><b>' + esc(t("next")) + "</b>" + (ps.length ? ps.map(function (x) { return "<span>" + esc(x) + "</span>"; }).join("") : "<span>" + esc(txt) + "</span>") + "</div>"; })();
     } else {
       h += '<p class="sub">' + esc(fill(t("subChart"), { l: sname(L), t: tr.time, z: zoneLabel(tr.tz) })) + "</p>";
-      h += chartSvg(L, rows);
+      chartCtx = { L: L, rows: rows };
+      h += '<div class="nwrap">' + chartSvg(L, rows) + '<div class="ntip" id="nTip" role="tooltip"></div></div><p class="hleg2"><span class="kd"></span>' + esc(ru ? "кендра" : "kendra") + '<span class="tk"></span>' + esc(ru ? "тригона" : "trikona") + '<span class="ds"></span>' + esc(ru ? "дустхана" : "dusthana") + '<em class="hov">' + esc(ru ? "Наведите на дом, чтобы узнать подробнее" : "Point at a house to learn more · click to open its full description") + "</em></p>";
       var list = []; for (var i = 0; i < 12; i++) list.push((i + 1) + " " + sname((L + i) % 12));
       h += '<p class="foot"><b>' + esc(t("signsByHouse")) + "</b> " + esc(list.join(" · ")) + "<br>" + esc(t("numsNote")) + "</p>";
     }
@@ -526,6 +528,10 @@
     var s = '<svg class="nchart" viewBox="-8 -8 416 416" role="img" aria-label="North Indian chart">';
     s += '<polygon class="lag" points="' + NI[0].poly + '"/>';
     s += '<rect class="ln" x="0" y="0" width="400" height="400"/><path class="ln" d="M0,0L400,400M400,0L0,400M200,0L400,200L200,400L0,200Z"/>';
+    for (var q = 0; q < 12; q++) {
+      var cc = hCats(q + 1), cl = cc.indexOf("kendra") > -1 ? " kd" : cc.indexOf("dusthana") > -1 ? " ds" : cc.indexOf("trikona") > -1 ? " tk" : "";
+      s += '<polygon class="nh' + cl + '" tabindex="0" role="button" data-h="' + q + '" aria-label="' + esc((lang === "ru" ? "Дом " : "House ") + (q + 1) + " · " + sname((L + q) % 12)) + '" points="' + NI[q].poly + '"/>';
+    }
     s += '<text class="lg" x="200" y="22" text-anchor="middle">' + esc(t("lagnaWord")) + "</text>";
     for (var h = 0; h < 12; h++) {
       var sign = (L + h) % 12, g = NI[h];
@@ -533,7 +539,7 @@
       var here = rows.filter(function (r) { return r.sign === sign; });
       var y0 = g.txt[1] - (here.length - 1) * 8 + 4;
       here.forEach(function (r, i) {
-        s += '<text class="pt" x="' + g.txt[0] + '" y="' + (y0 + i * 16) + '" text-anchor="middle"><tspan class="ab">' + esc(PK[r.k].ab[lang]) + "</tspan> " + dms(r.deg) + (r.retro ? ' <tspan class="r">R</tspan>' : "") + "</text>";
+        s += '<text class="pt" x="' + g.txt[0] + '" y="' + (y0 + i * 16) + '" text-anchor="middle"><tspan class="ab" style="fill:' + (PCOL[r.k] || "#f0d9a0") + '">' + esc(PK[r.k].ab[lang]) + "</tspan> " + dms(r.deg) + (r.retro ? ' <tspan class="r">R</tspan>' : "") + "</text>";
       });
     }
     return s + "</svg>";
@@ -818,6 +824,45 @@
   });
   ["trDate", "trTime", "trTz"].forEach(function (id) { $(id).addEventListener("change", renderTransits); });
   $("trLagna").addEventListener("change", function () { try { localStorage.setItem("va-lagna", this.value); } catch (e) {} renderTransits(); });
+  (function () {
+    var bd = $("board"), lastTap = null;
+    function tipFor(q) {
+      if (!chartCtx) return "";
+      var ru = lang === "ru", li = ru ? 1 : 0, n = q + 1, sign = (chartCtx.L + q) % 12, H = HOUSES[q];
+      var here = chartCtx.rows.filter(function (r) { return r.sign === sign; }).map(function (r) { return pname(r.k) + (r.retro ? " ℞" : ""); });
+      var chips = hCats(n).map(function (c) { return '<span class="chip ' + c + '">' + esc(HCAT[c][li]) + "</span>"; });
+      var pk = hPur(n); if (pk) chips.push('<span class="chip pur">' + esc(HPUR[pk][li]) + "</span>");
+      return '<b class="th">' + esc((ru ? "Дом " : "House ") + n + " · " + sname(sign)) + ' <i>' + esc(H[0]) + "</i></b><p>" + esc(H[ru ? 2 : 1]) + "</p>" +
+        '<p class="tm">' + esc(ru ? "Управитель знака: " : "Sign ruler: ") + "<b>" + esc(pname(SIGNS[sign].ruler)) + "</b> · " + esc(ru ? "Планеты здесь: " : "Planets here: ") + "<b>" + esc(here.length ? here.join(", ") : (ru ? "нет" : "none")) + "</b></p>" +
+        (chips.length ? '<div class="chips">' + chips.join("") + "</div>" : "") + '<p class="tc">' + esc(ru ? "Нажмите, чтобы открыть полное описание" : "Click to open the full description") + "</p>";
+    }
+    function show(poly, x, y) {
+      var tip = $("nTip"), wrap = tip && tip.parentNode; if (!tip) return;
+      tip.innerHTML = tipFor(+poly.getAttribute("data-h")); tip.classList.add("on");
+      var W = wrap.clientWidth, w = tip.offsetWidth, hh = tip.offsetHeight;
+      var left = Math.max(4, Math.min(W - w - 4, x + 14)), top = y + 16; if (top + hh > wrap.clientHeight) top = Math.max(4, y - hh - 12);
+      tip.style.left = left + "px"; tip.style.top = top + "px";
+    }
+    function hide() { var tip = $("nTip"); if (tip) tip.classList.remove("on"); }
+    bd.addEventListener("mousemove", function (e) {
+      var p = e.target.closest && e.target.closest("polygon.nh"); if (!p) { hide(); return; }
+      var r = p.ownerSVGElement.parentNode.getBoundingClientRect(); show(p, e.clientX - r.left, e.clientY - r.top);
+    });
+    bd.addEventListener("mouseleave", hide);
+    bd.addEventListener("focusin", function (e) {
+      var p = e.target.closest && e.target.closest("polygon.nh"); if (!p) return;
+      var wr = p.ownerSVGElement.parentNode.getBoundingClientRect(), br = p.getBoundingClientRect(); show(p, br.left - wr.left + br.width / 2, br.top - wr.top + br.height / 2);
+    });
+    bd.addEventListener("focusout", hide);
+    bd.addEventListener("click", function (e) {
+      var p = e.target.closest && e.target.closest("polygon.nh"); if (!p) return;
+      if (window.matchMedia("(hover: none)").matches && lastTap !== p.getAttribute("data-h")) { lastTap = p.getAttribute("data-h"); var r0 = p.ownerSVGElement.parentNode.getBoundingClientRect(), b0 = p.getBoundingClientRect(); show(p, b0.left - r0.left + b0.width / 2, b0.top - r0.top + b0.height / 2); return; }
+      lastTap = null; hiHouse(+p.getAttribute("data-h")); var el = $("gChart"); if (el) { el.scrollIntoView({ behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "center" }); el.classList.add("ping"); setTimeout(function () { el.classList.remove("ping"); }, 2200); }
+    });
+    bd.addEventListener("keydown", function (e) {
+      if ((e.key === "Enter" || e.key === " ") && e.target.matches && e.target.matches("polygon.nh")) { e.preventDefault(); e.target.dispatchEvent(new MouseEvent("click", { bubbles: true })); }
+    });
+  })();
   $("board").addEventListener("click", function (e) {
     var sw = e.target.closest && e.target.closest(".viewhint"); if (!sw) return;
     var tb = document.querySelector('[data-view="' + sw.getAttribute("data-switch") + '"]'); if (tb) tb.click();

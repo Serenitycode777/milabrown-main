@@ -228,6 +228,24 @@ a{color:inherit}
 .board .foot b{color:#f0d9a0; font-weight:500}
 .nchart{width:100%; max-width:640px; display:block; margin:0 auto}
 .nchart .ln{fill:none; stroke:#dcb97a; stroke-width:1.2}
+.nwrap{position:relative; max-width:640px; margin:0 auto}
+.nchart .nh{fill:rgba(255,255,255,0); cursor:pointer; outline:none; transition:fill .15s}
+.nchart .nh.kd{fill:rgba(242,169,0,.07)} .nchart .nh.tk{fill:rgba(46,201,214,.07)} .nchart .nh.ds{fill:rgba(228,154,168,.09)}
+.nchart .nh:hover,.nchart .nh:focus-visible{fill:rgba(240,217,160,.24); stroke:#f0d9a0; stroke-width:2.2; stroke-linejoin:round}
+.nchart .num,.nchart .pt,.nchart .lg{pointer-events:none}
+.nchart .pt{font-weight:600; font-size:13px}
+.nchart .num{font-size:12.5px}
+.ntip{position:absolute; z-index:8; width:min(290px,86%); background:#f4e8c8; color:#2e2840; padding:.75rem .9rem; border-radius:14px; box-shadow:0 14px 34px -10px rgba(0,0,0,.65); font:400 .84rem/1.45 var(--sans); opacity:0; transform:translateY(4px); transition:opacity .15s,transform .15s; pointer-events:none}
+.ntip.on{opacity:1; transform:none}
+.ntip .th{display:block; font:600 1.02rem var(--serif); color:#5b4b88}
+.ntip .th i{font:500 .78rem var(--sans); color:#336575; margin-left:.3rem}
+.ntip p{margin:.3rem 0 0}
+.ntip .tm{font-size:.8rem; color:#4a4260}
+.ntip .tc{font-size:.74rem; color:#336575; font-weight:600; margin-top:.5rem}
+.ntip .chips{display:flex; flex-wrap:wrap; gap:.3rem; margin-top:.5rem}
+.ntip .chip{font:500 .7rem var(--sans); padding:.12rem .5rem; border-radius:999px; border:1px solid #9d8fc4; background:#fff; color:#5b4b88}
+.ntip .chip.kendra{border-color:#f2a900; color:#8a5f00} .ntip .chip.trikona{border-color:#2ec9d6; color:#17747c} .ntip .chip.dusthana{border-color:#e49aa8; color:#9a4256}
+.board .hleg2 .hov{margin-left:auto; font-style:normal; color:#e8cf8e}
 .nchart .lag{fill:rgba(255,255,255,.05)}
 .nchart .num{font:500 12px var(--sans); fill:#8fc4b8}
 .nchart .pt{font:500 12.5px var(--sans); fill:#f4e8c8}
@@ -748,7 +766,7 @@ footer.site .foot-base{margin-top:36px; padding-top:18px; border-top:1px solid r
 <script src="https://cdn.jsdelivr.net/npm/astronomy-engine@2.1.19/astronomy.browser.min.js"></script>
 <script src="planets.js"></script>
 <script src="nakdeity.js"></script>
-<script src="vedic.js?v=20261211n"></script>
+<script src="vedic.js?v=20261211o"></script>
 <script src="padas.js"></script>
 </body>
 </html>
