@@ -1,0 +1,828 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Kundalini yoga is the yoga of awareness: breath, sound, movement and meditation. Learn the basics, the seven chakras and three channels, try short practices, and join Mila Brown's online Wednesday meditation and breathwork class.">
+<meta property="og:title" content="Kundalini Yoga · The yoga of awareness · Mila Brown">
+<meta property="og:description" content="Chakras, channels and simple breath practices, plus an online Wednesday meditation and breathwork class.">
+<meta property="og:image" content="https://milabrown.pro/mila.jpg">
+<meta property="og:url" content="https://milabrown.pro/kundaliniyoga/">
+<meta name="theme-color" content="#5b4b88">
+<title>Kundalini Yoga · The yoga of awareness · Mila Brown</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap">
+<style>
+:root{
+  --indigo:#5b4b88; --lagoon:#336575; --aqua:#57a7ac; --mauve:#ab9fa7; --mist:#f1eef0; --stone:#d8d7d9; --cream:#faf2dd;
+  --ink:#2e2840; --ink-soft:#5f5870;
+  --vata:#a99fd0; --pitta:#e0a763; --kapha:#6cb5b3;
+  --display:"Cormorant Garamond","Cormorant",Garamond,"Times New Roman",serif;
+  --body:"Jost","Futura","Avenir Next","Segoe UI",system-ui,sans-serif;
+  --step--1:.8125rem; --step-0:1rem; --step-1:1.25rem; --step-2:1.75rem; --step-3:2.5rem; --step-4:clamp(2.4rem,5.5vw,4rem); --step-5:clamp(3.6rem,11vw,8rem);
+  --wrap:1160px; color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{margin:0;background:var(--mist);color:var(--ink);font-family:var(--body);font-weight:300;font-size:var(--step-0);line-height:1.65;-webkit-font-smoothing:antialiased}
+.wrap{max-width:var(--wrap);margin-inline:auto;padding-inline:clamp(16px,4vw,40px)}
+section{padding-block:clamp(64px,10vw,112px);scroll-margin-top:68px}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.08;margin:0;text-wrap:balance;color:var(--indigo)}
+h2{font-size:var(--step-4)} h3{font-size:var(--step-2)}
+p{margin:0}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--aqua);outline-offset:3px}
+.eyebrow{font-size:var(--step--1);letter-spacing:.22em;text-transform:uppercase;font-weight:500;color:var(--mauve)}
+.lede{font-size:var(--step-1);color:var(--ink-soft);max-width:60ch}
+.sec-head{display:grid;gap:14px;margin-bottom:clamp(36px,5vw,56px);max-width:760px}
+.btn{display:inline-flex;align-items:center;gap:10px;font-family:var(--body);font-size:.8125rem;letter-spacing:.18em;text-transform:uppercase;font-weight:500;text-decoration:none;padding:16px 28px;border-radius:999px;border:1px solid var(--indigo);background:var(--indigo);color:var(--cream);cursor:pointer;transition:background .2s,border-color .2s,color .2s}
+.btn:hover{background:var(--lagoon);border-color:var(--lagoon)}
+.btn.ghost{background:transparent;color:var(--indigo)} .btn.ghost:hover{background:var(--indigo);color:var(--cream)}
+.btn.light{background:var(--cream);color:var(--indigo);border-color:var(--cream)} .btn.light:hover{background:var(--aqua);border-color:var(--aqua);color:var(--cream)}
+.btn.ghost-light{background:transparent;color:var(--cream);border-color:rgba(250,242,221,.5)} .btn.ghost-light:hover{background:var(--cream);color:var(--indigo)}
+.svgdefs{position:absolute;width:0;height:0;overflow:hidden}
+.ico{fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+
+/* nav */
+.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:rgba(241,238,240,.9);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--stone)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;height:68px}
+.mark{display:flex;align-items:center;gap:10px;font-family:var(--display);font-size:1.5rem;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;color:var(--indigo);white-space:nowrap}
+.mark img{height:34px;width:auto;display:block}
+.mark small{font-family:var(--body);font-size:.625rem;letter-spacing:.3em;color:var(--mauve)}
+.nav ul{display:flex;gap:20px;list-style:none;margin:0;padding:0}
+.nav ul a{white-space:nowrap;text-decoration:none;font-size:.8125rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-soft)}
+.nav ul a:hover{color:var(--indigo)}
+.nav .btn{padding:11px 20px;white-space:nowrap}
+@media (max-width:1180px){.nav ul{display:none}}
+@media (max-width:480px){.nav .btn{padding:10px 14px;letter-spacing:.1em;font-size:.6875rem}.mark{font-size:1.15rem;letter-spacing:.1em}.mark small{display:none}}
+
+/* hero */
+.hero{padding-block:clamp(40px,7vw,88px) clamp(56px,8vw,96px);overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.2fr .9fr;gap:clamp(32px,6vw,72px);align-items:center}
+.hero-copy{display:grid;gap:24px;min-width:0}
+.hero h1{font-size:var(--step-5);font-weight:300;line-height:.9;letter-spacing:-.01em}
+.hero h1 em{font-style:italic;color:var(--aqua)}
+.hero .sub{font-family:var(--display);font-size:clamp(1.5rem,3vw,2.1rem);line-height:1.2;color:var(--lagoon);max-width:24ch}
+.hero .actions{display:flex;flex-wrap:wrap;gap:12px}
+.hero-art svg{width:100%;height:auto;display:block;max-width:480px;margin-inline:auto}
+.hero-art{position:relative}
+.elm{cursor:pointer;outline:none}
+.elm .elc{transition:fill .2s,stroke .2s}
+.elm:hover .elc,.elm:focus .elc,.elm.on .elc{fill:#fff;stroke:#57a7ac;stroke-width:2}
+.elm:focus-visible .elc{stroke:#5b4b88;stroke-width:2.5}
+.tip{position:absolute;z-index:5;pointer-events:none;opacity:0;transform:translate(-50%,-100%) translateY(-6px);transition:opacity .18s;background:var(--indigo);color:var(--cream);border-radius:14px;padding:10px 14px;width:max-content;max-width:210px;font-size:.8125rem;line-height:1.4;box-shadow:0 14px 34px -14px rgba(46,40,64,.6)}
+.tip b{display:block;font-family:var(--display);font-weight:400;font-size:1.25rem;line-height:1.1;margin-bottom:2px}
+.tip b i{font-size:.8125rem;color:var(--aqua);font-family:var(--body);font-style:normal;letter-spacing:.14em;text-transform:uppercase;margin-left:6px}
+.tip::after{content:"";position:absolute;left:50%;bottom:-6px;width:12px;height:12px;background:var(--indigo);transform:translateX(-50%) rotate(45deg)}
+.tip.below{transform:translate(-50%,0) translateY(6px)}
+.tip.below::after{bottom:auto;top:-6px}
+.tip.show{opacity:1}
+.spin{transform-origin:200px 200px;animation:turn 140s linear infinite}
+.spin.rev{animation-direction:reverse;animation-duration:200s}
+@keyframes turn{to{transform:rotate(360deg)}}
+@media (max-width:860px){.hero-grid{grid-template-columns:1fr}.hero-art{max-width:380px;margin-inline:auto}}
+
+/* strip */
+.strip{background:var(--indigo);color:var(--cream);padding-block:clamp(36px,5vw,56px)}
+.strip .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.strip div{display:grid;gap:4px;border-left:1px solid rgba(250,242,221,.25);padding-left:20px}
+.strip b{font-family:var(--display);font-weight:300;font-size:clamp(2rem,4vw,2.9rem);line-height:1}
+.strip span{font-size:.875rem;color:rgba(250,242,221,.78)}
+@media (max-width:760px){.strip .wrap{grid-template-columns:repeat(2,1fr);row-gap:28px}}
+
+/* what */
+.what-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,80px);align-items:center}
+.what-copy{display:grid;gap:18px}
+.etym{display:flex;flex-wrap:wrap;gap:12px;align-items:center;font-family:var(--display);font-size:1.6rem;color:var(--indigo)}
+.etym span{background:#fff;border:1px solid var(--stone);border-radius:999px;padding:6px 20px}
+.etym i{color:var(--mauve);font-style:normal}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--stone);border:1px solid var(--stone);margin-top:clamp(36px,5vw,56px)}
+.three div{background:var(--mist);padding:28px 24px;display:grid;gap:12px;align-content:start}
+.three svg{width:44px;height:44px;color:var(--aqua)}
+.three p{font-family:var(--display);font-size:1.35rem;line-height:1.25;color:var(--indigo)}
+.three small{font-size:.9rem;color:var(--ink-soft)}
+@media (max-width:820px){.what-grid{grid-template-columns:1fr}.three{grid-template-columns:1fr}}
+
+/* elements */
+.elements{background:var(--cream)}
+.el-row{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.el{background:#fff;border:1px solid var(--stone);border-radius:18px;padding:22px 18px;display:grid;gap:8px;text-align:center;justify-items:center;align-content:start}
+.el svg{width:56px;height:56px;color:var(--indigo)}
+.el .tag{font-size:.6875rem;letter-spacing:.2em;text-transform:uppercase;color:var(--aqua);font-weight:500}
+.el h3{font-size:1.5rem}
+.el p{font-size:.875rem;color:var(--ink-soft)}
+.el .body{font-size:.8125rem;color:var(--mauve);letter-spacing:.04em}
+@media (max-width:980px){.el-row{grid-template-columns:repeat(2,1fr)}.el:last-child{grid-column:1/-1}}
+.diagram{margin-top:clamp(36px,5vw,56px);background:#fff;border:1px solid var(--stone);border-radius:22px;padding:clamp(16px,3vw,32px)}
+.diagram{overflow-x:auto}
+.diagram svg{width:100%;min-width:600px;height:auto;display:block}
+.diagram figcaption{margin-top:10px;text-align:center;font-size:.875rem;color:var(--ink-soft)}
+figure{margin:0}
+
+/* doshas */
+.doshas{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.dosha{--c:var(--vata);background:#fff;border:1px solid var(--stone);border-top:6px solid var(--c);border-radius:22px;padding:0 0 26px;display:grid;gap:14px;align-content:start;overflow:hidden}
+.dosha.pitta{--c:var(--pitta)} .dosha.kapha{--c:var(--kapha)}
+.dosha .art{background:color-mix(in srgb,var(--c) 18%,#fff);padding:18px 0 4px}
+.dosha .art svg{width:100%;height:150px;display:block}
+.dosha .in{padding:6px 26px 0;display:grid;gap:12px}
+.dosha .tag{font-size:.6875rem;letter-spacing:.2em;text-transform:uppercase;color:var(--ink-soft);font-weight:500}
+.dosha h3{font-size:2.3rem}
+.dosha .quals{display:flex;flex-wrap:wrap;gap:6px}
+.dosha .quals span{font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--c);border-radius:999px;padding:3px 11px;color:var(--ink)}
+.dosha dl{margin:0;display:grid;gap:10px;font-size:.9375rem}
+.dosha dt{font-size:.6875rem;letter-spacing:.18em;text-transform:uppercase;color:var(--mauve);font-weight:500}
+.dosha dd{margin:0;color:var(--ink-soft)}
+@media (max-width:960px){.doshas{grid-template-columns:1fr;max-width:560px;margin-inline:auto}}
+.note{margin-top:28px;background:var(--lagoon);color:var(--cream);border-radius:18px;padding:22px 26px;display:grid;gap:6px}
+.note b{font-family:var(--display);font-size:1.5rem;font-weight:400}
+.note p{color:rgba(250,242,221,.85);max-width:78ch}
+
+/* quiz */
+.quiz-band{background:var(--cream)}
+.quiz{background:#fff;border:1px solid var(--stone);border-radius:22px;padding:clamp(22px,4vw,40px);max-width:820px;display:grid;gap:22px}
+.q-prog{height:4px;background:var(--stone);border-radius:4px;overflow:hidden}
+.q-prog i{display:block;height:100%;width:0;background:var(--aqua);transition:width .3s}
+.q-title{font-family:var(--display);font-size:1.9rem;color:var(--indigo);line-height:1.15}
+.q-opts{display:grid;gap:10px}
+.q-opt{font:inherit;text-align:left;background:var(--mist);border:1px solid var(--stone);border-radius:14px;padding:14px 18px;color:var(--ink);cursor:pointer;transition:border-color .2s,background .2s}
+.q-opt:hover{border-color:var(--aqua);background:#fff}
+.q-back{justify-self:start;font:inherit;font-size:.8125rem;letter-spacing:.14em;text-transform:uppercase;background:none;border:0;color:var(--mauve);cursor:pointer;padding:4px 0}
+.q-back:hover{color:var(--indigo)}
+.q-count{font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;color:var(--mauve)}
+.q-res{display:grid;gap:16px}
+.bars{display:grid;gap:10px}
+.bar{display:grid;grid-template-columns:70px 1fr 40px;gap:12px;align-items:center;font-size:.9rem}
+.bar div{height:12px;border-radius:12px;background:var(--stone);overflow:hidden}
+.bar div i{display:block;height:100%;border-radius:12px}
+.q-res .actions{display:flex;flex-wrap:wrap;gap:12px}
+.small{font-size:.8125rem;color:var(--ink-soft)}
+.keep{display:grid;gap:12px;background:var(--mist);border:1px solid var(--stone);border-radius:18px;padding:20px 22px}
+.keep-row{display:grid;grid-template-columns:1fr 1.3fr;gap:10px}
+@media (max-width:560px){.keep-row{grid-template-columns:1fr}}
+.keep input[type=text],.keep input[type=email]{font:inherit;font-size:.9375rem;padding:12px 16px;border-radius:12px;border:1px solid var(--stone);background:#fff;color:var(--ink);width:100%}
+.keep input:focus{outline:2px solid var(--aqua);outline-offset:1px}
+.keep .ck{display:flex;gap:10px;align-items:flex-start;font-size:.875rem;color:var(--ink-soft);cursor:pointer}
+.keep .ck input{width:18px;height:18px;margin-top:2px;accent-color:var(--indigo);flex:none}
+.keep .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.keep .actions{display:flex;flex-wrap:wrap;gap:10px}
+.keep .btn[disabled]{opacity:.55;cursor:wait}
+#k-msg{min-height:1.2em}#k-msg.ok{color:#2f7a5b}#k-msg.err{color:#a1423b}
+#pdf-sheet{position:fixed;left:-10000px;top:0;width:794px;background:#fff;color:#2e2840;font-family:var(--body);font-weight:300}
+
+/* principles */
+.princ{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:14px}
+.pr{background:#fff;border:1px solid var(--stone);border-radius:16px;padding:18px 20px 14px;display:grid;grid-template-columns:auto 1fr;column-gap:12px;row-gap:6px;align-content:start;align-items:center}
+.pr .n{font-family:var(--display);font-style:italic;font-size:2rem;line-height:1;color:var(--aqua);min-width:1.1ch}
+.pr h3{font-size:1.4rem;line-height:1.15}
+.pr p{grid-column:1/-1;font-size:.9rem;line-height:1.55;color:var(--ink-soft)}
+.pr svg{grid-column:1/-1;width:100%;height:auto;max-height:44px;margin-top:2px}
+.clock-grid{display:grid;grid-template-columns:minmax(260px,430px) 1fr;gap:clamp(28px,5vw,64px);align-items:center;margin-top:clamp(40px,6vw,72px)}
+.clock-grid svg{width:100%;height:auto;display:block}
+.clock-list{list-style:none;margin:0;padding:0;display:grid}
+.clock-list li{display:grid;grid-template-columns:118px 1fr;gap:14px;padding:13px 0;border-bottom:1px solid rgba(171,159,167,.45);font-size:.9688rem}
+.clock-list b{font-weight:500;letter-spacing:.08em;font-size:.8125rem;text-transform:uppercase;display:flex;gap:8px;align-items:center}
+.clock-list b::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--c)}
+@media (max-width:820px){.clock-grid{grid-template-columns:1fr}.clock-grid svg{max-width:420px;margin-inline:auto}}
+.tastes{margin-top:clamp(40px,6vw,72px)}
+.tastes h3{margin-bottom:6px}
+.t-row{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin-top:22px}
+.t{display:grid;gap:8px;justify-items:center;text-align:center;font-size:.8125rem;color:var(--ink-soft)}
+.t svg{width:64px;height:64px}
+.t b{font-family:var(--display);font-weight:400;font-size:1.3rem;color:var(--indigo)}
+@media (max-width:720px){.t-row{grid-template-columns:repeat(3,1fr)}}
+.gunas{margin-top:clamp(40px,6vw,72px);display:grid;gap:14px}
+.g-row{display:flex;flex-wrap:wrap;gap:10px}
+.g{display:inline-flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--stone);border-radius:999px;padding:7px 18px;font-size:.9rem}
+.g i{color:var(--mauve);font-style:normal}
+
+/* glossary */
+.gloss{background:var(--cream)}
+.gl-tools{display:flex;flex-wrap:wrap;gap:14px 20px;align-items:center;margin-bottom:28px}
+#gl-q{font:inherit;font-size:.9375rem;padding:12px 20px;border-radius:999px;border:1px solid var(--stone);background:#fff;color:var(--ink);min-width:min(100%,280px)}
+#gl-q:focus{outline:2px solid var(--aqua);outline-offset:2px}
+.chip{font:500 .75rem var(--body);letter-spacing:.14em;text-transform:uppercase;padding:9px 16px;border-radius:999px;border:1px solid var(--stone);background:#fff;color:var(--ink-soft);cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--lagoon);border-color:var(--lagoon);color:var(--cream)}
+.filters{display:flex;flex-wrap:wrap;gap:8px}
+.gl-grid{margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px;align-items:start}
+.gl{position:relative;background:#fff;border:1px solid var(--stone);border-radius:16px;padding:14px 48px 14px 20px;display:grid;gap:6px;align-content:start;cursor:pointer;transition:border-color .2s,box-shadow .2s}
+.gl:hover{border-color:var(--mauve)}
+.gl:focus-visible{outline:2px solid var(--aqua);outline-offset:2px}
+.gl::after{content:"";position:absolute;top:50%;right:20px;width:9px;height:9px;margin-top:-7px;border-right:1.6px solid var(--indigo);border-bottom:1.6px solid var(--indigo);transform:rotate(45deg);transition:transform .25s,margin .25s}
+.gl.open{border-color:var(--aqua);box-shadow:0 0 0 1px var(--aqua) inset}
+.gl.open::after{transform:rotate(-135deg);top:26px;margin-top:0}
+.gl:not(.open) dd{display:none}
+.gl[hidden]{display:none}
+.gl dt{font-family:var(--display);font-size:1.55rem;color:var(--indigo);line-height:1.1;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px}
+.gl dt small{font-family:var(--body);font-size:.75rem;letter-spacing:.1em;color:var(--aqua);text-transform:uppercase}
+.gl dd{margin:0;font-size:.9375rem;color:var(--ink-soft)}
+
+
+/* dhatus */
+.d-row{display:grid;grid-template-columns:repeat(7,1fr);gap:14px;margin-top:22px}
+.dh{display:grid;grid-template-rows:auto auto auto 1fr auto;gap:6px;justify-items:center;text-align:center;font-size:.8125rem;color:var(--ink-soft);align-content:start}
+.dh svg{width:min(100%,104px);height:auto;filter:drop-shadow(0 8px 14px rgba(46,40,64,.22))}
+.dh b{font-family:var(--display);font-weight:400;font-size:1.4rem;color:var(--indigo);line-height:1.1;margin-top:4px}
+.dh em{font-style:normal;font-size:.6875rem;letter-spacing:.14em;text-transform:uppercase;color:var(--aqua);font-weight:500}
+.dd{align-self:end;font-style:normal;font-size:.6875rem;letter-spacing:.1em;text-transform:uppercase;border:1px solid var(--vata);border-radius:999px;padding:2px 10px;color:var(--ink);margin-top:2px}
+.dd.pitta{border-color:var(--pitta)}.dd.kapha{border-color:var(--kapha)}
+@media (max-width:980px){.d-row{grid-template-columns:repeat(4,1fr)}}
+@media (max-width:560px){.d-row{grid-template-columns:repeat(2,1fr)}}
+
+/* vedapulse */
+.vp{background:var(--lagoon);color:var(--cream)}
+.vp h2,.vp h3{color:var(--cream)} .vp .eyebrow{color:var(--aqua)} .vp .lede{color:rgba(250,242,221,.82)}
+.vp-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(32px,6vw,72px);align-items:center}
+.vp-copy{display:grid;gap:20px}
+.vp-art{background:rgba(250,242,221,.07);border:1px solid rgba(250,242,221,.22);border-radius:24px;padding:22px}
+.vp-art svg{width:100%;height:auto;display:block}
+.vp-art figcaption{font-size:.8125rem;color:rgba(250,242,221,.65);text-align:center;margin-top:8px}
+.pulse{stroke-dasharray:900;stroke-dashoffset:0}
+@media (prefers-reduced-motion:no-preference){.pulse{animation:draw 5s ease-in-out infinite}}
+@keyframes draw{0%{stroke-dashoffset:900}60%,100%{stroke-dashoffset:0}}
+.vp-read{margin:0;display:grid;gap:2px;border-left:2px solid var(--aqua);padding-left:16px}
+.vp-read span{font-size:.6875rem;letter-spacing:.2em;text-transform:uppercase;color:var(--aqua);font-weight:500}
+.vp-read a{font-family:var(--display);font-size:1.35rem;line-height:1.25;color:var(--cream);text-decoration:none;border-bottom:1px solid rgba(250,242,221,.35);justify-self:start}
+.vp-read a:hover{color:var(--aqua);border-color:var(--aqua)}
+.vp-list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.vp-list li{display:flex;gap:14px;align-items:baseline;color:rgba(250,242,221,.9)}
+.vp-list li::before{content:"";flex:none;width:9px;height:9px;border-radius:50%;border:1px solid var(--aqua);transform:translateY(-2px)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(24px,4vw,48px);list-style:none;margin:clamp(48px,6vw,72px) 0 0;padding:0}
+.steps li{display:grid;gap:12px;align-content:start;border-top:1px solid rgba(250,242,221,.3);padding-top:22px}
+.steps .n{font-family:var(--display);font-style:italic;font-size:3.2rem;line-height:1;color:var(--aqua)}
+.steps h3{font-size:1.6rem}
+.steps p{color:rgba(250,242,221,.82)}
+.tiers{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:clamp(40px,5vw,56px)}
+.tier{background:var(--cream);color:var(--ink);border-radius:20px;padding:26px;display:grid;gap:8px;align-content:start}
+.tier .tag{font-size:.6875rem;letter-spacing:.2em;text-transform:uppercase;color:var(--aqua);font-weight:500}
+.tier h3{color:var(--indigo);font-size:1.9rem}
+.tier .price{font-family:var(--display);font-size:2.4rem;color:var(--indigo);line-height:1}
+.tier .price small{font-family:var(--body);font-size:.8125rem;color:var(--ink-soft);margin-left:6px}
+.tier p{color:var(--ink-soft);font-size:.9375rem}
+.tier .btn{margin-top:8px;justify-self:start}
+@media (max-width:900px){.vp-grid,.steps,.tiers{grid-template-columns:1fr}}
+
+/* book */
+.book{background:var(--mist)}
+.book-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.bk{background:#fff;border:1px solid var(--stone);border-radius:20px;padding:28px;display:grid;gap:10px;align-content:start}
+.bk.main{border-color:var(--aqua);box-shadow:0 0 0 1px var(--aqua) inset}
+.bk .tag{font-size:.6875rem;letter-spacing:.2em;text-transform:uppercase;color:var(--aqua);font-weight:500}
+.bk h3{font-size:1.8rem}
+.bk p{font-size:.9375rem;color:var(--ink-soft)}
+.bk .price{font-family:var(--display);font-size:1.6rem;color:var(--indigo)}
+.bk .btn{margin-top:8px;justify-self:start}
+@media (max-width:960px){.book-grid{grid-template-columns:1fr;max-width:560px;margin-inline:auto}}
+.policy{margin-top:26px;display:flex;flex-wrap:wrap;gap:10px 28px;color:var(--ink-soft);font-size:.9rem}
+.policy span::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;border:1px solid var(--aqua);margin-right:10px}
+
+/* footer */
+footer{background:var(--ink);color:rgba(250,242,221,.75);padding-block:48px 56px;font-size:.875rem}
+footer .wrap{display:grid;gap:22px}
+footer .links{display:flex;flex-wrap:wrap;gap:10px 26px}
+footer a{text-decoration:none;color:var(--cream)} footer a:hover{color:var(--aqua)}
+footer .disc{max-width:90ch;font-size:.8125rem;color:rgba(250,242,221,.6)}
+
+/* ---- Kundalini additions ---- */
+:root{--c-root:#d27a72;--c-sacral:#e0a763;--c-solar:#e6c968;--c-heart:#7fb98f;--c-throat:#57a7ac;--c-eye:#5b4b88;--c-crown:#a99fd0}
+.hero h1{font-size:clamp(3rem,8.4vw,6.6rem)}
+.nav ul{gap:16px}
+@media (max-width:1280px){.nav ul{display:none}}
+.ch-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:16px}
+.ch{--c:var(--c-root);background:#fff;border:1px solid var(--stone);border-left:6px solid var(--c);border-radius:18px;padding:22px 22px 20px;display:grid;gap:8px;align-content:start}
+.ch .tag{font-size:.6875rem;letter-spacing:.2em;text-transform:uppercase;color:var(--ink-soft);font-weight:500;display:flex;align-items:center;gap:10px}
+.ch .tag::before{content:"";width:12px;height:12px;border-radius:50%;background:var(--c)}
+.ch h3{font-size:1.9rem}
+.ch .where{font-size:.8125rem;color:var(--mauve);letter-spacing:.04em}
+.ch p{font-size:.9375rem;color:var(--ink-soft)}
+.ch dl{margin:6px 0 0;display:grid;gap:8px;font-size:.875rem}
+.ch dt{font-size:.625rem;letter-spacing:.18em;text-transform:uppercase;color:var(--mauve);font-weight:500}
+.ch dd{margin:0;color:var(--ink-soft)}
+.ch-note{background:var(--lagoon);color:var(--cream);border-radius:18px;padding:26px;display:grid;gap:10px;align-content:center}
+.ch-note b{font-family:var(--display);font-weight:400;font-size:1.9rem;line-height:1.1}
+.ch-note p{color:rgba(250,242,221,.85);font-size:.9375rem}
+.dosha.ida{--c:var(--vata)} .dosha.pingala{--c:var(--pitta)} .dosha.sush{--c:var(--kapha)}
+.dosha .art.sm{padding:18px 0 12px;display:grid;place-items:center}
+.dosha .art.sm svg{width:72px;height:72px;color:var(--indigo)}
+.dosha dl{margin:0}
+.anat{background:var(--lagoon);color:var(--cream)}
+.anat h2,.anat h3{color:var(--cream)} .anat .eyebrow{color:var(--aqua)} .anat .lede{color:rgba(250,242,221,.82)}
+.anat .steps{margin-top:0}
+.anat .steps li p b{font-weight:500;color:var(--cream)}
+.anat-note{margin-top:clamp(32px,5vw,52px);border:1px solid rgba(250,242,221,.28);border-radius:18px;padding:20px 24px;background:rgba(250,242,221,.06);max-width:78ch}
+.anat-note b{font-family:var(--display);font-weight:400;font-size:1.4rem;display:block;margin-bottom:4px}
+.anat-note p{color:rgba(250,242,221,.85)}
+.prac{background:var(--cream)}
+.pr-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.pc{background:#fff;border:1px solid var(--stone);border-radius:22px;padding:26px;display:grid;gap:12px;align-content:start}
+.pc .tag{font-size:.6875rem;letter-spacing:.2em;text-transform:uppercase;color:var(--aqua);font-weight:500}
+.pc h3{font-size:1.9rem}
+.pc .time{display:inline-flex;justify-self:start;font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;border:1px solid var(--aqua);border-radius:999px;padding:3px 12px;color:var(--ink)}
+.pc ol{margin:0;padding-left:20px;display:grid;gap:7px;font-size:.9375rem;color:var(--ink-soft)}
+.pc .care{font-size:.8125rem;color:var(--ink-soft);border-top:1px solid var(--stone);padding-top:12px}
+.pc .care b{font-weight:500;color:var(--indigo)}
+@media (max-width:960px){.pr-grid{grid-template-columns:1fr;max-width:560px;margin-inline:auto}}
+.safe{margin-top:26px;background:#fff;border:1px solid var(--stone);border-left:6px solid var(--pitta);border-radius:16px;padding:18px 22px;font-size:.9375rem;color:var(--ink-soft);max-width:90ch}
+.safe b{font-weight:500;color:var(--indigo)}
+.dosha .q2{font-size:.9375rem;color:var(--ink-soft)}
+.cls{background:var(--lagoon);color:var(--cream)}
+.cls h2,.cls h3{color:var(--cream)} .cls .eyebrow{color:var(--aqua)} .cls .lede{color:rgba(250,242,221,.82)}
+.cls-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(32px,6vw,72px);align-items:center}
+.cls-copy{display:grid;gap:20px}
+.cls-card{background:var(--cream);color:var(--ink);border-radius:24px;padding:clamp(24px,4vw,36px);display:grid;gap:12px;align-content:start}
+.cls-card .tag{font-size:.6875rem;letter-spacing:.2em;text-transform:uppercase;color:var(--aqua);font-weight:500}
+.cls-card h3{color:var(--indigo);font-size:2.1rem}
+.cls-card .price{font-family:var(--display);font-size:3rem;line-height:1;color:var(--indigo)}
+.cls-card .price small{font-family:var(--body);font-size:.875rem;color:var(--ink-soft);margin-left:8px}
+.cls-card .when{display:grid;gap:4px;font-size:.9375rem;color:var(--ink-soft);border-top:1px solid var(--stone);padding-top:12px}
+.cls-card .when b{font-weight:500;color:var(--ink)}
+.cls-card .btn{justify-self:start;margin-top:6px}
+.cls-card .small{margin-top:2px}
+.breath{margin-top:6px}
+.breath svg{width:100%;height:auto;display:block}
+.breath .bw{stroke-dasharray:1100;stroke-dashoffset:0}
+@media (prefers-reduced-motion:no-preference){.breath .bw{animation:draw2 8s ease-in-out infinite}}
+@keyframes draw2{0%{stroke-dashoffset:1100}70%,100%{stroke-dashoffset:0}}
+@media (max-width:900px){.cls-grid{grid-template-columns:1fr}}
+.about-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(32px,6vw,80px);align-items:center}
+.about-grid img{width:100%;max-width:420px;aspect-ratio:4/5;object-fit:cover;border-radius:28px;display:block;background:var(--cream);box-shadow:0 24px 50px -28px rgba(46,40,64,.55)}
+.about-copy{display:grid;gap:18px}
+.facts{display:flex;flex-wrap:wrap;gap:10px}
+.facts span{background:#fff;border:1px solid var(--stone);border-radius:999px;padding:7px 18px;font-size:.9rem}
+@media (max-width:820px){.about-grid{grid-template-columns:1fr}.about-grid img{max-width:320px}}
+.book-grid.two{grid-template-columns:repeat(2,1fr);max-width:820px}
+@media (max-width:960px){.book-grid.two{grid-template-columns:1fr;max-width:560px}}
+.join-soon{font-size:.8125rem;color:var(--ink-soft)}
+.cls .join-soon{color:var(--ink-soft)}
+</style>
+</head>
+<body id="top">
+
+<svg class="svgdefs" aria-hidden="true" focusable="false">
+  <symbol id="i-air" viewBox="0 0 64 64"><g class="ico"><path d="M6 22h34a7 7 0 1 0-7-7"/><path d="M6 34h46a8 8 0 1 1-8 8"/><path d="M6 46h22"/></g></symbol>
+  <symbol id="i-fire" viewBox="0 0 64 64"><g class="ico"><path d="M32 5c3 10 15 15 15 29a15 15 0 0 1-30 0c0-6 3-10 6-13 0 5 2 7 4 8-1-8 1-16 5-24z"/><path d="M32 55a7 7 0 0 1-7-7c0-4 4-7 7-11 3 4 7 7 7 11a7 7 0 0 1-7 7z"/></g></symbol>
+  <symbol id="i-water" viewBox="0 0 64 64"><g class="ico"><path d="M32 5C22 19 13 29 13 39a19 19 0 0 0 38 0C51 29 42 19 32 5z"/><path d="M22 41a10 10 0 0 0 8 10"/></g></symbol>
+  <symbol id="i-person" viewBox="0 0 64 64"><g class="ico"><circle cx="32" cy="14" r="7"/><path d="M32 22v18M18 30c8 3 20 3 28 0M32 40l-9 16M32 40l9 16"/><circle cx="32" cy="32" r="26" stroke-dasharray="2 5"/></g></symbol>
+  <symbol id="i-scale" viewBox="0 0 64 64"><g class="ico"><path d="M32 8v46M20 54h24M10 22h44"/><path d="M10 22l-6 14a8 8 0 0 0 12 0zM54 22l-6 14a8 8 0 0 0 12 0z"/></g></symbol>
+  <symbol id="i-sun" viewBox="0 0 64 64"><g class="ico"><circle cx="32" cy="32" r="11"/><path d="M32 6v8M32 50v8M6 32h8M50 32h8M13.6 13.6l5.7 5.7M44.7 44.7l5.7 5.7M13.6 50.4l5.7-5.7M44.7 19.3l5.7-5.7"/></g></symbol>
+  <symbol id="i-lotus" viewBox="0 0 64 64"><g class="ico"><path d="M32 10c-8 8-8 24 0 32 8-8 8-24 0-32z"/><path d="M32 42C22 40 12 32 10 20c10 0 18 6 22 14M32 42c10-2 20-10 22-22-10 0-18 6-22 14"/><path d="M10 50c10 6 34 6 44 0"/></g></symbol>
+</svg>
+
+<nav class="nav" aria-label="Main">
+  <div class="wrap">
+    <a class="mark" href="https://milabrown.pro"><img src="https://milabrown.pro/mila-logo.svg" alt="" onerror="this.style.display='none'">Mila Brown<small>.PRO</small></a>
+    <ul>
+      <li><a href="#what">What it is</a></li>
+      <li><a href="#chakras">Chakras</a></li>
+      <li><a href="#nadis">Channels</a></li>
+      <li><a href="#practices">Practice</a></li>
+      <li><a href="#class">Class</a></li>
+      <li><a href="#glossary">Glossary</a></li>
+      <li><a href="#book">Book</a></li>
+    </ul>
+    <a class="btn" href="#class">Join class</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow">Kundalini Yoga · A guide for my clients</p>
+      <h1>The yoga of <em>awareness</em></h1>
+      <p class="sub">Breath, sound and stillness for a steady body and a calm mind.</p>
+      <p class="lede">Kundalini yoga is a practice you can feel in minutes. It uses your breath, simple movement, sound and meditation to settle your nervous system and clear your head. This page explains the basics in plain words, so our work together feels clear and familiar.</p>
+      <div class="actions">
+        <a class="btn" href="#chakras">Meet the chakras</a>
+        <a class="btn ghost" href="#class">Join the Wednesday class</a>
+      </div>
+    </div>
+    <div class="hero-art" id="hero-art">
+      <div class="tip" id="tip" role="status" aria-live="polite"></div>
+      <svg viewBox="0 0 400 400" role="img" aria-label="Seven energy centres along the spine with two channels winding around a central line">
+        <g class="spin" fill="none" stroke="#5b4b88">
+          <circle cx="200" cy="200" r="192" stroke-width=".8" stroke-dasharray="2 7" stroke="#ab9fa7"/>
+          <circle cx="200" cy="200" r="168" stroke-width=".8" stroke="#ab9fa7"/>
+        </g>
+        <line x1="200" y1="28" x2="200" y2="372" stroke="#5b4b88" stroke-width="1.4"/>
+        <path d="M200.0 360.0 L205.5 354.8 L210.9 349.6 L216.0 344.4 L220.7 339.2 L224.8 334.0 L228.2 328.8 L230.9 323.6 L232.8 318.4 L233.8 313.2 L233.9 308.0 L233.1 302.8 L231.5 297.6 L228.9 292.4 L225.6 287.2 L221.7 282.0 L217.1 276.8 L212.1 271.6 L206.8 266.4 L201.3 261.2 L195.7 256.0 L190.3 250.8 L185.1 245.6 L180.4 240.4 L176.1 235.2 L172.5 230.0 L169.6 224.8 L167.5 219.6 L166.3 214.4 L166.0 209.2 L166.6 204.0 L168.1 198.8 L170.4 193.6 L173.5 188.4 L177.4 183.2 L181.8 178.0 L186.7 172.8 L192.0 167.6 L197.4 162.4 L203.0 157.2 L208.5 152.0 L213.7 146.8 L218.6 141.6 L223.0 136.4 L226.7 131.2 L229.8 126.0 L232.1 120.8 L233.5 115.6 L234.0 110.4 L233.6 105.2 L232.3 100.0 L230.2 94.8 L227.3 89.6 L223.6 84.4 L219.3 79.2 L214.5 74.0 L209.3 68.8 L203.8 63.6 L198.3 58.4 L192.8 53.2 L187.5 48.0" fill="none" stroke="#e0a763" stroke-width="1.6" stroke-linecap="round"/>
+        <path d="M200.0 360.0 L194.5 354.8 L189.1 349.6 L184.0 344.4 L179.3 339.2 L175.2 334.0 L171.8 328.8 L169.1 323.6 L167.2 318.4 L166.2 313.2 L166.1 308.0 L166.9 302.8 L168.5 297.6 L171.1 292.4 L174.4 287.2 L178.3 282.0 L182.9 276.8 L187.9 271.6 L193.2 266.4 L198.7 261.2 L204.3 256.0 L209.7 250.8 L214.9 245.6 L219.6 240.4 L223.9 235.2 L227.5 230.0 L230.4 224.8 L232.5 219.6 L233.7 214.4 L234.0 209.2 L233.4 204.0 L231.9 198.8 L229.6 193.6 L226.5 188.4 L222.6 183.2 L218.2 178.0 L213.3 172.8 L208.0 167.6 L202.6 162.4 L197.0 157.2 L191.5 152.0 L186.3 146.8 L181.4 141.6 L177.0 136.4 L173.3 131.2 L170.2 126.0 L167.9 120.8 L166.5 115.6 L166.0 110.4 L166.4 105.2 L167.7 100.0 L169.8 94.8 L172.7 89.6 L176.4 84.4 L180.7 79.2 L185.5 74.0 L190.7 68.8 L196.2 63.6 L201.7 58.4 L207.2 53.2 L212.5 48.0" fill="none" stroke="#a99fd0" stroke-width="1.6" stroke-linecap="round"/>
+        <g class="elm" tabindex="0" role="button" data-name="Root" data-sk="Muladhara" data-desc="Safety, grounding, belonging." aria-label="Root (Muladhara): Safety, grounding, belonging.">
+          <circle class="elc" cx="200" cy="350" r="23" fill="#d27a72" fill-opacity=".28" stroke="#d27a72" stroke-width="1.4"/>
+          <circle cx="200" cy="350" r="7" fill="#d27a72"/>
+        </g>
+        <g class="elm" tabindex="0" role="button" data-name="Sacral" data-sk="Svadhisthana" data-desc="Creativity, pleasure, flow." aria-label="Sacral (Svadhisthana): Creativity, pleasure, flow.">
+          <circle class="elc" cx="200" cy="300" r="23" fill="#e0a763" fill-opacity=".28" stroke="#e0a763" stroke-width="1.4"/>
+          <circle cx="200" cy="300" r="7" fill="#e0a763"/>
+        </g>
+        <g class="elm" tabindex="0" role="button" data-name="Solar plexus" data-sk="Manipura" data-desc="Will, confidence, drive." aria-label="Solar plexus (Manipura): Will, confidence, drive.">
+          <circle class="elc" cx="200" cy="250" r="23" fill="#e6c968" fill-opacity=".28" stroke="#e6c968" stroke-width="1.4"/>
+          <circle cx="200" cy="250" r="7" fill="#e6c968"/>
+        </g>
+        <g class="elm" tabindex="0" role="button" data-name="Heart" data-sk="Anahata" data-desc="Love, compassion, connection." aria-label="Heart (Anahata): Love, compassion, connection.">
+          <circle class="elc" cx="200" cy="200" r="23" fill="#7fb98f" fill-opacity=".28" stroke="#7fb98f" stroke-width="1.4"/>
+          <circle cx="200" cy="200" r="7" fill="#7fb98f"/>
+        </g>
+        <g class="elm" tabindex="0" role="button" data-name="Throat" data-sk="Vishuddha" data-desc="Voice, truth, expression." aria-label="Throat (Vishuddha): Voice, truth, expression.">
+          <circle class="elc" cx="200" cy="150" r="23" fill="#57a7ac" fill-opacity=".28" stroke="#57a7ac" stroke-width="1.4"/>
+          <circle cx="200" cy="150" r="7" fill="#57a7ac"/>
+        </g>
+        <g class="elm" tabindex="0" role="button" data-name="Third eye" data-sk="Ajna" data-desc="Intuition, insight, clarity." aria-label="Third eye (Ajna): Intuition, insight, clarity.">
+          <circle class="elc" cx="200" cy="100" r="23" fill="#5b4b88" fill-opacity=".28" stroke="#5b4b88" stroke-width="1.4"/>
+          <circle cx="200" cy="100" r="7" fill="#5b4b88"/>
+        </g>
+        <g class="elm" tabindex="0" role="button" data-name="Crown" data-sk="Sahasrara" data-desc="Awareness, meaning, stillness." aria-label="Crown (Sahasrara): Awareness, meaning, stillness.">
+          <circle class="elc" cx="200" cy="50" r="23" fill="#a99fd0" fill-opacity=".28" stroke="#a99fd0" stroke-width="1.4"/>
+          <circle cx="200" cy="50" r="7" fill="#a99fd0"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+</header>
+
+<div class="strip">
+  <div class="wrap">
+    <div><b>7</b><span>chakras along the spine</span></div>
+    <div><b>3</b><span>channels of energy</span></div>
+    <div><b>1</b><span>breath to begin with</span></div>
+    <div><b>45</b><span>minutes, online, every Wednesday</span></div>
+  </div>
+</div>
+
+<section id="what">
+  <div class="wrap">
+    <div class="what-grid">
+      <div class="what-copy">
+        <p class="eyebrow">What it is</p>
+        <h2>Yoga you can feel in minutes</h2>
+        <div class="etym" aria-label="Kundalini means coiled energy"><span>Kundalini</span><i>=</i><span>coiled energy</span></div>
+        <p class="lede">Kundalini yoga is a practice of breath, movement, sound and meditation. It comes from the yogic tradition of India and has been taught in the West since the late 1960s.</p>
+        <p>In the tradition, a creative energy rests at the base of the spine like a coiled spring. Practice is said to wake it and let it rise through the centres of the body, bringing energy, focus and a clearer sense of who you are. You do not need to be flexible or experienced. Classes are built from short sets called kriyas, and each one has a clear purpose.</p>
+        <p>Kundalini sits beside Ayurveda as a sister practice. <a href="https://milabrown.pro/ayurveda/">Ayurveda</a> tunes your food and daily rhythm. Kundalini tunes your breath, your nervous system and your attention.</p>
+      </div>
+      <figure>
+        <svg viewBox="0 0 440 360" role="img" aria-label="Breath, sound and stillness overlapping around awareness" style="width:100%;height:auto;display:block">
+          <circle cx="220" cy="180" r="160" fill="#faf2dd"/>
+          <circle cx="220" cy="180" r="160" fill="none" stroke="#ab9fa7" stroke-dasharray="2 6"/>
+          <g fill="none" stroke-width="1.4">
+            <circle cx="220" cy="130" r="74" fill="#57a7ac" fill-opacity=".2" stroke="#336575"/>
+            <circle cx="170" cy="215" r="74" fill="#5b4b88" fill-opacity=".16" stroke="#5b4b88"/>
+            <circle cx="270" cy="215" r="74" fill="#e0a763" fill-opacity=".26" stroke="#c07a2c"/>
+          </g>
+          <g font-family="Cormorant Garamond,serif" fill="#2e2840" text-anchor="middle">
+            <text x="220" y="100" font-size="26">Breath</text><text x="138" y="240" font-size="26">Sound</text><text x="302" y="240" font-size="26">Stillness</text>
+            <text x="220" y="196" font-size="22" font-style="italic" fill="#5b4b88">awareness</text>
+          </g>
+          <g fill="#ab9fa7"><circle cx="64" cy="78" r="3"/><circle cx="388" cy="96" r="3"/><circle cx="52" cy="256" r="3"/><circle cx="394" cy="262" r="3"/><circle cx="220" cy="14" r="3"/></g>
+        </svg>
+      </figure>
+    </div>
+    <div class="three">
+      <div><svg viewBox="0 0 64 64"><use href="#i-person"/></svg><p>No experience needed</p><small>Every practice can be adapted. You go at your own pace, seated on a chair or on the floor.</small></div>
+      <div><svg viewBox="0 0 64 64"><use href="#i-air"/></svg><p>The breath is the doorway</p><small>Slow breathing calms your nervous system. Faster, rhythmic breathing wakes you up.</small></div>
+      <div><svg viewBox="0 0 64 64"><use href="#i-sun"/></svg><p>Small and regular wins</p><small>A few minutes a day changes more than one long session a month.</small></div>
+    </div>
+  </div>
+</section>
+
+<section id="chakras" class="elements">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">The seven chakras</p>
+      <h2>Seven centres, one flow</h2>
+      <p class="lede">Chakra means <i>wheel</i>. The tradition describes seven energy centres along the spine, each linked with a part of life and a part of the body. Touch a circle at the top of the page to see them one by one.</p>
+    </div>
+    <div class="ch-grid">
+      <div class="ch" style="--c:#d27a72"><span class="tag">Muladhara</span><h3>Root</h3><span class="where">Base of the spine</span><p>Safety, grounding, belonging.</p><dl><dt>In balance</dt><dd>Steady, safe, at home in your body and your life.</dd><dt>Out of balance</dt><dd>Anxious, ungrounded, always on alert.</dd></dl></div>
+      <div class="ch" style="--c:#e0a763"><span class="tag">Svadhisthana</span><h3>Sacral</h3><span class="where">Below the navel</span><p>Creativity, pleasure, flow.</p><dl><dt>In balance</dt><dd>Playful, creative, comfortable with change and feeling.</dd><dt>Out of balance</dt><dd>Flat, stuck or overwhelmed by feeling.</dd></dl></div>
+      <div class="ch" style="--c:#e6c968"><span class="tag">Manipura</span><h3>Solar plexus</h3><span class="where">Around the navel</span><p>Will, confidence, drive.</p><dl><dt>In balance</dt><dd>Clear about what you want and able to act on it.</dd><dt>Out of balance</dt><dd>Doubting yourself, burnt out or over-controlling.</dd></dl></div>
+      <div class="ch" style="--c:#7fb98f"><span class="tag">Anahata</span><h3>Heart</h3><span class="where">Centre of the chest</span><p>Love, compassion, connection.</p><dl><dt>In balance</dt><dd>Open, kind, able to give and receive.</dd><dt>Out of balance</dt><dd>Guarded, lonely or giving until empty.</dd></dl></div>
+      <div class="ch" style="--c:#57a7ac"><span class="tag">Vishuddha</span><h3>Throat</h3><span class="where">Throat</span><p>Voice, truth, expression.</p><dl><dt>In balance</dt><dd>Honest, clear, comfortable speaking and listening.</dd><dt>Out of balance</dt><dd>Holding back, saying what others want to hear.</dd></dl></div>
+      <div class="ch" style="--c:#5b4b88"><span class="tag">Ajna</span><h3>Third eye</h3><span class="where">Between the brows</span><p>Intuition, insight, clarity.</p><dl><dt>In balance</dt><dd>Calm focus and a trusted inner sense.</dd><dt>Out of balance</dt><dd>Foggy, overthinking, second-guessing.</dd></dl></div>
+      <div class="ch" style="--c:#a99fd0"><span class="tag">Sahasrara</span><h3>Crown</h3><span class="where">Top of the head</span><p>Awareness, meaning, stillness.</p><dl><dt>In balance</dt><dd>Spacious, connected to something larger than you.</dd><dt>Out of balance</dt><dd>Disconnected, restless or lost in your head.</dd></dl></div>
+      <div class="ch-note"><b>How to use this</b><p>Read the cards as gentle mirrors, not as a diagnosis. If one sounds like you this week, that is where a kriya or a breath practice can help most.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="nadis">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">The three channels</p>
+      <h2>Ida, Pingala, Sushumna</h2>
+      <p class="lede">Energy is said to travel through channels called <i>nadis</i>. Three are central: two that wind around the spine and one that runs straight up its middle.</p>
+    </div>
+    <div class="doshas">
+      <div class="dosha ida">
+        <div class="art sm"><svg viewBox="0 0 64 64" aria-hidden="true"><g class="ico"><path d="M44 10a24 24 0 1 0 10 34A19 19 0 0 1 44 10z"/></g></svg></div>
+        <div class="in">
+          <span class="tag">Left · lunar</span>
+          <h3>Ida</h3>
+          <div class="quals"><span>Cool</span><span>Calm</span><span>Receptive</span></div>
+          <dl>
+            <dt>Feels like</dt><dd>Soft, quiet, reflective. Good for winding down, rest and emotional balance.</dd>
+            <dt>Too much</dt><dd>Sluggish, withdrawn, low in energy.</dd>
+            <dt>A breath for it</dt><dd>Slow breathing through the left nostril.</dd>
+          </dl>
+        </div>
+      </div>
+      <div class="dosha pingala">
+        <div class="art sm"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#i-sun"/></svg></div>
+        <div class="in">
+          <span class="tag">Right · solar</span>
+          <h3>Pingala</h3>
+          <div class="quals"><span>Warm</span><span>Active</span><span>Energising</span></div>
+          <dl>
+            <dt>Feels like</dt><dd>Alert, driven, ready to act. Good for getting things done.</dd>
+            <dt>Too much</dt><dd>Hot, wired, irritable, restless.</dd>
+            <dt>A breath for it</dt><dd>Slow breathing through the right nostril.</dd>
+          </dl>
+        </div>
+      </div>
+      <div class="dosha sush">
+        <div class="art sm"><svg viewBox="0 0 64 64" aria-hidden="true"><g class="ico"><path d="M32 6v52"/><circle cx="32" cy="14" r="4"/><circle cx="32" cy="32" r="4"/><circle cx="32" cy="50" r="4"/></g></svg></div>
+        <div class="in">
+          <span class="tag">Centre · balance</span>
+          <h3>Sushumna</h3>
+          <div class="quals"><span>Still</span><span>Clear</span><span>Open</span></div>
+          <dl>
+            <dt>Feels like</dt><dd>Steady and spacious, with calm and energy together. The aim of the practice.</dd>
+            <dt>When it closes</dt><dd>Stuck in one gear, either all doing or all resting.</dd>
+            <dt>A breath for it</dt><dd>Alternate nostril breathing, which balances left and right.</dd>
+          </dl>
+        </div>
+      </div>
+    </div>
+    <div class="note"><b>Ideas, not anatomy</b><p>The channels are a traditional way of describing how we feel. You will not find them on a medical scan, but many people find the picture useful for choosing a breath that fits the moment.</p></div>
+  </div>
+</section>
+
+<section id="anatomy" class="anat">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Anatomy of a class</p>
+      <h2>How a Kundalini class unfolds</h2>
+      <p class="lede">Classes follow a simple shape. Each part prepares you for the next, so you arrive at stillness feeling ready for it.</p>
+    </div>
+    <ol class="steps" style="grid-template-columns:repeat(3,1fr)">
+      <li><span class="n">1</span><h3>Tune in</h3><p>Sit, close your eyes and chant the opening mantra <i>Ong Namo</i> to connect with your own inner wisdom and arrive in the room.</p></li>
+      <li><span class="n">2</span><h3>Warm up</h3><p>Gentle spinal movements and stretches wake the body and prepare the spine for breathwork.</p></li>
+      <li><span class="n">3</span><h3>Kriya</h3><p>The core of the class: a set of postures, breath and sound held in a set order, each with a clear purpose.</p></li>
+      <li><span class="n">4</span><h3>Relaxation</h3><p>Lying on your back, you rest in shavasana while the body absorbs what you practised.</p></li>
+      <li><span class="n">5</span><h3>Meditation</h3><p>A seated practice with breath, mantra or a hand position, to settle the mind and deepen the calm.</p></li>
+      <li><span class="n">6</span><h3>Close</h3><p>A closing mantra and a long <i>Sat Nam</i> bring you back to the room, clear and quiet.</p></li>
+    </ol>
+    <div class="anat-note"><b>Our Wednesday class</b><p>The online class focuses on the breathwork and meditation parts of this shape. It is gentle, short and suited to the end of a day.</p></div>
+  </div>
+</section>
+
+<section id="principles">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Main tools</p>
+      <h2>Six tools you will meet in class</h2>
+      <p class="lede">Kundalini uses a small set of tools in different combinations. Once you know them, any class feels familiar.</p>
+    </div>
+    <div class="princ">
+      <div class="pr"><span class="n">1</span><h3>Breath</h3><p>Pranayama. Slow breathing calms you. Rhythmic, faster breathing wakes you up. The breath is the quickest way to change your state.</p></div>
+      <div class="pr"><span class="n">2</span><h3>Locks</h3><p>Bandhas are gentle muscle engagements, such as the root lock. They steady the body and help direct energy upward.</p></div>
+      <div class="pr"><span class="n">3</span><h3>Hand positions</h3><p>Mudras shape the energy of a practice. In Gyan mudra, thumb and index finger touch, for calm and focus.</p></div>
+      <div class="pr"><span class="n">4</span><h3>Mantra and sound</h3><p>Chanting aloud, in a whisper or silently gives the mind something steady to hold, and the vibration is soothing in itself.</p></div>
+      <div class="pr"><span class="n">5</span><h3>Eye focus</h3><p>Drishti. With eyes closed, a soft focus at the brow point quiets the mind. With eyes open, a fixed point keeps you steady.</p></div>
+      <div class="pr"><span class="n">6</span><h3>Rest</h3><p>Rest is part of the practice. It is how the body and nervous system absorb the work, so we never skip it.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="practices" class="prac">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Try it now</p>
+      <h2>Three short practices</h2>
+      <p class="lede">Each takes a few minutes and needs only a place to sit. Start with one and repeat it for a week.</p>
+    </div>
+    <div class="pr-grid">
+      <div class="pc"><span class="tag">Calm</span><h3>Long deep breathing</h3><span class="time">3 minutes</span>
+        <ol><li>Sit with a tall spine, on a chair or the floor. Close your eyes.</li><li>Inhale slowly: belly first, then ribs, then chest.</li><li>Exhale in reverse: chest, ribs, belly.</li><li>Keep it smooth, with no pause between breaths.</li></ol>
+        <p class="care"><b>Be careful if</b> you feel dizzy. Stop and breathe normally.</p></div>
+      <div class="pc"><span class="tag">Balance</span><h3>Alternate nostril breathing</h3><span class="time">3–5 minutes</span>
+        <ol><li>Rest your left hand on your knee. Lift your right hand to your nose.</li><li>Close the right nostril with your thumb. Inhale through the left.</li><li>Close the left with your ring finger. Exhale through the right.</li><li>Inhale right, close right, exhale left. That is one round. Keep it slow and quiet.</li></ol>
+        <p class="care"><b>Be careful if</b> your nose is blocked. Breathe gently, with no force and no breath holds.</p></div>
+      <div class="pc"><span class="tag">Focus</span><h3>Sat Nam meditation</h3><span class="time">5 minutes</span>
+        <ol><li>Sit comfortably. Rest your hands on your knees in Gyan mudra.</li><li>Close your eyes and look softly at the point between your brows.</li><li>Inhale and silently think <i>Sat</i>. Exhale and silently think <i>Nam</i>.</li><li>When your mind wanders, gently return to the sound.</li></ol>
+        <p class="care"><b>Be careful if</b> you feel restless or tense. Open your eyes and soften your gaze.</p></div>
+    </div>
+    <p class="safe"><b>A note on safety.</b> Skip fast breathing and breath holds, and speak to your doctor first, if you are pregnant or have high blood pressure, a heart condition, epilepsy or another medical condition. Stop anything that does not feel right.</p>
+  </div>
+</section>
+
+<section id="dosha">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Kundalini and Ayurveda</p>
+      <h2>Choosing a practice for your dosha</h2>
+      <p class="lede">If you know your dosha, you can choose a practice that supports it. These are general guides. <a href="https://milabrown.pro/ayurveda/">Learn about the doshas</a> or <a href="https://milabrown.pro/?service=13#book">book a VedaPulse session</a> to find your own balance.</p>
+    </div>
+    <div class="doshas">
+      <div class="dosha">
+        <div class="art sm"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#i-air"/></svg></div>
+        <div class="in"><span class="tag">Space + air</span><h3>Vata</h3>
+          <dl><dt>Lean towards</dt><dd>Slow, warm, grounding practice. Long deep breathing, steady rhythm, a long rest at the end.</dd>
+          <dt>Go gently with</dt><dd>Fast breathing, long sessions and practising in the cold.</dd></dl></div>
+      </div>
+      <div class="dosha pitta">
+        <div class="art sm"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#i-fire"/></svg></div>
+        <div class="in"><span class="tag">Fire + water</span><h3>Pitta</h3>
+          <dl><dt>Lean towards</dt><dd>Cooling, easy practice. Left nostril breathing, long exhales, no goal or competition.</dd>
+          <dt>Go gently with</dt><dd>Intense, heating sets and pushing too hard.</dd></dl></div>
+      </div>
+      <div class="dosha kapha">
+        <div class="art sm"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#i-water"/></svg></div>
+        <div class="in"><span class="tag">Water + earth</span><h3>Kapha</h3>
+          <dl><dt>Lean towards</dt><dd>Lively, warming practice. Brisk movement, right nostril breathing and chanting out loud.</dd>
+          <dt>Go gently with</dt><dd>Long, heavy rest and staying still for too long.</dd></dl></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="class" class="cls">
+  <div class="wrap">
+    <div class="cls-grid">
+      <div class="cls-copy">
+        <p class="eyebrow">Weekly · Online</p>
+        <h2>Wednesday Meditation &amp; Breathwork</h2>
+        <p class="lede">A 45 minute online class of guided breathwork and meditation. Settle your nervous system, clear your head and end the day calmer.</p>
+        <ul class="vp-list">
+          <li>Every Wednesday, 8:00 to 8:45 pm Eastern</li>
+          <li>Online, from wherever you are</li>
+          <li>Breathwork and meditation, taught step by step</li>
+          <li>Beginners welcome. Adapt anything to suit your body</li>
+        </ul>
+        <figure class="vp-art breath">
+          <svg viewBox="0 0 400 110" role="img" aria-label="A slow breathing wave: inhale, hold, exhale">
+            <path class="bw" d="M0 80 C 40 80, 40 20, 80 20 S 120 80, 160 80 S 200 20, 240 20 S 280 80, 320 80 S 360 20, 400 20" fill="none" stroke="#57a7ac" stroke-width="2.4" stroke-linecap="round"/>
+          </svg>
+          <figcaption>In through the nose, slowly. Out through the nose, slowly.</figcaption>
+        </figure>
+      </div>
+      <div class="cls-card">
+        <span class="tag">Online class</span>
+        <h3>Meditation &amp; Breathwork</h3>
+        <div class="price">$15<small>per class</small></div>
+        <div class="when"><span><b>When:</b> Wednesdays, 8:00 to 8:45 pm Eastern</span><span><b>Where:</b> Online</span></div>
+        <a class="btn" data-join href="mailto:mila@milabrown.pro?subject=Wednesday%20Meditation%20%26%20Breathwork">Reserve your spot</a>
+        <p class="join-soon" data-join-note>The class link is coming soon. Email Mila to reserve your spot and receive it.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div class="about-grid">
+      <img src="https://milabrown.pro/mila.jpg" alt="Mila Brown" loading="lazy" onerror="this.style.display='none'">
+      <div class="about-copy">
+        <p class="eyebrow">About Mila</p>
+        <h2>Your teacher and guide</h2>
+        <p class="lede">Mila Brown is a wellness coach, yoga teacher, healer and mentor.</p>
+        <p>She has practised Kundalini yoga for about ten years and has worked with sound healing for five. Her classes are calm, clear and practical, and open to beginners and experienced practitioners alike.</p>
+        <p>Mila brings Kundalini together with Ayurveda, VedaPulse diagnostics and Vedic astrology, so each person can find a practice that fits their own nature.</p>
+        <div class="facts"><span>Wellness coach</span><span>Yoga teacher</span><span>Healer</span><span>Mentor</span><span>10 years of Kundalini</span><span>5 years of sound healing</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="glossary" class="gloss">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Glossary</p>
+      <h2>Kundalini words, explained</h2>
+      <p class="lede">The main terms you will hear in class, with a simple pronunciation and meaning.</p>
+    </div>
+    <div class="gl-tools">
+      <input type="search" id="gl-q" placeholder="Search a word, e.g. kriya" aria-label="Search the glossary">
+      <div class="filters" id="gl-f" role="group" aria-label="Filter glossary">
+        <button class="chip" type="button" aria-pressed="true" data-f="all">All</button>
+        <button class="chip" type="button" aria-pressed="false" data-f="Basics">Basics</button>
+        <button class="chip" type="button" aria-pressed="false" data-f="Body">Body</button>
+        <button class="chip" type="button" aria-pressed="false" data-f="Practice">Practice</button>
+        <button class="chip" type="button" aria-pressed="false" data-f="Sound">Sound</button>
+      </div>
+    </div>
+    <dl class="gl-grid" id="gl-grid">
+<div class="gl" data-cat="Basics"><dt>Kundalini<small>koon-dah-LEE-nee</small></dt><dd>“Coiled energy”. In the tradition, a creative energy resting at the base of the spine that rises with practice, bringing more awareness.</dd></div>
+<div class="gl" data-cat="Basics"><dt>Kundalini yoga<small>koon-dah-LEE-nee YOH-gah</small></dt><dd>A practice that combines breath, movement, sound and meditation in short sets called kriyas.</dd></div>
+<div class="gl" data-cat="Basics"><dt>Prana<small>PRAH-nah</small></dt><dd>Life force, often linked with the breath. Most Kundalini practices work with prana.</dd></div>
+<div class="gl" data-cat="Basics"><dt>Sadhana<small>SAH-dhah-nah</small></dt><dd>A regular personal practice, done with devotion and consistency, often at the same time each day.</dd></div>
+<div class="gl" data-cat="Basics"><dt>Sat Nam<small>SAHT NAHM</small></dt><dd>“Truth is my identity.” Used as a greeting and as a closing word for a practice.</dd></div>
+<div class="gl" data-cat="Body"><dt>Chakra<small>CHAH-krah</small></dt><dd>“Wheel”. One of seven energy centres along the spine, from the base to the crown of the head.</dd></div>
+<div class="gl" data-cat="Body"><dt>Nadi<small>NAH-dee</small></dt><dd>A channel through which prana is said to flow. Three main channels are Ida, Pingala and Sushumna.</dd></div>
+<div class="gl" data-cat="Body"><dt>Ida<small>EE-dah</small></dt><dd>The left, lunar channel. Cooling, calming and receptive. Linked with the left nostril.</dd></div>
+<div class="gl" data-cat="Body"><dt>Pingala<small>PING-gah-lah</small></dt><dd>The right, solar channel. Warming, active and energising. Linked with the right nostril.</dd></div>
+<div class="gl" data-cat="Body"><dt>Sushumna<small>soo-SHOOM-nah</small></dt><dd>The central channel along the spine. It is said to open when Ida and Pingala are in balance.</dd></div>
+<div class="gl" data-cat="Practice"><dt>Kriya<small>KREE-yah</small></dt><dd>“Action”. A set of postures, breath, sound and meditation held in a set order for a purpose.</dd></div>
+<div class="gl" data-cat="Practice"><dt>Pranayama<small>PRAH-nah-YAH-mah</small></dt><dd>Breath practice. Slowing, lengthening or shaping the breath to change how you feel.</dd></div>
+<div class="gl" data-cat="Practice"><dt>Long deep breathing</dt><dd>Slow breathing that fills the belly, ribs and chest, then empties in reverse. A calm base for any practice.</dd></div>
+<div class="gl" data-cat="Practice"><dt>Breath of Fire</dt><dd>A quick, even breath through the nose with a light pump of the navel. Learned with a teacher, and not for everyone.</dd></div>
+<div class="gl" data-cat="Practice"><dt>Bandha<small>BAHN-dah</small></dt><dd>A “lock”. A gentle muscle engagement, such as the root lock, that directs energy and steadies the body.</dd></div>
+<div class="gl" data-cat="Practice"><dt>Mudra<small>MOO-drah</small></dt><dd>A seal, usually a hand position, that shapes the energy of a practice. Gyan mudra joins thumb and index finger.</dd></div>
+<div class="gl" data-cat="Practice"><dt>Drishti<small>DRISH-tee</small></dt><dd>Focus of the eyes. In many sets, eyes are closed and focused softly at the brow point.</dd></div>
+<div class="gl" data-cat="Practice"><dt>Shavasana<small>shah-VAH-sah-nah</small></dt><dd>Deep rest lying on your back after a kriya, so the body can absorb the practice.</dd></div>
+<div class="gl" data-cat="Sound"><dt>Mantra<small>MAHN-trah</small></dt><dd>A word or phrase repeated aloud, in a whisper or silently, to steady the mind.</dd></div>
+<div class="gl" data-cat="Sound"><dt>Ong Namo<small>ONG NAH-moh</small></dt><dd>The opening mantra that “tunes in” a class. A way of connecting to your own inner wisdom.</dd></div>
+    </dl>
+    <p class="small" id="gl-none" hidden>No matching word. Try another spelling.</p>
+  </div>
+</section>
+
+<section id="book" class="book">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Begin your path</p>
+      <h2>Join a class or book a call</h2>
+      <p class="lede">Start with a free call to talk about what you need, or join the weekly class.</p>
+    </div>
+    <div class="book-grid two">
+      <div class="bk"><span class="tag">Start here</span><h3>Discovery call</h3><div class="price">Free</div><p>A short, friendly chat to share what you need and find the best first step.</p><a class="btn ghost" href="https://milabrown.pro/?service=8#book">Choose a time</a></div>
+      <div class="bk main"><span class="tag">Online · Weekly</span><h3>Meditation &amp; Breathwork</h3><div class="price">$15</div><p>Every Wednesday, 8:00 to 8:45 pm Eastern. Guided breathwork and meditation, online.</p><a class="btn" data-join href="mailto:mila@milabrown.pro?subject=Wednesday%20Meditation%20%26%20Breathwork">Reserve your spot</a></div>
+    </div>
+    <div class="policy"><span>Discovery call: book at least 72 hours ahead</span><span>Free cancellation up to 24 hours before</span></div>
+    <p style="margin-top:28px"><a class="btn ghost" href="https://milabrown.pro/#book">See all sessions</a></p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="links">
+      <a href="https://milabrown.pro">Mila Brown.pro</a><a href="https://milabrown.pro/#offerings">Offerings</a><a href="https://milabrown.pro/ayurveda/">Ayurveda</a><a href="https://milabrown.pro/vedicastrology/">Vedic astrology</a>
+      <a href="https://milabrown.pro/sacredgeometry/">Sacred geometry</a><a href="https://retreat.milabrown.pro">I AM Retreat</a><a href="https://portal.milabrown.pro">Serene Portal</a><a href="https://instagram.com/milabrown.pro">Instagram</a><a href="#top">Back to top ↑</a>
+    </div>
+    <p class="disc">Kundalini yoga and breathwork are wellness practices. This page is for education and does not diagnose, treat or replace care from your doctor. Please check with your doctor first if you are pregnant or have a medical condition, and stop any practice that does not feel right.</p>
+    <p>© 2026 Mila Brown · Serenity World. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  // ---- Wednesday class link: paste the real registration link between the quotes when ready
+  var CLASS_LINK = "";
+  if (CLASS_LINK) {
+    document.querySelectorAll("[data-join]").forEach(function(a){a.href=CLASS_LINK;a.target="_blank";a.rel="noopener";a.textContent="Join the class"});
+    document.querySelectorAll("[data-join-note]").forEach(function(n){n.hidden=true});
+  }
+
+  // ---- glossary
+  var gq=document.getElementById("gl-q"), gf=document.getElementById("gl-f"), cat="all";
+  function gfilter(){
+    var q=gq.value.trim().toLowerCase(), n=0;
+    document.querySelectorAll("#gl-grid .gl").forEach(function(el){
+      var ok=(cat==="all"||el.dataset.cat===cat)&&(!q||el.textContent.toLowerCase().indexOf(q)>-1);
+      el.hidden=!ok; if(ok) n++;
+    });
+    document.getElementById("gl-none").hidden=n>0;
+  }
+  var openGl=null;
+  function toggleGl(el){
+    var was=el.classList.contains("open");
+    if(openGl){openGl.classList.remove("open");openGl.setAttribute("aria-expanded","false");openGl=null}
+    if(!was){el.classList.add("open");el.setAttribute("aria-expanded","true");openGl=el}
+  }
+  document.querySelectorAll("#gl-grid .gl").forEach(function(el){
+    el.tabIndex=0; el.setAttribute("role","button"); el.setAttribute("aria-expanded","false");
+    el.addEventListener("click",function(){toggleGl(el)});
+    el.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();toggleGl(el)}});
+  });
+  gq.addEventListener("input",gfilter);
+  gf.addEventListener("click",function(e){
+    var b=e.target.closest(".chip"); if(!b) return;
+    cat=b.dataset.f; gf.querySelectorAll(".chip").forEach(function(c){c.setAttribute("aria-pressed",c===b)}); gfilter();
+  });
+
+  // ---- hero chakra pop-ups
+  var art=document.getElementById("hero-art"), tip=document.getElementById("tip"), cur=null;
+  function show(g){
+    cur=g; document.querySelectorAll(".elm.on").forEach(function(x){x.classList.remove("on")}); g.classList.add("on");
+    tip.innerHTML="<b>"+g.dataset.name+"<i>"+g.dataset.sk+"</i></b>"+g.dataset.desc;
+    var a=art.getBoundingClientRect(), r=g.getBoundingClientRect();
+    var x=r.left-a.left+r.width/2, below=(r.top-a.top)<130, y=below?(r.bottom-a.top):(r.top-a.top);
+    tip.classList.toggle("below",below);
+    var half=105; x=Math.max(half,Math.min(a.width-half,x));
+    tip.style.left=x+"px"; tip.style.top=y+"px"; tip.classList.add("show");
+  }
+  function hide(){tip.classList.remove("show"); document.querySelectorAll(".elm.on").forEach(function(x){x.classList.remove("on")}); cur=null}
+  document.querySelectorAll(".elm").forEach(function(g){
+    g.addEventListener("mouseenter",function(){show(g)});
+    g.addEventListener("mouseleave",hide);
+    g.addEventListener("focus",function(){show(g)});
+    g.addEventListener("blur",hide);
+    g.addEventListener("click",function(e){e.stopPropagation(); show(g)});
+    g.addEventListener("keydown",function(e){if(e.key==="Escape")hide()});
+  });
+  document.addEventListener("click",function(e){if(!e.target.closest(".elm"))hide()});
+})();
+</script>
+</body>
+</html>
