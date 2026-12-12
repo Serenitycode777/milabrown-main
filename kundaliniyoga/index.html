@@ -355,6 +355,35 @@ footer .disc{max-width:90ch;font-size:.8125rem;color:rgba(250,242,221,.6)}
 .book-grid.two{grid-template-columns:repeat(2,1fr);max-width:820px}
 @media (max-width:960px){.book-grid.two{grid-template-columns:1fr;max-width:560px}}
 .join-soon{font-size:.8125rem;color:var(--ink-soft)}
+/* channels */
+.nad-grid{display:grid;grid-template-columns:minmax(300px,440px) 1fr;gap:clamp(28px,5vw,72px);align-items:center}
+.nad-art{margin:0;background:radial-gradient(120% 90% at 50% 40%,#3d3466 0%,#2e2840 70%);border-radius:28px;padding:clamp(14px,2.5vw,26px);box-shadow:0 30px 60px -34px rgba(46,40,64,.7)}
+.nad-art svg{width:100%;height:auto;display:block;max-width:420px;margin-inline:auto}
+#nad-svg g{transition:opacity .35s}
+#nad-svg .dim{opacity:.14}
+#nad-svg .flow{stroke-dasharray:2 11}
+@media (prefers-reduced-motion:no-preference){#nad-svg .flow{animation:nflow 2.4s linear infinite}}
+@keyframes nflow{to{stroke-dashoffset:-26}}
+.nad-side{display:grid;gap:22px;min-width:0}
+.ntabs{display:flex;flex-wrap:wrap;gap:10px}
+.ntab{font:500 .8125rem var(--body);letter-spacing:.14em;text-transform:uppercase;display:inline-flex;align-items:center;gap:10px;padding:12px 20px;border-radius:999px;border:1px solid var(--stone);background:#fff;color:var(--ink-soft);cursor:pointer;transition:background .2s,border-color .2s,color .2s}
+.ntab i{width:12px;height:12px;border-radius:50%;display:block}
+.ntab:hover{border-color:var(--mauve)}
+.ntab[aria-pressed="true"]{background:var(--indigo);border-color:var(--indigo);color:var(--cream)}
+.npanel{background:#fff;border:1px solid var(--stone);border-radius:22px;padding:clamp(22px,3.5vw,34px);display:grid;gap:14px;align-content:start;min-height:360px}
+.npanel .tag{font-size:.6875rem;letter-spacing:.2em;text-transform:uppercase;color:var(--aqua);font-weight:500}
+.npanel h3{font-size:clamp(2.4rem,5vw,3.4rem);line-height:1}
+.npanel .big{font-size:1.0625rem;color:var(--ink-soft)}
+.nf{margin:0;display:grid;gap:12px;border-top:1px solid var(--stone);padding-top:16px}
+.nf div{display:grid;grid-template-columns:130px 1fr;gap:12px;font-size:.9375rem}
+.nf dt{font-size:.6875rem;letter-spacing:.18em;text-transform:uppercase;color:var(--mauve);font-weight:500;padding-top:3px}
+.nf dd{margin:0;color:var(--ink-soft)}
+.npanel .try{background:var(--cream);border-radius:14px;padding:12px 16px;font-size:.9375rem;color:var(--ink)}
+.nad-note{max-width:62ch}
+.nad-note b{font-weight:500;color:var(--indigo)}
+@media (max-width:900px){.nad-grid{grid-template-columns:1fr}.nad-art{max-width:420px;margin-inline:auto}.npanel{min-height:0}}
+@media (max-width:520px){.nf div{grid-template-columns:1fr;gap:2px}}
+
 .cls .join-soon{color:var(--ink-soft)}
 </style>
 </head>
@@ -511,50 +540,52 @@ footer .disc{max-width:90ch;font-size:.8125rem;color:rgba(250,242,221,.6)}
     <div class="sec-head">
       <p class="eyebrow">The three channels</p>
       <h2>Ida, Pingala, Sushumna</h2>
-      <p class="lede">Energy is said to travel through channels called <i>nadis</i>. Three are central: two that wind around the spine and one that runs straight up its middle.</p>
+      <p class="lede">Energy is said to travel through channels called <i>nadis</i>. Two wind around the spine like ribbons and one runs straight up its middle. Tap a channel to see where it goes.</p>
     </div>
-    <div class="doshas">
-      <div class="dosha ida">
-        <div class="art sm"><svg viewBox="0 0 64 64" aria-hidden="true"><g class="ico"><path d="M44 10a24 24 0 1 0 10 34A19 19 0 0 1 44 10z"/></g></svg></div>
-        <div class="in">
-          <span class="tag">Left · lunar</span>
-          <h3>Ida</h3>
-          <div class="quals"><span>Cool</span><span>Calm</span><span>Receptive</span></div>
-          <dl>
-            <dt>Feels like</dt><dd>Soft, quiet, reflective. Good for winding down, rest and emotional balance.</dd>
-            <dt>Too much</dt><dd>Sluggish, withdrawn, low in energy.</dd>
-            <dt>A breath for it</dt><dd>Slow breathing through the left nostril.</dd>
-          </dl>
+    <div class="nad-grid">
+      <figure class="nad-art"><svg viewBox="0 0 400 500" role="img" aria-label="The three channels: Ida winds up the left, Pingala up the right, and Sushumna runs straight up the spine through seven chakras" id="nad-svg">
+  <defs>
+    <linearGradient id="gs" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#d27a72"/><stop offset=".35" stop-color="#e6c968"/><stop offset=".65" stop-color="#57a7ac"/><stop offset="1" stop-color="#c9c0ea"/></linearGradient>
+    <filter id="glow" x="-80%" y="-10%" width="260%" height="120%"><feGaussianBlur stdDeviation="7"/></filter>
+    <radialGradient id="halo"><stop offset="0" stop-color="#a99fd0" stop-opacity=".45"/><stop offset="1" stop-color="#a99fd0" stop-opacity="0"/></radialGradient>
+  </defs>
+  <circle cx="200" cy="250" r="230" fill="url(#halo)" opacity=".5"/>
+  <g class="spine" fill="none" stroke="#faf2dd" stroke-opacity=".35" stroke-width="1">
+    <circle cx="200" cy="64" r="40"/><path d="M178 470h44" stroke-linecap="round"/>
+  </g>
+  <g id="g-sush">
+    <line x1="200" y1="462" x2="200" y2="112" stroke="url(#gs)" stroke-width="12" filter="url(#glow)" opacity=".85"/>
+    <line class="flow" x1="200" y1="462" x2="200" y2="112" stroke="url(#gs)" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="200" cy="60" r="7" fill="#c9c0ea" opacity=".9"/><circle cx="200" cy="60" r="14" fill="none" stroke="#c9c0ea" stroke-opacity=".5"/>
+  </g>
+  <g id="g-ida" fill="none" stroke-linecap="round">
+    <path d="M200.0 440.0 L207.5 438.0 L214.9 436.0 L222.1 434.0 L228.9 432.0 L235.3 430.0 L241.1 428.0 L246.2 426.0 L250.7 424.0 L254.3 422.0 L257.1 420.0 L258.9 418.0 L259.9 416.0 L259.9 414.0 L258.9 412.0 L257.1 410.0 L254.3 408.0 L250.7 406.0 L246.2 404.0 L241.1 402.0 L235.3 400.0 L228.9 398.0 L222.1 396.0 L214.9 394.0 L207.5 392.0 L200.0 390.0 L192.5 388.0 L185.1 386.0 L177.9 384.0 L171.1 382.0 L164.7 380.0 L158.9 378.0 L153.8 376.0 L149.3 374.0 L145.7 372.0 L142.9 370.0 L141.1 368.0 L140.1 366.0 L140.1 364.0 L141.1 362.0 L142.9 360.0 L145.7 358.0 L149.3 356.0 L153.8 354.0 L158.9 352.0 L164.7 350.0 L171.1 348.0 L177.9 346.0 L185.1 344.0 L192.5 342.0 L200.0 340.0 L207.5 338.0 L214.9 336.0 L222.1 334.0 L228.9 332.0 L235.3 330.0 L241.1 328.0 L246.2 326.0 L250.7 324.0 L254.3 322.0 L257.1 320.0 L258.9 318.0 L259.9 316.0 L259.9 314.0 L258.9 312.0 L257.1 310.0 L254.3 308.0 L250.7 306.0 L246.2 304.0 L241.1 302.0 L235.3 300.0 L228.9 298.0 L222.1 296.0 L214.9 294.0 L207.5 292.0 L200.0 290.0 L192.5 288.0 L185.1 286.0 L177.9 284.0 L171.1 282.0 L164.7 280.0 L158.9 278.0 L153.8 276.0 L149.3 274.0 L145.7 272.0 L142.9 270.0 L141.1 268.0 L140.1 266.0 L140.1 264.0 L141.1 262.0 L142.9 260.0 L145.7 258.0 L149.3 256.0 L153.8 254.0 L158.9 252.0 L164.7 250.0 L171.1 248.0 L177.9 246.0 L185.1 244.0 L192.5 242.0 L200.0 240.0 L207.5 238.0 L214.9 236.0 L222.1 234.0 L228.9 232.0 L235.3 230.0 L241.1 228.0 L246.2 226.0 L250.7 224.0 L254.3 222.0 L257.1 220.0 L258.9 218.0 L259.9 216.0 L259.9 214.0 L258.9 212.0 L257.1 210.0 L254.3 208.0 L250.7 206.0 L246.2 204.0 L241.1 202.0 L235.3 200.0 L228.9 198.0 L222.1 196.0 L214.9 194.0 L207.5 192.0 L200.0 190.0 L192.5 188.0 L185.1 186.0 L177.9 184.0 L171.1 182.0 L164.7 180.0 L158.9 178.0 L153.8 176.0 L149.3 174.0 L145.7 172.0 L142.9 170.0 L141.1 168.0 L140.1 166.0 L140.1 164.0 L141.1 162.0 L142.9 160.0 L145.7 158.0 L149.3 156.0 L153.8 154.0 L158.9 152.0 L164.7 150.0 L171.1 148.0 L177.9 146.0 L185.1 144.0 L192.5 142.0 L200.0 140.0 C 200 120, 190 112, 188 96" stroke="#a99fd0" stroke-width="9" opacity=".35" filter="url(#glow)"/>
+    <path class="flow" d="M200.0 440.0 L207.5 438.0 L214.9 436.0 L222.1 434.0 L228.9 432.0 L235.3 430.0 L241.1 428.0 L246.2 426.0 L250.7 424.0 L254.3 422.0 L257.1 420.0 L258.9 418.0 L259.9 416.0 L259.9 414.0 L258.9 412.0 L257.1 410.0 L254.3 408.0 L250.7 406.0 L246.2 404.0 L241.1 402.0 L235.3 400.0 L228.9 398.0 L222.1 396.0 L214.9 394.0 L207.5 392.0 L200.0 390.0 L192.5 388.0 L185.1 386.0 L177.9 384.0 L171.1 382.0 L164.7 380.0 L158.9 378.0 L153.8 376.0 L149.3 374.0 L145.7 372.0 L142.9 370.0 L141.1 368.0 L140.1 366.0 L140.1 364.0 L141.1 362.0 L142.9 360.0 L145.7 358.0 L149.3 356.0 L153.8 354.0 L158.9 352.0 L164.7 350.0 L171.1 348.0 L177.9 346.0 L185.1 344.0 L192.5 342.0 L200.0 340.0 L207.5 338.0 L214.9 336.0 L222.1 334.0 L228.9 332.0 L235.3 330.0 L241.1 328.0 L246.2 326.0 L250.7 324.0 L254.3 322.0 L257.1 320.0 L258.9 318.0 L259.9 316.0 L259.9 314.0 L258.9 312.0 L257.1 310.0 L254.3 308.0 L250.7 306.0 L246.2 304.0 L241.1 302.0 L235.3 300.0 L228.9 298.0 L222.1 296.0 L214.9 294.0 L207.5 292.0 L200.0 290.0 L192.5 288.0 L185.1 286.0 L177.9 284.0 L171.1 282.0 L164.7 280.0 L158.9 278.0 L153.8 276.0 L149.3 274.0 L145.7 272.0 L142.9 270.0 L141.1 268.0 L140.1 266.0 L140.1 264.0 L141.1 262.0 L142.9 260.0 L145.7 258.0 L149.3 256.0 L153.8 254.0 L158.9 252.0 L164.7 250.0 L171.1 248.0 L177.9 246.0 L185.1 244.0 L192.5 242.0 L200.0 240.0 L207.5 238.0 L214.9 236.0 L222.1 234.0 L228.9 232.0 L235.3 230.0 L241.1 228.0 L246.2 226.0 L250.7 224.0 L254.3 222.0 L257.1 220.0 L258.9 218.0 L259.9 216.0 L259.9 214.0 L258.9 212.0 L257.1 210.0 L254.3 208.0 L250.7 206.0 L246.2 204.0 L241.1 202.0 L235.3 200.0 L228.9 198.0 L222.1 196.0 L214.9 194.0 L207.5 192.0 L200.0 190.0 L192.5 188.0 L185.1 186.0 L177.9 184.0 L171.1 182.0 L164.7 180.0 L158.9 178.0 L153.8 176.0 L149.3 174.0 L145.7 172.0 L142.9 170.0 L141.1 168.0 L140.1 166.0 L140.1 164.0 L141.1 162.0 L142.9 160.0 L145.7 158.0 L149.3 156.0 L153.8 154.0 L158.9 152.0 L164.7 150.0 L171.1 148.0 L177.9 146.0 L185.1 144.0 L192.5 142.0 L200.0 140.0 C 200 120, 190 112, 188 96" stroke="#c4bbe8" stroke-width="3"/>
+    <path d="M96 70 C 140 70, 170 84, 188 96" stroke="#c4bbe8" stroke-opacity=".55" stroke-width="1.2" stroke-dasharray="2 5"/><g transform="translate(70 66)"><circle r="26" fill="#a99fd0" fill-opacity=".18" stroke="#c4bbe8" stroke-width="1.2"/><path d="M6 -14a15 15 0 1 0 6 21A11.5 11.5 0 0 1 6 -14z" fill="#e7e2fb"/></g>
+    <text x="70" y="114" text-anchor="middle" font-family="Jost,sans-serif" font-size="11" letter-spacing="2.4" fill="#c4bbe8">LEFT NOSTRIL</text>
+  </g>
+  <g id="g-pingala" fill="none" stroke-linecap="round">
+    <path d="M200.0 440.0 L192.5 438.0 L185.1 436.0 L177.9 434.0 L171.1 432.0 L164.7 430.0 L158.9 428.0 L153.8 426.0 L149.3 424.0 L145.7 422.0 L142.9 420.0 L141.1 418.0 L140.1 416.0 L140.1 414.0 L141.1 412.0 L142.9 410.0 L145.7 408.0 L149.3 406.0 L153.8 404.0 L158.9 402.0 L164.7 400.0 L171.1 398.0 L177.9 396.0 L185.1 394.0 L192.5 392.0 L200.0 390.0 L207.5 388.0 L214.9 386.0 L222.1 384.0 L228.9 382.0 L235.3 380.0 L241.1 378.0 L246.2 376.0 L250.7 374.0 L254.3 372.0 L257.1 370.0 L258.9 368.0 L259.9 366.0 L259.9 364.0 L258.9 362.0 L257.1 360.0 L254.3 358.0 L250.7 356.0 L246.2 354.0 L241.1 352.0 L235.3 350.0 L228.9 348.0 L222.1 346.0 L214.9 344.0 L207.5 342.0 L200.0 340.0 L192.5 338.0 L185.1 336.0 L177.9 334.0 L171.1 332.0 L164.7 330.0 L158.9 328.0 L153.8 326.0 L149.3 324.0 L145.7 322.0 L142.9 320.0 L141.1 318.0 L140.1 316.0 L140.1 314.0 L141.1 312.0 L142.9 310.0 L145.7 308.0 L149.3 306.0 L153.8 304.0 L158.9 302.0 L164.7 300.0 L171.1 298.0 L177.9 296.0 L185.1 294.0 L192.5 292.0 L200.0 290.0 L207.5 288.0 L214.9 286.0 L222.1 284.0 L228.9 282.0 L235.3 280.0 L241.1 278.0 L246.2 276.0 L250.7 274.0 L254.3 272.0 L257.1 270.0 L258.9 268.0 L259.9 266.0 L259.9 264.0 L258.9 262.0 L257.1 260.0 L254.3 258.0 L250.7 256.0 L246.2 254.0 L241.1 252.0 L235.3 250.0 L228.9 248.0 L222.1 246.0 L214.9 244.0 L207.5 242.0 L200.0 240.0 L192.5 238.0 L185.1 236.0 L177.9 234.0 L171.1 232.0 L164.7 230.0 L158.9 228.0 L153.8 226.0 L149.3 224.0 L145.7 222.0 L142.9 220.0 L141.1 218.0 L140.1 216.0 L140.1 214.0 L141.1 212.0 L142.9 210.0 L145.7 208.0 L149.3 206.0 L153.8 204.0 L158.9 202.0 L164.7 200.0 L171.1 198.0 L177.9 196.0 L185.1 194.0 L192.5 192.0 L200.0 190.0 L207.5 188.0 L214.9 186.0 L222.1 184.0 L228.9 182.0 L235.3 180.0 L241.1 178.0 L246.2 176.0 L250.7 174.0 L254.3 172.0 L257.1 170.0 L258.9 168.0 L259.9 166.0 L259.9 164.0 L258.9 162.0 L257.1 160.0 L254.3 158.0 L250.7 156.0 L246.2 154.0 L241.1 152.0 L235.3 150.0 L228.9 148.0 L222.1 146.0 L214.9 144.0 L207.5 142.0 L200.0 140.0 C 200 120, 210 112, 212 96" stroke="#e0a763" stroke-width="9" opacity=".35" filter="url(#glow)"/>
+    <path class="flow" d="M200.0 440.0 L192.5 438.0 L185.1 436.0 L177.9 434.0 L171.1 432.0 L164.7 430.0 L158.9 428.0 L153.8 426.0 L149.3 424.0 L145.7 422.0 L142.9 420.0 L141.1 418.0 L140.1 416.0 L140.1 414.0 L141.1 412.0 L142.9 410.0 L145.7 408.0 L149.3 406.0 L153.8 404.0 L158.9 402.0 L164.7 400.0 L171.1 398.0 L177.9 396.0 L185.1 394.0 L192.5 392.0 L200.0 390.0 L207.5 388.0 L214.9 386.0 L222.1 384.0 L228.9 382.0 L235.3 380.0 L241.1 378.0 L246.2 376.0 L250.7 374.0 L254.3 372.0 L257.1 370.0 L258.9 368.0 L259.9 366.0 L259.9 364.0 L258.9 362.0 L257.1 360.0 L254.3 358.0 L250.7 356.0 L246.2 354.0 L241.1 352.0 L235.3 350.0 L228.9 348.0 L222.1 346.0 L214.9 344.0 L207.5 342.0 L200.0 340.0 L192.5 338.0 L185.1 336.0 L177.9 334.0 L171.1 332.0 L164.7 330.0 L158.9 328.0 L153.8 326.0 L149.3 324.0 L145.7 322.0 L142.9 320.0 L141.1 318.0 L140.1 316.0 L140.1 314.0 L141.1 312.0 L142.9 310.0 L145.7 308.0 L149.3 306.0 L153.8 304.0 L158.9 302.0 L164.7 300.0 L171.1 298.0 L177.9 296.0 L185.1 294.0 L192.5 292.0 L200.0 290.0 L207.5 288.0 L214.9 286.0 L222.1 284.0 L228.9 282.0 L235.3 280.0 L241.1 278.0 L246.2 276.0 L250.7 274.0 L254.3 272.0 L257.1 270.0 L258.9 268.0 L259.9 266.0 L259.9 264.0 L258.9 262.0 L257.1 260.0 L254.3 258.0 L250.7 256.0 L246.2 254.0 L241.1 252.0 L235.3 250.0 L228.9 248.0 L222.1 246.0 L214.9 244.0 L207.5 242.0 L200.0 240.0 L192.5 238.0 L185.1 236.0 L177.9 234.0 L171.1 232.0 L164.7 230.0 L158.9 228.0 L153.8 226.0 L149.3 224.0 L145.7 222.0 L142.9 220.0 L141.1 218.0 L140.1 216.0 L140.1 214.0 L141.1 212.0 L142.9 210.0 L145.7 208.0 L149.3 206.0 L153.8 204.0 L158.9 202.0 L164.7 200.0 L171.1 198.0 L177.9 196.0 L185.1 194.0 L192.5 192.0 L200.0 190.0 L207.5 188.0 L214.9 186.0 L222.1 184.0 L228.9 182.0 L235.3 180.0 L241.1 178.0 L246.2 176.0 L250.7 174.0 L254.3 172.0 L257.1 170.0 L258.9 168.0 L259.9 166.0 L259.9 164.0 L258.9 162.0 L257.1 160.0 L254.3 158.0 L250.7 156.0 L246.2 154.0 L241.1 152.0 L235.3 150.0 L228.9 148.0 L222.1 146.0 L214.9 144.0 L207.5 142.0 L200.0 140.0 C 200 120, 210 112, 212 96" stroke="#f0c48a" stroke-width="3"/>
+    <path d="M304 70 C 260 70, 230 84, 212 96" stroke="#f0c48a" stroke-opacity=".55" stroke-width="1.2" stroke-dasharray="2 5"/><g transform="translate(330 66)"><circle r="26" fill="#e0a763" fill-opacity=".2" stroke="#f0c48a" stroke-width="1.2"/><circle r="8" fill="#f6d9ae"/><g stroke="#f6d9ae" stroke-width="1.6" stroke-linecap="round"><path d="M0 -17v-5M0 17v5M-17 0h-5M17 0h5M12 -12l3.5 -3.5M-12 12l-3.5 3.5M12 12l3.5 3.5M-12 -12l-3.5 -3.5"/></g></g>
+    <text x="330" y="114" text-anchor="middle" font-family="Jost,sans-serif" font-size="11" letter-spacing="2.4" fill="#f0c48a">RIGHT NOSTRIL</text>
+  </g>
+  <g id="g-dots"><circle cx="200" cy="440" r="9" fill="#d27a72" stroke="#faf2dd" stroke-width="1.5"/><circle cx="200" cy="390" r="9" fill="#e0a763" stroke="#faf2dd" stroke-width="1.5"/><circle cx="200" cy="340" r="9" fill="#e6c968" stroke="#faf2dd" stroke-width="1.5"/><circle cx="200" cy="290" r="9" fill="#7fb98f" stroke="#faf2dd" stroke-width="1.5"/><circle cx="200" cy="240" r="9" fill="#57a7ac" stroke="#faf2dd" stroke-width="1.5"/><circle cx="200" cy="190" r="9" fill="#8f7fd0" stroke="#faf2dd" stroke-width="1.5"/><circle cx="200" cy="140" r="9" fill="#c9c0ea" stroke="#faf2dd" stroke-width="1.5"/></g>
+  <g font-family="Jost,sans-serif" font-size="10.5" letter-spacing="2" fill="#faf2dd" fill-opacity=".6" text-anchor="middle">
+    <text x="200" y="492">BASE OF THE SPINE</text>
+  </g>
+</svg></figure>
+      <div class="nad-side">
+        <div class="ntabs" id="nad-tabs" role="group" aria-label="Choose a channel">
+          <button class="ntab" type="button" data-k="all" aria-pressed="true"><i style="background:linear-gradient(90deg,#a99fd0,#e0a763)"></i>All three</button>
+          <button class="ntab" type="button" data-k="ida" aria-pressed="false"><i style="background:#a99fd0"></i>Ida</button>
+          <button class="ntab" type="button" data-k="pingala" aria-pressed="false"><i style="background:#e0a763"></i>Pingala</button>
+          <button class="ntab" type="button" data-k="sush" aria-pressed="false"><i style="background:#6cb5b3"></i>Sushumna</button>
         </div>
-      </div>
-      <div class="dosha pingala">
-        <div class="art sm"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#i-sun"/></svg></div>
-        <div class="in">
-          <span class="tag">Right · solar</span>
-          <h3>Pingala</h3>
-          <div class="quals"><span>Warm</span><span>Active</span><span>Energising</span></div>
-          <dl>
-            <dt>Feels like</dt><dd>Alert, driven, ready to act. Good for getting things done.</dd>
-            <dt>Too much</dt><dd>Hot, wired, irritable, restless.</dd>
-            <dt>A breath for it</dt><dd>Slow breathing through the right nostril.</dd>
-          </dl>
-        </div>
-      </div>
-      <div class="dosha sush">
-        <div class="art sm"><svg viewBox="0 0 64 64" aria-hidden="true"><g class="ico"><path d="M32 6v52"/><circle cx="32" cy="14" r="4"/><circle cx="32" cy="32" r="4"/><circle cx="32" cy="50" r="4"/></g></svg></div>
-        <div class="in">
-          <span class="tag">Centre · balance</span>
-          <h3>Sushumna</h3>
-          <div class="quals"><span>Still</span><span>Clear</span><span>Open</span></div>
-          <dl>
-            <dt>Feels like</dt><dd>Steady and spacious, with calm and energy together. The aim of the practice.</dd>
-            <dt>When it closes</dt><dd>Stuck in one gear, either all doing or all resting.</dd>
-            <dt>A breath for it</dt><dd>Alternate nostril breathing, which balances left and right.</dd>
-          </dl>
-        </div>
+        <div class="npanel" id="nad-panel" aria-live="polite"></div>
+        <p class="small nad-note"><b>Ideas, not anatomy.</b> The channels are a traditional way of describing how we feel. You will not find them on a medical scan, but many people find the picture useful for choosing a breath that fits the moment.</p>
       </div>
     </div>
-    <div class="note"><b>Ideas, not anatomy</b><p>The channels are a traditional way of describing how we feel. You will not find them on a medical scan, but many people find the picture useful for choosing a breath that fits the moment.</p></div>
   </div>
 </section>
 
@@ -800,6 +831,29 @@ footer .disc{max-width:90ch;font-size:.8125rem;color:rgba(250,242,221,.6)}
     var b=e.target.closest(".chip"); if(!b) return;
     cat=b.dataset.f; gf.querySelectorAll(".chip").forEach(function(c){c.setAttribute("aria-pressed",c===b)}); gfilter();
   });
+
+
+  // ---- channels selector
+  (function(){
+    var tabs=document.querySelectorAll("#nad-tabs .ntab"), panel=document.getElementById("nad-panel"), svg=document.getElementById("nad-svg");
+    var D={
+      all:{tag:"All three together",h:"One spine, three paths",p:"Two channels wind around the spine and cross at each chakra. The third runs straight up the middle. Choose a channel to watch it light up.",f:[["Ida","Cool, calm, left"],["Pingala","Warm, active, right"],["Sushumna","Central, balanced"]],t:""},
+      ida:{tag:"Left · lunar · moon",h:"Ida",p:"The cooling, receptive channel. It winds up the left side and ends at the left nostril. Traditionally linked with rest, reflection, feeling and the calm side of you.",f:[["Feels like","Soft, quiet, reflective. Good for winding down."],["Too much","Sluggish, withdrawn, low in energy."],["A breath for it","Slow breathing through the left nostril."]],t:"Try it: close your right nostril with your thumb and breathe slowly through the left for 3 minutes."},
+      pingala:{tag:"Right · solar · sun",h:"Pingala",p:"The warming, active channel. It winds up the right side and ends at the right nostril. Traditionally linked with action, focus and drive.",f:[["Feels like","Alert, driven, ready to act."],["Too much","Hot, wired, irritable, restless."],["A breath for it","Slow breathing through the right nostril."]],t:"Try it: close your left nostril with your ring finger and breathe slowly through the right for 3 minutes."},
+      sush:{tag:"Centre · balance",h:"Sushumna",p:"The central channel along the spine. When Ida and Pingala are in balance it is said to open, and calm and energy are present together. It is the aim of the practice.",f:[["Feels like","Steady and spacious, clear and quiet."],["When it closes","Stuck in one gear: all doing or all resting."],["A breath for it","Alternate nostril breathing, which balances left and right."]],t:"Try it: see alternate nostril breathing in Try it now, below."}
+    };
+    var groups={ida:document.getElementById("g-ida"),pingala:document.getElementById("g-pingala"),sush:document.getElementById("g-sush")};
+    function esc(t){return t.replace(/&/g,"&amp;").replace(/</g,"&lt;")}
+    function pick(k){
+      tabs.forEach(function(b){b.setAttribute("aria-pressed",b.dataset.k===k)});
+      Object.keys(groups).forEach(function(g){groups[g].classList.toggle("dim",k!=="all"&&k!==g)});
+      var d=D[k];
+      panel.innerHTML='<span class="tag">'+d.tag+'</span><h3>'+d.h+'</h3><p class="big">'+d.p+'</p><dl class="nf">'+d.f.map(function(x){return '<div><dt>'+esc(x[0])+'</dt><dd>'+esc(x[1])+'</dd></div>'}).join("")+'</dl>'+(d.t?'<p class="try">'+esc(d.t)+'</p>':'');
+      panel.dataset.k=k;
+    }
+    tabs.forEach(function(b){b.addEventListener("click",function(){pick(b.dataset.k)})});
+    pick("all");
+  })();
 
   // ---- hero chakra pop-ups
   var art=document.getElementById("hero-art"), tip=document.getElementById("tip"), cur=null;
