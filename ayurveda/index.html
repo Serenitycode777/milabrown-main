@@ -415,6 +415,46 @@ footer .foot-base p{margin:0}
 .sn-note{margin-top:22px;font-size:.95rem;color:#6a6376;text-align:center}
 @media (max-width:1000px){.sns{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:560px){.sns{grid-template-columns:1fr}.sn li{font-size:1.0625rem}}
+/* foods by dosha */
+.foods{padding-block:clamp(36px,6vw,64px)}
+.fd-card{background:#fff;border:1px solid var(--stone);border-radius:22px;box-shadow:0 1px 2px rgba(91,75,136,.08),0 14px 32px -16px rgba(91,75,136,.3);overflow:hidden}
+.fd-head{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:26px clamp(18px,3vw,34px);background:radial-gradient(90% 160% at 0% 0%,rgba(169,159,208,.22),transparent 60%),radial-gradient(70% 160% at 100% 100%,rgba(87,167,172,.18),transparent 60%)}
+.fd-t{display:grid;gap:6px}
+.fd-t h2{font-size:clamp(1.7rem,3.2vw,2.3rem)}
+.fd-t p:last-child{margin:0;color:var(--ink-soft)}
+.fd-dl{flex:none}
+.fd-more summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:10px;padding:14px 20px;border-top:1px solid var(--stone);color:var(--indigo);font-size:.8125rem;letter-spacing:.16em;text-transform:uppercase;font-weight:500;user-select:none}
+.fd-more summary::-webkit-details-marker{display:none}
+.fd-more summary svg{width:22px;height:22px;transition:transform .3s}
+.fd-more[open] summary svg{transform:rotate(180deg)}
+.fd-more .fd-close,.fd-more[open] .fd-open{display:none}
+.fd-more[open] .fd-close{display:inline}
+.fd-more summary:hover{background:rgba(91,75,136,.05)}
+.fd-more summary:focus-visible{outline:2px solid var(--aqua);outline-offset:-4px}
+.fd-body{padding:6px clamp(14px,3vw,34px) 26px}
+.fd-tabs{display:none;gap:8px;margin-bottom:14px}
+.fd-tabs button{font:inherit;font-size:.95rem;border:1px solid var(--stone);background:#fff;color:var(--indigo);padding:8px 18px;border-radius:999px;cursor:pointer}
+.fd-tabs button[aria-pressed="true"]{background:var(--c);border-color:var(--c);color:#fff}
+.fd-tbl{width:100%;border-collapse:separate;border-spacing:0;table-layout:fixed}
+.fd-tbl th,.fd-tbl td{vertical-align:top;text-align:left}
+.fd-tbl thead th:first-child{width:130px}
+.fd-tbl thead th span{display:block;font-family:var(--display);font-size:1.5rem;color:#fff;background:var(--c);background-image:linear-gradient(120deg,rgba(91,75,136,.35),rgba(255,255,255,0));padding:6px 16px;border-radius:12px;margin:0 8px 10px}
+.fd-tbl th.cat{font-family:var(--display);font-weight:500;font-size:1.2rem;color:var(--indigo);padding:16px 10px 16px 0;border-top:1px solid var(--stone)}
+.fd-tbl td{padding:14px 12px 10px;border-top:1px solid var(--stone)}
+.fd-tbl td p{margin:0 0 8px;font-size:.98rem;line-height:1.5}
+.fd-tbl td b{display:block;font-weight:600;font-size:.68rem;letter-spacing:.12em;text-transform:uppercase}
+.fd-tbl .ok b{color:var(--lagoon)}
+.fd-tbl .le b{color:var(--mauve)}
+.fd-tbl .le{color:#7d7585}
+.fd-note{margin:18px 0 0;font-size:.9rem;color:#6a6376}
+@media (max-width:760px){
+.fd-head{flex-direction:column;align-items:flex-start}
+.fd-tabs{display:flex}
+.fd-tbl thead th:first-child{width:92px}
+.fd-tbl[data-sel="v"] [data-d]:not([data-d="v"]),.fd-tbl[data-sel="p"] [data-d]:not([data-d="p"]),.fd-tbl[data-sel="k"] [data-d]:not([data-d="k"]){display:none}
+.fd-tbl thead th span{margin:0 0 10px 6px}
+.fd-tbl td p{font-size:1.0625rem}
+}
 </style>
 </head>
 <body id="top">
@@ -751,6 +791,24 @@ footer .foot-base p{margin:0}
 </div>
 <div class="sns"><article class="sn aut" style="--c:#e0a763"><div class="sn-top"><svg aria-hidden="true" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M32 8c-14 6-20 18-14 30 3 6 9 9 14 9s11-3 14-9C52 26 46 14 32 8z"/><path d="M32 18v38M32 32l-8-6M32 40l9-7"/></svg><h3 data-ru="Осень">Autumn</h3><span class="sn-tag" data-ru="Вата растёт">Vata rises</span></div><ul><li data-ru="Тёплая влажная пища: супы, каши, тушёные овощи">Warm, moist food: soups, porridge, stewed vegetables</li><li data-ru="Тёплое масло для самомассажа и тёплая одежда">Warm oil self-massage and warm clothing</li><li data-ru="Ложиться и вставать в одно и то же время">Same bedtime and wake time every day</li></ul></article><article class="sn win" style="--c:#a99fd0"><div class="sn-top"><svg aria-hidden="true" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M32 6v52M10 19l44 26M10 45l44-26"/><path d="M26 10l6 5 6-5M26 54l6-5 6 5M8 28l8 1-2-8M56 36l-8-1 2 8"/></svg><h3 data-ru="Зима">Winter</h3><span class="sn-tag" data-ru="Вата → капха">Vata → Kapha</span></div><ul><li data-ru="Горячая плотная пища со специями: имбирь, корица">Hot, hearty food with spices: ginger, cinnamon</li><li data-ru="Больше движения, чтобы не застаиваться">More movement so nothing stagnates</li><li data-ru="Беречь тепло — шею, грудь, стопы">Keep warm: neck, chest, feet</li></ul></article><article class="sn spr" style="--c:#57a7ac"><div class="sn-top"><svg aria-hidden="true" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M32 58V30"/><path d="M32 34c-12 0-18-8-18-18 12 0 18 6 18 18z"/><path d="M32 28c0-10 6-16 18-16 0 10-6 16-18 16z"/></svg><h3 data-ru="Весна">Spring</h3><span class="sn-tag" data-ru="Капха просыпается">Kapha wakes up</span></div><ul><li data-ru="Лёгкая тёплая пища; меньше сладкого, молочного, жареного">Light, warm food; less sugar, dairy and fried food</li><li data-ru="Вставать до 6 утра и двигаться активно">Rise before 6 am and move vigorously</li><li data-ru="Горькие и вяжущие вкусы, весенняя уборка">Bitter and astringent tastes, a spring clean-out</li></ul></article><article class="sn sum" style="--c:#c9a15a"><div class="sn-top"><svg aria-hidden="true" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="32" r="11"/><path d="M32 6v8M32 50v8M6 32h8M50 32h8M13.6 13.6l5.7 5.7M44.7 44.7l5.7 5.7M13.6 50.4l5.7-5.7M44.7 19.3l5.7-5.7"/></svg><h3 data-ru="Лето">Summer</h3><span class="sn-tag" data-ru="Питта на пике">Pitta peaks</span></div><ul><li data-ru="Охлаждающая пища: огурец, арбуз, кокос, зелень">Cooling food: cucumber, melon, coconut, greens</li><li data-ru="Меньше острого, кофе и полуденной жары">Less spicy food, coffee and midday heat</li><li data-ru="Вода, тень, вечерние прогулки">Water, shade, evening walks</li></ul></article></div>
 <p class="sn-note" data-ru="Это общие ориентиры. Ваша конституция может их уточнить.">These are general guidelines. Your constitution can refine them.</p>
+</div>
+</section>
+<section class="foods" id="foods">
+<div class="wrap">
+<div class="fd-card">
+<div class="fd-head">
+<div class="fd-t"><p class="eyebrow" data-ru="Питание">Nutrition</p><h2 data-ru="Продукты по дошам">Foods by dosha</h2><p data-ru="Что чаще уравновешивает каждую дошу, а что её усиливает.">What usually balances each dosha and what tends to aggravate it.</p></div>
+<a class="btn ghost fd-dl" data-fd href="foods-by-dosha-en.pdf" download data-ru="Скачать PDF">Download PDF</a>
+</div>
+<details class="fd-more">
+<summary><span class="fd-open" data-ru="Показать таблицу">Show the table</span><span class="fd-close" data-ru="Скрыть таблицу">Hide the table</span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></summary>
+<div class="fd-body">
+<div class="fd-tabs" role="group" aria-label="Dosha" data-ru-aria="Доша"><button type="button" data-d="v" aria-pressed="true" style="--c:#a99fd0" data-ru="Вата">Vata</button><button type="button" data-d="p" aria-pressed="false" style="--c:#e0a763" data-ru="Питта">Pitta</button><button type="button" data-d="k" aria-pressed="false" style="--c:#57a7ac" data-ru="Капха">Kapha</button></div>
+<div class="fd-scroll"><table class="fd-tbl" data-sel="v"><thead><tr><th></th><th data-d="v" style="--c:#a99fd0"><span data-ru="Вата">Vata</span></th><th data-d="p" style="--c:#e0a763"><span data-ru="Питта">Pitta</span></th><th data-d="k" style="--c:#57a7ac"><span data-ru="Капха">Kapha</span></th></tr></thead><tbody><tr><th class="cat" data-ru="Вкусы">Tastes</th><td data-d="v" style="--c:#a99fd0"><p class="ok"><b data-ru="Подходит">Favor</b><span data-ru="Сладкий, кислый, солёный">Sweet, sour, salty</span></p><p class="le"><b data-ru="Лучше ограничить">Go easy on</b><span data-ru="Горький, острый, вяжущий">Bitter, pungent, astringent</span></p></td><td data-d="p" style="--c:#e0a763"><p class="ok"><b data-ru="Подходит">Favor</b><span data-ru="Сладкий, горький, вяжущий">Sweet, bitter, astringent</span></p><p class="le"><b data-ru="Лучше ограничить">Go easy on</b><span data-ru="Острый, кислый, солёный">Pungent, sour, salty</span></p></td><td data-d="k" style="--c:#57a7ac"><p class="ok"><b data-ru="Подходит">Favor</b><span data-ru="Острый, горький, вяжущий">Pungent, bitter, astringent</span></p><p class="le"><b data-ru="Лучше ограничить">Go easy on</b><span data-ru="Сладкий, кислый, солёный">Sweet, sour, salty</span></p></td></tr><tr><th class="cat" data-ru="Овощи">Vegetables</th><td data-d="v" style="--c:#a99fd0"><p class="ok"><b data-ru="Подходит">Favor</b><span data-ru="Морковь, свёкла, батат, тыква, спаржа, приготовленные">Carrot, beet, sweet potato, pumpkin, asparagus, cooked</span></p><p class="le"><b data-ru="Лучше ограничить">Go easy on</b><span data-ru="Сырые салаты, капуста, брокколи, горох">Raw salads, cabbage, broccoli, peas</span></p></td><td data-d="p" style="--c:#e0a763"><p class="ok"><b data-ru="Подходит">Favor</b><span data-ru="Огурец, цукини, брокколи, цветная капуста, сельдерей, зелень">Cucumber, zucchini, broccoli, cauliflower, celery, greens</span></p><p class="le"><b data-ru="Лучше ограничить">Go easy on</b><span data-ru="Помидоры, острый перец, сырой лук, чеснок, редис">Tomato, hot pepper, raw onion, garlic, radish</span></p></td><td data-d="k" style="--c:#57a7ac"><p class="ok"><b data-ru="Подходит">Favor</b><span data-ru="Брокколи, капуста, листовая зелень, спаржа, редис, лук">Broccoli, cabbage, leafy greens, asparagus, radish, onion</span></p><p class="le"><b data-ru="Лучше ограничить">Go easy on</b><span data-ru="Картофель, тыква, сочные и сладкие овощи">Potato, pumpkin, juicy and sweet vegetables</span></p></td></tr><tr><th class="cat" data-ru="Фрукты">Fruit</th><td data-d="v" style="--c:#a99fd0"><p class="ok"><b data-ru="Подходит">Favor</b><span data-ru="Спелые и сладкие: банан, манго, персик, финики, сладкие ягоды">Ripe and sweet: banana, mango, peach, dates, sweet berries</span></p><p class="le"><b data-ru="Лучше ограничить">Go easy on</b><span data-ru="Сухие и незрелые плоды, арбуз">Dry and unripe fruit, watermelon</span></p></td><td data-d="p" style="--c:#e0a763"><p class="ok"><b data-ru="Подходит">Favor</b><span data-ru="Виноград, арбуз, груша, сладкие яблоки, кокос, спелое манго">Grapes, watermelon, pear, sweet apples, coconut, ripe mango</span></p><p class="le"><b data-ru="Лучше ограничить">Go easy on</b><span data-ru="Кислые цитрусы, клюква, кислые ягоды">Sour citrus, cranberry, sour berries</span></p></td><td data-d="k" style="--c:#57a7ac"><p class="ok"><b data-ru="Подходит">Favor</b><span data-ru="Яблоки, груши, гранат, клюква, ягоды">Apples, pears, pomegranate, cranberry, berries</span></p><p class="le"><b data-ru="Лучше ограничить">Go easy on</b><span data-ru="Банан, финики, авокадо, арбуз">Banana, dates, avocado, melon</span></p></td></tr><tr><th class="cat" data-ru="Зерновые">Grains</th><td data-d="v" style="--c:#a99fd0"><p class="ok"><b data-ru="Подходит">Favor</b><span data-ru="Рис, овёс (тёплая каша), пшеница">Rice, oats (warm porridge), wheat</span></p><p class="le"><b data-ru="Лучше ограничить">Go easy on</b><span data-ru="Гречка, просо, кукуруза, сухие хлебцы">Buckwheat, millet, corn, dry crackers</span></p></td><td data-d="p" style="--c:#e0a763"><p class="ok"><b data-ru="Подходит">Favor</b><span data-ru="Рис басмати, ячмень, овёс, пшеница">Basmati rice, barley, oats, wheat</span></p><p class="le"><b data-ru="Лучше ограничить">Go easy on</b><span data-ru="Кукуруза, гречка, рожь, дрожжевой хлеб">Corn, buckwheat, rye, yeast bread</span></p></td><td data-d="k" style="--c:#57a7ac"><p class="ok"><b data-ru="Подходит">Favor</b><span data-ru="Ячмень, просо, гречка, кукуруза, рожь">Barley, millet, buckwheat, corn, rye</span></p><p class="le"><b data-ru="Лучше ограничить">Go easy on</b><span data-ru="Пшеничная выпечка, много белого риса">Wheat pastries, lots of white rice</span></p></td></tr><tr><th class="cat" data-ru="Белок и молочное">Protein and dairy</th><td data-d="v" style="--c:#a99fd0"><p class="ok"><b data-ru="Подходит">Favor</b><span data-ru="Тёплое молоко, гхи, мунг, красная чечевица">Warm milk, ghee, mung, red lentils</span></p><p class="le"><b data-ru="Лучше ограничить">Go easy on</b><span data-ru="Холодное молочное, много бобовых">Cold dairy, lots of beans</span></p></td><td data-d="p" style="--c:#e0a763"><p class="ok"><b data-ru="Подходит">Favor</b><span data-ru="Молоко, гхи, мунг, нут, свежее несолёное масло">Milk, ghee, mung, chickpeas, fresh unsalted butter</span></p><p class="le"><b data-ru="Лучше ограничить">Go easy on</b><span data-ru="Кефир, сметана, острые сыры, красное мясо">Kefir, sour cream, sharp cheese, red meat</span></p></td><td data-d="k" style="--c:#57a7ac"><p class="ok"><b data-ru="Подходит">Favor</b><span data-ru="Мунг, чечевица, нут, тёплое обезжиренное молоко со специями">Mung, lentils, chickpeas, warm low-fat milk with spices</span></p><p class="le"><b data-ru="Лучше ограничить">Go easy on</b><span data-ru="Сыр, сливки, мороженое, жирное мясо">Cheese, cream, ice cream, fatty meat</span></p></td></tr><tr><th class="cat" data-ru="Специи">Spices</th><td data-d="v" style="--c:#a99fd0"><p class="ok"><b data-ru="Подходит">Favor</b><span data-ru="Имбирь, кардамон, корица, зира, кориандр">Ginger, cardamom, cinnamon, cumin, coriander</span></p><p class="le"><b data-ru="Лучше ограничить">Go easy on</b><span data-ru="Много острого перца">Lots of hot pepper</span></p></td><td data-d="p" style="--c:#e0a763"><p class="ok"><b data-ru="Подходит">Favor</b><span data-ru="Кориандр, фенхель, мята, кардамон, куркума">Coriander, fennel, mint, cardamom, turmeric</span></p><p class="le"><b data-ru="Лучше ограничить">Go easy on</b><span data-ru="Чили, горчица, много чёрного перца">Chili, mustard, lots of black pepper</span></p></td><td data-d="k" style="--c:#57a7ac"><p class="ok"><b data-ru="Подходит">Favor</b><span data-ru="Имбирь, чёрный перец, куркума, горчица, корица">Ginger, black pepper, turmeric, mustard, cinnamon</span></p><p class="le"><b data-ru="Лучше ограничить">Go easy on</b><span data-ru="Много соли">Too much salt</span></p></td></tr></tbody></table></div>
+<p class="fd-note" data-ru="Это общие ориентиры, а не медицинская рекомендация. Реальный план зависит от вашей конституции, состояния и сезона.">These are general guidelines, not medical advice. A real plan depends on your constitution, current state and the season.</p>
+</div>
+</details>
+</div>
 </div>
 </section>
 <section class="gloss" id="glossary">
@@ -1092,6 +1150,7 @@ TIPS_RU=[["Ешьте тёплую приготовленную слегка м�
   function applyLang(l,init){
     LANG=l; document.documentElement.lang=l;
     document.querySelectorAll("a[data-shop]").forEach(function(a){a.href="../shop/?lang="+l+"#cat=gift-cards"});
+    document.querySelectorAll("a[data-fd]").forEach(function(a){a.href="foods-by-dosha-"+l+".pdf"});
     document.querySelectorAll(".lang button").forEach(function(b){b.setAttribute("aria-pressed",b.getAttribute("data-lang")===l)});
     document.querySelectorAll("[data-ru]").forEach(function(el){
       var svg=el instanceof SVGElement;
@@ -1121,6 +1180,8 @@ TIPS_RU=[["Ешьте тёплую приготовленную слегка м�
     applyLang(l,true);
   })();
 })();
+
+(function(){var t=document.querySelector(".fd-tbl");if(!t)return;document.querySelectorAll(".fd-tabs button").forEach(function(b){b.addEventListener("click",function(){t.setAttribute("data-sel",b.getAttribute("data-d"));document.querySelectorAll(".fd-tabs button").forEach(function(x){x.setAttribute("aria-pressed",x===b?"true":"false")})})})})();
 </script>
 </body>
 </html>
