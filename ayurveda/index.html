@@ -397,6 +397,10 @@ footer .foot-base p{margin:0}
 .btn:not(.ghost-light){transition:background-position .45s ease,transform .2s ease,box-shadow .2s ease,color .2s,border-color .2s}
 .btn.ghost{border-color:#5b4b88}
 .btn:not(.ghost):not(.light):not(.ghost-light){box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 1px 2px rgba(61,70,150,.2),0 8px 16px -6px rgba(61,100,170,.42)}
+/* blend note: gradient + soft blue light in lower corner */
+.note{position:relative;overflow:hidden;isolation:isolate;background:linear-gradient(135deg,#3b3a78 0%,#33527f 45%,#2b5260 100%)}
+.note::after{content:"";position:absolute;right:-8%;bottom:-45%;width:75%;height:140%;z-index:-1;pointer-events:none;background:radial-gradient(closest-side,rgba(120,190,255,.55) 0%,rgba(105,170,240,.28) 45%,rgba(90,150,230,0) 100%)}
+@media (max-width:640px){.note::after{width:130%;height:90%;right:-30%;bottom:-35%}}
 </style>
 </head>
 <body id="top">
