@@ -8,6 +8,10 @@
 <meta property="og:description" content="Chakras, channels and simple breath practices, plus an online Wednesday meditation and breathwork class.">
 <meta property="og:image" content="https://milabrown.pro/mila.jpg">
 <meta property="og:url" content="https://milabrown.pro/kundaliniyoga/">
+<link rel="canonical" href="https://milabrown.pro/kundaliniyoga/">
+<link rel="alternate" hreflang="en" href="https://milabrown.pro/kundaliniyoga/">
+<link rel="alternate" hreflang="ru" href="https://milabrown.pro/kundaliniyoga/ru/">
+<link rel="alternate" hreflang="x-default" href="https://milabrown.pro/kundaliniyoga/">
 <meta name="theme-color" content="#5b4b88">
 <title>Kundalini Yoga · The yoga of awareness · Mila Brown</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -302,6 +306,14 @@ footer .disc{max-width:90ch;font-size:.8125rem;color:rgba(250,242,221,.6)}
 .ch dd{margin:0;color:var(--ink-soft)}
 .ch-note{background:var(--lagoon);color:var(--cream);border-radius:18px;padding:26px;display:grid;gap:10px;align-content:center}
 .ch-note b{font-family:var(--display);font-weight:400;font-size:1.9rem;line-height:1.1}
+.nav .wrap{gap:14px}
+.lang{margin-left:auto;display:inline-flex;align-items:center;border:1px solid var(--stone);border-radius:999px;padding:3px;font-size:.6875rem;font-weight:500;letter-spacing:.1em;text-decoration:none;color:var(--ink);background:rgba(255,255,255,.55)}
+.lang b,.lang span{padding:4px 9px;border-radius:999px;line-height:1;font-weight:500}
+.lang b{background:linear-gradient(120deg,#6d4fb0 0%,#5560b6 45%,#3d82ba 100%);color:#fff}
+.lang:hover span{color:var(--indigo)}
+.lang.ru-on b{background:none;color:inherit}.lang.ru-on span{background:linear-gradient(120deg,#6d4fb0 0%,#5560b6 45%,#3d82ba 100%);color:#fff}
+.lang.ru-on:hover span{color:#fff}
+@media (max-width:1280px){.lang{margin-left:auto}}
 .ch-note p{color:rgba(250,242,221,.85);font-size:.9375rem}
 .ch-fig{position:relative;overflow:hidden;padding:12px 10px 12px;display:grid;align-content:center;background:radial-gradient(90% 60% at 50% 30%,rgba(143,211,214,.28),transparent 70%),linear-gradient(165deg,#2f6171,#336575 60%,#2c5667);color:var(--cream);border-radius:18px;box-shadow:inset 0 1px 0 rgba(255,255,255,.14),0 1px 2px rgba(36,70,84,.2),0 10px 20px -8px rgba(36,70,84,.4),0 22px 38px -20px rgba(36,70,84,.35)}
 .cf{position:relative;display:grid;gap:12px;width:100%}
@@ -320,7 +332,10 @@ footer .disc{max-width:90ch;font-size:.8125rem;color:rgba(250,242,221,.6)}
 .dosha dl{margin:0}
 .anat{background:var(--lagoon);color:var(--cream)}
 .anat h2,.anat h3{color:var(--cream)} .anat .eyebrow{color:var(--aqua)} .anat .lede{color:rgba(250,242,221,.82)}
-.anat .steps{margin-top:0}
+.anat .steps{margin-top:0;grid-template-columns:repeat(3,1fr)}
+.steps li{min-width:0}.steps h3,.steps p{overflow-wrap:break-word}
+@media (max-width:900px){.anat .steps{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.anat .steps{grid-template-columns:1fr}}
 .anat .steps li p b{font-weight:500;color:var(--cream)}
 .anat-note{margin-top:clamp(32px,5vw,52px);border:1px solid rgba(250,242,221,.28);border-radius:18px;padding:20px 24px;background:rgba(250,242,221,.06);max-width:78ch}
 .anat-note b{font-family:var(--display);font-weight:400;font-size:1.4rem;display:block;margin-bottom:4px}
@@ -560,6 +575,7 @@ footer .foot-base p{margin:0}
       <li><a href="#glossary">Glossary</a></li>
       <li><a href="#book">Book</a></li>
     </ul>
+    <a class="lang" href="/kundaliniyoga/ru/" hreflang="ru" lang="ru" aria-label="Русская версия страницы"><b>EN</b><span>RU</span></a>
     <a class="btn" href="#class">Join class</a>
   </div>
 </nav>
@@ -725,7 +741,7 @@ footer .foot-base p{margin:0}
       <h2>How a Kundalini class unfolds</h2>
       <p class="lede">Classes follow a simple shape. Each part prepares you for the next, so you arrive at stillness feeling ready for it.</p>
     </div>
-    <ol class="steps" style="grid-template-columns:repeat(3,1fr)">
+    <ol class="steps">
       <li><span class="n">1</span><h3>Tune in</h3><p>Sit, close your eyes and chant the opening mantra <i>Ong Namo</i> to connect with your own inner wisdom and arrive in the room.</p></li>
       <li><span class="n">2</span><h3>Warm up</h3><p>Gentle spinal movements and stretches wake the body and prepare the spine for breathwork.</p></li>
       <li><span class="n">3</span><h3>Kriya</h3><p>The core of the class: a set of postures, breath and sound held in a set order, each with a clear purpose.</p></li>
@@ -1028,27 +1044,6 @@ footer .foot-base p{margin:0}
     pick("all");
   })();
 
-  // ---- hero chakra pop-ups
-  var art=document.getElementById("hero-art"), tip=document.getElementById("tip"), cur=null;
-  function show(g){
-    cur=g; document.querySelectorAll(".elm.on").forEach(function(x){x.classList.remove("on")}); g.classList.add("on");
-    tip.innerHTML="<b>"+g.dataset.name+"<i>"+g.dataset.sk+"</i></b>"+g.dataset.desc;
-    var a=art.getBoundingClientRect(), r=g.getBoundingClientRect();
-    var x=r.left-a.left+r.width/2, below=(r.top-a.top)<130, y=below?(r.bottom-a.top):(r.top-a.top);
-    tip.classList.toggle("below",below);
-    var half=105; x=Math.max(half,Math.min(a.width-half,x));
-    tip.style.left=x+"px"; tip.style.top=y+"px"; tip.classList.add("show");
-  }
-  function hide(){tip.classList.remove("show"); document.querySelectorAll(".elm.on").forEach(function(x){x.classList.remove("on")}); cur=null}
-  document.querySelectorAll(".elm").forEach(function(g){
-    g.addEventListener("mouseenter",function(){show(g)});
-    g.addEventListener("mouseleave",hide);
-    g.addEventListener("focus",function(){show(g)});
-    g.addEventListener("blur",hide);
-    g.addEventListener("click",function(e){e.stopPropagation(); show(g)});
-    g.addEventListener("keydown",function(e){if(e.key==="Escape")hide()});
-  });
-  document.addEventListener("click",function(e){if(!e.target.closest(".elm"))hide()});
 })();
 </script>
 </body>
