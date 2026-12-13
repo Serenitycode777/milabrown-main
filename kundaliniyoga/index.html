@@ -461,13 +461,22 @@ footer .disc{max-width:90ch;font-size:.8125rem;color:rgba(250,242,221,.6)}
 .more-grid{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding:10px 4px 44px;margin:-10px -4px -34px;overscroll-behavior-x:contain;cursor:grab}
 .more-grid::-webkit-scrollbar{display:none}
 .more-grid.drag{cursor:grabbing;scroll-snap-type:none;scroll-behavior:auto;user-select:none}
-.more-grid .mc{flex:0 0 calc((100% - 36px)/3);scroll-snap-align:start}
+.more-grid{gap:22px}
+.more-grid .mc{flex:0 0 calc((100% - 44px)/3);scroll-snap-align:start;position:relative;border-radius:30px;border:1px solid rgba(255,255,255,.75);box-shadow:0 30px 50px -30px rgba(30,24,70,.65),0 2px 6px rgba(30,24,70,.12);transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s}
+.more-grid .mc:hover{transform:translateY(-8px);box-shadow:0 44px 60px -30px rgba(30,24,70,.75),0 2px 6px rgba(30,24,70,.12)}
+.more-grid .mc-art.ph{aspect-ratio:4/3;position:relative}
+.more-grid .mc-art.ph::after{content:"";position:absolute;inset:auto 0 0 0;height:46%;background:linear-gradient(180deg,transparent,rgba(46,40,100,.38));pointer-events:none}
+.more-grid .mc-tag{position:absolute;top:16px;left:16px;z-index:2;background:rgba(255,255,255,.82);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);color:#4c3d8f;padding:6px 13px;border-radius:999px;font-size:.6875rem;letter-spacing:.14em;text-transform:uppercase;box-shadow:0 6px 16px -8px rgba(30,24,70,.5)}
+.more-grid .mc-in{padding:22px 28px 28px}
+.more-grid .mc h3{font-size:2.15rem}
+.more-grid .mc-go{margin-top:6px;color:#4c3d8f}
+.more-grid{-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 14px,#000 calc(100% - 14px),transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 14px,#000 calc(100% - 14px),transparent 100%)}
 .more-wrap{position:relative}
-.mnav{position:absolute;top:calc(50% - 40px);z-index:3;width:48px;height:48px;border-radius:50%;border:0;background:#fff;color:#4c3d8f;font-size:1.4rem;line-height:1;cursor:pointer;box-shadow:0 10px 24px -8px rgba(46,40,64,.55);display:grid;place-items:center;transition:opacity .2s,transform .2s}
+.mnav{position:absolute;top:calc(50% - 50px);z-index:3;width:54px;height:54px;border-radius:50%;border:1px solid rgba(255,255,255,.7);background:linear-gradient(135deg,#6d4fb0,#3d82ba);color:#fff;font-size:1.4rem;line-height:1;cursor:pointer;box-shadow:0 10px 24px -8px rgba(46,40,64,.55);display:grid;place-items:center;transition:opacity .2s,transform .2s}
 .mnav:hover{transform:scale(1.08)}.mnav[disabled]{opacity:0;pointer-events:none}
 .mnav.prev{left:-24px}.mnav.next{right:-24px}
-.mdots{display:flex;justify-content:center;gap:8px;margin-top:26px}
-.mdots i{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.5);transition:all .25s}.mdots i.on{background:#fff;width:24px;border-radius:8px}
+.mdots{display:flex;justify-content:center;gap:10px;margin-top:30px}
+.mdots i{height:6px;width:28px;border-radius:6px;background:rgba(255,255,255,.35);transition:all .35s}.mdots i.on{background:#fff;width:64px;box-shadow:0 0 14px rgba(255,255,255,.7)}
 .mc{--c:var(--vata);display:grid;grid-template-rows:auto 1fr;background:#fff;border:1px solid var(--stone);border-radius:26px;overflow:hidden;text-decoration:none;color:inherit;transition:transform .25s,box-shadow .25s,border-color .25s}
 .mc:hover,.mc:focus-visible{transform:translateY(-4px);box-shadow:0 26px 40px -28px rgba(46,40,64,.55);border-color:var(--mauve)}
 .mc-ay{--c:var(--kapha)} .mc-va{--c:var(--vata)} .mc-sg{--c:var(--pitta)} .mc-sh{--c:var(--vata)}
@@ -482,8 +491,8 @@ footer .disc{max-width:90ch;font-size:.8125rem;color:rgba(250,242,221,.6)}
 .mc-go{margin-top:6px;font-size:.8125rem;letter-spacing:.16em;text-transform:uppercase;font-weight:500;color:var(--indigo);display:inline-flex;gap:8px;align-items:center}
 .mc-go i{font-style:normal;transition:transform .2s}
 .mc:hover .mc-go i{transform:translateX(5px)}
-@media (max-width:1100px){.more-grid .mc{flex-basis:calc((100% - 18px)/2)}.mnav.prev{left:-10px}.mnav.next{right:-10px}}
-@media (max-width:640px){.more-grid{display:grid;grid-template-columns:1fr;max-width:560px;margin-inline:auto;overflow:visible;scroll-snap-type:none;padding:0;margin-block:0;cursor:auto}.mnav,.mdots{display:none}}
+@media (max-width:1100px){.more-grid .mc{flex-basis:calc((100% - 22px)/2)}.mnav.prev{left:-10px}.mnav.next{right:-10px}}
+@media (max-width:640px){.more-grid{-webkit-mask-image:none;mask-image:none;display:grid;grid-template-columns:1fr;max-width:560px;margin-inline:auto;overflow:visible;scroll-snap-type:none;padding:0;margin-block:0;cursor:auto}.mnav,.mdots{display:none}}
 @media (prefers-reduced-motion:reduce){.more-grid{scroll-behavior:auto}}
 
 /* channels */
@@ -1002,7 +1011,7 @@ footer .foot-base p{margin:0}
 <div class="wrap">
 <div class="foot-grid">
 <div class="foot-brand">
-<a class="foot-logo" href="#top" aria-label="Mila Brown · back to top"><img src="../mila-logo.svg" alt="Mila Brown" width="190" height="130"></a>
+<a class="foot-logo" href="#top" aria-label="Mila Brown · back to top"><img src="https://milabrown.pro/mila-logo.svg" alt="Mila Brown" width="190" height="130"></a>
 <p>Wellness &amp; business mentor · sound healing, Kundalini Yoga, Ayurveda and Jyotish · North Raleigh, NC and online</p>
 </div>
 <nav aria-label="On this page"><h2>On this page</h2><ul>
