@@ -1,0 +1,416 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Coaching and mentorship for healers and practitioners. Create your brand, structure your business and be visible, from idea to a properly built practice. With Mila Brown.">
+<meta property="og:title" content="Coaching & Mentorship for Healers and Practitioners · Mila Brown">
+<meta property="og:description" content="I help you. You help more people. Business structuring, design and marketing, from idea to a properly built business.">
+<meta property="og:image" content="https://milabrown.pro/mila.jpg">
+<meta property="og:url" content="https://milabrown.pro/coaching/">
+<link rel="canonical" href="https://milabrown.pro/coaching/">
+<link rel="icon" href="/coaching/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/coaching/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/coaching/apple-touch-icon.png">
+<meta name="theme-color" content="#5b4b88">
+<title>Coaching & Mentorship for Healers and Practitioners · Mila Brown</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap">
+<style>
+:root{
+  --indigo:#5b4b88; --lagoon:#336575; --aqua:#57a7ac; --mauve:#ab9fa7; --mist:#f1eef0; --stone:#d8d7d9; --cream:#faf2dd; --sky:#dbe9ee;
+  --ink:#2e2840; --ink-soft:#5f5870;
+  --display:"Cormorant Garamond","Cormorant",Garamond,"Times New Roman",serif;
+  --body:"Jost","Futura","Avenir Next","Segoe UI",system-ui,sans-serif;
+  --step--1:.8125rem; --step-0:1rem; --step-1:1.25rem; --step-2:1.75rem; --step-3:2.5rem; --step-4:clamp(2.4rem,5.5vw,4rem); --step-5:clamp(3rem,8.5vw,6.4rem);
+  --wrap:1160px; color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{margin:0;background:var(--mist);color:var(--ink);font-family:var(--body);font-weight:300;font-size:var(--step-0);line-height:1.65;-webkit-font-smoothing:antialiased}
+.wrap{max-width:var(--wrap);margin-inline:auto;padding-inline:clamp(16px,4vw,40px)}
+section{padding-block:clamp(64px,10vw,112px);scroll-margin-top:68px}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.08;margin:0;text-wrap:balance;color:var(--indigo)}
+h2{font-size:var(--step-4)} h3{font-size:var(--step-2)}
+p{margin:0}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--aqua);outline-offset:3px}
+.eyebrow{font-size:var(--step--1);letter-spacing:.22em;text-transform:uppercase;font-weight:500;color:var(--mauve)}
+.lede{font-size:var(--step-1);color:var(--ink-soft);max-width:60ch}
+.sec-head{display:grid;gap:14px;margin-bottom:clamp(36px,5vw,56px);max-width:760px}
+.btn{display:inline-flex;align-items:center;gap:10px;font-family:var(--body);font-size:.8125rem;letter-spacing:.18em;text-transform:uppercase;font-weight:500;text-decoration:none;padding:16px 28px;border-radius:999px;border:1px solid var(--indigo);background:var(--indigo);color:var(--cream);transition:background .2s,border-color .2s,color .2s}
+.btn:hover{background:var(--lagoon);border-color:var(--lagoon)}
+.btn.ghost{background:transparent;color:var(--indigo)} .btn.ghost:hover{background:var(--indigo);color:var(--cream)}
+.btn.light{background:var(--cream);color:var(--indigo);border-color:var(--cream)} .btn.light:hover{background:var(--aqua);border-color:var(--aqua);color:var(--cream)}
+.btn.ghost-light{background:transparent;color:var(--cream);border-color:rgba(250,242,221,.5)} .btn.ghost-light:hover{background:var(--cream);color:var(--indigo)}
+.wave{display:block;width:min(260px,60%);height:12px;color:var(--aqua)}
+.wave path{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+.script{font-family:var(--display);font-style:italic;font-weight:300;color:var(--indigo)}
+
+/* nav */
+.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:rgba(241,238,240,.9);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--stone)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;height:68px}
+.mark{display:flex;align-items:center;gap:10px;font-family:var(--display);font-size:1.5rem;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;color:var(--indigo);white-space:nowrap}
+.mark img{height:34px;width:auto;display:block}
+.mark small{font-family:var(--body);font-size:.625rem;letter-spacing:.3em;color:var(--mauve)}
+.nav ul{display:flex;gap:20px;list-style:none;margin:0;padding:0}
+.nav ul a{white-space:nowrap;text-decoration:none;font-size:.8125rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-soft)}
+.nav ul a:hover{color:var(--indigo)}
+.nav .btn{padding:11px 20px;white-space:nowrap}
+@media (max-width:1000px){.nav ul{display:none}}
+@media (max-width:480px){.nav .btn{padding:10px 14px;letter-spacing:.1em;font-size:.6875rem}.mark{font-size:1.15rem;letter-spacing:.1em}.mark small{display:none}}
+
+/* hero */
+.hero{padding-block:clamp(40px,7vw,88px) clamp(56px,8vw,96px);overflow:hidden;background:radial-gradient(700px 420px at 90% 10%,rgba(87,167,172,.18),transparent 65%),radial-gradient(600px 400px at 0 100%,rgba(169,159,208,.2),transparent 65%),var(--mist)}
+.hero-grid{display:grid;grid-template-columns:1.2fr .85fr;gap:clamp(32px,6vw,72px);align-items:center}
+.hero-copy{display:grid;gap:22px;min-width:0}
+.hero h1{font-size:var(--step-5);font-weight:300;line-height:.95;letter-spacing:-.01em}
+.hero h1 em{font-style:italic;color:var(--aqua)}
+.hero .sub{font-family:var(--display);font-size:clamp(1.4rem,2.8vw,1.95rem);line-height:1.25;color:var(--lagoon);max-width:28ch}
+.hero .actions{display:flex;flex-wrap:wrap;gap:12px}
+.hero .for{display:flex;flex-wrap:wrap;gap:8px}
+.hero .for span{font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;border:1px solid var(--mauve);border-radius:999px;padding:5px 14px;color:var(--ink-soft)}
+.portrait{position:relative;max-width:440px;margin-inline:auto;width:100%}
+.portrait img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 25%;display:block;border-radius:999px 999px 28px 28px;box-shadow:0 30px 60px -30px rgba(91,75,136,.55)}
+.portrait::before{content:"";position:absolute;inset:-14px -14px 14px 14px;border:1px solid var(--aqua);border-radius:999px 999px 28px 28px;z-index:-1}
+.portrait figcaption{position:absolute;left:-14px;bottom:28px;background:var(--cream);color:var(--indigo);border-radius:18px;padding:12px 18px;box-shadow:0 14px 30px -18px rgba(46,40,64,.5);font-family:var(--display);font-size:1.15rem;line-height:1.2}
+.portrait figcaption b{display:block;font-family:var(--body);font-weight:500;font-size:.625rem;letter-spacing:.22em;text-transform:uppercase;color:var(--aqua)}
+@media (max-width:860px){.hero-grid{grid-template-columns:1fr}.portrait{max-width:340px}}
+
+/* strip */
+.strip{background:var(--indigo);color:var(--cream);padding-block:clamp(36px,5vw,56px)}
+.strip .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.strip div{display:grid;gap:4px;border-left:1px solid rgba(250,242,221,.25);padding-left:20px}
+.strip b{font-family:var(--display);font-weight:300;font-size:clamp(2rem,4vw,2.9rem);line-height:1}
+.strip span{font-size:.875rem;color:rgba(250,242,221,.78)}
+@media (max-width:760px){.strip .wrap{grid-template-columns:repeat(2,1fr);row-gap:28px}}
+
+/* experience */
+.exp-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,80px);align-items:start}
+.exp-copy{display:grid;gap:20px}
+.exp-copy .big{font-family:var(--display);font-size:clamp(1.6rem,3vw,2.3rem);line-height:1.25;color:var(--indigo);font-weight:300}
+.exp-copy .big em{color:var(--aqua)}
+.card{background:#fff;border:1px solid var(--stone);border-radius:22px;padding:clamp(24px,3vw,36px);display:grid;gap:14px}
+.card .tag{font-size:.6875rem;letter-spacing:.2em;text-transform:uppercase;color:var(--aqua);font-weight:500}
+.card p{color:var(--ink-soft)}
+@media (max-width:820px){.exp-grid{grid-template-columns:1fr}}
+
+/* pillars */
+.pillars-sec{background:var(--cream)}
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.pillar{background:#fff;border:1px solid var(--stone);border-top:6px solid var(--c,var(--aqua));border-radius:22px;padding:30px 26px 32px;display:grid;gap:14px;align-content:start}
+.pillar:nth-child(2){--c:var(--indigo)} .pillar:nth-child(3){--c:var(--mauve)}
+.pillar svg{width:52px;height:52px;color:var(--indigo)}
+.ico{fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.pillar .tag{font-size:.6875rem;letter-spacing:.2em;text-transform:uppercase;color:var(--ink-soft);font-weight:500}
+.pillar h3{font-size:2.1rem}
+.pillar p{color:var(--ink-soft);font-size:.9375rem}
+.pillar ul{margin:0;padding:0;list-style:none;display:grid;gap:8px;font-size:.9375rem}
+.pillar li::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--aqua);margin-right:10px;vertical-align:middle}
+@media (max-width:900px){.pillars{grid-template-columns:1fr;max-width:560px;margin-inline:auto}}
+
+
+/* offers */
+.offers{background:var(--mist)}
+.og{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.og-card{background:#fff;border:1px solid var(--stone);border-radius:22px;padding:clamp(24px,3vw,34px);display:grid;gap:16px;align-content:start}
+.og-card .tag{font-size:.6875rem;letter-spacing:.2em;text-transform:uppercase;color:var(--aqua);font-weight:500}
+.og-card h3{font-size:2.1rem}
+.og-card dl{margin:0;display:grid;gap:14px}
+.og-card dt{font-family:var(--display);font-size:1.3rem;color:var(--indigo);line-height:1.2}
+.og-card dd{margin:2px 0 0;font-size:.9375rem;color:var(--ink-soft)}
+.og-card:nth-child(1){border-top:6px solid var(--aqua)} .og-card:nth-child(2){border-top:6px solid var(--indigo)} .og-card:nth-child(3){border-top:6px solid var(--mauve)} .og-card:nth-child(4){border-top:6px solid var(--lagoon)}
+@media (max-width:820px){.og{grid-template-columns:1fr}}
+
+/* journey */
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:0;counter-reset:s;position:relative}
+.steps li{counter-increment:s;padding:0 16px;display:grid;gap:10px;align-content:start;text-align:center;justify-items:center;position:relative}
+.steps li::before{content:counter(s);width:56px;height:56px;border-radius:50%;background:#fff;border:1px solid var(--aqua);display:grid;place-items:center;font-family:var(--display);font-size:1.6rem;color:var(--indigo);position:relative;z-index:1}
+.steps li::after{content:"";position:absolute;top:28px;left:calc(50% + 28px);right:calc(-50% + 28px);border-top:1px dashed var(--aqua)}
+.steps li:last-child::after{display:none}
+.steps h3{font-size:1.5rem}
+.steps p{font-size:.875rem;color:var(--ink-soft)}
+@media (max-width:900px){.steps{grid-template-columns:1fr;gap:26px;max-width:480px}.steps li{grid-template-columns:56px 1fr;text-align:left;justify-items:start;column-gap:18px;padding:0}.steps li::before{grid-row:span 2}.steps li::after{display:none}}
+
+/* goal */
+.goal{background:radial-gradient(700px 360px at 85% 0,rgba(87,167,172,.28),transparent 65%),var(--indigo);color:var(--cream)}
+.goal .wrap{display:grid;gap:28px;max-width:880px;text-align:center;justify-items:center}
+.goal .eyebrow{color:var(--aqua)}
+.goal h2{color:var(--cream);font-weight:300}
+.goal p.q{font-family:var(--display);font-size:clamp(1.5rem,3vw,2.2rem);line-height:1.35;font-weight:300}
+.goal .wave{color:var(--aqua)}
+
+/* approach */
+.app-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(32px,6vw,80px);align-items:center}
+.app-photo{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:4/5;max-width:460px;background:var(--sky)}
+.app-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;display:block;filter:saturate(.9)}
+.app-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(91,75,136,0) 55%,rgba(91,75,136,.55))}
+.app-photo span{position:absolute;left:24px;right:24px;bottom:22px;z-index:1;font-family:var(--display);font-style:italic;font-size:1.7rem;color:#fff;line-height:1.15}
+.app-copy{display:grid;gap:20px}
+.app-copy .big{font-family:var(--display);font-size:clamp(1.5rem,2.6vw,2.1rem);line-height:1.3;color:var(--indigo);font-weight:300}
+.ticks{margin:0;padding:0;list-style:none;display:grid;gap:12px}
+.ticks li{display:grid;grid-template-columns:22px 1fr;gap:12px;color:var(--ink-soft)}
+.ticks li::before{content:"";width:9px;height:9px;margin-top:.6em;border-radius:50%;border:1.5px solid var(--aqua)}
+@media (max-width:820px){.app-grid{grid-template-columns:1fr}.app-photo{max-width:380px}}
+
+/* for whom */
+.who{background:var(--sky)}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips span{background:#fff;border:1px solid var(--stone);border-radius:999px;padding:9px 20px;font-family:var(--display);font-size:1.3rem;color:var(--indigo)}
+
+/* dream */
+.dream{position:relative;color:var(--cream);background:linear-gradient(rgba(70,58,110,.88),rgba(51,101,117,.86)),url(/coaching/watercolor.jpg) center/cover}
+.dream .wrap{display:grid;gap:26px;justify-items:center;text-align:center;max-width:860px}
+.dream .eyebrow{color:rgba(250,242,221,.75)}
+.dream h2{color:#fff;font-size:clamp(2rem,5vw,3.4rem);font-weight:300;letter-spacing:.04em;text-transform:uppercase}
+.dream .lead{font-size:clamp(1.1rem,2vw,1.4rem);max-width:44ch;color:rgba(250,242,221,.92)}
+.dream .together{display:inline-grid;gap:2px;justify-items:center;background:rgba(87,167,172,.85);color:#fff;border-radius:34px;padding:22px 44px;text-decoration:none;font-family:var(--display);font-size:1.5rem;letter-spacing:.08em;text-transform:uppercase;transition:background .2s,transform .2s}
+.dream .together b{font-weight:500}
+.dream .together:hover{background:var(--aqua);transform:translateY(-2px)}
+
+/* book */
+.book{background:var(--mist)}
+.book-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;max-width:820px}
+.bk{background:#fff;border:1px solid var(--stone);border-radius:20px;padding:28px;display:grid;gap:10px;align-content:start}
+.bk.main{border-color:var(--aqua);box-shadow:0 0 0 1px var(--aqua) inset}
+.bk .tag{font-size:.6875rem;letter-spacing:.2em;text-transform:uppercase;color:var(--aqua);font-weight:500}
+.bk h3{font-size:1.8rem}
+.bk p{font-size:.9375rem;color:var(--ink-soft)}
+.bk .price{font-family:var(--display);font-size:1.6rem;color:var(--indigo)}
+.bk .btn{margin-top:8px;justify-self:start}
+@media (max-width:760px){.book-grid{grid-template-columns:1fr;max-width:560px}}
+.policy{margin-top:26px;display:flex;flex-wrap:wrap;gap:10px 28px;color:var(--ink-soft);font-size:.9rem}
+.policy span::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;border:1px solid var(--aqua);margin-right:10px}
+
+/* footer */
+footer{background:radial-gradient(760px 320px at 12% 0,rgba(87,167,172,.16),transparent 65%),radial-gradient(620px 300px at 92% 100%,rgba(169,159,208,.14),transparent 65%),var(--ink);color:rgba(250,242,221,.75);padding-block:clamp(44px,6vw,64px) 30px;font-size:.875rem}
+footer .foot-grid{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:32px 28px}
+footer .foot-logo{display:inline-block;line-height:0}
+footer .foot-logo img{width:clamp(150px,16vw,190px);height:auto;display:block}
+footer .foot-brand p{margin-top:14px;max-width:32ch;line-height:1.6}
+footer h2{font:500 .6875rem var(--body);letter-spacing:.2em;text-transform:uppercase;color:var(--aqua);margin:0 0 14px}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+footer a{text-decoration:none;color:rgba(250,242,221,.85);transition:color .2s}
+footer a:hover,footer a:focus-visible{color:#fff;text-decoration:underline;text-underline-offset:3px}
+footer .disc{font-size:.8125rem;line-height:1.7;color:rgba(250,242,221,.6);margin:34px 0 0;padding-top:24px;border-top:1px solid rgba(250,242,221,.14)}
+footer .foot-base{margin-top:20px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;font-size:.8125rem;color:rgba(250,242,221,.55)}
+footer .foot-base p{margin:0}
+@media (max-width:900px){footer .foot-grid{grid-template-columns:1fr 1fr}footer .foot-brand{grid-column:1/-1}}
+</style>
+</head>
+<body id="top">
+
+<nav class="nav" aria-label="Main">
+  <div class="wrap">
+    <a class="mark" href="https://milabrown.pro"><img src="https://milabrown.pro/mila-logo.svg" alt="" onerror="this.style.display='none'">Mila Brown<small>.PRO</small></a>
+    <ul>
+      <li><a href="#approach">How I work</a></li>
+      <li><a href="#help">What I help with</a></li>
+      <li><a href="#offers">Offers</a></li>
+      <li><a href="#path">Your path</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#book">Book</a></li>
+    </ul>
+    <a class="btn" href="#book" style="margin-left:auto">Book a call</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow">Coaching &amp; Mentorship</p>
+      <h1>I help you.<br><em>You help more people.</em></h1>
+      <p class="sub">Create your brand, build your business and be visible, from idea to a properly built practice.</p>
+      <svg class="wave" viewBox="0 0 260 12" preserveAspectRatio="none" aria-hidden="true"><path d="M2 6 Q 12 0 22 6 T 42 6 T 62 6 T 82 6 T 102 6 T 122 6 T 142 6 T 162 6 T 182 6 T 202 6 T 222 6 T 242 6 T 258 6"/></svg>
+      <div class="for" aria-label="For whom"><span>Healers</span><span>Practitioners</span><span>Holistic therapists</span></div>
+      <div class="actions">
+        <a class="btn" href="https://milabrown.pro/?service=8#book">Free discovery call</a>
+        <a class="btn ghost" href="#approach">See how I work</a>
+      </div>
+    </div>
+    <figure class="portrait" style="margin:0">
+      <img src="/coaching/mila.jpg" alt="Mila Brown, wellness and business mentor, smiling on a staircase" width="720" height="900" fetchpriority="high">
+      <figcaption><b>Your mentor</b>Mila Brown</figcaption>
+    </figure>
+  </div>
+</header>
+
+<div class="strip">
+  <div class="wrap">
+    <div><b>21+</b><span>years of experience building businesses</span></div>
+    <div><b>11+</b><span>modalities in my practice</span></div>
+    <div><b>1:1</b><span>close, personal work with you</span></div>
+  </div>
+</div>
+
+<section id="approach">
+  <div class="wrap exp-grid">
+    <div class="exp-copy">
+      <p class="eyebrow">How I work</p>
+      <p class="big">Using my 21+ years of experience in building businesses, I intuitively recognize the <em>challenges and risks</em> you might face while growing your holistic practice.</p>
+      <p class="lede">I work closely with you to assess and gently guide you through these potential obstacles, tailoring solutions to your unique path.</p>
+    </div>
+    <div class="card">
+      <span class="tag">Uncover &middot; Recognize &middot; Convey</span>
+      <h3>Your mission, your strengths, your voice</h3>
+      <p>I help you uncover your mission, recognize your unique strengths, and understand how to effectively convey them to your audience.</p>
+      <p>This allows people to recognize your exceptional talent and realize how your values can improve their lives.</p>
+    </div>
+  </div>
+</section>
+
+<section id="help" class="pillars-sec">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">What I help with</p>
+      <h2>Structure, design and marketing</h2>
+      <p class="lede">Everything your practice needs to operate, look like you and start attracting clients. I accompany you at every stage.</p>
+    </div>
+    <div class="pillars">
+      <article class="pillar">
+        <svg viewBox="0 0 56 56" aria-hidden="true"><g class="ico"><rect x="19" y="6" width="18" height="12" rx="3"/><rect x="5" y="38" width="18" height="12" rx="3"/><rect x="33" y="38" width="18" height="12" rx="3"/><path d="M28 18v10M14 38v-10h28v10"/></g></svg>
+        <span class="tag">Foundation</span>
+        <h3>Business structuring</h3>
+        <p>A clear, structured plan that turns your passion into a sustainable and profitable business.</p>
+        <ul><li>Your offer and services</li><li>A plan you can follow</li><li>A practice that runs smoothly</li></ul>
+      </article>
+      <article class="pillar">
+        <svg viewBox="0 0 56 56" aria-hidden="true"><g class="ico"><path d="M28 6c12 0 22 8 22 18 0 7-5 9-10 9h-5c-3 0-4 3-2 5 2 3 0 8-6 8C14 46 6 38 6 28 6 16 15 6 28 6z"/><circle cx="17" cy="27" r="2.5"/><circle cx="24" cy="16" r="2.5"/><circle cx="37" cy="17" r="2.5"/></g></svg>
+        <span class="tag">Identity</span>
+        <h3>Design</h3>
+        <p>A brand that aligns with your unique healing gifts, so people feel who you are before they meet you.</p>
+        <ul><li>Your brand look and feel</li><li>Website and social media</li><li>Consistent, memorable materials</li></ul>
+      </article>
+      <article class="pillar">
+        <svg viewBox="0 0 56 56" aria-hidden="true"><g class="ico"><circle cx="28" cy="28" r="6"/><path d="M28 6v8M28 42v8M6 28h8M42 28h8M12.5 12.5l5.5 5.5M38 38l5.5 5.5M43.5 12.5L38 18M18 38l-5.5 5.5"/></g></svg>
+        <span class="tag">Visibility</span>
+        <h3>Marketing</h3>
+        <p>Clear, actionable strategies to be visible, share your gifts with a wider audience and reach as many clients as possible.</p>
+        <ul><li>Your message and story</li><li>Where and how to be seen</li><li>Steps to attract clients</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="offers" class="offers">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">What I offer</p>
+      <h2>Ways we can work together</h2>
+      <p class="lede">Choose one piece or build the whole business step by step. We start with a free call to find the right fit.</p>
+    </div>
+    <div class="og">
+      <article class="og-card"><span class="tag">Step one</span><h3>Foundations</h3><dl><dt>Practice launch intensive</dt><dd>Your niche, ideal client, services, pricing and a first 90 days plan.</dd><dt>Offer and pricing design</dt><dd>Turn your modalities into a clear menu of sessions, packages and a signature program.</dd><dt>Legal and admin setup</dt><dd>Business structure, intake forms, disclaimers, policies, booking and cancellation rules.</dd></dl></article>
+      <article class="og-card"><span class="tag">Step two</span><h3>Brand and visibility</h3><dl><dt>Brand and style guide</dt><dd>Colors, fonts, voice and logo that feel like you.</dd><dt>Website and booking build</dt><dd>A website with online booking, payments, gift cards and a shop.</dd><dt>Instagram system</dt><dd>A content plan, templates in your brand style and a simple weekly rhythm.</dd><dt>Email list and newsletter</dt><dd>A lead magnet, a welcome sequence and a regular newsletter.</dd></dl></article>
+      <article class="og-card"><span class="tag">Step three</span><h3>Growth products</h3><dl><dt>Group programs and challenges</dt><dd>Design and run a paid program, from idea to launch.</dd><dt>Circles and memberships</dt><dd>Women's circles, moon gatherings and recurring classes with a monthly fee.</dd><dt>Retreat creation</dt><dd>Concept, pricing, booking pages and the client journey.</dd><dt>Digital products and books</dt><dd>Guides, PDFs, mini-courses and a book from manuscript to publishing.</dd></dl></article>
+      <article class="og-card"><span class="tag">Ways to work together</span><h3>Support formats</h3><dl><dt>Done-with-you sprints</dt><dd>4 to 6 weeks focused on one outcome.</dd><dt>Monthly mentorship</dt><dd>A regular call plus messaging between calls for strategy and accountability.</dd><dt>VIP day</dt><dd>One day to build a brand, a page or a plan.</dd><dt>Mindset and confidence</dt><dd>For practitioners who undercharge or hesitate to be visible.</dd><dt>Practice review</dt><dd>An audit of your current business with a prioritized fix list.</dd></dl></article>
+    </div>
+    <p style="margin-top:32px"><a class="btn" href="https://milabrown.pro/?service=8#book">Free discovery call</a></p>
+  </div>
+</section>
+
+<section id="path">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Your path</p>
+      <h2>From idea to a properly built business</h2>
+      <p class="lede">We walk through every step together, so you can confidently manage your practice.</p>
+    </div>
+    <ol class="steps">
+      <li><h3>Uncover</h3><p>Your mission and your unique healing gifts.</p></li>
+      <li><h3>Structure</h3><p>A clear plan, offers and the foundations of your business.</p></li>
+      <li><h3>Brand</h3><p>A look and voice that is truly yours.</p></li>
+      <li><h3>Be visible</h3><p>Share your work with the people who need it.</p></li>
+      <li><h3>Grow</h3><p>Attract clients and expand sustainably.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="goal">
+  <div class="wrap">
+    <p class="eyebrow">My goal</p>
+    <svg class="wave" viewBox="0 0 260 12" preserveAspectRatio="none" aria-hidden="true"><path d="M2 6 Q 12 0 22 6 T 42 6 T 62 6 T 82 6 T 102 6 T 122 6 T 142 6 T 162 6 T 182 6 T 202 6 T 222 6 T 242 6 T 258 6"/></svg>
+    <p class="q">To help you reach as many clients as possible. With my guidance, you will not only gain confidence in your work but also develop a clear, structured plan to turn your passion into a sustainable and profitable business.</p>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap app-grid">
+    <div class="app-photo">
+      <img src="/coaching/mila.jpg" alt="Mila Brown" loading="lazy">
+      <span>We'll walk through every step together.</span>
+    </div>
+    <div class="app-copy">
+      <p class="eyebrow">My approach</p>
+      <h2>Your business, aligned with your gifts</h2>
+      <p class="big">My approach ensures that your business aligns with your unique healing gifts, allowing you to make a lasting impact while expanding sustainably.</p>
+      <ul class="ticks">
+        <li><span>I accompany you at every stage necessary for your business to operate and start attracting clients.</span></li>
+        <li><span>I offer clear, actionable strategies and a holistic long-term vision designed to nurture your growth and success for years to come.</span></li>
+        <li><span>You are empowered to manage your practice with confidence.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="who">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Is this for you?</p>
+      <h2>For healers and practitioners</h2>
+      <p class="lede">If you want to make a positive impact in the world and share your unique gifts with a wider audience, this is for you.</p>
+    </div>
+    <div class="chips"><span>Ayurveda practitioners</span><span>Sound healers</span><span>Yoga teachers</span><span>Energy workers</span><span>Coaches &amp; therapists</span><span>Wellness guides</span></div>
+  </div>
+</section>
+
+<section class="dream">
+  <div class="wrap">
+    <p class="eyebrow">My ultimate dream</p>
+    <h2>To inspire greater consciousness</h2>
+    <p class="lead">...and contribute to enhancing people's well-being. If you want to make a positive impact in the world, I'm here to support you in pursuing your mission and sharing your unique gifts with a wider audience.</p>
+    <a class="together" href="#book"><b>We are meant</b><span>to be together</span></a>
+  </div>
+</section>
+
+<section id="book" class="book">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Begin your path</p>
+      <h2>Let's build your practice together</h2>
+      <p class="lede">Start with a free call to talk about where you are and where you want to be, or book your coaching session straight away.</p>
+    </div>
+    <div class="book-grid">
+      <div class="bk"><span class="tag">Start here</span><h3>Discovery call</h3><div class="price">Free</div><p>A short, friendly chat about your practice, your goals and the best first step.</p><a class="btn ghost" href="https://milabrown.pro/?service=8#book">Choose a time</a></div>
+      <div class="bk main"><span class="tag">One to one</span><h3>Coaching &amp; Mentorship</h3><p>Personal guidance on business structure, design and marketing, tailored to your unique path.</p><a class="btn" href="https://milabrown.pro/?service=14#book">Book a session</a></div>
+    </div>
+    <div class="policy"><span>Book at least 72 hours ahead</span><span>Free cancellation up to 24 hours before</span></div>
+    <p style="margin-top:28px"><a class="btn ghost" href="https://milabrown.pro/#book">See all sessions</a></p>
+  </div>
+</section>
+
+<footer>
+<div class="wrap">
+<div class="foot-grid">
+<div class="foot-brand">
+<a class="foot-logo" href="#top" aria-label="Mila Brown · back to top"><img src="https://milabrown.pro/mila-logo.svg" alt="Mila Brown" width="190" height="130"></a>
+<p>Wellness &amp; business mentor · coaching, sound healing, Kundalini Yoga, Ayurveda and Jyotish · North Raleigh, NC and online</p>
+</div>
+<nav aria-label="On this page"><h2>On this page</h2><ul>
+<li><a href="#approach">How I work</a></li><li><a href="#help">What I help with</a></li><li><a href="#offers">Offers</a></li><li><a href="#path">Your path</a></li><li><a href="#about">About</a></li><li><a href="#book">Book</a></li>
+</ul></nav>
+<nav aria-label="More from Mila"><h2>More</h2><ul>
+<li><a href="https://milabrown.pro">Mila Brown.pro</a></li><li><a href="https://milabrown.pro/soundhealing/">Sound healing</a></li><li><a href="https://milabrown.pro/kundaliniyoga/">Kundalini yoga</a></li><li><a href="https://milabrown.pro/ayurveda/">Ayurveda</a></li><li><a href="https://milabrown.pro/vedicastrology/">Vedic astrology</a></li><li><a href="https://retreat.milabrown.pro">I AM Retreat</a></li>
+</ul></nav>
+<div><h2>Contact</h2><ul>
+<li><a href="https://milabrown.pro/#offerings">Offerings</a></li><li><a href="https://milabrown.pro/#contact">Write to me</a></li><li><a href="https://instagram.com/milabrown.pro" target="_blank" rel="noopener">Instagram</a></li>
+</ul></div>
+</div>
+<p class="disc">Coaching and mentorship offers business guidance and does not guarantee specific income or client numbers. Results depend on your own work, practice and market.</p>
+<div class="foot-base"><p>© 2026 Mila Brown · Serenity World. All rights reserved.</p><a href="#top">Back to top ↑</a></div>
+</div>
+</footer>
+</body>
+</html>
