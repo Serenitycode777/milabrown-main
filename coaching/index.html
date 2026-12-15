@@ -9,6 +9,9 @@
 <meta property="og:image" content="https://milabrown.pro/mila.jpg">
 <meta property="og:url" content="https://milabrown.pro/coaching/">
 <link rel="canonical" href="https://milabrown.pro/coaching/">
+<link rel="alternate" hreflang="en" href="https://milabrown.pro/coaching/">
+<link rel="alternate" hreflang="ru" href="https://milabrown.pro/coaching/ru/">
+<link rel="alternate" hreflang="x-default" href="https://milabrown.pro/coaching/">
 <link rel="icon" href="/coaching/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/coaching/favicon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="/coaching/apple-touch-icon.png">
@@ -227,6 +230,15 @@ footer .disc{font-size:.8125rem;line-height:1.7;color:rgba(250,242,221,.6);margi
 footer .foot-base{margin-top:20px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;font-size:.8125rem;color:rgba(250,242,221,.55)}
 footer .foot-base p{margin:0}
 @media (max-width:900px){footer .foot-grid{grid-template-columns:1fr 1fr}footer .foot-brand{grid-column:1/-1}}
+.lang{margin-left:auto;display:inline-flex;align-items:center;border:1px solid var(--stone);border-radius:999px;padding:3px;font-size:.6875rem;font-weight:500;letter-spacing:.1em;text-decoration:none;color:var(--ink);background:rgba(255,255,255,.55);white-space:nowrap}
+.lang b,.lang span{padding:4px 9px;border-radius:999px;line-height:1;font-weight:500}
+.lang b{background:linear-gradient(120deg,#6d4fb0 0%,#5560b6 45%,#3d82ba 100%);color:#fff}
+.lang span{color:var(--ink-soft)}
+.lang.ru-on b{background:none;color:var(--ink-soft)}.lang.ru-on span{background:linear-gradient(120deg,#6d4fb0 0%,#5560b6 45%,#3d82ba 100%);color:#fff}
+.nav .wrap .lang+.btn{margin-left:0!important}
+@media (max-width:480px){.nav .wrap{gap:8px}.lang b,.lang span{padding:4px 7px}}
+@media (max-width:1240px){.nav ul{display:none}}
+.nav ul{gap:16px}.nav ul a{letter-spacing:.1em}
 </style>
 </head>
 <body id="top">
@@ -243,7 +255,8 @@ footer .foot-base p{margin:0}
       <li><a href="#about">About</a></li>
       <li><a href="#book">Book</a></li>
     </ul>
-    <a class="btn" href="#book" style="margin-left:auto">Book a call</a>
+    <a class="lang" href="/coaching/ru/" hreflang="ru" lang="ru" aria-label="Русская версия страницы"><b>EN</b><span>RU</span></a>
+    <a class="btn" href="#book">Book a call</a>
   </div>
 </nav>
 
@@ -485,7 +498,7 @@ footer .foot-base p{margin:0}
     if(!/^\S+@\S+\.\S+$/.test(em)){say("Please check your email address.","err");return}
     b.disabled=true; b.textContent="Sending..."; say("");
     fetch(FN,{method:"POST",headers:{"Content-Type":"application/json",apikey:SBK,Authorization:"Bearer "+SBK},body:JSON.stringify({
-      email:em,name:document.getElementById("g-name").value.trim(),news:document.getElementById("g-news").checked,hp:document.getElementById("g-hp").value})})
+      email:em,name:document.getElementById("g-name").value.trim(),news:document.getElementById("g-news").checked,lang:"en",hp:document.getElementById("g-hp").value})})
     .then(function(r){return r.json().catch(function(){return{}}).then(function(j){if(!r.ok||!j.ok)throw new Error(j.error||"send")})})
     .then(function(){f.style.display="none";document.getElementById("gdone").className="gdone show"})
     .catch(function(x){
