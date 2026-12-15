@@ -148,6 +148,19 @@ footer .foot-base{margin-top:34px;padding-top:20px;border-top:1px solid rgba(250
 .btn.gold:hover{background:rgba(241,212,138,.32);color:#fff;border-color:#f1d48a}
 .btn.line{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
 .btn.line:hover{background:rgba(255,255,255,.16);color:#fff;border-color:#fff}
+
+/* video hero */
+.hero{background:linear-gradient(135deg,#1c1840,#14354a)}
+.hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(24,20,48,.72) 0%,rgba(36,40,84,.62) 50%,rgba(14,52,64,.78) 100%)}
+.hero .geo{display:none}
+.hero .wrap{z-index:2}
+.hero h1{color:#fff;text-shadow:0 2px 24px rgba(10,10,30,.45)}
+.hero h1 em{color:#f1d48a}
+.hero .eyebrow{color:#f1d48a}
+.hero .lede{color:rgba(255,255,255,.92);text-shadow:0 1px 14px rgba(10,10,30,.5)}
+.hero .avatar{border-color:#f1d48a}
+@media (prefers-reduced-motion:reduce){.hero-video{display:none}}
 </style>
 </head>
 <body id="top">
@@ -166,6 +179,7 @@ footer .foot-base{margin-top:34px;padding-top:20px;border-top:1px solid rgba(250
 </nav>
 
 <header class="hero">
+  <video class="hero-video" src="hero.mp4" autoplay muted loop playsinline preload="auto" aria-hidden="true"></video>
   <svg class="geo" viewBox="0 0 1200 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true" fill="none" stroke="#5b4b88" stroke-width="1" stroke-opacity=".16">
     <g transform="translate(600 260)">
       <circle r="90"/><circle r="150"/><circle r="210"/><circle r="270"/>
