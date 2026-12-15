@@ -72,9 +72,8 @@ a{color:inherit}
 .hero .actions{display:flex;flex-wrap:wrap;gap:12px}
 .hero .for{display:flex;flex-wrap:wrap;gap:8px}
 .hero .for span{font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;border:1px solid var(--mauve);border-radius:999px;padding:5px 14px;color:var(--ink-soft)}
-.portrait{position:relative;max-width:440px;margin-inline:auto;width:100%}
-.portrait img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 25%;display:block;border-radius:999px 999px 28px 28px;box-shadow:0 30px 60px -30px rgba(91,75,136,.55)}
-.portrait::before{content:"";position:absolute;inset:-14px -14px 14px 14px;border:1px solid var(--aqua);border-radius:999px 999px 28px 28px;z-index:-1}
+.portrait{position:relative;max-width:520px;margin-inline:auto;width:100%}
+.portrait img{width:100%;height:auto;display:block;-webkit-mask-image:linear-gradient(#000 82%,transparent),linear-gradient(90deg,transparent,#000 22%);-webkit-mask-composite:source-in;mask-image:linear-gradient(#000 82%,transparent),linear-gradient(90deg,transparent,#000 22%);mask-composite:intersect}
 .portrait figcaption{position:absolute;left:-14px;bottom:28px;background:var(--cream);color:var(--indigo);border-radius:18px;padding:12px 18px;box-shadow:0 14px 30px -18px rgba(46,40,64,.5);font-family:var(--display);font-size:1.15rem;line-height:1.2}
 .portrait figcaption b{display:block;font-family:var(--body);font-weight:500;font-size:.625rem;letter-spacing:.22em;text-transform:uppercase;color:var(--aqua)}
 @media (max-width:860px){.hero-grid{grid-template-columns:1fr}.portrait{max-width:340px}}
@@ -231,7 +230,7 @@ footer .foot-base p{margin:0}
       </div>
     </div>
     <figure class="portrait" style="margin:0">
-      <img src="/coaching/mila.jpg" alt="Mila Brown, wellness and business mentor, smiling on a staircase" width="720" height="900" fetchpriority="high">
+      <img src="/coaching/mila-hero-cutout.webp" alt="Mila Brown, wellness and business mentor, smiling in a blue armchair" width="997" height="1205" fetchpriority="high">
       <figcaption><b>Your mentor</b>Mila Brown</figcaption>
     </figure>
   </div>
