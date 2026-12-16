@@ -277,6 +277,26 @@ footer .foot-base p{margin:0}
 .ask .msg{margin:0;font-size:.9rem;color:rgba(255,255,255,.92)}.ask .msg.err{color:#ffe0e0}.ask .msg.ok{color:#fff;font-size:1.15rem}
 .ask .btn{background:var(--cream);color:#2f5f6b}.ask .btn:hover{background:#fff}
 @media (max-width:600px){.ask .row{grid-template-columns:1fr}.ask{padding:22px 18px}}
+.cases{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.case{background:#fff;border:1px solid var(--stone);border-radius:24px;padding:clamp(24px,3vw,36px);display:grid;gap:14px;align-content:start;position:relative;overflow:hidden}
+.case::before{content:"";position:absolute;left:0;right:0;top:0;height:7px;background:linear-gradient(90deg,#a9d6ee,#57a7ac 30%,#b6a6e0 62%,#f2b6cc)}
+.case:nth-child(2)::before{background:linear-gradient(90deg,#f2b6cc,#b6a6e0 35%,#57a7ac 70%,#a9d6ee)}
+.case .tag{font-size:.6875rem;letter-spacing:.2em;text-transform:uppercase;color:var(--aqua);font-weight:500}
+.case h3{font-size:1.9rem;line-height:1.15}
+.case .need{margin:0;color:var(--ink-soft);font-size:1rem}
+.case .what{margin:6px 0 0;font-size:.6875rem;letter-spacing:.18em;text-transform:uppercase;color:var(--ink-soft);font-weight:500}
+.case ul{margin:0;padding:0;list-style:none;display:grid;gap:9px;font-size:.9375rem}
+.case li::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--aqua);margin-right:10px;vertical-align:middle}
+.case .res{margin-top:6px;background:linear-gradient(120deg,rgba(169,214,238,.35),rgba(182,166,224,.32),rgba(242,182,204,.35));border-radius:16px;padding:14px 18px;font-family:var(--display);font-size:1.25rem;line-height:1.3;color:var(--indigo)}
+.case .res b{display:block;font-family:var(--body);font-weight:500;font-size:.625rem;letter-spacing:.2em;text-transform:uppercase;color:var(--lagoon);margin-bottom:3px}
+.fmts{margin-top:30px;background:rgba(255,255,255,.82);border:1px solid var(--stone);border-radius:24px;padding:clamp(22px,3vw,32px)}
+.fmts h3{font-size:1.7rem;margin:0 0 16px}
+.fmts dl{margin:0;display:grid;grid-template-columns:repeat(5,1fr);gap:18px}
+.fmts dt{font-family:var(--display);font-size:1.2rem;color:var(--indigo);line-height:1.2}
+.fmts dd{margin:4px 0 0;font-size:.875rem;color:var(--ink-soft)}
+@media (max-width:1000px){.fmts dl{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:820px){.cases{grid-template-columns:1fr}}
+@media (max-width:520px){.fmts dl{grid-template-columns:1fr}}
 </style>
 </head>
 <body id="top">
@@ -409,16 +429,15 @@ footer .foot-base p{margin:0}
 <section id="offers" class="offers">
   <div class="wrap">
     <div class="sec-head">
-      <p class="eyebrow">What I offer</p>
+      <p class="eyebrow">How I work with clients</p>
       <h2>Ways we can work together</h2>
-      <p class="lede">Choose one piece or build the whole business step by step. We start with a free call to find the right fit.</p>
+      <p class="lede">Two real examples of how it looks in practice, and the formats we can choose from. We start with a free call to find the right fit.</p>
     </div>
-    <div class="og">
-      <article class="og-card"><span class="tag">Step one</span><h3>Foundations</h3><dl><dt>Practice launch intensive</dt><dd>Your niche, ideal client, services, pricing and a first 90 days plan.</dd><dt>Offer and pricing design</dt><dd>Turn your modalities into a clear menu of sessions, packages and a signature program.</dd><dt>Legal and admin setup</dt><dd>Business structure, intake forms, disclaimers, policies, booking and cancellation rules.</dd></dl></article>
-      <article class="og-card"><span class="tag">Step two</span><h3>Brand and visibility</h3><dl><dt>Brand and style guide</dt><dd>Colors, fonts, voice and logo that feel like you.</dd><dt>Website and booking build</dt><dd>A website with online booking, payments, gift cards and a shop.</dd><dt>Instagram system</dt><dd>A content plan, templates in your brand style and a simple weekly rhythm.</dd><dt>Email list and newsletter</dt><dd>A lead magnet, a welcome sequence and a regular newsletter.</dd></dl></article>
-      <article class="og-card"><span class="tag">Step three</span><h3>Growth products</h3><dl><dt>Group programs and challenges</dt><dd>Design and run a paid program, from idea to launch.</dd><dt>Circles and memberships</dt><dd>Women's circles, moon gatherings and recurring classes with a monthly fee.</dd><dt>Retreat creation</dt><dd>Concept, pricing, booking pages and the client journey.</dd><dt>Digital products and books</dt><dd>Guides, PDFs, mini-courses and a book from manuscript to publishing.</dd></dl></article>
-      <article class="og-card"><span class="tag">Ways to work together</span><h3>Support formats</h3><dl><dt>Done-with-you sprints</dt><dd>4 to 6 weeks focused on one outcome.</dd><dt>Monthly mentorship</dt><dd>A regular call plus messaging between calls for strategy and accountability.</dd><dt>VIP day</dt><dd>One day to build a brand, a page or a plan.</dd><dt>Mindset and confidence</dt><dd>For practitioners who undercharge or hesitate to be visible.</dd><dt>Practice review</dt><dd>An audit of your current business with a prioritized fix list.</dd></dl></article>
+    <div class="cases">
+      <article class="case"><span class="tag">Healer</span><h3>A healer who needed visibility and a program</h3><p class="need">He needed to be visible on social media and to build programs around his methods.</p><p class="what">What we did</p><ul><li>An Instagram with its own branding</li><li>Landing pages and booking forms for consultations, plus other forms</li><li>A live group program for a group of people</li><li>The program packaged as a recording: a course of 5 practices from his own methods</li><li>A live group running for over a year, offering his services, where I act as moderator</li></ul><div class="res"><b>Result</b>Visibility, branding, a live program and a recorded product</div></article>
+      <article class="case"><span class="tag">Therapist</span><h3>A therapist who wanted more ways to earn</h3><p class="need">She was interested in different formats for earning from her work.</p><p class="what">What we did</p><ul><li>I suggested an online program and a retreat</li><li>A complete retreat program for women, written from start to finish</li><li>The structure, the offer and the plan for bringing it to life</li></ul><div class="res"><b>Result</b>New income formats: an online program and a retreat</div></article>
     </div>
+    <div class="fmts"><h3>Formats we can choose from</h3><dl><div><dt>Done-with-you sprints</dt><dd>4 to 6 weeks focused on one outcome.</dd></div><div><dt>Monthly mentorship</dt><dd>A regular call plus messaging between calls for strategy and accountability.</dd></div><div><dt>VIP day</dt><dd>One day to build a brand, a page or a plan.</dd></div><div><dt>Mindset and confidence</dt><dd>For practitioners who undercharge or hesitate to be visible.</dd></div><div><dt>Practice review</dt><dd>An audit of your current business with a prioritized fix list.</dd></div></dl></div>
     <p style="margin-top:32px"><a class="btn" href="https://milabrown.pro/?service=8#book">Free discovery call</a></p>
   </div>
 </section>
@@ -473,9 +492,7 @@ footer .foot-base p{margin:0}
 
 <section class="goal">
   <div class="wrap">
-    <p class="eyebrow">My goal</p>
-    <svg class="wave" viewBox="0 0 260 12" preserveAspectRatio="none" aria-hidden="true"><path d="M2 6 Q 12 0 22 6 T 42 6 T 62 6 T 82 6 T 102 6 T 122 6 T 142 6 T 162 6 T 182 6 T 202 6 T 222 6 T 242 6 T 258 6"/></svg>
-    <p class="q">To help you reach as many clients as possible. With my guidance, you will not only gain confidence in your work but also develop a clear, structured plan to turn your passion into a sustainable and profitable business.</p>
+    <p class="q">&ldquo;My goal is simple: for your gift to reach as many people as possible. Together we build a clear plan, so you work with confidence and your passion grows into a steady, profitable practice.&rdquo;</p>
   </div>
 </section>
 

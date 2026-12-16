@@ -278,6 +278,26 @@ footer .foot-base p{margin:0}
 .ask .msg{margin:0;font-size:.9rem;color:rgba(255,255,255,.92)}.ask .msg.err{color:#ffe0e0}.ask .msg.ok{color:#fff;font-size:1.15rem}
 .ask .btn{background:var(--cream);color:#2f5f6b}.ask .btn:hover{background:#fff}
 @media (max-width:600px){.ask .row{grid-template-columns:1fr}.ask{padding:22px 18px}}
+.cases{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.case{background:#fff;border:1px solid var(--stone);border-radius:24px;padding:clamp(24px,3vw,36px);display:grid;gap:14px;align-content:start;position:relative;overflow:hidden}
+.case::before{content:"";position:absolute;left:0;right:0;top:0;height:7px;background:linear-gradient(90deg,#a9d6ee,#57a7ac 30%,#b6a6e0 62%,#f2b6cc)}
+.case:nth-child(2)::before{background:linear-gradient(90deg,#f2b6cc,#b6a6e0 35%,#57a7ac 70%,#a9d6ee)}
+.case .tag{font-size:.6875rem;letter-spacing:.2em;text-transform:uppercase;color:var(--aqua);font-weight:500}
+.case h3{font-size:1.9rem;line-height:1.15}
+.case .need{margin:0;color:var(--ink-soft);font-size:1rem}
+.case .what{margin:6px 0 0;font-size:.6875rem;letter-spacing:.18em;text-transform:uppercase;color:var(--ink-soft);font-weight:500}
+.case ul{margin:0;padding:0;list-style:none;display:grid;gap:9px;font-size:.9375rem}
+.case li::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--aqua);margin-right:10px;vertical-align:middle}
+.case .res{margin-top:6px;background:linear-gradient(120deg,rgba(169,214,238,.35),rgba(182,166,224,.32),rgba(242,182,204,.35));border-radius:16px;padding:14px 18px;font-family:var(--display);font-size:1.25rem;line-height:1.3;color:var(--indigo)}
+.case .res b{display:block;font-family:var(--body);font-weight:500;font-size:.625rem;letter-spacing:.2em;text-transform:uppercase;color:var(--lagoon);margin-bottom:3px}
+.fmts{margin-top:30px;background:rgba(255,255,255,.82);border:1px solid var(--stone);border-radius:24px;padding:clamp(22px,3vw,32px)}
+.fmts h3{font-size:1.7rem;margin:0 0 16px}
+.fmts dl{margin:0;display:grid;grid-template-columns:repeat(5,1fr);gap:18px}
+.fmts dt{font-family:var(--display);font-size:1.2rem;color:var(--indigo);line-height:1.2}
+.fmts dd{margin:4px 0 0;font-size:.875rem;color:var(--ink-soft)}
+@media (max-width:1000px){.fmts dl{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:820px){.cases{grid-template-columns:1fr}}
+@media (max-width:520px){.fmts dl{grid-template-columns:1fr}}
 </style>
 </head>
 <body id="top">
@@ -410,16 +430,15 @@ footer .foot-base p{margin:0}
 <section id="offers" class="offers">
   <div class="wrap">
     <div class="sec-head">
-      <p class="eyebrow">Что я предлагаю</p>
+      <p class="eyebrow">Как я работаю с клиентами</p>
       <h2>Как мы можем работать вместе</h2>
-      <p class="lede">Выберите одну часть или стройте весь бизнес шаг за шагом. Начнём с бесплатной встречи, чтобы найти подходящий формат.</p>
+      <p class="lede">Два реальных примера того, как это выглядит на практике, и форматы, из которых можно выбрать. Начнём с бесплатной встречи, чтобы найти подходящий.</p>
     </div>
-    <div class="og">
-      <article class="og-card"><span class="tag">Шаг первый</span><h3>Основы</h3><dl><dt>Интенсив по запуску практики</dt><dd>Ваша ниша, идеальный клиент, услуги, цены и план на первые 90 дней.</dd><dt>Создание предложений и цен</dt><dd>Превратите свои методы в понятное меню сессий, пакетов и авторскую программу.</dd><dt>Юридическая и административная база</dt><dd>Форма бизнеса, анкеты клиентов, оговорки, правила, запись и отмена.</dd></dl></article>
-      <article class="og-card"><span class="tag">Шаг второй</span><h3>Бренд и заметность</h3><dl><dt>Бренд и гайд по стилю</dt><dd>Цвета, шрифты, голос и логотип, в которых вы узнаёте себя.</dd><dt>Сайт и онлайн-запись</dt><dd>Сайт с онлайн-записью, оплатой, подарочными картами и магазином.</dd><dt>Система для Instagram</dt><dd>Контент-план, шаблоны в стиле вашего бренда и простой недельный ритм.</dd><dt>Список рассылки и письма</dt><dd>Бесплатный подарок, приветственная серия и регулярная рассылка.</dd></dl></article>
-      <article class="og-card"><span class="tag">Шаг третий</span><h3>Продукты для роста</h3><dl><dt>Групповые программы и марафоны</dt><dd>Создание и запуск платной программы: от идеи до старта.</dd><dt>Круги и членство</dt><dd>Женские круги, лунные встречи и регулярные занятия с ежемесячной оплатой.</dd><dt>Создание ретрита</dt><dd>Концепция, цены, страницы записи и путь клиента.</dd><dt>Цифровые продукты и книги</dt><dd>Руководства, PDF, мини-курсы и книга: от рукописи до издания.</dd></dl></article>
-      <article class="og-card"><span class="tag">Форматы работы</span><h3>Форматы поддержки</h3><dl><dt>Спринты «делаем вместе»</dt><dd>4–6 недель, сфокусированных на одном результате.</dd><dt>Ежемесячное наставничество</dt><dd>Регулярный созвон и переписка между встречами для стратегии и поддержки.</dd><dt>VIP-день</dt><dd>Один день, чтобы создать бренд, страницу или план.</dd><dt>Мышление и уверенность</dt><dd>Для практиков, которые занижают цены или стесняются быть заметными.</dd><dt>Разбор практики</dt><dd>Аудит вашего бизнеса с приоритетным списком улучшений.</dd></dl></article>
+    <div class="cases">
+      <article class="case"><span class="tag">Целитель</span><h3>Целитель, которому нужны были заметность и программа</h3><p class="need">Ему нужна была заметность в соцсетях и составление программ вокруг его методов.</p><p class="what">Что мы сделали</p><ul><li>Instagram с собственным брендингом</li><li>Лендинговые страницы, формы записи на консультации и другие формы</li><li>Живая программа в группе для группы людей</li><li>Программа оформлена в запись: курс из 5 практик авторских методик</li><li>Живая группа, которую мы ведём больше года: в ней предлагаются сервисы целителя, а я выступаю модератором</li></ul><div class="res"><b>Результат</b>Заметность, брендинг, живая программа и записанный продукт</div></article>
+      <article class="case"><span class="tag">Терапевт</span><h3>Терапевт, которому были интересны разные форматы заработка</h3><p class="need">Ей были интересны разные форматы заработка на своей работе.</p><p class="what">Что мы сделали</p><ul><li>Я предложила оформить онлайн-программу и провести ретрит</li><li>Полностью составила программу ретрита для женщин</li><li>Структура, предложение и план, как воплотить это в жизнь</li></ul><div class="res"><b>Результат</b>Новые форматы дохода: онлайн-программа и ретрит</div></article>
     </div>
+    <div class="fmts"><h3>Форматы, из которых можно выбрать</h3><dl><div><dt>Спринты «делаем вместе»</dt><dd>4–6 недель, сфокусированных на одном результате.</dd></div><div><dt>Ежемесячное наставничество</dt><dd>Регулярный созвон и переписка между встречами для стратегии и поддержки.</dd></div><div><dt>VIP-день</dt><dd>Один день, чтобы создать бренд, страницу или план.</dd></div><div><dt>Мышление и уверенность</dt><dd>Для практиков, которые занижают цены или стесняются быть заметными.</dd></div><div><dt>Разбор практики</dt><dd>Аудит вашего бизнеса с приоритетным списком улучшений.</dd></div></dl></div>
     <p style="margin-top:32px"><a class="btn" href="https://milabrown.pro/?service=8#book">Бесплатная ознакомительная встреча</a></p>
   </div>
 </section>
@@ -474,9 +493,7 @@ footer .foot-base p{margin:0}
 
 <section class="goal">
   <div class="wrap">
-    <p class="eyebrow">Моя цель</p>
-    <svg class="wave" viewBox="0 0 260 12" preserveAspectRatio="none" aria-hidden="true"><path d="M2 6 Q 12 0 22 6 T 42 6 T 62 6 T 82 6 T 102 6 T 122 6 T 142 6 T 162 6 T 182 6 T 202 6 T 222 6 T 242 6 T 258 6"/></svg>
-    <p class="q">Помочь вам найти как можно больше клиентов. С моей поддержкой вы не только обретёте уверенность в своей работе, но и составите ясный, структурированный план, который превратит ваше увлечение в устойчивый и прибыльный бизнес.</p>
+    <p class="q">«Моя цель проста: чтобы ваш дар дошёл до как можно большего числа людей. Вместе мы составим ясный план, чтобы вы работали уверенно, а ваше увлечение выросло в устойчивую и прибыльную практику.»</p>
   </div>
 </section>
 
