@@ -81,13 +81,6 @@ a{color:inherit}
 .portrait figcaption b{display:block;font-family:var(--body);font-weight:500;font-size:.625rem;letter-spacing:.22em;text-transform:uppercase;color:var(--aqua)}
 @media (max-width:860px){.hero-grid{grid-template-columns:1fr}.portrait{max-width:340px}}
 
-/* strip */
-.strip{background:var(--indigo);color:var(--cream);padding-block:clamp(36px,5vw,56px)}
-.strip .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
-.strip div{display:grid;gap:4px;border-left:1px solid rgba(250,242,221,.25);padding-left:20px}
-.strip b{font-family:var(--display);font-weight:300;font-size:clamp(2rem,4vw,2.9rem);line-height:1}
-.strip span{font-size:.875rem;color:rgba(250,242,221,.78)}
-@media (max-width:760px){.strip .wrap{grid-template-columns:repeat(2,1fr);row-gap:28px}}
 
 /* experience */
 .exp-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,80px);align-items:start}
@@ -248,10 +241,6 @@ footer .foot-base p{margin:0}
 .hero .btn.ghost{color:#fff;border-color:rgba(250,242,221,.6);background:transparent}
 .hero .btn:not(.ghost){background:var(--aqua);color:#fff}
 .hero .wave path{stroke:#8fd8dc}
-.strip{background:url(/coaching/stats-watercolor.jpg) center/cover,var(--mist);color:var(--ink)}
-.strip div{border-left-color:rgba(91,75,136,.45)}
-.strip b{color:var(--indigo)}
-.strip span{color:var(--ink);opacity:.82}
 .pillars{grid-template-columns:repeat(6,1fr)}
 .pillar{grid-column:span 2}.pillar:nth-child(n+4){grid-column:span 3}
 .pillar:nth-child(1){--c:var(--aqua)}.pillar:nth-child(2){--c:var(--indigo)}.pillar:nth-child(3){--c:var(--mauve)}.pillar:nth-child(4){--c:var(--lagoon)}.pillar:nth-child(5){--c:var(--aqua)}
@@ -353,6 +342,9 @@ footer .foot-base p{margin:0}
 #help .pillar:nth-child(4){background-image:linear-gradient(90deg,#f6c9dc 0%,#c9b6e8 50%,#9fe2e6 100%),linear-gradient(#fff,#fff)}
 #help .pillar:nth-child(5){background-image:linear-gradient(90deg,#9fe2e6 0%,#b6c6ee 50%,#f2c4d6 100%),linear-gradient(#fff,#fff)}
 #help .pillar.on{border-top-color:transparent}
+
+
+
 </style>
 </head>
 <body id="top">
@@ -393,14 +385,6 @@ footer .foot-base p{margin:0}
     </figure>
   </div>
 </header>
-
-<div class="strip">
-  <div class="wrap">
-    <div><b>23+</b><span>years of experience building businesses</span></div>
-    <div><b>11+</b><span>modalities in my practice</span></div>
-    <div><b>1:1</b><span>close, personal work with you</span></div>
-  </div>
-</div>
 
 <section id="approach">
   <div class="wrap exp-grid">
