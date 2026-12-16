@@ -240,6 +240,43 @@ footer .foot-base p{margin:0}
 @media (max-width:1240px){.nav ul{display:none}}
 .nav ul{gap:16px}.nav ul a{letter-spacing:.1em}
 .dream .dreamgeo{width:min(280px,62vw);height:auto;filter:drop-shadow(0 10px 30px rgba(20,14,50,.35))}
+.hero{background:radial-gradient(700px 440px at 88% 8%,rgba(87,167,172,.32),transparent 65%),radial-gradient(620px 420px at 0 100%,rgba(169,159,208,.28),transparent 65%),linear-gradient(160deg,#5b4b88 0%,#4a3c78 60%,#3f3470 100%);color:var(--cream)}
+.hero h1{color:#fff}.hero h1 em{color:#8fd8dc}
+.hero .sub{color:rgba(250,242,221,.92)}
+.hero .eyebrow{color:rgba(250,242,221,.75)}
+.hero .for span{border-color:rgba(250,242,221,.4);color:rgba(250,242,221,.88)}
+.hero .btn.ghost{color:#fff;border-color:rgba(250,242,221,.6);background:transparent}
+.hero .btn:not(.ghost){background:var(--aqua);color:#fff}
+.hero .wave path{stroke:#8fd8dc}
+.strip{background:url(/coaching/stats-watercolor.jpg) center/cover,var(--mist);color:var(--ink)}
+.strip div{border-left-color:rgba(91,75,136,.45)}
+.strip b{color:var(--indigo)}
+.strip span{color:var(--ink);opacity:.82}
+.pillars{grid-template-columns:repeat(6,1fr)}
+.pillar{grid-column:span 2}.pillar:nth-child(n+4){grid-column:span 3}
+.pillar:nth-child(1){--c:var(--aqua)}.pillar:nth-child(2){--c:var(--indigo)}.pillar:nth-child(3){--c:var(--mauve)}.pillar:nth-child(4){--c:var(--lagoon)}.pillar:nth-child(5){--c:var(--aqua)}
+@media (max-width:900px){.pillars{grid-template-columns:1fr}.pillar,.pillar:nth-child(n+4){grid-column:auto}}
+.pillar{position:relative;cursor:pointer;transition:border-color .2s,box-shadow .2s}
+.pillar .pick{position:absolute;top:16px;right:16px;width:30px;height:30px;border-radius:50%;border:1.5px solid var(--mauve);background:#fff;display:grid;place-items:center;padding:0;cursor:pointer;color:transparent;transition:all .2s}
+.pillar .pick svg{width:16px;height:16px;color:inherit}
+.pillar .pick:hover{border-color:var(--indigo)}
+.pillar .pick:focus-visible{outline:2px solid var(--aqua);outline-offset:3px}
+.pillar:nth-child(3){border-top-color:transparent;background:linear-gradient(90deg,#a9d6ee 0%,#57a7ac 25%,#b6a6e0 52%,#f2b6cc 78%,#c9b6e8 100%) top/100% 7px no-repeat border-box,#fff;background-origin:border-box}
+.pillar.on{border-color:var(--indigo);box-shadow:0 18px 40px -26px rgba(91,75,136,.55)}
+.pillar.on .pick{background:var(--indigo);border-color:var(--indigo);color:#fff}
+.pillars-hint{margin:0 0 18px;font-size:.9375rem;color:var(--ink-soft)}
+.ask{margin-top:26px;color:#fff;background:radial-gradient(520px 260px at 12% 0%,rgba(255,255,255,.34),transparent 62%),radial-gradient(480px 300px at 95% 100%,rgba(250,242,221,.22),transparent 65%),linear-gradient(135deg,#3f8f98 0%,#57a7ac 55%,#6bb9bb 100%);border-radius:26px;padding:28px 30px;display:none;gap:14px;box-shadow:0 24px 50px -30px rgba(51,101,117,.7)}
+.ask.show{display:grid}
+.ask h3{font-size:1.7rem;margin:0;color:#fff}
+.ask .sel{display:flex;flex-wrap:wrap;gap:8px}
+.ask .sel span{background:rgba(250,242,221,.95);color:#2f5f6b;border-radius:999px;padding:6px 14px;font-size:.8125rem;letter-spacing:.06em}
+.ask .row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ask input,.ask textarea{font:inherit;width:100%;padding:13px 16px;border:1px solid rgba(255,255,255,.55);border-radius:14px;background:rgba(255,255,255,.88);color:var(--ink)}
+.ask textarea{min-height:84px;resize:vertical}
+.ask .hp{position:absolute;left:-9999px;opacity:0;height:0;width:0}
+.ask .msg{margin:0;font-size:.9rem;color:rgba(255,255,255,.92)}.ask .msg.err{color:#ffe0e0}.ask .msg.ok{color:#fff;font-size:1.15rem}
+.ask .btn{background:var(--cream);color:#2f5f6b}.ask .btn:hover{background:#fff}
+@media (max-width:600px){.ask .row{grid-template-columns:1fr}.ask{padding:22px 18px}}
 </style>
 </head>
 <body id="top">
@@ -309,32 +346,63 @@ footer .foot-base p{margin:0}
   <div class="wrap">
     <div class="sec-head">
       <p class="eyebrow">What I help with</p>
-      <h2>Structure, design and marketing</h2>
+      <h2>Five areas we build together</h2>
       <p class="lede">Everything your practice needs to operate, look like you and start attracting clients. I accompany you at every stage.</p>
     </div>
+    <p class="pillars-hint">Tick the areas you are interested in, then send me a request.</p>
     <div class="pillars">
       <article class="pillar">
+        <button type="button" class="pick" aria-pressed="false" aria-label="Select"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 8.5l3 3 6-7"/></svg></button>
         <svg viewBox="0 0 56 56" aria-hidden="true"><g class="ico"><rect x="19" y="6" width="18" height="12" rx="3"/><rect x="5" y="38" width="18" height="12" rx="3"/><rect x="33" y="38" width="18" height="12" rx="3"/><path d="M28 18v10M14 38v-10h28v10"/></g></svg>
         <span class="tag">Foundation</span>
-        <h3>Business structuring</h3>
+        <h3>Business structure</h3>
         <p>A clear, structured plan that turns your passion into a sustainable and profitable business.</p>
-        <ul><li>Your offer and services</li><li>A plan you can follow</li><li>A practice that runs smoothly</li></ul>
+        <ul><li>Your niche and ideal client</li><li>Legal and admin basics</li><li>A practice that runs smoothly</li></ul>
       </article>
       <article class="pillar">
-        <svg viewBox="0 0 56 56" aria-hidden="true"><g class="ico"><path d="M28 6c12 0 22 8 22 18 0 7-5 9-10 9h-5c-3 0-4 3-2 5 2 3 0 8-6 8C14 46 6 38 6 28 6 16 15 6 28 6z"/><circle cx="17" cy="27" r="2.5"/><circle cx="24" cy="16" r="2.5"/><circle cx="37" cy="17" r="2.5"/></g></svg>
+        <button type="button" class="pick" aria-pressed="false" aria-label="Select"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 8.5l3 3 6-7"/></svg></button>
+        <svg viewBox="0 0 56 56" aria-hidden="true"><g class="ico"><rect x="8" y="30" width="10" height="18" rx="2"/><rect x="23" y="20" width="10" height="28" rx="2"/><rect x="38" y="8" width="10" height="40" rx="2"/><path d="M6 52h44"/></g></svg>
+        <span class="tag">Income</span>
+        <h3>Offers and pricing</h3>
+        <p>Turn your methods into a clear menu of sessions, packages and programs that people can say yes to.</p>
+        <ul><li>Sessions, packages and programs</li><li>Prices that feel right</li><li>Your first 90 days plan</li></ul>
+      </article>
+      <article class="pillar">
+        <button type="button" class="pick" aria-pressed="false" aria-label="Select"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 8.5l3 3 6-7"/></svg></button>
+        <svg viewBox="0 0 72 56" aria-hidden="true" style="width:68px"><g class="ico" transform="translate(12 0)"><path d="M47 4l4 4-18 18-4-4z"/><path d="M27 24l4 4c0 5-3 8-7 9-3 .8-7 0-9 .8 1-3 1-6.500 3-9.500 2-3 6-4 9-4.300z"/></g><defs><linearGradient id="pg" x1="0" x2="1"><stop offset="0" stop-color="#9fd3ec"/><stop offset=".3" stop-color="#57a7ac"/><stop offset=".62" stop-color="#b3a2e2"/><stop offset="1" stop-color="#f2adc8"/></linearGradient></defs><path d="M2 49.500C14 48 28 47 42 43.500c9-2.300 19-.500 19.500 5 .5 5.500-7 7-18 6.500C28 54.500 13 52 2 49.500z" fill="url(#pg)" stroke="none" opacity=".95"/></svg>
         <span class="tag">Identity</span>
-        <h3>Design</h3>
+        <h3>Branding</h3>
         <p>A brand that aligns with your unique healing gifts, so people feel who you are before they meet you.</p>
-        <ul><li>Your brand look and feel</li><li>Website and social media</li><li>Consistent, memorable materials</li></ul>
+        <ul><li>Your look, voice and logo</li><li>Website and social media</li><li>Consistent, memorable materials</li></ul>
       </article>
       <article class="pillar">
+        <button type="button" class="pick" aria-pressed="false" aria-label="Select"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 8.5l3 3 6-7"/></svg></button>
         <svg viewBox="0 0 56 56" aria-hidden="true"><g class="ico"><circle cx="28" cy="28" r="6"/><path d="M28 6v8M28 42v8M6 28h8M42 28h8M12.5 12.5l5.5 5.5M38 38l5.5 5.5M43.5 12.5L38 18M18 38l-5.5 5.5"/></g></svg>
         <span class="tag">Visibility</span>
         <h3>Marketing</h3>
         <p>Clear, actionable strategies to be visible, share your gifts with a wider audience and reach as many clients as possible.</p>
         <ul><li>Your message and story</li><li>Where and how to be seen</li><li>Steps to attract clients</li></ul>
       </article>
+      <article class="pillar">
+        <button type="button" class="pick" aria-pressed="false" aria-label="Select"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 8.5l3 3 6-7"/></svg></button>
+        <svg viewBox="0 0 56 56" aria-hidden="true"><g class="ico"><circle cx="28" cy="28" r="7"/><path d="M28 7v7M28 42v7M7 28h7M42 28h7"/><circle cx="28" cy="7" r="3"/><circle cx="28" cy="49" r="3"/><circle cx="7" cy="28" r="3"/><circle cx="49" cy="28" r="3"/></g></svg>
+        <span class="tag">Automation</span>
+        <h3>Systems and AI</h3>
+        <p>Booking, payments, email lists and AI tools that take the routine off your hands, so you can focus on clients.</p>
+        <ul><li>Online booking and payments</li><li>Email list and newsletter</li><li>AI and automation for your practice</li></ul>
+      </article>
+
     </div>
+    <form class="ask" id="ask" novalidate>
+      <h3>You are interested in</h3>
+      <div class="sel" id="ask-sel"></div>
+      <div class="row"><input type="text" id="a-name" placeholder="Your first name" autocomplete="given-name" maxlength="60" aria-label="Your first name"><input type="email" id="a-mail" placeholder="Your email" autocomplete="email" maxlength="120" required aria-label="Your email"></div>
+      <textarea id="a-msg" maxlength="600" placeholder="Anything you would like me to know (optional)" aria-label="Anything you would like me to know (optional)"></textarea>
+      <input class="hp" type="text" id="a-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <div><button class="btn" id="a-send" type="submit">Send my request</button></div>
+      <p class="msg" id="a-msg-out" role="status"></p>
+    </form>
+
   </div>
 </section>
 
@@ -505,6 +573,40 @@ footer .foot-base p{margin:0}
     .catch(function(x){
       say(x.message==="too_many"?"Too many tries. Please wait a little and try again.":x.message==="bad_email"?"Please check your email address.":"Something went wrong. Please try again, or write to mila@milabrown.pro.","err");
       b.disabled=false; b.textContent="Get the free guide"});
+  });
+})();
+</script>
+<script>
+(function(){
+  var FN="https://sldavkemqnsruvgghnbm.supabase.co/functions/v1/coaching-guide", SBK="sb_publishable_CqLtNh6mFW-VVRP0P23_jA_D-UUrkVr", LANG="en";
+  var cards=[].slice.call(document.querySelectorAll(".pillar")), ask=document.getElementById("ask"), sel=document.getElementById("ask-sel");
+  if(!ask) return;
+  function name(c){return c.querySelector("h3").textContent}
+  function refresh(){
+    var on=cards.filter(function(c){return c.classList.contains("on")});
+    sel.innerHTML=""; on.forEach(function(c){var s=document.createElement("span");s.textContent=name(c);sel.appendChild(s)});
+    ask.className="ask"+(on.length?" show":"");
+  }
+  cards.forEach(function(c){
+    var b=c.querySelector(".pick");
+    function tog(e){e.stopPropagation();var on=c.classList.toggle("on");b.setAttribute("aria-pressed",on);refresh()}
+    b.addEventListener("click",tog);
+    c.addEventListener("click",function(e){if(e.target.closest("a"))return;tog(e)});
+  });
+  var m=document.getElementById("a-msg-out"), btn=document.getElementById("a-send");
+  function say(t,c){m.textContent=t;m.className="msg "+(c||"")}
+  ask.addEventListener("submit",function(e){
+    e.preventDefault();
+    var em=document.getElementById("a-mail").value.trim();
+    if(!/^\S+@\S+\.\S+$/.test(em)){say("Please check your email address.","err");return}
+    var picks=cards.filter(function(c){return c.classList.contains("on")}).map(name);
+    if(!picks.length) return;
+    btn.disabled=true; btn.textContent="Sending..."; say("");
+    fetch(FN,{method:"POST",headers:{"Content-Type":"application/json",apikey:SBK,Authorization:"Bearer "+SBK},body:JSON.stringify({
+      kind:"interest",email:em,name:document.getElementById("a-name").value.trim(),interests:picks,message:document.getElementById("a-msg").value.trim(),lang:LANG,hp:document.getElementById("a-hp").value})})
+    .then(function(r){return r.json().catch(function(){return{}}).then(function(j){if(!r.ok||!j.ok)throw new Error(j.error||"send")})})
+    .then(function(){[].slice.call(ask.children).forEach(function(x){if(x.id!=="a-msg-out"&&x.tagName!=="H3")x.style.display="none"});say("Thank you! I have your request and will write to you soon.","ok")})
+    .catch(function(x){say(x.message==="too_many"?"Too many tries. Please wait a little and try again.":x.message==="bad_email"?"Please check your email address.":"Something went wrong. Please try again, or write to mila@milabrown.pro.","err");btn.disabled=false;btn.textContent="Send my request"});
   });
 })();
 </script>
