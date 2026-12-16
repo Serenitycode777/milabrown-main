@@ -302,6 +302,32 @@ footer .foot-base p{margin:0}
 #approach .eyebrow{color:var(--lagoon)}#approach .big em{color:var(--lagoon)}
 .who{background:radial-gradient(620px 420px at 92% 0%,rgba(255,255,255,.75),transparent 65%),radial-gradient(620px 420px at 0 100%,rgba(182,166,224,.3),transparent 65%),radial-gradient(520px 360px at 35% 0%,rgba(87,167,172,.22),transparent 65%),linear-gradient(200deg,#d6e8f3 0%,#c3dcec 55%,#cfe2ee 100%)}
 .who .eyebrow{color:var(--lagoon)}
+.guide-cover .cv{cursor:zoom-in}
+.peeks{margin:0 0 6px;font-size:.9rem;color:var(--ink-soft)}
+.peeks button{font:inherit;background:none;border:0;border-bottom:1px solid var(--aqua);color:var(--indigo);padding:0 0 1px;margin-left:8px;cursor:pointer}
+.peeks button:hover{color:var(--lagoon)}
+.pv{position:fixed;inset:0;z-index:100;display:none;align-items:center;justify-content:center;background:rgba(46,37,82,.72);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);padding:18px}
+.pv.show{display:flex}
+.pv-box{position:relative;background:#faf2dd;border-radius:22px;max-width:1040px;width:100%;max-height:92vh;overflow:auto;padding:26px 28px 22px;box-shadow:0 40px 80px -30px rgba(0,0,0,.6)}
+.pv-box h3{font-size:1.7rem;margin:0 0 14px;color:var(--indigo)}
+.pv-pages{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.pv-pages img{width:100%;height:auto;display:block;border-radius:6px;box-shadow:0 14px 30px -14px rgba(46,37,82,.5)}
+.pv-foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-top:16px}
+.pv-foot p{margin:0;color:var(--ink-soft);font-size:.9375rem}
+.pv-x{position:absolute;top:12px;right:14px;width:38px;height:38px;border-radius:50%;border:1px solid var(--stone);background:#fff;color:var(--indigo);font-size:1.4rem;line-height:1;cursor:pointer}
+@media (max-width:640px){.pv-pages{grid-template-columns:1fr}.pv-box{padding:22px 16px 18px}}
+.guide-cover{width:100%}
+.guide-cover .cv{display:block;position:relative;transform:rotate(-2.5deg);font-size:16px}
+.guide-cover .cv img{transform:none}
+.guide-cover .cv.bonus{position:absolute;width:46%;right:-8%;bottom:-12%;transform:rotate(5deg);font-size:9.6px}
+.guide-cover .cv.bonus img{border:3px solid #faf2dd}
+.free{position:absolute;z-index:2;pointer-events:none;font-family:var(--body);font-weight:500;color:#fff;letter-spacing:.16em;text-transform:uppercase;line-height:1}
+.clip{position:absolute;inset:0;overflow:hidden;border-radius:6px;pointer-events:none;z-index:2}
+.free{top:1.9em;left:-3.1em;width:11.5em;padding:.62em 0;text-align:center;font-size:1em;background:linear-gradient(90deg,#cf5876,#e0758f 50%,#cf5876);transform:rotate(-45deg);box-shadow:0 6px 14px -6px rgba(160,40,75,.6);letter-spacing:.3em;font-size:.95em}.free{letter-spacing:.08em;font-size:.68em;left:-2.2em;top:2em;width:11.5em}
+#approach{background:#fff}
+#approach .card{background:radial-gradient(520px 360px at 8% 0%,rgba(255,255,255,.7),transparent 65%),radial-gradient(520px 360px at 100% 100%,rgba(182,166,224,.3),transparent 65%),radial-gradient(420px 300px at 70% 0%,rgba(87,167,172,.22),transparent 65%),linear-gradient(160deg,#d6e8f3 0%,#c3dcec 55%,#cfe2ee 100%);border-color:#bcd6e6}
+#approach .card .tag{color:var(--lagoon)}
+#approach .card p{color:var(--ink)}
 </style>
 </head>
 <body id="top">
@@ -449,7 +475,7 @@ footer .foot-base p{margin:0}
 
 <section id="guide" class="guide">
   <div class="wrap guide-grid">
-    <div class="guide-cover"><img src="/coaching/ru/guide-cover-ru.jpg" alt="Обложка бесплатного гида «От идеи к практике» от Mila Brown" width="935" height="1210" loading="lazy"><img class="bonus" src="/coaching/ru/bonus-cover-ru.jpg" alt="Обложка бонусного гида «ИИ для вашей практики» от Mila Brown" width="935" height="1210" loading="lazy"></div>
+    <div class="guide-cover"><span class="cv" role="button" tabindex="0" data-pv="g" aria-label="Внутри гида"><img src="/coaching/ru/guide-cover-ru.jpg" alt="Обложка бесплатного гида «От идеи к практике» от Mila Brown" width="935" height="1210" loading="lazy"><span class="clip"><i class="free">Бесплатно</i></span></span><span class="cv bonus" role="button" tabindex="0" data-pv="b" aria-label="Внутри бонуса"><img src="/coaching/ru/bonus-cover-ru.jpg" alt="Обложка бонусного гида «ИИ для вашей практики» от Mila Brown" width="935" height="1210" loading="lazy"></span></div>
     <div class="guide-copy">
       <p class="eyebrow">Два бесплатных гида &middot; 20 страниц</p>
       <h2>От идеи к практике</h2>
@@ -461,6 +487,7 @@ footer .foot-base p{margin:0}
         <li>Простой план на первые 30 дней</li>
       </ul>
       <p class="bonusnote"><b>Бонус:</b> <em>ИИ для вашей практики</em>, буклет на 10 страниц об ИИ-инструментах для текстов, дизайна и сайтов, моих сочетаниях и ежемесячной стоимости.</p>
+      <p class="peeks">Заглянуть внутрь:<button type="button" data-pv="g">в гид</button><button type="button" data-pv="b">в бонус</button></p>
       <form class="gform" id="gform" novalidate>
         <div class="row"><input type="text" id="g-name" placeholder="Ваше имя" autocomplete="given-name" maxlength="60" aria-label="Ваше имя"><input type="email" id="g-mail" placeholder="Ваша почта" autocomplete="email" maxlength="120" required aria-label="Ваша почта"></div>
         <input class="hp" type="text" id="g-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
@@ -630,6 +657,31 @@ footer .foot-base p{margin:0}
     .then(function(){[].slice.call(ask.children).forEach(function(x){if(x.id!=="a-msg-out"&&x.tagName!=="H3")x.style.display="none"});say("Спасибо! Ваш запрос получен, я скоро напишу вам.","ok")})
     .catch(function(x){say(x.message==="too_many"?"Слишком много попыток. Подождите немного и попробуйте снова.":x.message==="bad_email"?"Проверьте адрес почты.":"Что-то пошло не так. Попробуйте ещё раз или напишите на mila@milabrown.pro.","err");btn.disabled=false;btn.textContent="Отправить запрос"});
   });
+})();
+</script>
+<div class="pv" id="pv" role="dialog" aria-modal="true" aria-labelledby="pv-t">
+  <div class="pv-box">
+    <button type="button" class="pv-x" id="pv-x" aria-label="Закрыть">&times;</button>
+    <h3 id="pv-t"></h3>
+    <div class="pv-pages"><img id="pv-1" alt=""><img id="pv-2" alt=""></div>
+    <div class="pv-foot"><p>Страницы 2 и 3 из 10. Полный гид можно получить бесплатно ниже.</p><a class="btn" href="#gform" id="pv-cta">Получить оба гида бесплатно</a></div>
+  </div>
+</div>
+<script>
+(function(){
+  var pv=document.getElementById("pv"); if(!pv) return;
+  var D={g:{t:"Внутри гида",a:"Страницы 2 и 3 гида «От идеи к практике»",i:["/coaching/pv/g-ru-02.jpg","/coaching/pv/g-ru-03.jpg"]},b:{t:"Внутри бонуса",a:"Страницы 2 и 3 бонуса «ИИ для вашей практики»",i:["/coaching/pv/b-ru-02.jpg","/coaching/pv/b-ru-03.jpg"]}};
+  var last=null;
+  function open(k,el){var d=D[k];last=el;document.getElementById("pv-t").textContent=d.t;[1,2].forEach(function(n){var im=document.getElementById("pv-"+n);im.src=d.i[n-1];im.alt=d.a+" ("+n+")"});pv.className="pv show";document.body.style.overflow="hidden";document.getElementById("pv-x").focus()}
+  function close(){pv.className="pv";document.body.style.overflow="";if(last)last.focus()}
+  [].slice.call(document.querySelectorAll("[data-pv]")).forEach(function(el){
+    el.addEventListener("click",function(e){e.preventDefault();open(el.getAttribute("data-pv"),el)});
+    el.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();open(el.getAttribute("data-pv"),el)}});
+  });
+  document.getElementById("pv-x").addEventListener("click",close);
+  document.getElementById("pv-cta").addEventListener("click",close);
+  pv.addEventListener("click",function(e){if(e.target===pv)close()});
+  document.addEventListener("keydown",function(e){if(e.key==="Escape"&&pv.className.indexOf("show")>-1)close()});
 })();
 </script>
 </body>
